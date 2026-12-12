@@ -1,0 +1,210 @@
+Conversation 32 of 100 in dev (primock57_5_4)
+
+     1  DOCTOR   Hello.
+     2  DOCTOR   Hello, I'm Doctor Smith from Babylon.
+     3  PATIENT  Hello.
+     4  PATIENT  Hello, I'm .
+     5  DOCTOR   Hi there.
+     6  DOCTOR   Can you confirm your full name, date of birth, and the first line of your address please?
+     7  PATIENT  Okay.
+     8  PATIENT  My, my name is and I'm twenty, twenty three years old.
+     9  DOCTOR   Can you confirm your date of birth, and first line
+    10  PATIENT  nineteen ninety-six.
+    11  DOCTOR   OK. And your address?
+    12  PATIENT  And my address is, um, sixty .
+    13  DOCTOR   Yep.
+    14  DOCTOR   OK. And are you in a , are you in a private place where you can have a consultation?
+    15  PATIENT  Yes, definitely.
+    16  PATIENT  Yes.
+    17  DOCTOR   OK. What can I do for you today?
+    18  PATIENT  yeah.
+    19  PATIENT  Sorry, I, I, I can't hear you.
+    20  DOCTOR   What can I do for you today?
+    21  PATIENT  Um, I'm having really bad tummy ache.
+    22  PATIENT  Like, at the bottom.
+    23  PATIENT  At the lower bottom of my belly.
+    24  DOCTOR   Right, OK. And when did it start?
+    25  PATIENT  Few days ago, I was all well, was being well.
+    26  PATIENT  Everything was O. K. Kind of, really, getting worse big time.
+    27  DOCTOR   OK. And whereabouts in your, in your abdomen do you think it is?
+    28  DOCTOR   Can you just explain to me whereabouts it is?
+    29  PATIENT  Yeah.
+    30  PATIENT  It's like, lower.
+    31  PATIENT  In my lower abdomen.
+    32  PATIENT  Yeah.
+    33  DOCTOR   OK. And is it in the middle, or to one side?
+    34  PATIENT  No.
+    35  PATIENT  It's, It's in the middle.
+    36  PATIENT  Yeah.
+    37  DOCTOR   And, is it around your belly button, or above or below that?
+    38  PATIENT  Below.
+    39  PATIENT  Mainly below.
+    40  DOCTOR   And is it there all the time, or does it come and go?
+    41  PATIENT  It's there all the time.
+    42  DOCTOR   OK. And what would you say it is on a scale of one to ten, with ten being the worst pain you've ever had?
+    43  PATIENT  It may be a eight.
+    44  DOCTOR   OK. Um, and have you, are you having any other symptoms with it?
+    45  PATIENT  Yeah, like.
+    46  PATIENT  As in, like.
+    47  PATIENT  I have, like, vaginal sometime bleeding.
+    48  PATIENT  But, it's like light colour, and sometimes I'm constipated.
+    49  PATIENT  Like
+    50  DOCTOR   K. So when, when was your last period?
+    51  PATIENT  My um, last month , two weeks ago.
+    52  PATIENT  I'm sorry.
+    53  PATIENT  About two weeks, two or three weeks ago.
+    54  DOCTOR   OK. And are you having sexual intercourse regularly?
+    55  PATIENT  Yes.
+    56  PATIENT  Yes, I do.
+    57  PATIENT  Four weeks ago.
+    58  PATIENT  four days ago, sorry.
+    59  PATIENT  I just had
+    60  DOCTOR   OK. Are you using any contraception?
+    61  PATIENT  Yes, I am.
+    62  PATIENT  I usuallycome last one year.
+    63  PATIENT  And it's called implant.
+    64  DOCTOR   OK.
+    65  DOCTOR   And, do you have your , do you have your periods when you, since you've been using the , Implanon?
+    66  DOCTOR   Do you have periods?
+    67  DOCTOR   regularly, or are they sporadic?
+    68  PATIENT  Yes, I do.
+    69  PATIENT  Close, they, they are spreading like, not the time.
+    70  PATIENT  It changes.
+    71  PATIENT  Yeah.
+    72  DOCTOR   Right.
+    73  DOCTOR   OK.
+    74  DOCTOR   And was your last period normal?
+    75  PATIENT  Yeah.
+    76  DOCTOR   And, any problems with nausea or vomiting?
+    77  PATIENT  Yeah, I feel like , I feel like vomiting, but I, I get nauseated, but I don't vomit.
+    78  DOCTOR   Right.
+    79  DOCTOR   And have you been eating and drinking OK?
+    80  PATIENT  Yeah.
+    81  PATIENT  Yeah, my regular activities OK, yeah, but it's just very uncomfortable at times and .
+    82  DOCTOR   OK. And, have you opened your bowels normally?
+    83  DOCTOR   Have you opened your bowels normally?
+    84  PATIENT  Um, yeah, last week, last week I had problems, but this week it seems to be.
+    85  DOCTOR   You've been to the toilet?
+    86  DOCTOR   What problems did you have last week?
+    87  PATIENT  Like, I was constipated for a week.
+    88  PATIENT  Like, I was having problem.
+    89  DOCTOR   OK. And what about this week?
+    90  PATIENT  Yeah, that seems to be OK.
+    91  PATIENT  It's, it's fine now, yeah.
+    92  DOCTOR   Are you going to the toilet every day?
+    93  DOCTOR   Um, is the stool normal, or diarrhea, or hard stool?
+    94  PATIENT  Yeah.
+    95  PATIENT  It's .
+    96  PATIENT  No, it's, it's.
+    97  PATIENT  now, yeah, not like .
+    98  DOCTOR   Um, and you said you'd had some vaginal bleeding?
+    99  PATIENT  Yes, yes, I did.
+   100  DOCTOR   Is that, is your period stopped?
+   101  PATIENT  Yeah.
+   102  PATIENT  My period stopped, like, last two weeks ago, but, and this is different, I can, I can see, because it's not really, like, dark, it's just light pink colour.
+   103  PATIENT  So, I don't know what is it, I cannot say what exactly what it is but I .
+   104  DOCTOR   OK.
+   105  DOCTOR   Any abnormal discharge, other discharge, or just the slight bleeding?
+   106  PATIENT  Just very small, extra, like, a vaginal discharge, just.
+   107  DOCTOR   OK. Any difficulty breathing, or pain in your shoulders, or anything like that?
+   108  DOCTOR   No.
+   109  DOCTOR   And have you had a high temperature?
+   110  DOCTOR   Have you got a thermometer?
+   111  PATIENT  No, I don't.
+   112  PATIENT  I, I should be OK .
+   113  DOCTOR   Do you feel feverish?
+   114  PATIENT  No.
+   115  DOCTOR   And do you feel faint when you stand up?
+   116  PATIENT  No.
+   117  DOCTOR   What have you been doing for the last few days?
+   118  DOCTOR   Have you been at work as normal, or, have to stay at home?
+   119  PATIENT  Yes, I have .
+   120  PATIENT  I'm doing, I work regular other activities, like cooking and stuff, everything, but it seems OK when I get the pain.
+   121  PATIENT  It's just very bad.
+   122  DOCTOR   OK.
+   123  DOCTOR   But you said the pain's constant, there all the time?
+   124  DOCTOR   Or is it getting worse from time to time?
+   125  PATIENT  It is getting worse.
+   126  DOCTOR   OK. Um, have you had any other um, medical problems in the past?
+   127  PATIENT  Yeah, I have allergy, I have amoxicillin .
+   128  PATIENT  Amoxicillin allergy.
+   129  DOCTOR   Pardon?
+   130  DOCTOR   OK.
+   131  DOCTOR   Anything else?
+   132  DOCTOR   Have you had any operations?
+   133  PATIENT  No.
+   134  DOCTOR   Have you had any pregnancies?
+   135  PATIENT  No.
+   136  DOCTOR   Have you taken a pregnancy test this time?
+   137  DOCTOR   when was that?
+   138  PATIENT  Yeah, I did.
+   139  PATIENT  Yeah.
+   140  PATIENT  Yeah, around like a month ago, yeah.
+   141  DOCTOR   OK.
+   142  DOCTOR   But not since you've had the abdominal pain?
+   143  DOCTOR   OK. And, any surgery in the past?
+   144  DOCTOR   Um, and what's your job day to day?
+   145  PATIENT  Yeah, I'm a teacher.
+   146  PATIENT  School teacher.
+   147  DOCTOR   OK. And who do you live with at home?
+   148  PATIENT  My husband, and my husband's family.
+   149  DOCTOR   OK. And do you smoke or drink alcohol?
+   150  PATIENT  I don't know.
+   151  DOCTOR   You take any other drugs?
+   152  PATIENT  No.
+   153  DOCTOR   Have you been abroad recently?
+   154  PATIENT  Yes.
+   155  DOCTOR   Whereabouts to?
+   156  PATIENT  Out in the air.
+   157  DOCTOR   Pardon?
+   158  DOCTOR   A year ago, not recently.
+   159  DOCTOR   No.
+   160  DOCTOR   Um, and any problems passing water?
+   161  PATIENT  No.
+   162  DOCTOR   Any pain, or strong smell, or having to go more often than normal?
+   163  PATIENT  So, I, I, I don't really, I have noticed that I don't really go up that high before, so, yeah, I do drink a lot though.
+   164  DOCTOR   Right, OK. And any , any weight loss or blood in the stool, or urine?
+   165  PATIENT  Yes.
+   166  PATIENT  I have .
+   167  PATIENT  As I said, I have some, I guess, discharge and pain.
+   168  PATIENT  But, then I there's isn't a lot of discharge.
+   169  DOCTOR   .
+   170  DOCTOR   OK.
+   171  DOCTOR   Fine.
+>  172  DOCTOR   Um, I think with the abdominal pain, as it's getting worse, and it's been going on for the last few days, um, it would be very helpful to be able to examine you properly.
+   173  DOCTOR   Would you be happy to have an examination with a doctor?
+   174  PATIENT  Yes, .
+   175  DOCTOR   OK. Um, so what we can do, is we can arrange a face to face examination where they can um, see you in a clinic and do a abdominal examination, and advise further from there when we got more of an idea what's causing the problem.
+   176  DOCTOR   Um, would you be happy to call the support line and arrange that appointment?
+   177  PATIENT  Yes.
+   178  DOCTOR   OK. That's fine.
+   179  DOCTOR   So we'll, we'll do that.
+   180  DOCTOR   In the meantime, if it gets a lot worse, um,
+   181  DOCTOR   or you, you're not holding any fluids down, um, then we should see you before then.
+   182  DOCTOR   Um, did you say your pregnancy test was a month ago?
+   183  PATIENT  Yes.
+   184  DOCTOR   OK. Um, um, your Implanon was just put in a year ago?
+   185  PATIENT  Yes.
+>  186  DOCTOR   The other thing we would need to do is to, to do a pregnancy test today, if possible.
+   187  PATIENT  I will do it.
+   188  DOCTOR   So if you can do that today, and if it's positive we need to see you straight away, so give us a call back.
+   189  PATIENT  Yes.
+   190  DOCTOR   OK?
+   191  DOCTOR   Have you got any other questions?
+   192  DOCTOR   Right, OK.
+>  193  DOCTOR   So, if you call the support line and make an appointment, we'll go from there.
+   194  PATIENT  Thank you, thank you, thank you very.
+   195  DOCTOR   Thanks.
+   196  DOCTOR   Bye.
+
+Reference orders: 2
+
+1. pregnancy test today
+   type:   lab
+   reason: abdominal pain
+   lines:  172, 186
+
+2. make an appointment
+   type:   followup
+   reason: (not stated)
+   lines:  193

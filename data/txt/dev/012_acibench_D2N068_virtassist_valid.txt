@@ -1,0 +1,143 @@
+Conversation 12 of 100 in dev (acibench_D2N068_virtassist_valid)
+
+     1  DOCTOR   hi , brian .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hi , good to see you .
+     4  DOCTOR   it's good to see you too .
+     5  DOCTOR   so , i know the nurse told you a little bit about dax .
+     6  PATIENT  mm-hmm .
+     7  DOCTOR   i'd like to tell dax about you , okay ?
+     8  PATIENT  sure .
+     9  DOCTOR   so , brian is a 58 year old male with a past medical history significant for congestive heart failure and hypertension , who presents today for follow-up of his chronic problems .
+    10  DOCTOR   so , brian , it's been a little while i've seen you .
+    11  PATIENT  mm-hmm .
+    12  DOCTOR   whats , what's going on ?
+    13  PATIENT  i , i just feel out of sorts lately .
+    14  PATIENT  i do n't know if it's the change in the seasons or if we're just doing a lot of projects around the house and , and some , some construction on our own .
+    15  PATIENT  i'm just feeling out of it .
+    16  PATIENT  lack of , uh , energy .
+    17  PATIENT  i'm just so tired and fatigued , and i feel kinda ... i feel lightheaded every once in a while .
+    18  DOCTOR   okay .
+    19  DOCTOR   all right .
+    20  DOCTOR   um , how long has that been going on for ?
+    21  PATIENT  uh , probably since labor day , so about five weeks or so .
+    22  DOCTOR   okay .
+    23  DOCTOR   and , have you noticed any , like , symptoms of weight gain , like , like swollen legs , or , you know , your belly feels bloated and things like that ?
+    24  PATIENT  i feel , i feel bloated every once in a while .
+    25  DOCTOR   okay .
+    26  DOCTOR   all right .
+    27  DOCTOR   um , and , are you taking your , your medications ?
+    28  PATIENT  uh , yes , i am .
+    29  DOCTOR   okay .
+    30  DOCTOR   and , how about your diet ?
+    31  DOCTOR   are you watching your diet ?
+    32  PATIENT  uh , it's been a little bit of a struggle .
+    33  PATIENT  we began construction on our kitchen over labor day weekend , and it was ... hard to cook or prepare meals so we ate out a lot, and not always the best food out.
+    34  PATIENT  it , it , it kind of reeked havoc , uh , so it's been maybe off a little bit .
+    35  DOCTOR   okay .
+    36  DOCTOR   all right .
+    37  DOCTOR   and , how about , you know , other symptoms , like , have you had a fever or chills ?
+    38  PATIENT  no .
+    39  DOCTOR   okay , and any problems breathing ?
+    40  DOCTOR   do you feel short of breath ?
+    41  PATIENT  uh , just when i'm doing doing the projects .
+    42  PATIENT  again , not even lifting anything really heavy , it's just that if i'm ex- exerting any energy , i , i kinda feel it at that point .
+    43  DOCTOR   okay .
+    44  DOCTOR   do you have any chest pain ?
+    45  PATIENT  slight cramps .
+    46  PATIENT  that seems to go away after about , maybe about an hour or so after i first feel it .
+    47  DOCTOR   okay , and how about a cough ?
+    48  PATIENT  a , a slight cough , and again , i'm not sure if it's just the change of seasons and i'm getting a cold .
+    49  DOCTOR   mm-hmm .
+    50  DOCTOR   okay .
+    51  DOCTOR   all right .
+    52  DOCTOR   well , you know , for the most part , how , you know , before all of this-
+    53  PATIENT  mm-hmm .
+    54  DOCTOR   .
+    55  DOCTOR   how were you doing with your heart failure ?
+    56  DOCTOR   i know that we've kinda talked about you being able to watch your healthy food intake and that's been kind of a struggle in the past .
+    57  PATIENT  i , i , i've actually been pretty good about that ever since .
+    58  PATIENT  the , the , the last year , it's been a little chaotic , but i wanted to make sure i stayed on top of that .
+    59  DOCTOR   okay .
+    60  DOCTOR   all right .
+    61  DOCTOR   are you excited for halloween ?
+    62  PATIENT  uh , ca n't wait .
+    63  DOCTOR   okay .
+    64  PATIENT  our home renovations should be complete by then
+    65  DOCTOR   all right , yeah , right .
+    66  PATIENT  yeah .
+    67  DOCTOR   and , so , lastly , for your high blood pressure , how are you doing with that ?
+    68  DOCTOR   have , are , did you buy the blood pressure cuff like i asked ?
+    69  PATIENT  yeah , i , i did , and we do mon- , i , i monitor it regularly .
+    70  PATIENT  my wife makes sure i stay on top of that , but it's been pretty good .
+    71  DOCTOR   okay .
+    72  DOCTOR   all right .
+    73  DOCTOR   well , i know you did the review of systems sheet when you checked in , and you were endorsing this fatigue-
+    74  PATIENT  mm-hmm .
+    75  DOCTOR   .
+    76  DOCTOR   and a little dizziness and we just talked a lot about a lot of other symptoms .
+    77  PATIENT  mm-hmm .
+    78  DOCTOR   any other symptoms i might be missing ?
+    79  DOCTOR   nausea or vomiting , diarrhea ?
+    80  PATIENT  no .
+    81  DOCTOR   anything like that ?
+    82  PATIENT  no .
+    83  DOCTOR   okay .
+    84  DOCTOR   all right .
+    85  DOCTOR   well , i just want to go ahead and do a quick physical exam .
+    86  PATIENT  mm-hmm .
+    87  DOCTOR   hey , dragon ?
+    88  DOCTOR   show me the vital signs .
+    89  DOCTOR   so , looking at your vital signs here in the office , everything looks good .
+    90  DOCTOR   you know , your blood pressure and your heart rate and your oxygenation all look really good .
+    91  PATIENT  mm-hmm .
+    92  DOCTOR   so , i'm gon na just take a listen to a few things and check some things out , and i'll let you know what i find , okay ?
+    93  PATIENT  perfect .
+    94  DOCTOR   okay .
+    95  DOCTOR   so , on your physical examination , you know , i do appreciate some jugular venous distention to-
+    96  PATIENT  mm-hmm .
+    97  DOCTOR   to about eight centimeters .
+    98  DOCTOR   on your heart exam , i do appreciate a three out of six systolic ejection murmur , which we've heard in the past .
+    99  DOCTOR   and , on your lung exam , i do appreciate some fine crackles at the bases bilaterally , and your lower extremities have , you know , 1+ pitting edema .
+   100  DOCTOR   so , what does all that mean ?
+   101  DOCTOR   that means i think you're retaining a little bit of fluid .
+   102  PATIENT  mm-hmm .
+   103  DOCTOR   okay ?
+   104  DOCTOR   i wan na just go ahead and look at some of your results , okay ?
+   105  PATIENT  sure .
+   106  DOCTOR   hey , dragon ?
+   107  DOCTOR   show me the chest x-ray .
+   108  DOCTOR   so , looking here at the results of your chest x-ray , it does look like you have a little bit of fluid in your lungs there , and that can be just from , um , your heart failure , okay ?
+   109  DOCTOR   hey , dragon ?
+   110  DOCTOR   show me the echocardiogram .
+   111  DOCTOR   so , this is the echocardiogram that we did about four months ago , and this shows that the pumping function of your heart is a little bit reduced at 45 % , and it also shows that leaky valve , the mitral regurgitation that , that you have , okay ?
+   112  DOCTOR   um , so , let me just go over and talk about , a little bit , my assessment and my plan for you .
+   113  PATIENT  mm-hmm .
+   114  DOCTOR   okay ?
+>  115  DOCTOR   so , for your first problem , your congestive heart failure , i think you're retaining fluid , and i wan na go ahead and increase your lasix to 80 mg once a day .
+   116  PATIENT  mm-hmm .
+   117  DOCTOR   i want you to weigh yourself every day .
+   118  DOCTOR   i want you to call me if you're gaining more weight .
+   119  PATIENT  mm-hmm .
+   120  DOCTOR   and , i certainly want you to call me if you have any other symptoms of shortness of breath , and i wan na go ahead and order another echocardiogram , okay ?
+   121  PATIENT  sure .
+   122  DOCTOR   hey , dragon ?
+   123  DOCTOR   order an echocardiogram .
+   124  DOCTOR   lastly , for your high blood pressure , it looks like you're managing it well at this time , okay ?
+   125  DOCTOR   so , i wan na go ahead and continue with the lisinopril 20 mg a day .
+   126  DOCTOR   i want you to continue to record your blood pressures at home , and report them to me in the patient portal if you see they're getting elevated , okay ?
+   127  PATIENT  mm-hmm .
+   128  DOCTOR   does that sound like a plan ?
+   129  PATIENT  that sounds fine .
+   130  DOCTOR   okay .
+   131  DOCTOR   um , i'm gon na be in touch with you after we get your test results , and we'll go from there , okay ?
+   132  PATIENT  sure .
+   133  DOCTOR   all right .
+   134  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 1
+
+1. lasix 80 mg once a day .
+   type:   medication
+   reason: congestive heart failure
+   lines:  115

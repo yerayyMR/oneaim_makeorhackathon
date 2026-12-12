@@ -1,0 +1,100 @@
+Conversation 100 of 100 in dev (acibench_D2N191_aci_clef_taskC_test3)
+
+>    1  DOCTOR   so hi zachary good to see you today so i'm looking at my notes i see you coming in with some right elbow pain and you also have a past medical history of hypertension diabetes we're gon na check on those so can you tell me what happened to your elbow
+     2  PATIENT  i just woke up one day it was hurting
+     3  DOCTOR   it was hurting okay how long ago would you say that was
+     4  PATIENT  since
+     5  DOCTOR   since yesterday alright
+     6  PATIENT  it's actually my it's actually my left elbow my left arm
+     7  DOCTOR   okay they must have written that down wrong so it is your your left arm are you right handed or left handed
+     8  PATIENT  right handed
+     9  DOCTOR   okay so do you think you might have slept on it wrong or anything like that or what
+    10  PATIENT  no
+    11  DOCTOR   okay
+    12  PATIENT  no
+    13  DOCTOR   so what part of your elbow would you say hurts
+    14  PATIENT  from my elbow all the way up to the to the neck
+    15  DOCTOR   elbow up to the neck alright is it your entire elbow or or would you say a a individual part of it is painful
+    16  PATIENT  just from the elbow up to the neck all the way up the arm
+    17  DOCTOR   all the way up the arm alright
+    18  PATIENT  or all the way down the arm to the elbow
+    19  DOCTOR   okay and what would you describe the pain as is it like a stabbing pain is it numb what what's going on
+    20  PATIENT  kind of a achiness achiness heaviness
+    21  DOCTOR   achiness okay did you do anything yesterday that you think might have caused the pain
+    22  PATIENT  just a just a usual day of working around the house
+    23  DOCTOR   okay do you remember i know sometimes do chores you end up lifting heavy things do you remember doing that
+    24  PATIENT  no no no nothing nothing really unusual you know mowed grass and that's about it
+    25  DOCTOR   okay alright have you taken anything for the pain yet
+    26  PATIENT  some motrin
+    27  DOCTOR   okay and would you say that worked for you
+    28  PATIENT  not really still kinda comes and goes and aches
+    29  DOCTOR   okay alright so we'll we'll take a look at your your arm there because it's like your entire left arm up from your shoulder to your elbow does hurt in a second we'll do an exam of that so i see you're also coming in we're gon na check on your hypertension and you came in today your blood pressure is a little bit high it was one fifty over ninety i do n't think we talked last time about us getting you a blood pressure cuff so you could take those and keep track and and and and let us know so what have your blood pressures been running lately
+    30  PATIENT  one twenty five over seventy two
+    31  DOCTOR   okay that's not
+    32  PATIENT  average
+    33  DOCTOR   that's not too bad you might have a little white coat syndrome you seeing me today because it's a little bit high today so you're on that two .
+    34  DOCTOR   five of norvasc have you been taking that
+    35  PATIENT  yes
+    36  DOCTOR   okay that's good how about your diet how is that going i know you were having a little trouble before your sot intake was a little bit high
+    37  PATIENT  i think i'm doing okay so
+    38  DOCTOR   okay
+    39  PATIENT  i'm doing okay
+    40  DOCTOR   alright so as far as your diabetes your last time you came in let's say look at your a1c result it was a seven .
+    41  DOCTOR   two you were on the five hundred of metformin so what have your blood sugars been running
+    42  PATIENT  i do n't really check them
+>   43  DOCTOR   you do n't check them okay so yeah we can get a a glucose test today and and and just check those because that's something we want to do everyday you know just to make sure you're eating the correct amount and that your sugars are are in range to make sure that and also to make sure that our medication is is the right amount as well so we'll do that that glucose test at the end of your visit and we could see if we can adjust your medication or not so let's go ahead and do a physical exam on you so i just want to double check make sure are you having any chest pain
+    44  PATIENT  yeah yeah yeah on and off so it kinda comes with the elbow pain arm pain
+    45  DOCTOR   okay comes with elbow pain arm pain
+    46  PATIENT  chest pain
+>   47  DOCTOR   chest pain
+    48  PATIENT  it kinda goes up my neck sometimes too
+    49  DOCTOR   up your neck alright
+    50  PATIENT  yeah it's that whole side it just aches comes and goes
+    51  DOCTOR   comes and goes alright how often is that chest pain happening to you you said it's not constant
+    52  PATIENT  it just started yesterday
+    53  DOCTOR   okay so every hour every fifteen minutes would you say
+    54  PATIENT  i do n't know mostly i had to stop mowing grass the other day it bothered me a little bit but but other than that it just kinda comes and goes i guess a few times a day
+    55  DOCTOR   okay alright have you had any shortness of breath
+    56  PATIENT  no
+    57  DOCTOR   no okay just the chest pain alright
+    58  PATIENT  yeah
+>   59  DOCTOR   so i'm gon na listen to your heart here and it it does seem like i do hear a slight murmur with your heart here and i i do n't think we've we've heard that before so i think i'm gon na get an ekg as well because i'm concerned you might be having like a mild heart attack so because you have the pain all the way up your elbow that go into your neck and your your chest pain as well i do n't think it's it's it's musculoskeletal pain because you said you had n't done anything with it so far so what i wan na do is and let's talk a little bit about my assessment and plan here so i i do think that you or you do have that chest pain i'm concerned that you know you might be having a mild heart attack i'm gon na get ekg for that we're also gon na get you some aspirin is a nitroglycerin just to see if that helps with that pain as far as your for your diabetes i want you we're gon na get that p oct glucose and we'll keep you on be five hundred of metformin for now and then for your hypertension we'll keep you on that two .
+    60  DOCTOR   five of of norvasc but i think our most immediate issue is the is the chest pain and so we'll do the ekg and depending upon those results we'll we'll call nine one one because we really need to get you to the hospital if that is the case so how does that sound
+    61  PATIENT  i do n't know i was talking to my brother and he's a he is a heart doctor and he kinda thought maybe it was n't the heart but
+    62  DOCTOR   okay
+    63  PATIENT  he he thought maybe i had he thought maybe i had something jobie had you know they took jobie to the hospital
+    64  DOCTOR   okay
+    65  PATIENT  so you heard you heard that did you
+    66  DOCTOR   i did n't hear about that no
+    67  PATIENT  yeah he he he yeah he could n't stop the
+    68  DOCTOR   okay could stop doing what
+    69  PATIENT  he could n't stop pooping
+    70  DOCTOR   no well yeah i did n't hear about joe biting and and his his not ability his ability did not stop pooping probably had a diarrhea i'm not sure i did n't hear about that but most of the time
+    71  PATIENT  no it could it could stop pooping rushing
+    72  DOCTOR   could not poop and you said pooping
+    73  PATIENT  yeah i know
+    74  DOCTOR   it could n't stop pooping yeah i mean that that might cause like anxiety or something like that you know we ca n't stop pooten he's he's he's in charge of my united states but right now i'm i'm really you know me i'm concerned about your heart so i do wan na get the ekg just to make sure you know it'll be would n't be good if we did n't get that you know in the case that you you leave here something terrible happened and and i would n't want that to happen on my watch so
+    75  PATIENT  right
+    76  DOCTOR   we'll definitely get those tests
+    77  PATIENT  appreciate it
+    78  DOCTOR   yeah no problem we'll get those tests and my nurse will come in and we'll we'll we'll take it from there does that sound good
+    79  PATIENT  okay alright thank you so much
+    80  DOCTOR   alright thanks
+    81  PATIENT  yeah
+
+Reference orders: 3
+
+1. glucose test today
+   type:   lab
+   reason: diabetes
+   lines:  1, 43
+
+2. aspirin
+   type:   medication
+   reason: chest pain
+   lines:  47, 59
+
+3. nitroglycerin
+   type:   medication
+   reason: chest pain
+   lines:  47, 59

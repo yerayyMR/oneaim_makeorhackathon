@@ -1,0 +1,214 @@
+Conversation 64 of 100 in dev (primock57_1_15)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hello?
+     3  DOCTOR   Hello.
+     4  DOCTOR   Can you hear me?
+     5  PATIENT  Yes.
+     6  DOCTOR   Great, excellent.
+     7  DOCTOR   Before I go any further, can I confirm you name and your, um, age please?
+     8  PATIENT  Uh yes.
+     9  PATIENT  Um Laura Parkinson.
+    10  PATIENT  And uh I'm forty five.
+    11  DOCTOR   Forty five.
+    12  DOCTOR   Alright Laura, well how can I help you this afternoon?
+    13  PATIENT  Uh yeah.
+    14  PATIENT  So I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.
+    15  DOCTOR   OK.
+    16  DOCTOR   When, when did this all start?
+    17  PATIENT  Um, a couple of months ago.
+    18  PATIENT  I got it three, four months ago.
+    19  DOCTOR   OK so it's been that long, has it?
+    20  DOCTOR   OK. And so you mentioned your , is it the skin on your hand, mainly that's dry?
+    21  PATIENT  Yeah.
+    22  PATIENT  Yeah, I haven't noticed.
+    23  PATIENT  I mean, I have dryness, like you know, in other parts, like my legs.
+    24  PATIENT  But it's not, it's not very, it's not severe.
+    25  PATIENT  It's just you know, I've always, you know, I don't hydrate very much.
+    26  PATIENT  So
+    27  DOCTOR   Right.
+    28  DOCTOR   OK.
+    29  PATIENT  Yeah.
+    30  PATIENT  Like it's very, it's very bad in my hands.
+    31  DOCTOR   OK. Can I ask why have you come to see me today?
+    32  DOCTOR   Uh is it because it's got worse recently, your symptoms?
+    33  PATIENT  Yeah I mean, it's gotten to a point where, where it hurts a lot.
+    34  PATIENT  And I can't really do my job.
+    35  PATIENT  So, I thought I should probably get it checked out.
+    36  DOCTOR   Yeah, that sounds like a very sensible plan.
+    37  DOCTOR   Um, which part of your hands are affected, mainly?
+    38  PATIENT  Uh the palm.
+    39  PATIENT  I don't get, yeah.
+    40  DOCTOR   Um, OK alright.
+    41  DOCTOR   Um, have you any itchiness in your palms?
+    42  PATIENT  Yeah, it's itchy.
+    43  PATIENT  Not all the time, but yeah, it does get itchy.
+    44  DOCTOR   OK. Any bleeding at all?
+    45  PATIENT  Um um I don't, I mean, no I don't think so.
+    46  DOCTOR   you scratch yourself, you scratching yourself often, and bleeding?
+    47  PATIENT  Um, yeah I guess when I scratched it, yes it has bled sometimes but, yeah.
+    48  PATIENT  Otherwise, it hasn't bled on its own.
+    49  DOCTOR   OK. Um, fine.
+    50  DOCTOR   Uh
+    51  DOCTOR   OK.
+    52  DOCTOR   Sorry, I'm writing notes as we go along.
+    53  DOCTOR   Um, and you mentioned that skin is quite cracked as well.
+    54  DOCTOR   Is that right?
+    55  PATIENT  Yes, that's right.
+    56  DOCTOR   OK, alright.
+    57  DOCTOR   Um
+    58  DOCTOR   , I know it's a long time ago, but do you remember how it all started?
+    59  DOCTOR   what were you doing at the time when it all started?
+    60  DOCTOR   Is it anything you may have done, to bring your symptoms on?
+    61  PATIENT  Uh, I mean I am a, I do work as a housekeeper.
+    62  PATIENT  Um
+    63  PATIENT  And to be honest, I'm not always very good about wearing gloves.
+    64  PATIENT  So that could be related.
+    65  PATIENT  Um, I switched jobs, uh four months ago.
+    66  PATIENT  Uh
+    67  DOCTOR   OK. OK.
+    68  DOCTOR   OK.
+    69  PATIENT  I've been working for, as a housekeeper for, for a while now, but um, that's the only thing I can think of.
+    70  DOCTOR   Yeah, I think that might be quite important actually.
+    71  DOCTOR   I think there's definitely, maybe a correlation between the two.
+    72  DOCTOR   Um, fine.
+    73  DOCTOR   And so you mentioned something about having general dryness.
+    74  DOCTOR   Is that, you mentioned in your legs as well?
+    75  PATIENT  Yeah.
+    76  PATIENT  Yeah but isn't, sorry.
+    77  DOCTOR   Is that, is that something you've, you've had for a while now?
+    78  PATIENT  Yeah.
+    79  PATIENT  It's not really, it's not really major.
+    80  PATIENT  Uh yeah it's just like literally grinding my legs.
+    81  DOCTOR   OK.
+    82  DOCTOR   Right, OK.
+    83  PATIENT  trouble.
+    84  DOCTOR   OK.
+    85  DOCTOR   I'm just going to ask you some very brief yes or no questions, if that's OK. With your symptoms, have you, have you had any other symptoms, such as fever, or temperatures?
+    86  PATIENT  No.
+    87  DOCTOR   Any nausea, or any vomiting?
+    88  PATIENT  No.
+    89  DOCTOR   Any problem with your bowels?
+    90  PATIENT  No.
+    91  DOCTOR   Any problem with your urine, or waterworks?
+    92  PATIENT  No.
+    93  DOCTOR   Otherwise you feel well, do you?
+    94  DOCTOR   And yourself, your eating, drinking, your appetite is well-maintained?
+    95  PATIENT  Yeah.
+    96  DOCTOR   OK, alright.
+    97  DOCTOR   Fine.
+    98  DOCTOR   Um, in terms of your past medical history, do you have any other conditions at all?
+    99  PATIENT  I have diabetes.
+   100  DOCTOR   Do you know if that's type one or type two?
+   101  PATIENT  Type two.
+   102  DOCTOR   Diabetes, OK.
+   103  DOCTOR   Anything else?
+   104  PATIENT  Um no.
+   105  DOCTOR   Any skin problems?
+   106  PATIENT  No.
+   107  DOCTOR   Eczema, dermatitis, for exmaple?
+   108  PATIENT  Not that I know of.
+   109  PATIENT  No, I haven't been diagnosed.
+   110  DOCTOR   No, OK.
+   111  DOCTOR   Which medications do you take?
+   112  DOCTOR   Metformin, OK. Do you have any allergies, either to any medications or in general?
+   113  PATIENT  No.
+   114  DOCTOR   OK. Family history-wise, is there anything I should be aware of?
+   115  PATIENT  Diabetes and what?
+   116  DOCTOR   Diabetes as well.
+   117  DOCTOR   OK. Again, any skin problems?
+   118  PATIENT  Yeah.
+   119  PATIENT  Uh no, not that I know of.
+   120  DOCTOR   Any history of asthma, or bowel problems?
+   121  PATIENT  Uh, no.
+   122  DOCTOR   No.
+   123  DOCTOR   OK, alright.
+   124  DOCTOR   Um
+   125  DOCTOR   Fine.
+   126  DOCTOR   In terms of social history, you mentioned that you work as a housekeeper.
+   127  DOCTOR   Um are you, you're not always very good at wearing gloves.
+   128  PATIENT  Yeah.
+   129  DOCTOR   Um, you've recently changed jobs.
+   130  DOCTOR   Which which kind of places do you work in?
+   131  DOCTOR   Is it mainly residential, or is it commercial?
+   132  PATIENT  Yeah.
+   133  PATIENT  At a hotel.
+   134  PATIENT  I have to do the whole thing like bedrooms, bathrooms, .
+   135  DOCTOR   Hotel, OK.
+   136  DOCTOR   OK. OK.
+   137  DOCTOR   Do you think there might be a relationship between the two?
+   138  DOCTOR   Between the, kind of the products you're using, and your symptoms?
+   139  PATIENT  Yeah, I usually use those for bathrooms.
+   140  PATIENT  But, yeah bedrooms and corridors not always.
+   141  DOCTOR   OK. Have your symptoms stopped you from doing any work?
+   142  DOCTOR   Have you had to take time off work recently?
+   143  PATIENT  Uh, yeah like the past three days, I haven't been able to go to work.
+   144  DOCTOR   OK. Can I ask a couple questions?
+   145  DOCTOR   Do you smoke at all?
+   146  PATIENT  No.
+   147  DOCTOR   Do you drink much in the way of alcohol?
+   148  PATIENT  pints a week.
+   149  DOCTOR   Once a week?
+   150  PATIENT  Uh, a couple of pints a week.
+   151  DOCTOR   a week.
+   152  DOCTOR   OK so, very minimal, alcohol there.
+   153  DOCTOR   Um
+   154  DOCTOR   have you tried anything for your symptoms?
+   155  DOCTOR   Have you tried anything over the counter?
+   156  DOCTOR   Any creams?
+   157  PATIENT  Yeah.
+   158  PATIENT  I tried uh E forty five.
+   159  DOCTOR   Any luck with that?
+   160  PATIENT  Yeah, no it didn't really do anything.
+   161  DOCTOR   No, OK. Alright.
+   162  DOCTOR   Um
+   163  PATIENT  I also tried an antihistamine, antihistamine.
+   164  PATIENT  Uh but it didn't
+   165  DOCTOR   .
+   166  DOCTOR   OK, alright.
+   167  DOCTOR   Um, Mrs. Parkinson, so I think um, based on your story, I I think you might have something called dermatitis or contact dermatitis.
+   168  DOCTOR   Which is very common in, particularly people in your in your in your field, who are using cleaning products, not using gloves.
+   169  DOCTOR   And sometimes you get a bit of reaction between the chemicals and your skin.
+   170  DOCTOR   Um, so moving forward there's a couple of options.
+   171  DOCTOR   So firstly, what we try and do is, you know, avoid the triggers.
+   172  DOCTOR   In your case, I strongly recommend that you wear gloves when cleaning at all times.
+   173  PATIENT  Yeah.
+>  174  DOCTOR   OK. And in terms of helping your dryness and the cracking of your skin, um we can try some steroid creams to help with the inflammation.
+   175  PATIENT  Yeah.
+>  176  DOCTOR   As well as some stronger emollients, um which you really need to kind of coat on, three four times a day, for the next couple of weeks, just to help with the moisturizing of your skin.
+   177  DOCTOR   Um if it still hasn't got better in about a week, two weeks time, I really need you to come back and see me again.
+   178  DOCTOR   And we can maybe think about other things we can give to you.
+   179  PATIENT  OK.
+   180  DOCTOR   Is that all clear?
+   181  PATIENT  Uh yeah, that sounds good.
+   182  DOCTOR   Great.
+   183  DOCTOR   Do you have any questions for me?
+   184  PATIENT  Um, where do I get the medicine from?
+   185  DOCTOR   I'll I'll I'll do a prescription for you now, and send it over to your pharmacy.
+   186  PATIENT  OK great.
+   187  PATIENT  Yeah, uh so you said a couple of weeks, it should get better, right?
+   188  DOCTOR   OK.
+   189  DOCTOR   I think I think minimum couple of weeks.
+   190  DOCTOR   Uh ten days to fourteen days.
+   191  DOCTOR   Um and if it still hasn't got better, or indeed if it's getting worse, like if it's spreading, or dryness is getting worse, come back and see me sooner.
+   192  DOCTOR   OK.
+   193  DOCTOR   Great.
+   194  DOCTOR   Thank you Laura.
+   195  DOCTOR   Thank you.
+   196  PATIENT  Alright.
+   197  PATIENT  Thank you very much.
+   198  DOCTOR   .
+   199  DOCTOR   Bye bye now.
+   200  PATIENT  Bye.
+
+Reference orders: 2
+
+1. steroid creams
+   type:   medication
+   reason: inflammation.
+   lines:  174
+
+2. emollients three four times a day for the next couple of week
+   type:   medication
+   reason: dryness and the cracking of your skin
+   lines:  174, 176

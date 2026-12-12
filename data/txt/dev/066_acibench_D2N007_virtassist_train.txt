@@ -1,0 +1,114 @@
+Conversation 66 of 100 in dev (acibench_D2N007_virtassist_train)
+
+     1  DOCTOR   and why is she here ?
+     2  DOCTOR   annual exam .
+     3  DOCTOR   okay .
+     4  DOCTOR   all right .
+     5  DOCTOR   hi , sarah .
+     6  DOCTOR   how are you ?
+     7  PATIENT  good .
+     8  PATIENT  how are you ?
+     9  DOCTOR   i'm good .
+    10  DOCTOR   are you ready to get started ?
+    11  PATIENT  yes , i am .
+    12  DOCTOR   okay .
+    13  DOCTOR   so sarah is a 27-year-old female here for her annual visit .
+    14  DOCTOR   so , sarah , how have you been since the last time i saw you ?
+    15  PATIENT  i've been doing better .
+    16  PATIENT  um , i've been struggling with my depression , um , a bit more just because we've been trapped really inside and remotely over the past year , so i've been struggling , um , off and on with that .
+    17  DOCTOR   okay .
+    18  DOCTOR   uh , and from looking at the notes , it looks like we've had you on , uh , prozac 20 milligrams a day .
+    19  PATIENT  yes .
+    20  DOCTOR   are , are you taking that ?
+    21  PATIENT  i am taking it .
+    22  PATIENT  i think it's just a lot has been weighing on me lately .
+    23  DOCTOR   okay .
+    24  DOCTOR   um , and do you feel like you need an increase in your dose , or do you ... what are you thinking ?
+    25  DOCTOR   do you think that you just need to deal with some stress or you wan na try a , a different , uh , medication or ...
+    26  PATIENT  i think the , the medication has helped me in the past , and maybe just increasing the dose might help me through this patch .
+    27  DOCTOR   okay .
+    28  DOCTOR   all right .
+    29  DOCTOR   and , and what else has been going on with you ?
+    30  DOCTOR   i know that you've had this chronic back pain that we've been dealing with .
+    31  DOCTOR   how's that , how's that going ?
+    32  PATIENT  uh , i've been managing it .
+    33  PATIENT  it's still , um , here nor there .
+    34  PATIENT  just , just keeps , um , it really bothers me when i sit for long periods of time at , at my desk at work .
+    35  PATIENT  so i have ... it helps when i get up and move , but it gets really stiff and it hurts when i sit down for long periods of time .
+    36  DOCTOR   okay , and do you get any numbing or tingling down your legs or any pain down leg versus the other ?
+    37  PATIENT  a little bit of numbing , but nothing tingling or hurting down my legs .
+    38  DOCTOR   okay , and does the , um , do those symptoms improve when you stand up or change position ?
+    39  PATIENT  yeah , it does .
+    40  DOCTOR   okay .
+    41  DOCTOR   all right .
+    42  DOCTOR   and any weakness in , in your legs ?
+    43  PATIENT  no , no weakness , just , just the weird numbing .
+    44  PATIENT  like , it's , like , almost like it's falling asleep on me .
+    45  DOCTOR   okay .
+    46  DOCTOR   and are you able to , um , do your activities of daily living ?
+    47  DOCTOR   do you exercise , go to the store , that type of thing ?
+    48  PATIENT  yeah , i am .
+    49  PATIENT  it bothers me when i'm on my feet for too long and sitting too long , just the extremes of each end .
+    50  DOCTOR   okay .
+>   51  DOCTOR   and i know that you've had a coronary artery bypass grafting at the young age of 27 , so how's that going ?
+    52  PATIENT  yeah , i had con- i had a congenital ... you know , i had a congenital artery when i was a baby , so , um , they had to do a cabg on me , um , fairly young in life , but i've been ... my heart's been doing , doing well , and arteries have been looking good .
+    53  DOCTOR   okay .
+    54  DOCTOR   all right , well , let's go ahead and do a quick physical exam .
+    55  DOCTOR   um , so looking at you , you do n't appear in any distress .
+    56  DOCTOR   um , your neck , there's no thyroid enlargement .
+    57  DOCTOR   uh , your heart i hear a three out of six , systolic ejection murmur , uh , that's stable .
+    58  DOCTOR   your lungs otherwise sound clear .
+    59  DOCTOR   your abdomen is soft , and you do have some pain to palpation of your lumbar spine .
+    60  DOCTOR   uh , and you've had decreased flexion of your back .
+    61  DOCTOR   uh , your lower extremity strength is good , and there's no edema .
+    62  DOCTOR   so let's go ahead and look at some of your results .
+    63  DOCTOR   hey , dragon , show me the ecg .
+    64  DOCTOR   okay , so that looks basically unchanged from last year , which is really good .
+    65  DOCTOR   hey , dragon , show me the lumbar spine x-ray .
+    66  DOCTOR   hey , dragon , show me the back x-ray .
+    67  DOCTOR   great .
+    68  DOCTOR   so this looks good .
+    69  DOCTOR   that's also stable from last year .
+    70  DOCTOR   okay .
+    71  DOCTOR   so let's go ahead and , you know , my , my plan for you at this time , you know , from a chronic back pain standpoint , if you need , um , you know , some more physical therapy , and i can refer you to physical therapy to help with those symptoms that are kind of lingering .
+    72  PATIENT  mm-hmm .
+    73  DOCTOR   um , and we can always give you some pain medication if you , if you get some pain periodically with activity .
+    74  DOCTOR   how do you feel about that ?
+    75  DOCTOR   do you need some pain medication ?
+    76  PATIENT  no , i think physical therapy is the right way to , way to start out on this .
+    77  DOCTOR   okay .
+    78  DOCTOR   hey , dragon , order physical therapy referral .
+>   79  DOCTOR   and then in terms of your depression , we talked about increasing your prozac , so we'll increase it from 20 milligrams to 40 milligrams .
+>   80  DOCTOR   it's just one tablet once a day .
+    81  PATIENT  okay .
+    82  DOCTOR   um , and i'll send those to your pharmacy .
+    83  DOCTOR   does that sound okay ?
+    84  PATIENT  that sounds great .
+    85  DOCTOR   hey , dragon , order prozac , 40 milligrams , once a day .
+>   86  DOCTOR   and then in terms of your ... the heart bypass that you've had ... let's go ahead and just order another echocardiogram for you , and i wan na continue you on the aspirin for now , okay ?
+    87  PATIENT  okay .
+    88  DOCTOR   hey , dragon , order an echocardiogram .
+>   89  DOCTOR   hey , dragon , order aspirin 81 milligrams daily .
+    90  DOCTOR   okay , so the nurse will come in .
+    91  DOCTOR   she'll help you schedule those things , and we'll go from there , okay ?
+    92  PATIENT  okay .
+    93  DOCTOR   all right , take care .
+    94  PATIENT  thank you .
+    95  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 3
+
+1. echocardiogram
+   type:   imaging
+   reason: coronary artery bypass grafting
+   lines:  51, 86
+
+2. aspirin 81 milligrams daily
+   type:   medication
+   reason: coronary artery bypass grafting
+   lines:  51, 89
+
+3. increasing your prozac 40 milligrams one tablet once a day
+   type:   medication
+   reason: depression
+   lines:  79, 80

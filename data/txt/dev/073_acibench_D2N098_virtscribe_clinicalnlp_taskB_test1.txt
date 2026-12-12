@@ -1,0 +1,109 @@
+Conversation 73 of 100 in dev (acibench_D2N098_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   all right .
+     2  DOCTOR   today i am seeing jose james .
+     3  DOCTOR   uh , date of birth 9/29/1957 .
+     4  DOCTOR   mr .
+     5  DOCTOR   james is a new patient who's having pain in his left shoulder and elbow .
+     6  DOCTOR   he fell five months ago going up a stairs , and the pain has been present since .
+     7  DOCTOR   hi mr .
+     8  DOCTOR   james , i'm doctor isabella .
+     9  DOCTOR   how are you doing ?
+    10  PATIENT  i'm okay .
+    11  PATIENT  thank you .
+    12  DOCTOR   that's good .
+    13  DOCTOR   that's good .
+    14  DOCTOR   tell me what's brings you in today .
+    15  PATIENT  sure .
+    16  PATIENT  so i've been having constant pain in my left shoulder and left elbow for a while , about five months or so .
+    17  PATIENT  hurts all the time .
+    18  PATIENT  pretty bad at times .
+    19  DOCTOR   mm .
+    20  DOCTOR   that does not sound like fun .
+    21  DOCTOR   it sounds like you injured it going up the stairs ?
+    22  PATIENT  yes , that's correct .
+    23  PATIENT  it was icy , and i have to walk up a flight of stairs to my house .
+    24  PATIENT  i stepped and my feet just went out .
+    25  PATIENT  fell on my left side .
+    26  PATIENT  seems like my shoulder and wrist took the brunt .
+    27  PATIENT  it's been hurting since .
+    28  DOCTOR   yeah , that does seem like a likely cause of your symptoms .
+    29  DOCTOR   anything seem to make the pain worse ?
+    30  PATIENT  well , i've always hit the gym and lifted weights .
+    31  PATIENT  i've been trying to keep with my routine of two days a week , but it's been hard .
+    32  PATIENT  the pain is worse when i lift , and i have n't been able to lift more than 15 or 20 pounds which is very frustrating .
+    33  DOCTOR   mm-hmm .
+    34  DOCTOR   i can imagine it is when you're so accustomed to your routine .
+    35  PATIENT  exactly .
+    36  PATIENT  i really enjoy my exercise , but over the past one to two weeks , i've stopped hitting the gym because the pain just was n't worth it honestly .
+    37  PATIENT  i do keep up with my walking , though .
+    38  PATIENT  my wife and i walk about 30 minutes almost every day .
+    39  PATIENT  we have done this since i retired from my office job last year .
+    40  DOCTOR   i do not blame you , mr .
+    41  DOCTOR   james .
+    42  DOCTOR   does anything seem to help the pain that you've tried ?
+    43  PATIENT  not too much .
+    44  PATIENT  i have iced a bit , but i have not taken anything for the pain .
+    45  PATIENT  stopping exercise and some ice has helped a bit , but it still hurts enough for me to come to see you .
+    46  DOCTOR   yeah , okay .
+    47  DOCTOR   how about any numbness or tingling ?
+    48  DOCTOR   have you felt that at any point ?
+    49  PATIENT  no , doc .
+    50  PATIENT  just pain .
+    51  PATIENT  no tingling or numbless , numbness , thankfully .
+    52  DOCTOR   understood .
+    53  DOCTOR   understood .
+    54  DOCTOR   all right .
+    55  DOCTOR   well , let's go ahead and take a look and see what's going on .
+    56  PATIENT  sounds good .
+    57  PATIENT  thank you .
+    58  DOCTOR   okay .
+    59  DOCTOR   use my general physical exam template .
+    60  DOCTOR   mr .
+    61  DOCTOR   james , i'm going to gently press around your shoulder and elbow here to see where your pain might be stemming from .
+    62  DOCTOR   just let me know when it hurts .
+    63  PATIENT  okay .
+    64  PATIENT  it hurts when you press there on my elbow and here on my shoulder .
+    65  DOCTOR   okay .
+    66  DOCTOR   left shoulder and elbow , tender sa space , no warmth , erythema or deformity .
+    67  DOCTOR   positive hawkins-kennedy and neer's test .
+    68  DOCTOR   normal proximal and distar , distal upper extremity strength .
+    69  DOCTOR   intact median radial ulnar sensation and abduction to 90 degrees .
+    70  DOCTOR   normal empty tan , can test .
+    71  DOCTOR   okay , mr .
+    72  DOCTOR   james , w-what i think you are dealing with is impingement syndrome of your left shoulder .
+    73  DOCTOR   i do n't think there's an additional injury or issue with your wrist , but because everything is connected , you're experiencing pain in your wrist because of your shoulder .
+    74  DOCTOR   we do see this type of issue when someone has a fall , so it's good you came to see us , you came in to see us so we could help .
+    75  PATIENT  so what are the possible treatments ?
+    76  DOCTOR   well , we have a few options you can try .
+    77  DOCTOR   first option would be to start with physical therapy .
+    78  DOCTOR   i would recommend two sessions per week as well as any other exercises they give you to do at home .
+>   79  DOCTOR   we can start there and if that does n't improve your pain , then we could try a cortisone injection .
+    80  PATIENT  i like the idea of starting with the physical therapy and have a next step if it does n't help .
+    81  PATIENT  i am not opposed to a shot but would like to try the therapy first .
+    82  DOCTOR   all right .
+    83  DOCTOR   great .
+    84  DOCTOR   i'll get a referral order , and they will call you within the next day or two to get you scheduled .
+    85  PATIENT  okay .
+    86  DOCTOR   mm-hmm .
+    87  DOCTOR   also , please continue to ice , especially your shoulder , and rest as much as you can .
+    88  PATIENT  okay .
+    89  PATIENT  i will .
+    90  DOCTOR   give us a call or email us if you have symptoms worsen , if your symptoms worsen or do not improve with the therapy .
+    91  PATIENT  will do .
+    92  PATIENT  thank you .
+    93  PATIENT  i appreciate your help .
+    94  DOCTOR   you're welcome .
+    95  DOCTOR   have a great day .
+    96  PATIENT  you too .
+    97  DOCTOR   all right .
+>   98  DOCTOR   assessment is impingement syndrome of left shoulder .
+    99  DOCTOR   plan discussed with patient .
+   100  DOCTOR   referral is requested for dr. martha rivera to be in physical therapy two days per week .
+
+Reference orders: 1
+
+1. cortisone injection
+   type:   medication
+   reason: impingement syndrome of left shoulder
+   lines:  79, 98

@@ -1,0 +1,124 @@
+Conversation 92 of 100 in dev (primock57_3_8)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hi there!
+     3  DOCTOR   Hi, hi, I'm doctor Jacob and welcome to Babylon.
+     4  DOCTOR   Hello.
+     5  PATIENT  I, uh
+     6  DOCTOR   Hi.
+     7  DOCTOR   So just before we start, is it alright if you could confirm your full name for me please?
+     8  PATIENT  Uh, , that's, uh, John Jones.
+     9  DOCTOR   And your date of birth.
+    10  PATIENT  Uh, that's, uh, the, twenty ninth of September, nineteen eighty.
+    11  DOCTOR   K. And your email address for me please?
+    12  PATIENT  Uh, that's, uh, John Jones, at, John Jones dot net.
+    13  DOCTOR   OK. And just to confirm that you're in a secure location, and we can have a confidential conversation.
+    14  PATIENT  Yep.
+    15  PATIENT  That's absolutely fine.
+    16  DOCTOR   OK.
+    17  DOCTOR   So, you've mentioned on our notes that you're having a bit of a cough and a cold.
+    18  DOCTOR   Is that correct?
+    19  PATIENT  Yeah, yeah, it's just it's been going on for, like a few days now.
+    20  PATIENT  Um, sort of like, coughing, and like, general runny nose, and stuff, and, like
+    21  DOCTOR   is it two to three days, or longer?
+    22  PATIENT  Little bit, uh about like five days around that, uh, yeah it started like, what day is it today?
+    23  PATIENT  Uh, yeah the week, it started with the start of the weekend, so.
+    24  DOCTOR   Fine.
+    25  DOCTOR   OK.
+    26  DOCTOR   So, so it started off with a cold, did it?
+    27  PATIENT  Yeah just like coughing, and like running nose, and like kind of muscles aching and stuff, like occasional feeling like headache, cold, chills, and things like that.
+    28  DOCTOR   OK.
+    29  DOCTOR   Important cold, yeah?
+    30  DOCTOR   And, so about your cough, are you bringing up any phlegm at all?
+    31  PATIENT  Yeah.
+    32  PATIENT  No, no, it's like a, it's like a dry cough Sort of like like, almost hacking, hacking kind of like .
+    33  DOCTOR   OK.
+    34  DOCTOR   You're not bringing up any blood, are you?
+    35  DOCTOR   OK. Are you feeling short of breath at all?
+    36  PATIENT  No, no, no shortness , like yeah, I'm breathing fine.
+    37  DOCTOR   Yeah.
+    38  DOCTOR   So you're not wheezy or rattly noises in your chest.
+    39  PATIENT  No.
+    40  DOCTOR   OK. Um, right.
+    41  DOCTOR   So what have you taken so far?
+    42  PATIENT  Uh, so, uh, just like pain killers and such.
+    43  PATIENT  I mean that I, I, um, in addition to like my normal medication and such.
+    44  PATIENT  Um, but like
+    45  DOCTOR   Well you mentioned, uh, you've come to your normal medications but you've mentioned you've taken some painkillers like, would you tell me the names please?
+    46  PATIENT  I'll just like pass it along.
+    47  DOCTOR   Paracetamol, OK. Any Ibuprofen at all?
+    48  PATIENT  No
+    49  DOCTOR   No, OK. And also um you mentioned some regular medication.
+    50  DOCTOR   Unfortunately I don't have your medical, complete medical history.
+    51  DOCTOR   So if you could tell me what your medications are, and what you use them for?
+    52  PATIENT  Yeah, so I take, um, uh, what's it called, it's like metformin.
+    53  PATIENT  I'm a diabetic, so.
+    54  PATIENT  And, um, I also, like have, uh, lisinopril .
+    55  DOCTOR   Lisonopril, OK.
+    56  PATIENT  Yeah, but the like slight blood pressure.
+    57  DOCTOR   Yeah, OK. And, how long have you been a diabetic for?
+    58  PATIENT  Um, like a, a few years, maybe five or six years.
+    59  DOCTOR   Five six years, OK.
+    60  DOCTOR   OK. Do you monitor your blood sugars at home?
+    61  PATIENT  Yes.
+    62  DOCTOR   OK. And how have they been doing at the moment?
+    63  PATIENT  Uh, no issues nothing like out of the ordinary there.
+    64  DOCTOR   OK.
+    65  DOCTOR   So there's no problems with your blood pressure control at the moment, even though you're not, OK so that's fine.
+    66  DOCTOR   That's absolutely fine.
+    67  DOCTOR   And when was the last time you took your blood pressure?
+    68  PATIENT  Uh, I've been this morning.
+    69  DOCTOR   This morning.
+    70  DOCTOR   And what was it?
+    71  DOCTOR   What was the readings like?
+    72  PATIENT  I can't remember off the top of my head, but it was within the normal range.
+    73  DOCTOR   Cool, 'cause there's nothing alarming yeah?
+    74  DOCTOR   No more.
+    75  DOCTOR   OK. That's fine.
+    76  DOCTOR   OK.
+    77  DOCTOR   So that seems all right.
+    78  DOCTOR   OK.
+    79  DOCTOR   So, um, can I, hypothetically, look into your mouth here?
+    80  PATIENT  Sure.
+    81  DOCTOR   Yeah?
+    82  DOCTOR   Yeah, so, uh, looking into your mouth
+    83  DOCTOR   Um, you know, there's just a bit mild redness at the back of your throat.
+    84  DOCTOR   Um, there's no enlarged tonsils.
+    85  DOCTOR   Can you feel any glands around your neck, at all?
+    86  DOCTOR   No.
+    87  DOCTOR   No.
+    88  PATIENT  No, I haven't had anything like that.
+    89  DOCTOR   OK.
+>   90  DOCTOR   So, it looks like, it's just a viral infection.
+    91  DOCTOR   Um, because it's just a cold and a cough.
+    92  DOCTOR   There's nothing there.
+    93  DOCTOR   And generally if you have things like a chest infection, you would have a bit like a wheeze or shortness of breath.
+>   94  DOCTOR   So, um, things that we would recommend is you can use the, you know, Night Nurse, Day Nurse.
+    95  DOCTOR   It's still OK with your medications, yeah.
+    96  DOCTOR   So I'm, I'm sure that you are a bit wary to use them.
+    97  DOCTOR   But it's still OK with your current medication.
+    98  DOCTOR   You can still use that.
+    99  DOCTOR   Might be able to make you feel a bit more better quickly.
+   100  PATIENT  OK.
+   101  DOCTOR   If there's any change, like you're feeling short of breath or be your symptoms are lasting more than three weeks or something
+   102  DOCTOR   Or you're becoming poorly, uh, things like that, then you need to get in touch with us, then probably we might need to examine you and especially your chest.
+   103  DOCTOR   But I don't think so, that's necessary at this point in time
+   104  PATIENT  OK, that sounds good.
+   105  DOCTOR   OK. Any questions at all ?
+   106  PATIENT  Uh, no, I I think that's been very helpful thank you.
+   107  DOCTOR   OK.
+   108  DOCTOR   So just to round up, just use the night, Night Nurse, Day Nurse, if any change in your symptoms, like shortness of breath, wheezy, or symptoms are lasting more than three weeks, then get in touch with us.
+   109  PATIENT  OK, so I don't need any prescription, or anything like that.
+   110  DOCTOR   No, no you don't need anything at the moment.
+   111  DOCTOR   OK. Take care, then.
+   112  DOCTOR   Bye.
+   113  DOCTOR   Bye bye.
+   114  PATIENT  OK.
+   115  PATIENT  Thank you very much, bye!
+
+Reference orders: 1
+
+1. Night Nurse, Day Nurse
+   type:   medication
+   reason: viral infection
+   lines:  90, 94

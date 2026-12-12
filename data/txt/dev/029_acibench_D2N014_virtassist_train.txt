@@ -1,0 +1,126 @@
+Conversation 29 of 100 in dev (acibench_D2N014_virtassist_train)
+
+     1  DOCTOR   hi , louis .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hi .
+     4  PATIENT  good to see you .
+     5  DOCTOR   it's good to see you as well .
+     6  DOCTOR   are you ready to get started ?
+     7  PATIENT  yes , i am .
+     8  DOCTOR   louis is a 58-year-old male here for follow up from an emergency room visit .
+     9  DOCTOR   so , louis , what happened ?
+    10  PATIENT  yeah .
+    11  PATIENT  i was playing tennis on saturday .
+    12  PATIENT  it was really , really hot that day , very humid .
+    13  PATIENT  and about after about a half an hour i was very short of breath , i was struggling breathing .
+    14  PATIENT  i thought i was having a heart attack , got really nervous .
+    15  PATIENT  so , my wife took me to the er and , uh , everything checked out , but i was just very upset about it .
+    16  DOCTOR   okay .
+    17  DOCTOR   all right .
+    18  DOCTOR   and how have you been feeling since that time ?
+    19  PATIENT  uh , foof , probably , probably about six hours after we got home , i felt very light-head and very dizzy and then , sunday , i felt fine .
+    20  PATIENT  i just thought it was worth checking up with you though .
+    21  DOCTOR   okay .
+    22  DOCTOR   and have you been taking all of your meds for your heart failure ?
+    23  PATIENT  i have .
+    24  PATIENT  i have .
+    25  PATIENT  i've been , uh , very diligent with it .
+    26  PATIENT  and , uh , i'm in touch with the doctor and so far , so good , other than this episode on saturday .
+    27  DOCTOR   okay .
+    28  DOCTOR   and , and you're watching your diet , you're avoiding salt .
+    29  DOCTOR   have you had anything salty ?
+    30  PATIENT  i cheat every now and then .
+    31  PATIENT  you know , i try and stay away from the junk food and the salty foods .
+    32  PATIENT  but , for the most part , i've been doing a good job of that .
+    33  DOCTOR   okay .
+    34  DOCTOR   all right .
+    35  DOCTOR   um , and i know that they removed a cataract from your eye-
+    36  PATIENT  mm-hmm .
+    37  DOCTOR   .
+    38  DOCTOR   a couple of , like couple months ago .
+    39  DOCTOR   that's been fine ?
+    40  PATIENT  that was three months ago , thursday , and everything's been fine ever since .
+    41  DOCTOR   okay .
+    42  DOCTOR   so , no vision problems .
+    43  PATIENT  no .
+    44  DOCTOR   okay .
+    45  DOCTOR   and you had a skin cancer removed about five months ago as well .
+    46  DOCTOR   you've had a lot going on .
+    47  PATIENT  yeah .
+    48  PATIENT  it's been a really busy year .
+    49  PATIENT  an- and again , so far , so good .
+    50  PATIENT  that healed up nicely , no problems ever since .
+    51  DOCTOR   okay .
+    52  DOCTOR   all right .
+    53  DOCTOR   um , so , why do n't we go ahead and we'll do a quick physical-
+    54  PATIENT  mm-hmm .
+    55  DOCTOR   .
+    56  DOCTOR   exam .
+    57  DOCTOR   hey , dragon , show me the blood pressure .
+>   58  DOCTOR   so , here , your blood pressure is a little high .
+    59  PATIENT  mm-hmm .
+    60  DOCTOR   um , so , you know , i did see a report in the emergency room that your blood pressure was high there as well .
+    61  PATIENT  mm-hmm .
+    62  DOCTOR   so , we'll have to just kind of talk about that .
+    63  DOCTOR   uh , but let's go ahead and we'll examine you .
+    64  PATIENT  sure .
+    65  DOCTOR   okay ?
+    66  PATIENT  mm-hmm .
+    67  DOCTOR   okay .
+    68  DOCTOR   so , you know , looking at you , your neck is very supple .
+    69  DOCTOR   i do n't appreciate any fibular venous distention .
+    70  DOCTOR   your heart is a regular rate and rhythm , no murmur .
+    71  DOCTOR   your lungs have some fine crackles in them , bilaterally .
+    72  DOCTOR   and you have trace lower extremity edema in both legs .
+    73  DOCTOR   so , what that means , essentially , is that you may have some extra fluid on board , um , from eating salty foods-
+    74  PATIENT  mm-hmm .
+    75  DOCTOR   .
+    76  DOCTOR   along with this history of your congestive heart failure .
+    77  DOCTOR   but , let's go ahead and look at some of your results .
+    78  DOCTOR   hey , dragon , show me the ecg .
+    79  DOCTOR   so , this is , uh , a s- a stable ecg for you .
+    80  DOCTOR   this basically shows that you have some left ventricular hypertrophy which caused your congestive heart failure .
+    81  DOCTOR   um , let's go ahead and review your echocardiogram .
+    82  DOCTOR   hey , dragon , show me the echocardiogram .
+    83  DOCTOR   so , in reviewing the results of your echocardiogram , it shows that your pumping function of your heart is a little low , uh , but it's stable .
+    84  DOCTOR   and , you know , i think that we know this and we have you on the appropriate-
+    85  PATIENT  mm-hmm .
+    86  DOCTOR   medication therapy .
+    87  DOCTOR   and then , i just wan na be reminded about , um , the results of your skin biopsy .
+    88  DOCTOR   hey , dragon , show me the skin biopsy results .
+    89  DOCTOR   okay .
+    90  DOCTOR   and in reviewing the pathology report for your skin cancer-
+    91  PATIENT  mm-hmm .
+    92  DOCTOR   .
+    93  DOCTOR   you know , it looks like they got all of that and everything's fine .
+    94  PATIENT  yep .
+>   95  DOCTOR   so , you know , my impression of you at this time , for the shortness of breath that you had in the emergency department , i think it was an exacerbation of your heart failure .
+>   96  DOCTOR   and you probably had some , what we call , dietary indiscretion , you ate some salty food which made you retain some fluid .
+    97  PATIENT  mm-hmm .
+>   98  DOCTOR   so , for that , i'm going to prescribe you , you know , an extra dose of lasix 80 milligrams , once a day .
+>   99  DOCTOR   and , um , we're going to , uh , put you on some carvedilol 25 milligrams , twice a day .
+   100  DOCTOR   okay ?
+   101  PATIENT  okay .
+   102  PATIENT  perfect .
+   103  DOCTOR   um , and i think from a , a cataract surgery standpoint and your skin cancer removal , everything seems to be fine and you're doing well , so i do n't think we need to adjust any of those medications .
+   104  PATIENT  good to hear .
+   105  DOCTOR   okay ?
+   106  DOCTOR   hey , dragon , order lasix 80 milligrams , once a day .
+   107  DOCTOR   hey , dragon , order carvedilol 25 milligrams , twice a day .
+   108  DOCTOR   okay .
+   109  DOCTOR   and the nurse will come in and she'll see you soon .
+   110  DOCTOR   okay ?
+   111  PATIENT  great .
+   112  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 2
+
+1. lasix 80 milligrams once a day
+   type:   medication
+   reason: retain some fluid
+   lines:  96, 98
+
+2. carvedilol 25 milligrams twice a day
+   type:   medication
+   reason: blood pressure is a little high exacerbation of your heart failure .
+   lines:  58, 95, 99

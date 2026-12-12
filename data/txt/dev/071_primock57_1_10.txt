@@ -1,0 +1,208 @@
+Conversation 71 of 100 in dev (primock57_1_10)
+
+     1  DOCTOR   hello can you hear me ok?
+     2  PATIENT  Hello.
+     3  PATIENT  Hi.
+     4  DOCTOR   Right excellent, before I go any further, can I confirm your name and your age please?
+     5  PATIENT  Yeah I can hear you, hi.
+     6  PATIENT  Sure, um, I'm Amanda Jackson and I'm nineteen years old.
+     7  DOCTOR   Nineteen years old OK Amanda, and how can I help you this afternoon?
+     8  PATIENT  Um, so it's being going on for a few days now.
+     9  PATIENT  Um, it's not happened before and I'm bit worried.
+    10  PATIENT  I've uh it quite hurts when I kind of pee.
+    11  PATIENT  Um, and yeah it's like I'm going to the toilet a lot more, um.
+    12  PATIENT  And it's really, like I can't, like go to uni properly.
+    13  PATIENT  I'm just like constantly looking for the toilet.
+    14  PATIENT  Um, and it kind of hurts sometimes when I'm, like in at the bottom of my tummy as well.
+    15  DOCTOR   Right OK.
+    16  DOCTOR   I'm sorry to hear there's a lot going on there and I can, see why it's affecting you.
+    17  DOCTOR   Um, so you mentioned it's been going on for last three days, mainly the burning pain when you pass urine.
+    18  DOCTOR   Um, you said you're going to the toilet more often as well, that right?
+    19  PATIENT  Uh, yeah it's been going on for a little bit longer than three days I think actually, maybe just under a week.
+    20  PATIENT  Um.
+    21  DOCTOR   Ohh and a week, sorry my .
+    22  DOCTOR   OK, uh.
+    23  PATIENT  Sorry no I didn't explain it properly before, um yeah no I it's been going on for about just under a week.
+    24  PATIENT  Um, and yeah I notice a sort of burning, stinging, when I when I go to the toilet, yeah.
+    25  DOCTOR   Are you noticing any, anything in your urine, predominantly blood or um, discolouration of urine?
+    26  PATIENT  Um, I think, well today I noticed, um, that it was like a bit pink.
+    27  PATIENT  The, the urine.
+    28  DOCTOR   OK, uh of any kind of frank blood?
+    29  DOCTOR   I mean red blood at all, in your urine?
+    30  PATIENT  Yeah, I think just today .
+    31  PATIENT  Um, I think it was probably but I don't know it was pink so.
+    32  DOCTOR   OK. Um, fine we'll we'll have to definitely explore that in a little bit or detail later on.
+>   33  DOCTOR   Um, you also mentioned some tummy pain as well, can you tell me a bit more about that pain?
+    34  PATIENT  Yeah it's kind of at the bottom of my tummy, um, uh mainly when I go to the loo, I think that's when it's worse.
+    35  DOCTOR   OK. Um, can you describe it crampy pain?
+    36  DOCTOR   Is it more of a burning pain?
+    37  PATIENT  Um, I wouldn't describe it as crampy I don't think it's like a period pain, it's a bit different, it's, it's hard to say, an achey pain I suppose.
+    38  DOCTOR   OK.
+    39  DOCTOR   An aching pain, OK. And does the pain move anywhere else?
+    40  DOCTOR   Does it move towards your back?
+    41  DOCTOR   Towards your sides?
+    42  PATIENT  No, no, no.
+    43  DOCTOR   OK, all right.
+    44  DOCTOR   Um, any other symptoms?
+    45  DOCTOR   Nausea?
+    46  DOCTOR   Vomiting?
+    47  PATIENT  No, no nausea vomiting.
+    48  DOCTOR   OK. Any temperatures or fevers?
+    49  PATIENT  Um no, no not that I've noticed.
+    50  DOCTOR   OK, all right.
+    51  DOCTOR   And how are your bowels at the moment?
+    52  DOCTOR   Are your bowels working OK?
+    53  PATIENT  Uh I, I usually have a bit of problems with my bowels anyway, so I don't think it's any, different, from what it usually is.
+    54  DOCTOR   OK, and when, when when you say you have problems, what kind of problems do you normally have?
+    55  PATIENT  Um, I think I have, um, IBS, um, so I just kinda pass, uh, my bowels like quite, quite a lot.
+    56  DOCTOR   Right.
+    57  PATIENT  Um, and sometimes it's quite, it's quite variable like sometimes it's a bit softer, sometimes it's a bit, sorry if it's a bit disgusting but like, sometimes it's a bit uh harder and kind of hard to predict.
+    58  DOCTOR   OK, all right but, and you've noticed no new symptoms?
+    59  DOCTOR   No, no, no new symptoms in your bowels?
+    60  PATIENT  Like, yeah OK.
+    61  DOCTOR   Uh.
+    62  DOCTOR   OK, all right.
+    63  DOCTOR   Um, and Amanda sometimes we have to ask quite sensitive questions as you can imagine.
+    64  DOCTOR   Um, uh, can I ask?
+    65  DOCTOR   Are you currently uh, are you currently sexually active?
+    66  DOCTOR   At the moment?
+    67  PATIENT  No, no, not
+    68  PATIENT  Uh uh yeah um, I have a, a long-term, um, boyfriend.
+    69  DOCTOR   OK, and um, have you noticed any other discharge from down below?
+    70  DOCTOR   So, from from the front passage?
+    71  PATIENT  Hmm no I don't think so.
+    72  PATIENT  Nothing unusual.
+    73  DOCTOR   OK. Have you, do you use any form of contraception?
+    74  PATIENT  Uh yeah, uh I'm um on the pill.
+    75  DOCTOR   The pill.
+    76  DOCTOR   What kind of pill is it?
+    77  DOCTOR   Is it combined pill or the mini-pill?
+    78  PATIENT  Uh, combined pill.
+    79  DOCTOR   OK, fine.
+    80  DOCTOR   Um, when was the last time you had um, unprotected sex?
+    81  DOCTOR   If you don't want me asking.
+    82  PATIENT  Um, uh, I mean, mean unprotected as in like no, no condoms or anything?
+    83  DOCTOR   Yeah, exactly.
+    84  PATIENT  Um, I, I guess 'cause, um, I don't really use condoms with my boyfriend, like.
+    85  PATIENT  I dunno we've just kind of agreed, uh, so um I guess, a week ago, two weeks ago , quite quite .
+    86  DOCTOR   Yep, a week ago, OK all right.
+    87  DOCTOR   What I'm trying get at is whether um, uh there's any chance you could be pregnant at all.
+    88  DOCTOR   Uh, I know you're on the pill, but um we're we, nonetheless we do have to ask.
+    89  DOCTOR   Um when was your last, when was your last period?
+    90  PATIENT  Um, two weeks ago.
+    91  DOCTOR   Two weeks ago OK, all right.
+    92  DOCTOR   Just something for us, to bear in mind, if your symptoms don't get any better OK, um.
+    93  DOCTOR   Fine, in terms of your general health otherwise at the moment are you, uh eating and drinking OK?
+    94  PATIENT  Uh, yeah, yeah eating drinking OK. Um, I did have one kinda concern I dunno
+    95  PATIENT  So I I smoked, uh this is quite bad, but I smoked weed for the first time.
+    96  PATIENT  Uh, like a week and a half ago, I I just wondered whether it's related at all, probably not but I just thought I'd get some advice from you.
+    97  DOCTOR   Sure, well thanks for sharing with me.
+    98  DOCTOR   Um, so, I, I don't think it's is related to your symptoms, I think it probably just pure pure coincidence, um.
+    99  PATIENT  Sure OK.
+   100  PATIENT  Sure.
+   101  DOCTOR   But, uh, you know I do strongly advise you to you know, um, make it a regular habit if you can.
+   102  DOCTOR   Um, just for your, just for your general health moving forwards, OK?
+   103  PATIENT  OK.
+   104  DOCTOR   Um, fine.
+   105  DOCTOR   Moving on, in terms of your health otherwise, do you have any other medical conditions , apart from the IBS, is there anything else I should be aware of?
+   106  PATIENT  Sure .
+   107  PATIENT  No, nope.
+   108  DOCTOR   No, OK great.
+   109  DOCTOR   And what about any medications that you take on a regular basis, apart from the, um, combined pill?
+   110  PATIENT  Apart from the pill, um, I take, um, something for the IBS as well.
+   111  PATIENT  Um it begins with an M, it's pretty hard to pronounce like something , maybe.
+   112  DOCTOR   was it, yeah OK.
+   113  PATIENT  Yeah, yeah that's it.
+   114  PATIENT  Yeah, yeah that's right.
+   115  DOCTOR   OK, and is that for the cramps, the crampy pain?
+   116  PATIENT  Yeah, yeah.
+   117  DOCTOR   Yeah OK, and do you have any allergy to any medications?
+   118  PATIENT  Um, yeah I think there was an antibiotic, um, called Clindamycin mycin .
+   119  DOCTOR   OK, OK, OK.
+   120  PATIENT  Then I took like something and yeah that, that didn't, go too well, with me.
+   121  DOCTOR   Ritib, OK sure, I'll make a note of that.
+   122  DOCTOR   Um, in terms of family history, any history of problems with the bladder or the kidneys?
+   123  PATIENT  No, no.
+   124  DOCTOR   No, or generally anything else, good.
+   125  DOCTOR   And socially, tell me a bit more about your home situation, who's at home with you?
+   126  PATIENT  Um, so I am living in halls at the moment, uh at uni um, so uh, uh, I'm just living with a flatmate I suppose, um.
+   127  PATIENT  But my family, uh, live kind of outside of London not too far away.
+   128  PATIENT  Um, so yeah the my family are fine and I see them now and then.
+   129  PATIENT  Uh, yeah things I think, I think they're OK generally.
+   130  DOCTOR   Very good.
+   131  DOCTOR   Great, and what are you studying at university?
+   132  PATIENT  I'm studying, uh, English.
+   133  DOCTOR   English, OK good, and how are you enjoying your course?
+   134  PATIENT  Yeah, yeah it's it's going well thanks.
+   135  PATIENT  Just kind of started a few months ago, a few months ago and yeah I, I really enjoy it.
+   136  PATIENT  Yeah, yeah it's really fun.
+   137  DOCTOR   Good.
+   138  DOCTOR   Very good, very good, good.
+   139  DOCTOR   Um, in terms of smoking and alcohol, do you, do you participate in either?
+   140  PATIENT  Uh, as I admitted before I tried weed for the first time, uh, but, uh, I don't smoke.
+   141  PATIENT  Uh ,I drink occasionally, um, kind of socially, um, with friends .
+   142  DOCTOR   O K
+   143  DOCTOR   OK, what, what's made you have your first joint last week?
+   144  DOCTOR   Was
+   145  PATIENT  Um, I it was just a party,.Um, there were other people doing it, um.
+   146  DOCTOR   OK.
+   147  PATIENT  I kind of was a little bit tipsy so, probably wasn't thinking quite straight.
+   148  PATIENT  Um, but yeah I, I completely agree it's not something I wanna get into on a regular basis.
+   149  DOCTOR   Sure, uh, and obviously as your doctor I'm here to look after you so yeah I I would strongly recommend you, you know, to avoid if you can.
+   150  DOCTOR   Great, um, fine so, at this stage I wouldn't normally examine you, but I think based on your story I think, um, you know, uh, I'm reassured.
+   151  PATIENT  Sure.
+>  152  DOCTOR   But the fact that I, I I think it's, um, probably just a simple what we'd say a UTI or a cystitis, bladder infection.
+   153  PATIENT  OK.
+   154  DOCTOR   Uh, you know you haven't got any other symptoms that, suggest to me that there's anything to worry about, so things like fevers and back pain.
+   155  DOCTOR   Um, would be more worrying for me to hear.
+   156  DOCTOR   Um, so it's something we can treat quite readily with antibiotics.
+>  157  DOCTOR   Um, so we've got a choice of two antibiotics something called Trimethoprim or, Nitrofurantoin which is a three day course.
+   158  PATIENT  Mm-hmm.
+   159  PATIENT  Mm-hmm.
+   160  DOCTOR   And normally they're usually quite effective, um, for your symptoms.
+>  161  DOCTOR   It's probably worth giving us a urine sample today as well if you can, so we can send it off to the lab.
+   162  DOCTOR   And see exactly what's going on there.
+   163  DOCTOR   Um, start the antibiotics, make sure you're well hydrated, drink plenty of fluids.
+   164  PATIENT  OK.
+>  165  DOCTOR   Um, if you are having some pain, simple Paracetamol, um, would probably be advisable.
+   166  PATIENT  Yeah.
+   167  DOCTOR   Um, we'll see what the urine sample shows.
+   168  DOCTOR   Um, and if it is indeed positive, we'll know which antibiotics are the right ones.
+   169  PATIENT  OK.
+   170  DOCTOR   Um, but if things still are still not getting any better next week come back and see me, and we can have another look again.
+   171  PATIENT  OK, OK uh great.
+   172  PATIENT  Um, with, with the urine sample, um, uh, how do I go about doing that, do you know?
+   173  PATIENT  Is it through the app?
+   174  DOCTOR   So if I'll give yeah no it's a well uh so yeah good question, so I will give you I will organise uh for you to come in, and drop off a sample at one of our practices, um which we can test there and then, at the urine and send it off to the lab uh we can back in touch with you with the results.
+   175  PATIENT  OK.
+   176  PATIENT  OK perfect.
+   177  PATIENT  Great.
+   178  DOCTOR   OK, do bear in mind those symptoms I mentioned about the fever and the back pain and vomiting.
+   179  DOCTOR   If you have any of those give me a call, OK?
+   180  PATIENT  Either back pain, vomiting, great OK. Yeah, I'll watch out for those.
+   181  DOCTOR   All right, OK. Have a good day.
+   182  DOCTOR   Thank you, bye bye.
+   183  PATIENT  OK, great thank you.
+   184  PATIENT  You too, have a good day, bye bye.
+
+Reference orders: 4
+
+1. Paracetamol
+   type:   medication
+   reason: tummy pain
+   lines:  33, 165
+
+2. Trimethoprim three day course
+   type:   medication
+   reason: probably just a simple what we'd say a UTI or a cystitis
+   lines:  152, 157
+
+3. Nitrofurantoin three day course
+   type:   medication
+   reason: probably just a simple what we'd say a UTI or a cystitis
+   lines:  152, 157
+
+4. urine sample today
+   type:   lab
+   reason: probably just a simple what we'd say a UTI or a cystitis
+   lines:  152, 161

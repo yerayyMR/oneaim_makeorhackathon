@@ -1,0 +1,147 @@
+Conversation 12 of 63 in train (acibench_D2N096_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   um , hi mrs. anderson .
+     2  DOCTOR   right ?
+     3  PATIENT  yeah .
+     4  PATIENT  yes , doctor .
+     5  DOCTOR   what brings you here today ?
+     6  PATIENT  hi , doctor .
+     7  PATIENT  um , i'm having this left shoulder pain lately , uh , and it's paining a lot .
+     8  DOCTOR   okay .
+     9  DOCTOR   all right .
+    10  DOCTOR   hey , dragon .
+>   11  DOCTOR   i am seeing mrs. anderson , a 44-years-old female , uh , complaining to check the left shoulder pain .
+    12  DOCTOR   um , so how long how has this lasted ?
+    13  PATIENT  it's been a week , doctor .
+    14  PATIENT  yeah .
+    15  DOCTOR   a week .
+    16  PATIENT  yeah .
+    17  DOCTOR   um , did you take any medication yourself ?
+    18  PATIENT  no , i did not take any pain medications .
+    19  PATIENT  actually , i did .
+    20  PATIENT  i did take a tylenol for two or three days , but then that did n't help at all .
+    21  PATIENT  so , uh , the reason why it started or when it started to happen is-
+    22  DOCTOR   yeah .
+    23  PATIENT  .
+    24  PATIENT  i was actually in gymnastics class .
+    25  DOCTOR   yeah , okay .
+    26  PATIENT  and , uh , i do n't know .
+    27  PATIENT  maybe i must have toppled over into some weird position , so it started to pain since then , uh , because of a certain move .
+    28  DOCTOR   okay , uh-
+    29  PATIENT  i went overboard , i think .
+    30  PATIENT  yeah .
+    31  DOCTOR   all right , lem me , uh , take a quick look .
+    32  DOCTOR   uh , can you move up a little bit ?
+    33  DOCTOR   yeah .
+    34  PATIENT  uh , yeah .
+    35  PATIENT  in fact , that's hurts .
+    36  DOCTOR   does that- does it hurt ?
+    37  PATIENT  yeah , it does .
+    38  DOCTOR   what if you move back a little bit ?
+    39  PATIENT  uh , that also hurts , doctor .
+    40  DOCTOR   yeah , okay .
+    41  PATIENT  any kind of movement on my left shoulder actually hurts .
+    42  DOCTOR   okay .
+    43  DOCTOR   all right , um , so let's ... hey , dragon .
+    44  DOCTOR   show me the last x-ray .
+    45  DOCTOR   all right , from the x-ray , it does n't look like there is any , uh , broken bone or fracture .
+    46  DOCTOR   my guess is you probably , um , hurt your joint , uh-
+    47  PATIENT  uh- .
+    48  DOCTOR   .
+    49  DOCTOR   a little bit .
+    50  PATIENT  mm-hmm .
+>   51  DOCTOR   so i would , uh , suggest you continue using the pain reliever , maybe just like 600 milligram of ibuprofen three times a day and use it for a week .
+    52  PATIENT  and for how long ?
+    53  PATIENT  yes .
+    54  DOCTOR   for a week .
+    55  PATIENT  a week , okay .
+    56  DOCTOR   and then if you ... if it's still painful , you can use , uh , ice or , um , heat pad-
+    57  PATIENT  okay .
+    58  DOCTOR   .
+    59  DOCTOR   'cause that might help relieve your pain .
+    60  PATIENT  okay .
+    61  DOCTOR   um ...
+    62  PATIENT  but i wanted you to know that i did have past surgery on my , um , left arm-
+    63  DOCTOR   mm-hmm .
+    64  PATIENT  .
+    65  PATIENT  so , um , i hope that should n't matter , right ?
+    66  DOCTOR   um , that does n't seem related to your pain .
+    67  PATIENT  okay .
+    68  DOCTOR   so ... but i would try to rest my , your left arm-
+    69  PATIENT  okay .
+    70  DOCTOR   .
+    71  DOCTOR   while it's healing .
+    72  PATIENT  okay .
+    73  DOCTOR   so , um-
+    74  PATIENT  can i , uh , carry any heavy weights or-
+    75  DOCTOR   no , no .
+    76  DOCTOR   definitely not .
+    77  PATIENT  .
+    78  PATIENT  anything like that ?
+    79  DOCTOR   definitely not .
+    80  PATIENT  okay .
+    81  PATIENT  okay .
+    82  DOCTOR   yeah , use , um , right hand-
+    83  PATIENT  okay .
+    84  DOCTOR   .
+    85  DOCTOR   instead-
+    86  PATIENT  mm-hmm .
+    87  DOCTOR   .
+    88  DOCTOR   for the next , uh , at least just three to four weeks .
+    89  PATIENT  mm-hmm .
+>   90  DOCTOR   uh , come back to see me if the pain , you know , still there after maybe three weeks-
+    91  PATIENT  sure .
+    92  DOCTOR   .
+    93  DOCTOR   so we can take a further look .
+    94  PATIENT  okay .
+    95  PATIENT  sure .
+    96  DOCTOR   but you should be fine-
+    97  PATIENT  yeah .
+    98  DOCTOR   .
+    99  DOCTOR   after just resting and regular pain reliever .
+   100  PATIENT  okay .
+   101  PATIENT  all right .
+   102  DOCTOR   um-
+   103  PATIENT  should we take another x-ray when i come back , if the pain does n't improve ?
+   104  DOCTOR   um , maybe .
+   105  DOCTOR   let's see how you're doing in the next three weeks .
+   106  PATIENT  uh .
+   107  DOCTOR   hey , dragon .
+   108  DOCTOR   um , order medications and procedures as discussed .
+   109  DOCTOR   all right .
+   110  PATIENT  okay .
+   111  DOCTOR   um , i think that's good for today .
+   112  DOCTOR   hope you feel better soon .
+   113  PATIENT  okay .
+   114  PATIENT  thank you , doctor .
+   115  DOCTOR   yeah .
+   116  PATIENT  hopefully , the pain reliever , uh , ibuprofen actually helps .
+   117  DOCTOR   yeah .
+   118  PATIENT  yeah , and if i have more pain , can i call you ?
+   119  PATIENT  can i fix up another appointment earlier than three weeks ?
+   120  DOCTOR   um , you can also try advil .
+   121  PATIENT  okay .
+   122  DOCTOR   yeah , so , um ...
+   123  PATIENT  yeah .
+   124  DOCTOR   ale- , aleve .
+>  125  DOCTOR   i mean , aleve .
+   126  PATIENT  i see .
+   127  PATIENT  okay , thank you , doctor .
+   128  DOCTOR   thank you .
+
+Reference orders: 3
+
+1. 600 milligram ibuprofen three times a day for a week
+   type:   medication
+   reason: left shoulder pain
+   lines:  11, 51
+
+2. come back three weeks
+   type:   followup
+   reason: (not stated)
+   lines:  90
+
+3. aleve
+   type:   medication
+   reason: left shoulder pain
+   lines:  11, 125

@@ -1,0 +1,192 @@
+Conversation 99 of 100 in dev (primock57_5_11)
+
+     1  PATIENT  Hi.
+     2  DOCTOR   Hi there.
+     3  DOCTOR   It's Doctor Smith from Babylon.
+     4  DOCTOR   Hi Doctor Smith.
+     5  DOCTOR   Hi, can you confirm your name, date of birth, and your home address please?
+     6  PATIENT  Hi Doctor Smith.
+     7  PATIENT  Yes.
+     8  PATIENT  My name is Mary Jo.
+     9  PATIENT  Date of birth is January first, nineteen eighty.
+    10  PATIENT  And my address is uh, sixty Sloane Avenue, London.
+    11  DOCTOR   OK, I, are you in a private place where you can have a consultation today?
+    12  PATIENT  Absolutely.
+    13  DOCTOR   What can I do for you?
+    14  PATIENT  So, a couple of things.
+    15  PATIENT  I, I, think I may have, overdone my workouts, and now my knees are hurting, and they're clicking a lot, and it's starting to worry me.
+    16  PATIENT  Um, I can't run very far, um, any more without just feeling, pain in my knees.
+    17  PATIENT  And then, sometimes I also get this weird tingling in my toes.
+    18  PATIENT  Um.
+    19  PATIENT  So yeah, that's, that's it.
+    20  PATIENT  I'm just concerned and I figured you know I'd call and, see if you can, help me figure out what's going on.
+    21  DOCTOR   OK, that's fine.
+    22  DOCTOR   So when do you think it started?
+    23  PATIENT  So probably, it's been about two weeks.
+    24  DOCTOR   OK. Um, and, any joint problems before that?
+    25  PATIENT  You know not, not really.
+    26  PATIENT  I mean I play a lot of sports.
+    27  PATIENT  Um, and I had a , like I play some ice hockey, and I had this injury a few months ago.
+    28  PATIENT  You know I just like, fell on the ice and, and, you know had a, huge bruise but, I think that's about it.
+    29  DOCTOR   OK, So, um, at the moment, just tell me about the exercise that you're doing, normally.
+    30  PATIENT  So I'm training, well, I'm currently training for a marathon, um, that's gonna happen in, June.
+    31  PATIENT  And so, I'm trying to run like.
+    32  PATIENT  I mean right now, I'm actually not even doing such long runs, maybe like seven or eight miles.
+    33  PATIENT  And so, I started about uh, maybe a month ago.
+    34  PATIENT  Uh, I've done like, you know, four or five miles, and I've just done like a couple of seven, mile runs.
+    35  PATIENT  And then uh, uh, and then you know I go to the gym like few times a week and, kinda do my, usual routine.
+    36  PATIENT  Um, but, yeah, I think the only thing that's really different has, have been, the runs, the longer runs.
+    37  DOCTOR   And, have you had, any times when the knee feels like it's giving way underneath you?
+    38  PATIENT  Um, well, I, what do you mean by that?
+    39  PATIENT  I'm not sure what, what that means.
+    40  DOCTOR   So, it means if you're, if you're there and uh, you just feel it sort of jolt, like give way, feel unstable underneath you.
+    41  PATIENT  Not, not bad, I mean it just kinda starts hurting, you know.
+    42  PATIENT  Um.
+    43  DOCTOR   And does it hurt, uh, how far into the run does it generally hurt?
+    44  PATIENT  You know I would say probably starts off like after, uh, maybe, twenty minutes or so.
+    45  PATIENT  Which is, probably I don't know like somewhere around mile, three maybe, two and a half or three miles.
+    46  DOCTOR   OK. Ooh you're fast.
+    47  DOCTOR   Um.
+    48  PATIENT  switching my kilometres and miles, I'm not sure, all right.
+    49  DOCTOR   Um.
+    50  DOCTOR   And, um, do you have to stop running, or can you run through the pain?
+    51  PATIENT  Yeah, that is a good question.
+    52  PATIENT  So, um, you know the last few times, the last time I actually stopped, I mean I ran a little bit longer, but then I stopped, because it was um, I, I feel like it's getting worse.
+    53  DOCTOR   OK.
+    54  PATIENT  Um, and, when I start doing my abs, that's, you know when I do my abs.
+    55  PATIENT  It's kind of requiring me to move my you know, um, to kind of go from the flex position on my knees, and straighten my legs, then I feel all this clicking.
+    56  DOCTOR   OK.
+    57  PATIENT  And, I think that's also freaked me out, and uh, I just figured you know, something's wrong here.
+    58  DOCTOR   Right.
+    59  DOCTOR   And, you said before, it's both knees.
+>   60  PATIENT  So it's more, um, it's actually my right knee that hurts.
+    61  DOCTOR   And, any problems with your left one?
+    62  PATIENT  No.
+    63  DOCTOR   OK, and, can you just describe in the knee, or show me whereabouts the pain, is happening mainly?
+    64  PATIENT  So, ah, you know I, I feel it, it's kind of weird, I feel it in the middle, but I almost feel like maybe it kind of uh, um, moves to the right, to the right of my knee a little bit.
+    65  DOCTOR   OK. Have you noticed any tenderness when you press over any areas in the knee?
+    66  PATIENT  So, yes, well it's, I have, probably some fluid.
+    67  PATIENT  I googled it, and you know it says that sometimes fluid accumulates uh, I.
+    68  DOCTOR   OK. , does it look swollen to you?
+    69  PATIENT  Sorry?
+    70  DOCTOR   Does the knee look swollen?
+    71  PATIENT  Um, well it did, like, the first time I ran, it was a little bit swollen, but then I just put some like ice on it, and it went away.
+    72  PATIENT  Um, but, right now, right now it's not swollen, and right now it doesn't hurt, you know.
+    73  PATIENT  Um, but, it just kind of comes on when uh, um, or you know right now when I flex and extend my leg, it, there's no clicking but, I'll notice it in the gym and then, you know, when I run it'll start hurting.
+    74  DOCTOR   OK, and, if you're sitting, still for a while, do you have any problems when you stand up, any locking up of the knee?
+    75  PATIENT  No.
+    76  DOCTOR   Can't straighten it.
+    77  DOCTOR   Any problems going up and down stairs?
+    78  PATIENT  No.
+    79  DOCTOR   Any problems just walking normally?
+    80  PATIENT  No, none, I don't.
+    81  DOCTOR   And intervals of range of movement.
+    82  DOCTOR   Are you able to fully straighten the leg?
+    83  PATIENT  Yes.
+    84  DOCTOR   And what about fully flex it?
+    85  PATIENT  Yes.
+    86  DOCTOR   OK. Are you taking any medication for the knee?
+    87  PATIENT  Well, um, since you're asking.
+    88  PATIENT  Um, yes I , I take Ibuprofen, um, and I'll just kinda, use it sometime like uh, um, like sometimes I have some joint issues, but you know, that kind of, is not very frequent.
+    89  PATIENT  So I'll take Ibuprofen for that.
+    90  PATIENT  But you know it's nothing like major maybe, like, four hundred milligrams max, something like that.
+    91  PATIENT  I also sometimes will um, you know, smoke a joint.
+    92  PATIENT  Um, and, yeah, other than that, that's it.
+    93  DOCTOR   OK, and any other joint problems, that you're getting?
+    94  DOCTOR   Any back pains?
+    95  DOCTOR   Small swelling of your, hands, feet, elbows, wrists?
+    96  DOCTOR   Any pain?
+    97  PATIENT  No.
+    98  PATIENT  Uh, well I have sometimes, you know how sometimes like if you stand for a long time, your feet will kinda, or your legs will swell up.
+    99  PATIENT  Like I noticed it because of my socks, I'll just kind of, notice this indentation.
+   100  DOCTOR   OK.
+   101  PATIENT  And then, another weird thing.
+   102  PATIENT  I've felt this just once, but there was this tingling in my toes, like uh, um, after the run.
+   103  PATIENT  There was tingling in my toes like on my, you know my right toes, um, so.
+   104  DOCTOR   On your right side.
+   105  PATIENT  Yes.
+   106  DOCTOR   Any change in colour, or temperature of your lower legs?
+   107  PATIENT  No.
+   108  DOCTOR   Any swelling which stays if you push in, and then you release it, that it stays there?
+   109  PATIENT  Well I don't know if I really try that, but I, I will tell you that, what I noticed is like if I, you know when my socks come off, I kind of notice that indentation a little bit, I mean it's not like major, right but, I.
+   110  PATIENT  Uh, I mean do you mean I just need to like press and see what happens, if it like kind of stays or, .
+   111  DOCTOR   Yeah, any, or any pain in the back of the calf or anything like that?
+   112  PATIENT  No, no, nothing like that, no.
+   113  DOCTOR   Um, and, with your foot, has that gone back to normal now?
+   114  DOCTOR   Do you feel any altered senstation, tingling numbness, anything like that?
+   115  PATIENT  No it was just, it was that time, uh, but it was just really weird, because it kind of went on for a while.
+   116  DOCTOR   OK.And any pain in the joints of your foot or , on the underside in the arch?
+   117  DOCTOR   Any problems walking round on hard floors?
+   118  PATIENT  No.
+   119  PATIENT  No.
+   120  DOCTOR   OK, have you had, any other medical problems before?
+   121  PATIENT  Uh, well, I had uh.
+   122  PATIENT  You know what just, kind of your garden variety stuff, right, colds and, uh.
+   123  PATIENT  I mean I, I do have, I'm far-sighted, and so I had uh, I had Lasik surgery.
+   124  PATIENT  And then, once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER.
+   125  PATIENT  And if my GP didn't call them, tell them, that you know, they don't need to give me Morphine.
+   126  PATIENT  Um, that was kind of an awful experience but, uh, other than that, you know, I'm, I'm, I'm pretty good.
+   127  DOCTOR   OK, and, do you take any other medications, apart from the ones you told me about?
+   128  PATIENT  Well, I'll take uh, I take vitamin D.
+   129  PATIENT  Uh, I take melatonin.
+   130  PATIENT  Sometimes, you know, just for cramps, I'll take, like, uh, um, ibuprofen, or actually , uh, I'll take, what am I taking?
+   131  PATIENT  Aleve.
+   132  PATIENT  Whatever Aleve is.
+   133  PATIENT  Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs.
+   134  PATIENT  You know occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax.
+   135  PATIENT  Um, but, I prefer Melatonin, it's just sometimes Melatonin doesn't work.
+   136  DOCTOR   OK. And, any problems with your stomach, or asthma, indigestion, acid reflux?
+   137  PATIENT  No, no, no problems.
+   138  DOCTOR   .
+   139  DOCTOR   And, what I would suggest is, definitely carrying on with the ice therapy that you've been using.
+   140  DOCTOR   So, as much as you can, 'cause that really does make a difference to injuries.
+   141  DOCTOR   Brings the healing blood into the area, and it gives it the best chance of, getting better.
+   142  DOCTOR   So, as much as you can, use the ice.
+   143  PATIENT  Mm-hmm.
+   144  DOCTOR   Um, obviously you're trying to stick to a marathon programme, but.
+   145  DOCTOR   Um, I would, try and ease up on the running, if you can.
+   146  DOCTOR   And if it, if it's painful enough that you're, having to stop running, then it's not a good idea, to do that.
+   147  DOCTOR   Um.
+   148  DOCTOR   It's fine to take the Ibuprofen.
+>  149  DOCTOR   Um, I can prescribe you a slightly stronger, anti-inflammatory that you can take regularly instead of the Ibuprofen, but not with the Ibuprofen.
+   150  PATIENT  Hmm.
+>  151  DOCTOR   But make sure that with food.
+   152  DOCTOR   Ultimately we probably need to, examine the knee.
+   153  PATIENT  I see.
+   154  DOCTOR   Um, so, the best thing I would, suggest, getting a appointment with the physiotherapist first, who can do like a long, assessment, and examination of the knee.
+   155  DOCTOR   And then we can make an assessment as to whether we need to do any, um, imagery to , have a look inside the knee, and see if there's any problem with the, cartilage.
+   156  PATIENT  OK.
+   157  PATIENT  Well, you know I read, I read some stuff online that, that maybe like my ligaments there's, I think it's like ACL or, or something like that right, and so if that.
+   158  PATIENT  I mean I'm kind of like freaked out that that may break.
+   159  PATIENT  So do you think it's that, or?
+   160  DOCTOR   Um, it's, it's not really possible to, diagnose that over the , over the video.
+   161  DOCTOR   So we definitely would need to, see you.
+   162  DOCTOR   And, the, a physio is the best point of call, because they'll probably be the most likely initial treatment.
+   163  PATIENT  Right.
+   164  DOCTOR   But certainly if the appointment time's too long to wait, then we can see, we can see you in our clinic as well.
+   165  PATIENT  OK.
+   166  PATIENT  OK.
+   167  PATIENT  Can you, so are you going to send referral for that?
+   168  DOCTOR   Yep, we can, we can do a referral before that.
+   169  DOCTOR   If in the meantime you develop like persistant swelling, heat, redness, um, of the knee, or high temperature, feel unwell, or it completely locks up and you can't bend and stretch it.
+   170  PATIENT  OK. Great.
+   171  DOCTOR   Then, you'd need to see a doctor urgently, so call us back in that, case.
+   172  DOCTOR   .
+   173  PATIENT  Mm-hmm.
+   174  PATIENT  That sounds good.
+   175  PATIENT  Thank you yeah.
+   176  PATIENT  , sure I mean, give me the, stronger medicine, I'll give that a try.
+   177  DOCTOR   OK.
+   178  DOCTOR   I'll send it through to your pharmacy for you.
+   179  DOCTOR   OK?
+   180  DOCTOR   Thank you, bye.
+   181  PATIENT  OK. Sweet.
+   182  PATIENT  Thanks so much.
+   183  PATIENT  OK. Bye, bye.
+
+Reference orders: 1
+
+1. anti-inflammatory that with food
+   type:   medication
+   reason: right knee that hurts
+   lines:  60, 149, 151

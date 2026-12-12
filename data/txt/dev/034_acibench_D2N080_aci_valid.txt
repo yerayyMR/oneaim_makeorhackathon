@@ -1,0 +1,88 @@
+Conversation 34 of 100 in dev (acibench_D2N080_aci_valid)
+
+     1  DOCTOR   okay hi andrea well i
+     2  PATIENT  hello
+     3  DOCTOR   i understand you're you've come in with some right knee pain can you tell me about it what's going on
+     4  PATIENT  it it's not the right knee it's the left knee
+     5  DOCTOR   okay the left knee
+     6  PATIENT  and it just happens occasionally less than once a day when i'm walking all of a sudden it is kind of like gives out and i think here i'm going to fall but i usually catch myself so lot of times i have to hold a grocery cart and that helps a lot so it comes and goes and it it passes just about as quickly as it comes i do n't know what it is whether i stepped wrong or i just do n't know
+     7  DOCTOR   okay well so where does it hurt like in on the inside or the outside or
+     8  PATIENT  internally and it it just the whole kneecap fades
+     9  DOCTOR   okay well did you hear or feel a pop at any point
+    10  PATIENT  no
+    11  DOCTOR   okay
+    12  PATIENT  like that
+    13  DOCTOR   have you ever had any type of injury to that knee i mean did you fall or bump it against something or
+    14  PATIENT  no not that i can recall
+    15  DOCTOR   okay and have is it painful have you taken anything for for pain
+    16  PATIENT  no because it does n't last that long
+    17  DOCTOR   okay
+    18  PATIENT  it just like i said it just it goes about as fast as i came in
+    19  DOCTOR   so is it interfering with your just things you like to do and
+    20  PATIENT  hmmm no not really
+    21  DOCTOR   so i know you said that you like to do a lot of travel
+    22  PATIENT  yeah i've got a trip planned here in the next month or so and we are going down to columbus georgia to a a lion's club function and probably be doing a lot of walking there and they got some line dances planned and i do n't think i will be able to participate in that because of the knee
+    23  DOCTOR   is that where you would be kicking your leg out or something
+    24  PATIENT  no it's do n't you know what line dancing is like dancing in theories of fairly fast moves but it's mostly sideways motion
+    25  DOCTOR   and is and that you think that's when your knee might give out then or just not gon na take the chance
+    26  PATIENT  not gon na take the chance
+    27  DOCTOR   okay yeah that sounds like a good idea have you thought about even having a a cane just in case or do you think that's does that happen often enough
+    28  PATIENT  wrap it i would n't be able to keep track of it so no no pain
+    29  DOCTOR   okay okay well so since you're in how about your blood pressure how how is it doing and have you been taking your blood pressures at home like we talked about
+    30  PATIENT  yes they are doing fine still about the same
+    31  DOCTOR   so
+    32  PATIENT  correct that whatever
+    33  DOCTOR   so what has it been running
+    34  PATIENT  i ca n't really remember it's been several days since i took it but i think it runs around one twenty over seventy somewhere along in there
+    35  DOCTOR   okay alright and so what about your medication we have you on some medication for your blood pressure right
+    36  PATIENT  yes i take take them regularly at eight thirty in the morning and eight thirty at night
+    37  DOCTOR   and what is the medication and the dosage that you are taking
+    38  PATIENT  i'm taking a farxiga and amlodipine
+    39  DOCTOR   okay
+    40  PATIENT  and lisinopril and the hydrochlorothiazide so i i ca n't pronounce that one so but those are all small dosage pills
+    41  DOCTOR   that but yeah go ahead
+    42  PATIENT  no that was it i just take them regularly eight thirty in the morning eight thirty at night
+    43  DOCTOR   yeah well that's good i i know you said you set an alarm on your phone to make sure that you get them taken at the right time so that's really good and how are your blood sugars doing how is your diet doing
+    44  PATIENT  my blood sugar has been running a little higher at about one thirty
+    45  DOCTOR   is that in the morning when you're fasting
+    46  PATIENT  yes
+    47  DOCTOR   okay
+    48  PATIENT  and i have been told that sometimes the morning blood sugars are higher for some reason but i do n't know i i do n't really worry about it as long as it does n't get up too extremely high so
+    49  DOCTOR   and are you taking your metformin
+    50  PATIENT  yes yes that's along with the blood pressure medicine morning and night
+    51  DOCTOR   okay alright so are you are you eating like late at night or anything like that
+    52  PATIENT  no we usually eat by six
+    53  DOCTOR   okay okay alright well hopefully we can get you to feeling better okay so i want to do a quick physical exam really check that knee out so your vital signs look good they they look alright your temperature is ninety eight .
+    54  DOCTOR   two your pulse is seventy two respirations are sixteen blood pressure is one twenty two over seventy so that looks fine i'm gon na go ahead and take a listen to your heart and lungs so on your heart exam it's a nice regular rate and rhythm but i appreciate a slight two over six systolic ejection murmur at the left base here on your lung exam your lungs are clear to auscultation bilaterally okay now let's take a quick look at that knee so does it hurt when i press on it
+    55  PATIENT  no
+    56  DOCTOR   okay can you bend your knee and straighten it out
+    57  PATIENT  yes
+    58  DOCTOR   okay i'm gon na do some maneuvers and i'm gon na just gon na call out my findings on this okay on your right knee exam no ecchymosis or edema no effusion no pain to palpation of the of the left medial knee is there any decreased range of motion do you feel you feel like you're you're able to fully move that as you should the same as the other knee
+    59  PATIENT  yeah
+>   60  DOCTOR   okay so no decreased range of motion negative varus and valgus test okay and so with your x-rays i reviewed the result of your left knee x-ray which showed no evidence of fracture or bony abnormality so lem me tell you a little bit about my plan so your left knee pain i think you just have some arthritis in that i want to prescribe some meloxicam fifteen milligrams a day we might do some physical therapy for that just to strengthen the muscles around that area and prevent any further problems with that okay and so for your second problem the hypertension so i wan na continue the lisinopril at twenty milligrams a day and order an echocardiogram just to evaluate that heart murmur alright and
+    61  PATIENT  okay
+>   62  DOCTOR   for the diabetes mellitus i wan na order a hemoglobin a1c to see if we need to make any adjustments to your metformin and i'm also gon na order a lipid panel okay do you have any questions
+    63  PATIENT  no i do n't think so when will all this take place
+    64  DOCTOR   we will get you scheduled for the echocardiogram i will have my nurse come in and we will get that set up okay
+
+Reference orders: 4
+
+1. echocardiogram heart
+   type:   imaging
+   reason: heart murmur
+   lines:  60
+
+2. hemoglobin a1c
+   type:   lab
+   reason: diabetes mellitus
+   lines:  62
+
+3. lipid panel
+   type:   lab
+   reason: hypertension
+   lines:  60, 62
+
+4. meloxicam fifteen milligrams a day
+   type:   medication
+   reason: left knee arthritis
+   lines:  60

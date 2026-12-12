@@ -1,0 +1,242 @@
+Conversation 24 of 100 in dev (primock57_4_7)
+
+     1  DOCTOR   Hello.
+     2  DOCTOR   Can you hear me OK?
+     3  PATIENT  Ohh yes, I can.
+     4  PATIENT  Can you hear me?
+     5  DOCTOR   Yeah, good, good.
+     6  DOCTOR   So, my name is Joe.
+     7  DOCTOR   I'm a doctor, um, here at Babylon.
+     8  DOCTOR   Can I just confirm your name, please?
+     9  PATIENT  Uh, my name's Vincent.
+    10  DOCTOR   And, your date of birth?
+    11  PATIENT  Uh.
+    12  PATIENT  Uh, ninth of May, two thousand and sixteen.
+    13  DOCTOR   OK, great.
+    14  DOCTOR   And are you in a, uh, a safe place, ohh sorry, a safe and , confidential place to talk and just, happy to go ahead with the consultation?
+    15  PATIENT  Yeah.
+    16  PATIENT  Yeah, I am.
+    17  PATIENT  Yes, yes I am.
+    18  DOCTOR   Great.
+    19  DOCTOR   So, how can I help?
+    20  PATIENT  Yeah, so, have a .
+    21  PATIENT  I've been having a cough and a sore throat, for about a week, and, it's been causing me problems.
+    22  PATIENT  I've had to stay away from work, for about three or four of those days, because of how bad is.
+    23  DOCTOR   OK, I'm sorry to hear that.
+>   24  DOCTOR   So, you've had a cough, and a sore throat, for about a week?
+    25  DOCTOR   And what came, what, what came first?
+    26  PATIENT  Yes.
+    27  PATIENT  Uh, the, sore throat came first, and then, after a day or two, the cough.
+    28  DOCTOR   OK, OK. And, uh, are you coughing up anything?
+    29  PATIENT  No, it's very dry.
+    30  DOCTOR   OK, So I'm, I'm just gonna ask a few questions about the, uh, your current symptoms.
+    31  DOCTOR   And a little bit about your background.
+    32  DOCTOR   Um, and, something else about what we can do, a little bit later on in the consultation, to help you.
+    33  DOCTOR   So, before we go on.
+    34  DOCTOR   anything you're particularly concerned about?
+    35  DOCTOR   Um, or have any ideas, what might be going on?
+    36  DOCTOR   You said that you had a cold.
+    37  PATIENT  OK.
+    38  PATIENT  , well.
+    39  PATIENT  I mean, you , you know how, we all are.
+    40  PATIENT  Once this happens, you Google it and, there seems to be, all kinds of bad things it could be.
+    41  PATIENT  It could be, could be a cold or, flu obviously, but it could also be tuberculosis.
+    42  PATIENT  It could be, cancer always comes up so.
+    43  PATIENT  It'll be good if, none of those.
+    44  DOCTOR   Great, so, so yeah.
+    45  DOCTOR   I can provide a bit of reassurance, um, and uh, we can talk about those a little bit, as well.
+    46  DOCTOR   And was there anything you were particularly expecting, or hoping to get out of this consultation?
+    47  DOCTOR   Um.
+    48  PATIENT  OK.
+    49  PATIENT  Uh.
+    50  PATIENT  Uh, well, uh yeah, so reassurance.
+    51  PATIENT  So like, hopefully some sense that it's not anything too serious.
+    52  PATIENT  But also, is there anything you can prescribe me to make it better?
+    53  PATIENT  Or any advice?
+    54  PATIENT  Or maybe even a sick note.
+    55  PATIENT  So that, if I need to stay away from work for a bit longer, I can get one.
+    56  DOCTOR   Sure, sure, OK. All right, so, we'll talk a little bit about the symptoms, and I'm sure we can , get a, um, those things, uh, and some reassurance, um, about your concerns.
+    57  PATIENT  OK.
+    58  DOCTOR   So, um, you mentioned that you started with sore throat about a week ago, developed into bit of a dry cough.
+    59  DOCTOR   Um, , I'll just ask a few questions around those.
+    60  DOCTOR   So, um, do you have any shortness of breath?
+    61  PATIENT  No.
+    62  PATIENT  Yes, yes, I've been having shortness of, .
+    63  PATIENT  Yeah, I've been having shortness of breath, yeah.
+    64  DOCTOR   You are short of breath.
+    65  DOCTOR   And, uh, do you have any wheeze?
+    66  DOCTOR   Or chest pain?
+    67  PATIENT  Uh, yeah, a bit of both .
+    68  DOCTOR   You're, you're feeling a bit wheezy, with some chest pain as well.
+    69  PATIENT  Yes.
+    70  DOCTOR   OK. And, how, ah, when did you start to develop the shortness of breath?
+    71  PATIENT  .
+    72  PATIENT  So, so the sore throat, so today's Friday, sore throat was about, last week, Friday or Thursday.
+    73  PATIENT  Cough was Saturday or Sunday.
+    74  PATIENT  So the, so the, shortness of breath was I think, shortly after the cough.
+    75  PATIENT  So maybe a day or two later.
+    76  PATIENT  So, three, four days ago.
+    77  DOCTOR   Three or four days ago, you started develop .
+    78  DOCTOR   And is the cough worse at night-time?
+    79  PATIENT  No, no, it's the same throughout the whole day.
+    80  DOCTOR   Same throughout the day.
+    81  DOCTOR   Um, and, uh, when you say you're short of breath.
+    82  DOCTOR   Just need to try and get an idea about how short of breath you are.
+    83  DOCTOR   So, are you able to, so , um, so, uh, like walk up a flight of stairs, for example?
+    84  DOCTOR   Um, or, or, are you short of breath at rest?
+    85  PATIENT  Ohh yeah, it's, it's like, so when I'm doing walking.
+    86  PATIENT  Um, and I do exercises now and then.
+    87  PATIENT  So it, it hasn't been .
+    88  PATIENT  Superbad like, hasn't stopped me from doing any of those things, but it's been pretty unusual, and a little bit worrying.
+    89  DOCTOR   And you're a bit concerned about that, OK.
+    90  DOCTOR   So, I just need to ask a few, uh, things about your background as well.
+    91  DOCTOR   So, um, do you have any other medical conditions, or medical history?
+    92  PATIENT  No, just, no, no , past medical history, no.
+    93  DOCTOR   No .
+    94  DOCTOR   No history of asthma?
+    95  PATIENT  No.
+    96  DOCTOR   Um, and any, uh, uh, history of, uh, clots on your legs, or your lungs?
+    97  DOCTOR   So these .
+    98  DOCTOR   Uh, no one in your family's had those?
+    99  DOCTOR   Clots on the legs, or the lungs?
+   100  PATIENT  Well, my mother had lung cancer.
+   101  DOCTOR   Your mother had lung cancer.
+   102  DOCTOR   Do you smoke?
+   103  PATIENT  No.
+   104  DOCTOR   You ever smoked?
+   105  DOCTOR   Or been exposed to asbestos?
+   106  DOCTOR   That you know of?
+   107  PATIENT  Don't know with asbestos.
+   108  PATIENT  Ever smoked, .
+   109  PATIENT  I mean, once or twice in Amsterdam, if that counts, but, not really.
+   110  DOCTOR   OK. Um, and, uh, this, so just going back to the, your symptoms of shortness of breath, with the cough.
+   111  DOCTOR   It's a dry cough, no, you're not coughing up any flem?
+   112  DOCTOR   Um, do, do you have, uh, and you don't, you say you don't have any chest pain, as such?
+   113  DOCTOR   Um.
+   114  DOCTOR   Uh, are you taking any medications, currently, at the moment?
+   115  PATIENT  Uh.
+   116  PATIENT  No, no.
+   117  DOCTOR   OK. Are you allergic to any medications?
+   118  PATIENT  Not to any medication, but I'm allergic to peanuts.
+   119  DOCTOR   Peanuts.
+   120  DOCTOR   OK. Um, and, uh.
+   121  DOCTOR   You mentioned that your mother had, uh, lung cancer.
+   122  DOCTOR   Um, any other, family history of any significant illnesses, uh, run, running in your family?
+   123  PATIENT  No, no, that's the only one.
+   124  PATIENT  Just lung cancer, from my mother.
+   125  DOCTOR   Just lung cancer.
+   126  DOCTOR   OK.
+   127  DOCTOR   And you say you have a cold.
+   128  DOCTOR   So, do you have , sinus congestion?
+   129  DOCTOR   Or, um.
+   130  PATIENT  No, it seems to be , entirely with just my throat.
+   131  PATIENT  So like, my nose is like, .
+   132  DOCTOR   So, , just your, just your throat.
+   133  DOCTOR   And, any recent travel?
+   134  DOCTOR   Or have you always lived in the UK?
+   135  PATIENT  Uh, no, so I, I, I haven't always lived in the UK.
+   136  PATIENT  Like, so I was born in the US, and moved over.
+   137  PATIENT  Well, it was twelve years ago, but, in terms of recent travel.
+   138  PATIENT  Just to Europe, nowhere too exotic.
+   139  DOCTOR   OK, so no, so no recent travel, no significant recent travel any, anywhere.
+   140  DOCTOR   Um, OK.
+   141  DOCTOR   And, are you coughing up anything other than, .
+   142  DOCTOR   Um, uh, so you, you're not coughing up blood, or anything like that?
+   143  DOCTOR   No, no.
+   144  DOCTOR   Um, good.
+   145  DOCTOR   And, uh, are you feeling feverish, hot, cold, sweaty?
+   146  PATIENT  Yeah, so, a little bit feverish, uh, um, at first.
+   147  PATIENT  So the first three or so days of this, but then it, the fever's gone away.
+   148  DOCTOR   OK. And in general, do you .
+   149  DOCTOR   Sorry?
+   150  DOCTOR   Yeah.
+   151  PATIENT  Yeah, I was just gonna say, also had a bit of a headache.
+   152  PATIENT  But like, headaches that come and go rather, but like, right now it's fine.
+   153  DOCTOR   Uh.
+   154  DOCTOR   OK. And in general, would you say you're feeling, you're, you're beginning to, to feel better?
+   155  DOCTOR   Worse?
+   156  DOCTOR   Or, or sort of, um, staying the same?
+   157  PATIENT  , so it's like, it's up and down.
+   158  PATIENT  So, so let's see, so I, , it started last week, and I stayed home from work two days this week.
+   159  PATIENT  I think it was maybe, Tuesday and then Thursday.
+   160  PATIENT  So like, I felt better and then worse again, and then better and then worse again.
+   161  PATIENT  So it's been, yeah, a kind of constant, but constant and being, variable, if that makes .
+   162  DOCTOR   OK.
+   163  DOCTOR   And I just , need to ask any, other sort of risk factors.
+   164  DOCTOR   Um.
+   165  DOCTOR   That you may have.
+   166  DOCTOR   So, , um, no sort of significant weight loss?
+   167  DOCTOR   Um, or unexplained weight loss?
+   168  DOCTOR   Any ?
+   169  PATIENT  So no weight loss, but I have been, have been losing my appetite recently.
+   170  PATIENT  And I mean, I usually eat a lot so, and I, and I enjoy eating as well, but like, so that's been a bit concerning.
+   171  DOCTOR   You've been losing your appetite recently?
+   172  PATIENT  Yes.
+   173  DOCTOR   And you're a little bit concerned about that?
+   174  DOCTOR   But you haven't, you haven't lost any weight, that you think of?
+   175  PATIENT  Yes.
+   176  PATIENT  No.
+   177  PATIENT  Not that .
+   178  DOCTOR   And any, um, sort of rashes or anything?
+   179  DOCTOR   Or, uh, , and you.
+   180  PATIENT  No.
+   181  PATIENT  Not .
+   182  DOCTOR   Not that, not that you can think of.
+   183  DOCTOR   OK.
+   184  DOCTOR   Um.
+   185  DOCTOR   So, I would ask to examine you now, but um, I, I don't know if I could sort of look inside your throat, at least.
+   186  DOCTOR   To see if there's a, probably, there's.
+   187  PATIENT  Ohh, we can try .
+   188  DOCTOR   Ohh no, well, no, it's OK, I , might think about doing a.
+   189  DOCTOR   Have you got any lumps or bumps around your neck?
+   190  DOCTOR   That you can feel?
+   191  PATIENT  Uh.
+   192  PATIENT  No.
+   193  DOCTOR   No that you, no, OK.
+   194  DOCTOR   Um.
+   195  DOCTOR   And, so finally, you, you were talking about, uh, .
+   196  DOCTOR   I mean, it sounds to me that, um, you've been a little bit up and down.
+   197  DOCTOR   Sore throat.
+   198  DOCTOR   Developed a dry cough.
+   199  DOCTOR   Um, you are slightly short of breath, but not too overly concerningly short of breath.
+   200  DOCTOR   What I would say, we're just coming to the end of consultation now, .
+   201  DOCTOR   If you feel significantly worse .
+   202  PATIENT  Mm-hmm.
+   203  DOCTOR   Um.
+   204  DOCTOR   Uh, if you get more short of breath, or sudden change in your breathlessness.
+   205  DOCTOR   Um, or breathlessness that you are concerned about.
+   206  DOCTOR   Then I would advise you to see, no , go and see a GP.
+   207  DOCTOR   Um, and actually see somebody physically.
+   208  DOCTOR   Um, uh, but I think, for now I can sort of, uh, try and reassure you that, um, if this clears up, as I expect it would.
+   209  DOCTOR   So, I expect this to sort of be getting better in the next, four or five days.
+   210  DOCTOR   Um, if it's not, please get in touch with a medical professional again.
+   211  DOCTOR   Um, and, uh, I would expect it to, and so therefore, I wouldn't be concerned about tuberculosis
+   212  DOCTOR   Um, your concerns about lung cancer, are.
+   213  DOCTOR   And, was that the other thing you're concerned about?
+   214  PATIENT  Ohh yeah, yeah.
+   215  PATIENT  Yeah.
+   216  DOCTOR   Yeah.
+   217  DOCTOR   So, so, um, again, if you're not getting better, please see somebody again.
+   218  DOCTOR   Um, I've just got four seconds now.
+   219  DOCTOR   So, nice talking to you.
+   220  DOCTOR   And, have we gotta?
+   221  DOCTOR   We gotta, tidy up, yeah.
+   222  DOCTOR   OK, so, uh.
+   223  PATIENT  All right.
+   224  DOCTOR   Uh, and I'll provide you with a sick note, just to give you a few more days off work.
+>  225  DOCTOR   Um, and paracetemol.
+   226  DOCTOR   Lots of fluids.
+   227  DOCTOR   Um, and, uh, rest up.
+   228  DOCTOR   And, as I say, if you're not feeling better, please get in touch.
+   229  DOCTOR   OK?
+   230  PATIENT  Have a good day.
+   231  DOCTOR   .
+   232  DOCTOR   Thank you.
+   233  PATIENT  Bye.
+
+Reference orders: 1
+
+1. paracetemol
+   type:   medication
+   reason: sore throat
+   lines:  24, 225

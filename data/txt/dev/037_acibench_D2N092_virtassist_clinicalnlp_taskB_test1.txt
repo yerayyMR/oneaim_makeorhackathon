@@ -1,0 +1,92 @@
+Conversation 37 of 100 in dev (acibench_D2N092_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hello , mrs .
+     2  DOCTOR   martinez .
+     3  DOCTOR   good to see you today .
+     4  PATIENT  hey , dr .
+     5  PATIENT  gomez .
+     6  DOCTOR   hey , dragon , i'm here seeing mrs .
+     7  DOCTOR   martinez .
+     8  DOCTOR   she's a 43-year-old female .
+     9  DOCTOR   why are we seeing you today ?
+>   10  PATIENT  um , my arm hurts right here .
+    11  PATIENT  kind of toward my wrist .
+    12  PATIENT  this part of my arm .
+    13  DOCTOR   so you have pain in your distal radius ?
+    14  PATIENT  yes .
+    15  DOCTOR   how did that happen ?
+    16  PATIENT  um , i was playing tennis , and when i went to hit , um , i was given a , a backhand , and when i did , i m- totally missed the ball , hit the top of the net but the pole part .
+    17  PATIENT  and , and it just jarred my arm .
+    18  DOCTOR   okay .
+    19  DOCTOR   and did it swell up at all ?
+    20  DOCTOR   or-
+    21  PATIENT  it did .
+    22  PATIENT  it got a ... it had a little bit of swelling .
+    23  PATIENT  not a lot .
+    24  DOCTOR   okay .
+    25  DOCTOR   and , um , did , uh , do you have any numbness in your hand at all ?
+    26  DOCTOR   or any pain when you move your wrist ?
+    27  PATIENT  a little bit when i move my wrist .
+    28  PATIENT  um , no numbness in my hand .
+    29  DOCTOR   okay .
+    30  DOCTOR   do you have any past medical history of anything ?
+    31  PATIENT  um , yes .
+    32  PATIENT  allergic , um , l- i have allergies .
+    33  PATIENT  and so i take flonase .
+    34  DOCTOR   okay .
+    35  DOCTOR   and any surgeries in the past ?
+    36  PATIENT  yes .
+    37  PATIENT  i actually had a trauma of , um , a stabbing of , um ... i actually fell doing lawn work-
+    38  DOCTOR   okay .
+    39  PATIENT  on my rake .
+    40  DOCTOR   okay .
+    41  PATIENT  yeah .
+    42  DOCTOR   i was wondering where you were going to go with that .
+    43  PATIENT  yeah .
+    44  DOCTOR   okay .
+    45  DOCTOR   great .
+    46  DOCTOR   so , let's take a look at , uh , the x-ray of your arm .
+    47  DOCTOR   hey dragon , let's see the x-ray .
+    48  DOCTOR   okay , looking at your x-ray , i do n't see any fractures , uh , do n't really see any abnormalities at all .
+    49  DOCTOR   it looks essentially normal .
+    50  DOCTOR   great .
+    51  DOCTOR   let me examine you .
+    52  PATIENT  okay .
+    53  DOCTOR   does it hurt when i press on your arm here ?
+    54  PATIENT  yes .
+    55  DOCTOR   okay .
+    56  DOCTOR   how about when i bend your arm ?
+    57  PATIENT  yes .
+    58  DOCTOR   okay .
+    59  DOCTOR   that's pretty tender , ?
+    60  PATIENT  mm-hmm .
+    61  DOCTOR   how about when i go backwards like that ?
+    62  PATIENT  not as much .
+    63  DOCTOR   and how about when i flex like this ?
+    64  PATIENT  a little .
+    65  DOCTOR   but mostly when i do that type of motion ?
+    66  PATIENT  yes .
+    67  DOCTOR   okay , great .
+    68  DOCTOR   so , um , you have pain following hitting your arm on the net .
+    69  DOCTOR   on your exam , you definitely have some tenderness over your distal radius , um , on your arm .
+    70  DOCTOR   you have pain when i stress especially your thumb , and , and flex your thumb .
+    71  DOCTOR   so , i think what you have is basically just a strain and maybe a contusion to that muscle , from hitting it .
+    72  DOCTOR   um , you certainly do n't have a fracture .
+    73  DOCTOR   i think at this point , we're really going to treat it actually conservatively .
+    74  DOCTOR   we'll have you use ice , um , uh , for the , the pain and swelling .
+    75  DOCTOR   and some anti inflammatory .
+>   76  DOCTOR   um , what we'll do is give you some motrin , 800 milligrams three times a day , with food .
+    77  DOCTOR   um , if it does n't get any better in the next week or so , let me know , and we'll take a look at you again .
+    78  PATIENT  okay .
+    79  DOCTOR   okay , great .
+    80  DOCTOR   hey dragon , go ahead and order the procedures , and the medications as discussed .
+    81  DOCTOR   why do n't you come with me .
+    82  DOCTOR   dragon you can finalize the note .
+    83  PATIENT  thank you .
+
+Reference orders: 1
+
+1. motrin 800 milligrams three times a day with food
+   type:   medication
+   reason: arm hurts
+   lines:  10, 76

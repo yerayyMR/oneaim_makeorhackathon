@@ -1,0 +1,103 @@
+Conversation 26 of 63 in train (acibench_D2N169_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi alan , how are you ?
+     2  PATIENT  hi , good to see you .
+     3  DOCTOR   good to see you as well .
+     4  DOCTOR   are you ready to get started ?
+     5  PATIENT  yes i am .
+     6  DOCTOR   so , alan is a 61-year-old male , here with complaints of shortness of breath .
+     7  DOCTOR   so alan , what's going on ?
+     8  PATIENT  so over the weekend , uh , i took a very long bike ride , about three hours or so and i got back , i was very light headed , i was short of breath and it really surprised me because i pretty much bike ride every morning and it was never an issue before so i'm a little concerned about that .
+     9  DOCTOR   okay , and have you had any other symptoms ?
+    10  DOCTOR   have you had any fever-
+    11  PATIENT  n-
+    12  DOCTOR   .
+    13  DOCTOR   chest pain ?
+    14  PATIENT  no , but i felt very light headed and , uh , i- it was hard to catch my breath afterwards , so maybe i did have a little chest pain but , uh , it , it eventually went away after about an hour .
+    15  DOCTOR   okay , um , and anyone else sick in your , in your family ?
+    16  PATIENT  no .
+    17  DOCTOR   okay , and any cough ?
+    18  PATIENT  um , i had a little bit of a cough with my first cold in the last year and a half , but that went away after about a week or so .
+    19  DOCTOR   okay , all right .
+    20  DOCTOR   um , and any other symptoms ?
+    21  DOCTOR   i know you went through the review of symptoms-
+    22  PATIENT  mm-hmm .
+    23  DOCTOR   .
+    24  DOCTOR   with the nurse but any nausea or vomiting or abdominal pain ?
+    25  PATIENT  n- no .
+    26  DOCTOR   okay .
+    27  DOCTOR   all right .
+    28  DOCTOR   well , i know that i've treated you for migraines in the past .
+    29  DOCTOR   how are you doing with those ?
+    30  PATIENT  that's been under control .
+    31  PATIENT  i've , uh , taken medication , i've , uh , avoided bright lights and it's so far so good .
+    32  DOCTOR   okay .
+    33  DOCTOR   all right .
+    34  DOCTOR   and i think we had you on imitrex for that .
+    35  DOCTOR   have you-
+    36  PATIENT  yes , i'm still taking that .
+    37  DOCTOR   all right .
+    38  DOCTOR   and then your reflux , how are you doing with that ?
+    39  PATIENT  managing that as well .
+    40  DOCTOR   okay and everything's working out well with the protonix ?
+    41  PATIENT  yes .
+    42  DOCTOR   okay .
+    43  DOCTOR   and then i know you had the cataract surgery about three months ago , your vision is okay ?
+    44  PATIENT  that was about four and a half months ago and it's been actually great ever since .
+    45  DOCTOR   okay , great .
+    46  DOCTOR   all right , well , we're gon na go ahead and do a quick physical exam .
+    47  DOCTOR   i wan na see your vital signs first .
+    48  PATIENT  sure .
+    49  DOCTOR   hey dragon , show me the vital signs .
+    50  DOCTOR   okay , so looking here , everything looks quite good .
+    51  DOCTOR   your oxygenation is perfect , which is wonderful .
+    52  DOCTOR   let me just take a listen .
+    53  DOCTOR   deep breath .
+    54  DOCTOR   another one .
+    55  DOCTOR   good .
+    56  DOCTOR   so , on your physical exam , your neck is nice and supple .
+    57  DOCTOR   i do n't appreciate any jugular venous distension .
+    58  DOCTOR   your heart is in a regular rhythm , i do n't hear any murmur .
+    59  DOCTOR   your lungs do have a slight wheeze , expiratory wheeze , bilaterally .
+    60  DOCTOR   i can hear it every time you breathe and i see trace lower extremity edema in your lower extremities .
+    61  DOCTOR   so what does all that mean ?
+    62  DOCTOR   you know , you , uh , i'm not quite sure yet but we're gon na review some of your results .
+    63  DOCTOR   hey dragon , show me the chest x-ray .
+    64  DOCTOR   so looking here , this is a very normal chest x-ray .
+    65  DOCTOR   um , i do n't see any pulmonary edema , there's no pneumonia , so we're viewing your chest x-ray as , it's a norm- it's normal .
+    66  PATIENT  good .
+    67  DOCTOR   so , let's look at your pulmonary function test .
+    68  DOCTOR   hey dragon , show me your , the pfts .
+    69  DOCTOR   and looking here again , these look quite good , i'm , i'm quite encouraged by that .
+    70  DOCTOR   that's , that's normal pulmonary function tests .
+    71  DOCTOR   hey dragon , show me the labs .
+    72  DOCTOR   and all of your labs here look quite good here as well so , i- i- i'm very pleased .
+>   73  DOCTOR   so , right now my impression of you is that you may have had an asthma exacerbation from exercising and with the allergies , so at this point in time i'd like to go ahead and prescribe you some albuterol inhaler .
+    74  PATIENT  mm-hmm .
+>   75  DOCTOR   two puffs every four hours as needed for wheezing or for shortness of breath .
+    76  DOCTOR   and , i'd like to go ahead and order a pulmonary referral for you , okay .
+    77  DOCTOR   do you have any questions about that ?
+    78  PATIENT  no questions , thanks .
+    79  DOCTOR   hey dragon , order a pulmonary referral .
+    80  DOCTOR   hey dragon , order albuterol inhaler , two puffs every four hours , as needed for shortness of breath .
+    81  DOCTOR   and then i think from your reflux standpoint , everything seems stable and your migraines , i think that we should just continue on with the imitrex , as needed .
+    82  DOCTOR   does that sound good to you ?
+    83  PATIENT  that sounds fine .
+>   84  DOCTOR   i wan na see you in a couple weeks and if you have this shortness of breath again , i want you to call me right away , okay ?
+    85  PATIENT  you got it .
+    86  DOCTOR   all right .
+    87  DOCTOR   good to see you .
+    88  PATIENT  same here .
+    89  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 2
+
+1. see you couple weeks
+   type:   followup
+   reason: (not stated)
+   lines:  84
+
+2. albuterol inhaler two puffs every four hours as needed
+   type:   medication
+   reason: asthma exacerbation
+   lines:  73, 75

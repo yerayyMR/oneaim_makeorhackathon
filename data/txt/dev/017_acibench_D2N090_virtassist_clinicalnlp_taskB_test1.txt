@@ -1,0 +1,175 @@
+Conversation 17 of 100 in dev (acibench_D2N090_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hi , albert .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hey , good to see you .
+     4  DOCTOR   it's good to see you too .
+     5  DOCTOR   so , i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  PATIENT  sure .
+     8  DOCTOR   so , albert is a 62-year-old male , with a past medical history significant for depression , type 2 diabetes , and kidney transplant , who is here today for emergency room follow-up .
+     9  PATIENT  mm-hmm .
+    10  DOCTOR   so , i got a notification that you were in the emergency room , but , but what were you there for ?
+    11  PATIENT  well , i , uh , i was n't really , uh , staying on top of my , uh , blood sugar readings , and i felt kinda woozy over the weekend .
+    12  PATIENT  and i was little concerned , and my wife wanted to take me in and just have me checked out .
+    13  DOCTOR   okay .
+    14  DOCTOR   and , and was it , in fact , high ?
+    15  PATIENT  yeah , it was .
+    16  DOCTOR   okay .
+    17  DOCTOR   did you ... were you admitted to the hospital ?
+    18  PATIENT  uh , no .
+    19  DOCTOR   okay .
+    20  DOCTOR   all right .
+    21  DOCTOR   and , uh , are you ... did they see a reason , as to why it was elevated ?
+    22  PATIENT  uh , yeah .
+    23  PATIENT  my mother was actually in the hospital the last week.
+    24  PATIENT  she had a bit of a fall and had to do a hip replacement.
+    25  PATIENT  she's feeling better now but we have been just grabbing meals at the cafeteria or picking up fast food on our way home and i just really was n't monitoring what i was eating .
+    26  DOCTOR   okay .
+    27  DOCTOR   that's sorry to hear .
+    28  DOCTOR   and are you feeling better now ?
+    29  PATIENT  uh , actually , when we got home from the , uh , f- from the visit , i felt a lot better .
+    30  DOCTOR   okay .
+    31  DOCTOR   and since then , have you been following your diet pretty closely ?
+    32  PATIENT  yes .
+    33  DOCTOR   okay .
+    34  DOCTOR   'cause we do n't wan na end up in the hospitaltoo
+    35  PATIENT  no .
+    36  DOCTOR   all right .
+    37  DOCTOR   um , okay .
+    38  DOCTOR   and , so , before that happened , how are you doing with your diet ?
+    39  PATIENT  uh , during the week , i've been fine , 'cause i've been very busy .
+    40  PATIENT  on the weekends , doing things .
+    41  PATIENT  you're seeing people .
+    42  PATIENT  you're having people over .
+    43  PATIENT  it's , i- not , not as consistent on the weekend .
+    44  DOCTOR   okay .
+    45  DOCTOR   all right .
+    46  DOCTOR   um , is there a way that you think that that can improve ?
+    47  PATIENT  uh , s- stop eating .
+    48  DOCTOR   okay .
+    49  DOCTOR   all right .
+    50  DOCTOR   well , let's talk about your , your kidney transplant .
+    51  DOCTOR   how are-
+    52  PATIENT  mm-hmm .
+    53  DOCTOR   .
+    54  DOCTOR   you doing ?
+    55  DOCTOR   you're taking immunotherapy meds ?
+    56  PATIENT  yes .
+    57  DOCTOR   okay .
+    58  PATIENT  yeah .
+    59  PATIENT  i've , i've been pretty diligent about it , following doctor's orders , so it's been , it's been pretty good so far .
+    60  DOCTOR   okay .
+    61  DOCTOR   and , and y- the last time i saw that you saw dr. reyes , was about three weeks ago , and everything seemed to be fine .
+    62  PATIENT  that's correct .
+    63  DOCTOR   your kidney function is good .
+    64  PATIENT  yes .
+    65  DOCTOR   okay .
+    66  DOCTOR   all right .
+    67  DOCTOR   and in terms of your depression , how are you , how are you doing ?
+    68  PATIENT  and it's been about a , a tough , ugh , year-and-a-half or so , but i've been pretty good with it .
+    69  PATIENT  i , i have my moments , but i- as long as i find some time to relax , at least in the afternoon , then , then it seems to work out okay .
+    70  DOCTOR   okay .
+    71  DOCTOR   so , i know that we've kind of talked about holding off on medical therapy-
+    72  PATIENT  mm-hmm .
+    73  DOCTOR   .
+    74  DOCTOR   'cause you're on so many other meds .
+    75  PATIENT  mm-hmm .
+    76  DOCTOR   um , is that something that you wan na revisit , or do you wan na look into therapy , or do you think anything's needed right now ?
+    77  PATIENT  uh , i think i probably wan na shy away from any therapy .
+    78  PATIENT  my , my wife got me into meditation recently and , and , uh , i , i find that relaxing .
+    79  PATIENT  so , i think i'd like to continue that , at least for a couple more months and see how it goes .
+    80  DOCTOR   okay .
+    81  DOCTOR   all right .
+    82  DOCTOR   that sounds good .
+    83  DOCTOR   all right .
+    84  DOCTOR   well , i know the nurse did a quick review of systems with you , when you-
+    85  PATIENT  mm-hmm .
+    86  DOCTOR   .
+    87  DOCTOR   checked in .
+    88  DOCTOR   do you have any symptoms , any chest pain or shortness of breath ?
+    89  PATIENT  none whatsoever .
+    90  DOCTOR   lightheadedness ?
+    91  DOCTOR   dizziness ?
+    92  PATIENT  no .
+    93  DOCTOR   no ?
+    94  DOCTOR   okay .
+    95  DOCTOR   um , and i just wan na go ahead and do a quick physical exam .
+    96  PATIENT  mm-hmm .
+    97  DOCTOR   hey , dragon .
+    98  DOCTOR   show me the vital signs .
+    99  DOCTOR   so , looking here right now , your vital signs look great .
+   100  DOCTOR   you know , your pulse ox is great .
+   101  DOCTOR   your h- your blood pressure and heart rate are right where they should be .
+   102  PATIENT  mm-hmm .
+   103  DOCTOR   so , i'm gon na just check you out , and i'm gon na let you know what i find .
+   104  DOCTOR   okay ?
+   105  PATIENT  sure .
+   106  DOCTOR   okay .
+   107  DOCTOR   so , on your physical exam , everything looks really good .
+   108  DOCTOR   um , you do n't appear in any distress at this time .
+   109  DOCTOR   i do n't appreciate any carotid bruits .
+   110  DOCTOR   your heart , on your heart exam , i do hear that slight 2/6 systolic ejection murmur , but we heard that in the past .
+   111  PATIENT  mm-hmm .
+   112  DOCTOR   your lungs sound nice and clear , but i notice , you know , 1+ , uh , edema in your lower extremities .
+   113  DOCTOR   okay ?
+   114  PATIENT  mm-hmm .
+   115  DOCTOR   um , so , let's go ahead .
+   116  DOCTOR   i wan na look at some of your results .
+   117  DOCTOR   okay ?
+   118  PATIENT  sure .
+   119  DOCTOR   hey , dragon .
+   120  DOCTOR   show me the glucose .
+   121  DOCTOR   so , right now , your blood sugar is about 162 .
+   122  DOCTOR   have you eaten before you came in here ?
+   123  PATIENT  i did not .
+   124  DOCTOR   okay .
+   125  DOCTOR   all right .
+   126  DOCTOR   um , hey , dragon .
+   127  DOCTOR   show me the diabetes labs .
+   128  DOCTOR   okay .
+   129  DOCTOR   i'm looking at your diabetes labs .
+   130  DOCTOR   you know , your hemoglobin a1c is about 8 , and that's a , that's a little high .
+   131  PATIENT  mm-hmm .
+   132  DOCTOR   so , not only , you know , have your blood sugars , were they high that one day , they were , they've been a little elevated .
+   133  PATIENT  mm-hmm .
+   134  DOCTOR   so , we'll talk about , you know , how to go ahead and , and fix that .
+   135  DOCTOR   okay ?
+   136  DOCTOR   so , let me talk a little bit about my assessment and my plan for you .
+   137  PATIENT  mm-hmm .
+>  138  DOCTOR   so , for your first problem , this hyperglycemia , you know , i wan na go ahead and increase your lantus to 20 units at night .
+   139  DOCTOR   okay ?
+   140  DOCTOR   i want you to continue your monitor your blood sugar and let me know how they're running 'cause we might have to adjust that further .
+   141  PATIENT  mm-hmm .
+   142  DOCTOR   okay ?
+>  143  DOCTOR   um , and i wan na order another hemoglobin a1c in a couple months .
+   144  DOCTOR   hey , dragon .
+   145  DOCTOR   order a hemoglobin a1c .
+   146  DOCTOR   for your next problem , your depression , i think you're doing a great job with your current strategies with the meditation .
+   147  DOCTOR   we will hold off on medication or therapy at this time , and you know to call me if you need anything , right ?
+   148  PATIENT  mm-hmm .
+   149  DOCTOR   okay .
+   150  DOCTOR   and for your third problem , your kidney transplant , your kidney function looks stable .
+   151  DOCTOR   uh , i'm gon na just have you go back to dr. reyes , to manage all of your immunosuppression medications .
+   152  PATIENT  okay .
+   153  DOCTOR   um , and then , he knows to reach out to me if he needs anything .
+   154  DOCTOR   okay ?
+   155  PATIENT  you got it .
+   156  DOCTOR   all right .
+   157  DOCTOR   well , the nurse will be in soon to check you out .
+   158  DOCTOR   okay ?
+   159  PATIENT  perfect .
+   160  DOCTOR   hey , dragon .
+   161  DOCTOR   finalize the note .
+
+Reference orders: 2
+
+1. lantus 20 units at night
+   type:   medication
+   reason: hyperglycemia
+   lines:  138
+
+2. hemoglobin a1c in a couple months
+   type:   lab
+   reason: hyperglycemia
+   lines:  138, 143

@@ -1,0 +1,126 @@
+Conversation 9 of 100 in dev (acibench_D2N089_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hi andrea , how are you ?
+     2  PATIENT  i'm doing well .
+     3  PATIENT  how are you ?
+     4  DOCTOR   doing well .
+     5  DOCTOR   uh , so i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  DOCTOR   okay ?
+     8  PATIENT  okay .
+     9  DOCTOR   so , andrea is a 52-year-old female with a past medical history significant for rheumatoid arthritis , atrial fibrillation , and reflux who presents today for her annual exam .
+    10  DOCTOR   so andrea , it's been a year since i saw you .
+    11  DOCTOR   how are you doing ?
+    12  PATIENT  i'm doing well .
+    13  PATIENT  so , i've been walking like you told me to and , um , exercising and doing yoga , and that's actually helped with my arthritis a lot , just the- the constant movement .
+    14  PATIENT  so , i have n't had any joint pain recently .
+    15  DOCTOR   okay .
+    16  DOCTOR   good .
+    17  DOCTOR   so , no- no issues with any stiffness or pain or flare ups over the last year ?
+    18  PATIENT  no .
+    19  DOCTOR   okay .
+    20  DOCTOR   and i know that we have you on the methotrexate , are you still taking that once a week ?
+    21  PATIENT  yes , i am .
+    22  DOCTOR   okay .
+    23  DOCTOR   and any issues with that ?
+    24  PATIENT  no .
+    25  DOCTOR   no .
+    26  DOCTOR   okay .
+    27  DOCTOR   and then in terms of your a-fib , how are you doing with that ?
+    28  DOCTOR   are you having any palpitations ?
+    29  DOCTOR   or , i know that you've kind of been in and out of it over the past , you know , year or so .
+    30  PATIENT  yeah .
+    31  PATIENT  i've still been having palpitations .
+    32  PATIENT  the- the last one i had was about a week ago .
+    33  PATIENT  i've noticed that when i start to get stressed , um , they start to flare up again .
+    34  PATIENT  so , i've been trying meditation , trying running with my dog to try and relieve the stress but it has n't really been working .
+    35  DOCTOR   yeah .
+    36  DOCTOR   i- i know that you had called , um , last month and we- we did that event monitor for you , uh , which we'll take a look at in a few minutes .
+    37  DOCTOR   okay ?
+    38  PATIENT  okay .
+    39  DOCTOR   um , how about um , your reflux ?
+    40  DOCTOR   you know , we had placed you on the protonix , uh , has that helped ?
+    41  DOCTOR   and i know that you were gon na do some dietary modifications .
+    42  PATIENT  yeah .
+    43  PATIENT  i cut out soda and that- that's helped- seemed to help , and the medication's been helping too .
+    44  PATIENT  i have n't had a flare up in over , i think , five months .
+    45  DOCTOR   okay .
+    46  DOCTOR   all right .
+    47  DOCTOR   um , so , you know , i know that you did the review of systems sheet when you checked in and , you know , you had- you know , you endorsed the palpitations and you had some nasal congestion .
+    48  DOCTOR   any other symptoms ?
+    49  DOCTOR   you know , chest pain , shortness of breath , nausea or vomiting ?
+    50  PATIENT  no , nothing like that .
+    51  PATIENT  just the nasal- nasal congestion because of my allergies .
+    52  DOCTOR   okay .
+    53  DOCTOR   all right .
+    54  DOCTOR   okay .
+    55  DOCTOR   well , i'd like to go ahead and do a quick physical exam , okay ?
+    56  PATIENT  okay .
+    57  DOCTOR   all right .
+    58  DOCTOR   hey dragon , show me the vital signs .
+    59  DOCTOR   okay .
+    60  DOCTOR   so , you're in- here in the office today , it looks like , you know , your heart rate's really good today .
+    61  DOCTOR   it's- it's nice and controlled so that's good .
+    62  DOCTOR   um , i'm just gon na take a look into your heart and lungs and- and i'll let you know what i find .
+    63  DOCTOR   okay ?
+    64  PATIENT  okay .
+    65  DOCTOR   okay .
+    66  DOCTOR   so , on physical examination , um , you know , everything looks really good .
+    67  DOCTOR   on your heart examination , i do appreciate a slight 2/6 systolic- systolic ejection murmur , um , which we've heard in the past so i'm not worried at that .
+    68  DOCTOR   you're in the- a nice regular rate and rhythm at this time .
+    69  DOCTOR   your lungs are nice and clear .
+    70  DOCTOR   on your right elbow , i do notice some edema and some erythema .
+    71  DOCTOR   does it hurt when i press it ?
+    72  PATIENT  yeah , it does a bit .
+    73  DOCTOR   okay .
+    74  DOCTOR   so , she has pain to palpation of the right elbow .
+    75  DOCTOR   um , and you have no lower extremity edema , okay ?
+    76  DOCTOR   um , so i wan na go ahead and just take a look at some of your results .
+    77  DOCTOR   okay ?
+    78  PATIENT  okay .
+    79  DOCTOR   hey dragon , show me the event- event monitor results .
+    80  DOCTOR   okay .
+    81  DOCTOR   so , you know , this is the results of your event monitor which shows that , you know , you're in and out of a-fib , you have what we call a conversion pause .
+    82  DOCTOR   you know , you're in a-fib , you pause , and then you go back to regular rhythm .
+    83  DOCTOR   so , we'll talk about that , okay ?
+    84  PATIENT  okay .
+    85  DOCTOR   hey dragon , show me the autoimmune panel .
+    86  DOCTOR   so , looking here at your autoimmune panel , everything looks good , it looks like you're- you know , everything is well controlled with your rheumatoid arthritis on the methotrexate .
+    87  DOCTOR   okay ?
+    88  DOCTOR   so , let me just go over a little bit about my assessment and my plan for you .
+    89  DOCTOR   okay ?
+    90  PATIENT  okay .
+>   91  DOCTOR   so for your first problem , your rheumatoid arthritis , again , everything looks good .
+    92  DOCTOR   i wan na just continue you on the methotrexate 2.5 mg , once weekly .
+    93  DOCTOR   um , and uh , if you need a referral back to see the rheumatologist , let me know , but i think everything seems stable now .
+    94  DOCTOR   do you need a refill of the methotrexate ?
+    95  PATIENT  yes , i do .
+    96  DOCTOR   okay .
+>   97  DOCTOR   hey dragon , order methotrexate , 2.5 mg once weekly .
+    98  DOCTOR   for your second problem , the atrial fibrillation .
+    99  DOCTOR   so , you're going in and out of a-fib and i'd like to just keep you in normal sinus rhythm .
+   100  DOCTOR   so , i wan na go ahead and refer you to cardiology for a cardiac ablation which just maps out where that rhythm is coming from and burns it so it does n't come back .
+   101  DOCTOR   okay ?
+   102  DOCTOR   you're young , we wan na keep you in a normal rhythm and , being that you're going in and out of a-fib , i think that's what we should do .
+   103  DOCTOR   okay ?
+   104  PATIENT  okay .
+   105  DOCTOR   hey dragon , order a referral to cardiology .
+   106  DOCTOR   and for your last problem , the reflux , you know , i wanna- i want you to just continue on the protonix , 40 mg a day .
+   107  DOCTOR   continue with your dietary modifications , you know , avoiding coffee and spicy foods , that type of thing .
+   108  DOCTOR   okay ?
+   109  DOCTOR   and then let me know if you have any other issues with that , okay ?
+   110  PATIENT  will do .
+   111  DOCTOR   any questions ?
+   112  PATIENT  no , i do n't .
+   113  DOCTOR   okay .
+   114  DOCTOR   all right .
+   115  DOCTOR   it was good to see you .
+   116  PATIENT  good seeing you .
+   117  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 1
+
+1. methotrexate 2.5 mg once weekly
+   type:   medication
+   reason: rheumatoid arthritis
+   lines:  91, 97

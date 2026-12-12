@@ -1,0 +1,83 @@
+Conversation 90 of 100 in dev (primock57_3_6)
+
+     1  DOCTOR   Hello, hi, I'm Doctor Jacob and welcome to Babylon.
+     2  PATIENT  I have been
+     3  DOCTOR   You're right.
+     4  DOCTOR   So just before we start, is it alright if you could confirm your name for me, please?
+     5  PATIENT  Uh, not really.
+     6  PATIENT  My name is Jonathan Irving.
+     7  DOCTOR   And your date of birth?
+     8  PATIENT  Uh, six, twelve, uh, eighty.
+     9  DOCTOR   And your address for me, please.
+    10  PATIENT  Uh, sixty two Lewin Road Streatham SW sixteen six JT.
+    11  DOCTOR   correct, and just to confirm that you're in a secure location and we can have a confidential conversation.
+    12  PATIENT  Yes.
+    13  DOCTOR   Yeah.
+    14  DOCTOR   You've mentioned you had some breathing difficulties in the, the notes.
+    15  DOCTOR   How can I help you?
+    16  PATIENT  Yes, about fifteen minutes ago, I was gardening and, um, I was stung by wasp.
+    17  PATIENT  Um, ran inside.
+    18  DOCTOR   Mm-hmm.
+    19  PATIENT  And now I'm, um, just starting to notice a few things.
+    20  PATIENT  Yeah, I'm having quite shallow breath.
+    21  DOCTOR   You're having difficulties breathing since then, yeah?
+    22  DOCTOR   OK.
+    23  DOCTOR   So, is there any swelling of your lips, you feel your throat is closing up?
+    24  PATIENT  Not throat, but I can , yeah, I can I can definitely feel something in the lips, yeah.
+    25  DOCTOR   Right, like a tingling kind of feeling?
+    26  PATIENT  Yes, yeah.
+    27  DOCTOR   OK, but no swelling, yeah?
+    28  PATIENT  Alright.
+    29  PATIENT  I mean, you know, to be honest, I'm just doing this to establish whether I should go to the hospital.
+    30  DOCTOR   OK.
+    31  DOCTOR   Right, OK. Have you had anything like this before?
+    32  PATIENT  Uh, no.
+    33  DOCTOR   No.
+    34  DOCTOR   OK.
+    35  DOCTOR   So, um, do you feel wheezy in your chest, or just tightness?
+    36  PATIENT  Uh, yeah.
+    37  PATIENT  Um, a bit of tightness.
+    38  PATIENT  Yeah, a bit of tightness, yeah.
+    39  DOCTOR   Bit of tightness, OK, OK.
+    40  DOCTOR   So, I, unfortunately, I don't have much of your past medical history.
+    41  DOCTOR   Do you have any significant past medical or surgical history you'd like to share?
+    42  PATIENT  Uh, no, not really.
+    43  PATIENT  Uh, a bit of eczema and I'm allergic to penicillin.
+    44  DOCTOR   OK. Are you on any regular medication at all?
+    45  DOCTOR   OK.
+    46  DOCTOR   Righty-ho.
+    47  DOCTOR   Are you having any rash on your body at the moment?
+    48  PATIENT  Yes there's a bit of blotching .
+    49  DOCTOR   OK. Well, have you taken anything at all for the blotching?
+    50  PATIENT  I wouldn't even know what to take then.
+    51  DOCTOR   OK so you've, OK. That's fine.
+    52  DOCTOR   So from what you're saying, you do need to have medical attention straight away.
+    53  DOCTOR   OK?
+    54  DOCTOR   Um, do you have any antihistamines in your house at all?
+    55  PATIENT  Um, yes, I've used them for flying.
+    56  PATIENT  I have aerosinusitis, so yes, I do
+    57  DOCTOR   So, why, why, and I'm, because your your breathing problem can get worse very quickly, I would like you to call.
+    58  DOCTOR   Is there someone else at home with you?
+    59  PATIENT  Yes, my wife can take me to the emergency room, yeah.
+    60  DOCTOR   Uh, no, I wouldn't want your wife to take you, I would like, I'd like her to call the ambulance because that might take a bit longer, and, you know, we need to deal with it quickly.
+>   61  DOCTOR   So, what we are worried about is, you know, in case you develop an anaphylactic reaction.
+    62  PATIENT  OK. She's listening.
+    63  PATIENT  I'll get her to call now, yeah
+>   64  DOCTOR   Yeah so, I'll ask her to give you the, um, antihistamine, in the meantime while the ambulance is coming.
+    65  DOCTOR   And take yourself to hospital.
+    66  DOCTOR   Um, it might just be an articularly reaction, but because you're complaining of breathing difficulties, it is quite important that you go to hospital straight away.
+    67  DOCTOR   But I'd like you to call the ambulance because, you know, so that you will be sorted out quickly.
+    68  PATIENT  OK.
+    69  PATIENT  Yeah.
+    70  PATIENT  Alright, thank you.
+    71  PATIENT  She's on it now.
+    72  PATIENT  Yeah, she's on the phone.
+    73  DOCTOR   OK. Alright then, you take care.
+    74  PATIENT  Alright, thank you for the advice .
+
+Reference orders: 1
+
+1. antihistamine
+   type:   medication
+   reason: worried about is, you know, in case you develop an anaphylactic reaction
+   lines:  61, 64

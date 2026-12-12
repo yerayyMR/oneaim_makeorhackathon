@@ -1,0 +1,222 @@
+Conversation 7 of 63 in train (primock57_4_2)
+
+     1  DOCTOR   You have to do it, part of your training as a doctor.
+     2  PATIENT  Hello.
+     3  DOCTOR   Hi.
+     4  DOCTOR   Hi.
+     5  DOCTOR   Can you hear me?
+     6  PATIENT  .
+     7  PATIENT  Yes, I can hear fine.
+     8  DOCTOR   Hi.
+     9  DOCTOR   My name's Doctor Gohill, I'm one of the general practitioners, that works here.
+    10  DOCTOR   Can I check your name and date of birth please?
+    11  PATIENT  Uh, I am, uh, Patrick Smith.
+    12  DOCTOR   Hi.
+    13  PATIENT  Uh, thirty five years old.
+    14  PATIENT  Um, October, seventh.
+    15  PATIENT  Uh.
+    16  PATIENT  ninety , three something.
+    17  DOCTOR   Great.
+    18  DOCTOR   And Patrick, are you in a, space, that's private and quiet?
+    19  PATIENT  Yes.
+    20  DOCTOR   Great, and so, we're OK to chat?
+    21  PATIENT  Yes, we are.
+    22  DOCTOR   OK.
+    23  DOCTOR   So it says here, um, you are feeling hot, and have had severe headaches.
+    24  DOCTOR   Is that correct?
+    25  PATIENT  Yeah.
+    26  PATIENT  It's, it's really affecting my work.
+    27  PATIENT  Uh, uh, it comes and goes.
+    28  PATIENT  Uh.
+    29  PATIENT  Uh, I kind of, feel like, uh, it's, it's hard 'cause I, I , kinda lose my appetite.
+    30  PATIENT  Also.
+    31  PATIENT  Uh, one thing that's kinda weird is, I just sometimes also get like some, tingling in my arms.
+    32  DOCTOR   OK.
+    33  PATIENT  .
+    34  PATIENT  And, like, especially if, for example when I, come into the elevator, in the morning.
+    35  DOCTOR   OK.
+    36  PATIENT  I, I can uh, of have, my heart is beating, kinda fast.
+    37  DOCTOR   OK.
+    38  DOCTOR   So, those are lots of things.
+    39  DOCTOR   Are they all happening at the same time?
+    40  PATIENT  Almost randomly like.
+    41  PATIENT  Yeah, it's, it's, it's at different , times.
+    42  DOCTOR   And, do they all happen at the same time?
+    43  DOCTOR   Or is it one thing one time, and one ?
+    44  PATIENT  , one time, one thing at a time.
+    45  DOCTOR   OK.
+    46  DOCTOR   So, let's start with the headaches.
+    47  DOCTOR   When they do come, do you have any idea the headache is going to come?
+    48  PATIENT  Uh, not really but, generally during, work times.
+    49  DOCTOR   So, it's normally at work?
+    50  PATIENT  I'm at work, I'm in a meeting, or on my laptop.
+    51  DOCTOR   OK. And, where does the headache sit in your head?
+    52  DOCTOR   Is it the front, or the back?
+    53  PATIENT  Um, I can't say, so like, kind of over.
+    54  DOCTOR   .
+    55  DOCTOR   OK. And, does it else?
+    56  DOCTOR   Does it go anywhere else?
+    57  PATIENT  , the headache?
+    58  PATIENT  No, it's mostly in the front, and then yeah, it just kind of stays there.
+    59  DOCTOR   And, when you have the headaches, specifically, do you feel sick?
+    60  PATIENT  Yeah.
+    61  PATIENT  , not, not, not really, but it's like, making it hard.
+    62  PATIENT  I, yeah, I kind of feel a little bit nauseous maybe.
+    63  PATIENT  Um.
+    64  DOCTOR   OK.
+    65  PATIENT  And sometimes I also feel like.
+    66  PATIENT  Uh, yeah.
+    67  PATIENT  It's like uh, maybe, probably, breathing or something.
+    68  DOCTOR   OK.
+    69  PATIENT  No.
+    70  DOCTOR   And, do you normally get headaches, before all of this started?
+    71  PATIENT  Uh, so.
+    72  PATIENT  No, I, I feel like my, like, health situation was mostly under control.
+    73  DOCTOR   OK.
+    74  PATIENT  Yeah.
+    75  DOCTOR   And then let's.
+    76  PATIENT  But it , it started roughly when I changed jobs.
+    77  DOCTOR   OK.
+    78  DOCTOR   So, talk to me about your job, what do you do?
+    79  PATIENT  I'm a lawyer.
+    80  DOCTOR   And, do you work in London at the moment?
+    81  PATIENT  Yes.
+    82  DOCTOR   So, do you get these headaches on your commute in to work?
+    83  PATIENT  Not really.
+    84  PATIENT  I get it, mostly when I'm, at work.
+    85  DOCTOR   OK, and tell me about what you do.
+    86  DOCTOR   Do you sit in front of a computer most of the time?
+    87  DOCTOR   Or do you speak to people?
+    88  PATIENT  Like fifty-fifty.
+    89  PATIENT  I go to meetings and then uh, sit in front of a computer.
+    90  DOCTOR   OK.
+    91  PATIENT  There's a lot of reading.
+    92  DOCTOR   And, these things have happened mostly when you're sitting at your computer?
+    93  PATIENT  Um.
+    94  PATIENT  , yeah, it happens then, yeah.
+    95  DOCTOR   OK, and tell me, what did you do, before being a lawyer?
+    96  PATIENT  Uh, no, I was a lawyer at previous job as well.
+    97  DOCTOR   OK.
+    98  DOCTOR   So, talk to me about the stress that you're under at the moment.
+    99  DOCTOR   If, uh, ten out of ten is, extremely stressful, and one out of ten is being on vacation.
+   100  DOCTOR   Where would moment?
+   101  PATIENT  Think it's, seven, or eight.
+   102  DOCTOR   And, is that normal for you?
+   103  PATIENT  Yeah, it's like, a law firm, like, there's always pressure.
+   104  DOCTOR   OK.
+   105  DOCTOR   So, you mentioned your headaches.
+   106  DOCTOR   You also mentioned your reduced appetite.
+   107  DOCTOR   So, you don't want to eat as much.
+   108  PATIENT  Yeah.
+   109  DOCTOR   Have you lost weight?
+   110  PATIENT  Yes.
+   111  DOCTOR   Can you remember how much you've lost?
+   112  PATIENT  Five pounds.
+   113  DOCTOR   And, is that because you're going to the gym?
+   114  DOCTOR   Or is that unintentional?
+   115  PATIENT  It's not intentional, no.
+   116  DOCTOR   OK.
+   117  DOCTOR   So, have you noticed your clothes feeling looser?
+   118  PATIENT  , not really, ah, no.
+   119  DOCTOR   And, have people said, or commented that you've lost weight?
+   120  PATIENT  No.
+   121  DOCTOR   Great.
+   122  DOCTOR   And, another thing that you also mentioned.
+   123  DOCTOR   Is that you noticed tingling in your hand.
+   124  PATIENT  Yeah.
+   125  DOCTOR   So, talk to me about that.
+   126  DOCTOR   Is it in one hand?
+   127  DOCTOR   Or both hands?
+   128  PATIENT  Both.
+   129  DOCTOR   And, do you get that in your legs as well?
+   130  PATIENT  No.
+   131  DOCTOR   And, what does it feel like, the tingling?
+   132  PATIENT  Quick picking, yeah.
+   133  DOCTOR   And again, is this the first time you've noticed this?
+   134  PATIENT  Yeah.
+   135  DOCTOR   OK.
+   136  DOCTOR   And the other two things that I've just, jotted down.
+   137  DOCTOR   Is, you're feeling hot, but you didn't mention that.
+   138  DOCTOR   Is that correct?
+   139  PATIENT  Uh, but like.
+   140  PATIENT  I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.
+   141  DOCTOR   OK.
+   142  PATIENT  So, like, that could be what, you we're, referring to.
+   143  DOCTOR   Yes.
+   144  DOCTOR   So, do you feel short of breath while you're sitting at your desk?
+   145  PATIENT  Yeah, no.
+   146  PATIENT  Yes.
+   147  PATIENT  Sorry, yeah.
+   148  DOCTOR   .
+   149  DOCTOR   OK. And, how about when you're exercising?
+   150  PATIENT  No.
+   151  DOCTOR   OK.
+   152  DOCTOR   And the last thing is.
+   153  DOCTOR   You mentioned that you noticed your heart beating?
+   154  PATIENT  Yeah.
+   155  DOCTOR   Again, how often do you get that?
+   156  PATIENT  I, I, when I like, it's maybe once a day, uh, maybe more.
+   157  PATIENT  Uh.
+   158  PATIENT  There's one more thing that I, I think I should mention, like, I do have like, some loss of libido at home.
+   159  DOCTOR   OK. How long has that been happening for?
+   160  PATIENT  Same amount of time really, like, since I changed my job.
+   161  DOCTOR   Fine.
+   162  DOCTOR   And, apart from all of these things that you've told me.
+   163  DOCTOR   Do you have any other medical problems?
+>  164  PATIENT  Uh, well I have, hyperthyroidism.
+   165  DOCTOR   OK. And, do you take medications for that?
+   166  PATIENT  Thyroxine.
+   167  DOCTOR   And, are you remembering to take your medications?
+   168  PATIENT  Yes.
+   169  DOCTOR   OK. And, do you drink or smoke?
+   170  PATIENT  Yes.
+   171  DOCTOR   How much do you drink?
+   172  PATIENT  Like, once a week, couple of glasses, of wine.
+   173  DOCTOR   OK. And, how about smoking?
+   174  PATIENT  No.
+   175  DOCTOR   And, uh, I need to ask this to all of my patients, but do you do anything else recreational, in terms of drugs?
+   176  PATIENT  No.
+   177  DOCTOR   OK.
+   178  DOCTOR   So, you've never taken cocaine, or marijuana?
+   179  PATIENT  .
+   180  PATIENT  No.
+   181  DOCTOR   OK, thank you.
+   182  DOCTOR   And, are you allergic to anything?
+   183  DOCTOR   Good.
+   184  DOCTOR   So, you've told me lots of things happening to you at the moment, and I can understand, they probably feel quite strange and unusual.
+   185  PATIENT  Yeah.
+   186  DOCTOR   Um, I think the best course of action is, you come and see, one of our doctors, in the clinic.
+   187  PATIENT  Yeah.
+   188  DOCTOR   We can give you an examination, and what that means is, we check your heart and your breathing.
+   189  PATIENT  Yeah.
+   190  DOCTOR   Make sure that those things are functioning correctly.
+   191  PATIENT  Yeah.
+>  192  DOCTOR   And probably do some blood tests, for your thyroxine.
+   193  PATIENT  Yep.
+   194  DOCTOR   And take it from there.
+   195  DOCTOR   How does that sound?
+   196  PATIENT  That sounds, uh, very good.
+   197  PATIENT  Thank you.
+   198  DOCTOR   I think before we give you any medications, we should see you in person.
+   199  PATIENT  OK. .
+   200  DOCTOR   So, what we're going to do is book an appointment.
+   201  DOCTOR   Or I think you can book an appointment through the app, to come and see us clinic, and see one of my colleagues.
+   202  PATIENT  Yep.
+   203  PATIENT  Yep.
+   204  PATIENT  Yep.
+   205  DOCTOR   I'll let them know what you've told me today, so you won't have to repeat exactly what you've said.
+   206  PATIENT  Thank you.
+   207  DOCTOR   Great.
+   208  DOCTOR   Do you have any questions?
+   209  PATIENT  Right.
+   210  PATIENT  No, that was it.
+   211  PATIENT  Thank you very much.
+   212  DOCTOR   Thank you very much.
+   213  PATIENT  Yep, bye.
+
+Reference orders: 1
+
+1. blood tests
+   type:   lab
+   reason: hyperthyroidism
+   lines:  164, 192

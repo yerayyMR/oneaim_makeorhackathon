@@ -1,0 +1,174 @@
+Conversation 50 of 100 in dev (acibench_D2N030_virtscribe_train)
+
+     1  DOCTOR   donna torres , date of birth , 08/01/1980 .
+     2  DOCTOR   hi donna !
+     3  DOCTOR   how are you ?
+     4  PATIENT  i'm good .
+     5  PATIENT  how about you ?
+     6  DOCTOR   i'm doing well , thank you .
+     7  DOCTOR   and so , i saw that dr. brown put you on buspar .
+     8  DOCTOR   have you been on that before ?
+     9  PATIENT  no , that's new .
+    10  DOCTOR   okay .
+    11  DOCTOR   how is it working for you ?
+    12  PATIENT  my anxiety is going good now , thankfully .
+    13  PATIENT  i'm serious , it was brutal in november and december .
+    14  PATIENT  finally , i was like , " i can not do this . "
+    15  PATIENT  i have no idea why it happened .
+    16  PATIENT  dr. ward did put me on singulair , and she did say we need to be careful because singulair can cause anxiety .
+    17  PATIENT  so i'm not sure if that was the issue or what .
+    18  DOCTOR   mm .
+    19  DOCTOR   okay .
+    20  PATIENT  and it would , um , start usually during the day , at work .
+    21  DOCTOR   i see .
+    22  PATIENT  i mean , i'm fine now .
+    23  DOCTOR   well , that's good , that things have settled .
+    24  DOCTOR   i do wonder if some of what you are dealing with is hormonal , and that's why i was asking .
+    25  DOCTOR   'cause you were on the progesterone , and i feel like you were having some irritability back then too .
+    26  PATIENT  i did .
+    27  DOCTOR   and that was before we started the progesterone .
+    28  PATIENT  yes .
+    29  DOCTOR   so i know we started it for regulating your periods , but perhaps it helped with this also .
+    30  PATIENT  yeah .
+    31  PATIENT  and before , in november and december , i noticed that the week before my period , my anxiety would go through the roof .
+    32  PATIENT  which then , i knew my period was coming .
+    33  PATIENT  then it turned into my anxiety spiking just at random times .
+    34  DOCTOR   hmm , okay .
+    35  PATIENT  and it seemed like it was for no reason .
+    36  DOCTOR   but november and december you were on the progesterone at that time .
+    37  PATIENT  yes .
+    38  DOCTOR   all right .
+    39  DOCTOR   so not really a link there , all right .
+    40  PATIENT  yeah , i do n't know .
+    41  DOCTOR   yeah , i do n't know either .
+    42  DOCTOR   um , sometimes with the aging process , that can happen too .
+    43  PATIENT  i figured maybe that's what it was .
+    44  DOCTOR   and we did go through the golive in november and december , so that can be pretty stressful also .
+    45  PATIENT  yeah , and at work , that's when i first started to lead the process of delivering the results to patients with covid .
+    46  PATIENT  in the beginning of the whole pandemic , patients would have to wait nine days before they'd get their results .
+    47  PATIENT  and then we opened the evaluation centers and the covid clinic .
+    48  PATIENT  so i think it just took a toll on me .
+    49  DOCTOR   yeah , i can absolutely see that .
+    50  PATIENT  yeah , and then i was feeling selfish because i was n't even on the front lines .
+    51  PATIENT  i mean , i was supporting people , sure , but i was n't in the icu .
+    52  PATIENT  so i felt selfish and guilty .
+    53  PATIENT  i mean , hands down , the physicians and nurses were in the thick of it and there i was , having anxiety .
+    54  PATIENT  and it felt ridiculous .
+    55  DOCTOR   well , honestly , you feel how you feel and what you were doing was n't easy as well , so ... but let's see .
+    56  DOCTOR   i need to just put this dax back to work .
+    57  DOCTOR   all right , so no other issues whatsoever ?
+    58  PATIENT  no .
+    59  DOCTOR   have you lost weight ?
+    60  PATIENT  no , but i stopped taking the camila birth control .
+    61  PATIENT  my hunger level was at a new high .
+    62  PATIENT  i mean , i was eating constantly .
+    63  PATIENT  i felt like , " what is going on ? "
+    64  DOCTOR   all right .
+    65  PATIENT  and now i am feeling better .
+    66  DOCTOR   okay , that's good .
+    67  DOCTOR   and your masked face , though , it does look thinner .
+    68  PATIENT  well , the past six months i have lost some weight .
+    69  DOCTOR   okay , good .
+    70  DOCTOR   um , anything else going on ?
+    71  PATIENT  no .
+    72  DOCTOR   all right .
+    73  DOCTOR   so your pap was in 2019 .
+    74  DOCTOR   i do n't think that we need to repeat that because it was negative/negative .
+    75  DOCTOR   um , have you ever had an abnormal pap ?
+    76  PATIENT  not with you , but i did around 2009 , and then i had to be seen every six months for a while .
+    77  PATIENT  and then i had a normal pap .
+    78  DOCTOR   all right , well , let's just repeat it then .
+    79  PATIENT  yeah , that's fine with me , to be safe .
+    80  DOCTOR   okay .
+    81  DOCTOR   i know it sounds superstitious , but i feel like with all the immunocompromising , the pressure , the stress that people's bodies have been under , and the potential for getting covid or the vaccine ... i have actually seen some , um , an increase in abnormal paps in people who have been fine for a while .
+    82  DOCTOR   so that's why i figure let's just check .
+    83  PATIENT  okay .
+    84  PATIENT  i fight the vaccine fight every day at home because my husband is n't ready to get it .
+    85  PATIENT  same with my daughter .
+    86  PATIENT  she shares the same worries as her dad in how it'll impact her when she gets older .
+    87  DOCTOR   have you had the vaccine ?
+    88  PATIENT  yes , i have .
+    89  PATIENT  and so has my son .
+    90  PATIENT  he , um , has had his first already .
+    91  DOCTOR   okay .
+    92  DOCTOR   well , you know , you can only do what you can do .
+    93  PATIENT  yeah , i agree .
+    94  DOCTOR   all right .
+    95  DOCTOR   well , let's complete your exam .
+    96  PATIENT  all right .
+    97  DOCTOR   so let's take a deep breath .
+    98  DOCTOR   and again .
+    99  DOCTOR   all right , you can breathe normally .
+   100  DOCTOR   all right , and take one more deep breath .
+   101  DOCTOR   okay , now i'm gon na touch your neck .
+   102  DOCTOR   go ahead and swallow .
+   103  DOCTOR   perfect .
+   104  DOCTOR   and just place your hand above your head .
+   105  DOCTOR   okay , i do feel some little bumps .
+   106  PATIENT  yeah , but they're not as big as they were .
+   107  DOCTOR   mm-hmm .
+   108  DOCTOR   okay , in this breast it does feel a little bit denser .
+   109  DOCTOR   does it hurt at all ?
+   110  PATIENT  it does , where your left hand just was .
+   111  DOCTOR   okay , right here ?
+   112  PATIENT  yeah , down here .
+   113  PATIENT  but whenever i breastfed , it was always sore there too .
+   114  PATIENT  i had a clog and something else .
+   115  PATIENT  the lumps do feel smaller , but they are still there , unfortunately .
+   116  DOCTOR   yeah , they are .
+   117  DOCTOR   uh , well now i do n't know , because if it was the progesterone , they would've gone away .
+   118  PATIENT  yeah .
+   119  DOCTOR   all right , well just let your knees just op- relax and open .
+   120  DOCTOR   how's the itching or discomfort ?
+   121  DOCTOR   are you still using the cream ?
+   122  PATIENT  yes , and i actually need to get that refilled for the first time ever .
+   123  DOCTOR   okay .
+   124  PATIENT  uh , but yeah , i use it once a week and it does help .
+   125  DOCTOR   okay , great .
+   126  DOCTOR   all right , looks good .
+   127  PATIENT  good .
+   128  DOCTOR   you can go ahead and sit up .
+   129  PATIENT  thank you .
+   130  DOCTOR   all right , so typically the lumps would often just shrink up pretty quickly after you've had one or two cycles , and you've had two cycles so far .
+   131  DOCTOR   so i think let's just keep monitoring them for now .
+   132  PATIENT  okay .
+   133  PATIENT  and what could that mean ?
+   134  DOCTOR   well , so just like people have an increased risk of breast cancer , there's also an increased risk for breast issues .
+   135  DOCTOR   you know what i mean ?
+   136  DOCTOR   so for example , cysts and lumps and fibroadenomas , those are all benign things .
+   137  DOCTOR   they're annoying and require some workup , but they're all benign .
+   138  PATIENT  and i'm- i'm just worried because i'm almost 40 and my mom was almost 45 when she was diagnosed with breast cancer .
+   139  PATIENT  so i mean , i know there's nothing i can do about it , but it's just i feel like , uh , we had it under control and now it is n't .
+   140  DOCTOR   well , i would n't say that .
+   141  DOCTOR   i mean , i feel like we're at a point where we have a good cadence for you having surveillance on things , and i think you are more aware of your breasts than ever before , and things actually have n't changed .
+   142  PATIENT  yeah .
+   143  DOCTOR   so those are all good things .
+   144  PATIENT  okay .
+   145  DOCTOR   because , um , if it was cancer , we'd actually , we would see some change .
+   146  PATIENT  we would ?
+   147  PATIENT  okay , thank you for explaining that .
+   148  DOCTOR   yeah .
+   149  DOCTOR   so i know it's annoying and distressing , but i think that's where we're at .
+   150  DOCTOR   it's annoying that you have the breast issue , and it's annoying that we have to follow them .
+   151  PATIENT  yeah , i agree there .
+   152  DOCTOR   um , but the only extra that i could po- , uh , potentially do , is we could get a breast specialist on the team and have you start to follow with them .
+   153  DOCTOR   and one of the advantages there is that they sometimes will do an ultrasound as an extension of their physical exam , in the office , to check out it- check it out on their own .
+   154  DOCTOR   uh , they also have a lot more experience and more willingness to sometimes perform procedures earlier , if they think it needs , um , if they think it needs to be done .
+   155  DOCTOR   and i think they tend to be much quicker than , you know , like radiology as to biopsy it .
+   156  PATIENT  okay .
+   157  PATIENT  i'll do whatever you think i should .
+   158  DOCTOR   all right .
+   159  DOCTOR   well , i think since you're feeling worried , let's go ahead and we can get them on board .
+   160  DOCTOR   i'll send out a referral and they will call you within the next couple of business days to schedule .
+   161  PATIENT  okay , i think that sounds great .
+   162  DOCTOR   all right .
+   163  DOCTOR   i do too .
+   164  DOCTOR   all right , well any questions or anything else we can discuss today ?
+   165  PATIENT  no , i think i'm all set .
+   166  DOCTOR   all right , good .
+   167  DOCTOR   all right , well have a good rest of your day and just give us a call if you need anything else .
+   168  PATIENT  all right , thank you .
+   169  PATIENT  you have a good day too .
+   170  DOCTOR   all right .
+
+Reference orders: 0

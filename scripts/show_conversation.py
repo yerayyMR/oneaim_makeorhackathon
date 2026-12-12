@@ -12,6 +12,47 @@ import sys
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
+SPLITS = ["train", "dev"]
+
+
+def load_conversations(split):
+    path = DATA / (split + ".json")
+    if not path.exists():
+        sys.exit("Error: {} not found.".format(path))
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def format_conversation(conversations, number, split):
+    """The conversation with this number (1 is the first) and its orders, as text."""
+    conversation = conversations[number - 1]
+    orders = conversation["expected_orders"]
+    cited = {line for order in orders for line in order.get("provenance") or []}
+
+    text = [
+        "Conversation {} of {} in {} ({})".format(
+            number, len(conversations), split, conversation["id"]
+        ),
+        "",
+    ]
+    for turn in conversation["transcript"]:
+        mark = ">" if turn["turn_id"] in cited else " "
+        text.append(
+            "{} {:>4}  {:<8} {}".format(
+                mark, turn["turn_id"], turn["speaker"], turn["transcript"]
+            )
+        )
+
+    text += ["", "Reference orders: {}".format(len(orders))]
+    for i, order in enumerate(orders, start=1):
+        lines = ", ".join(str(n) for n in order.get("provenance") or [])
+        text += [
+            "",
+            "{}. {}".format(i, order["description"]),
+            "   type:   {}".format(order["order_type"]),
+            "   reason: {}".format(order.get("reason") or "(not stated)"),
+            "   lines:  {}".format(lines or "(none)"),
+        ]
+    return "\n".join(text)
 
 
 def main():
@@ -21,44 +62,17 @@ def main():
     parser.add_argument(
         "number", type=int, nargs="?", default=1, help="1 is the first (default)"
     )
-    parser.add_argument("--split", choices=["train", "dev"], default="train")
+    parser.add_argument("--split", choices=SPLITS, default="train")
     args = parser.parse_args()
 
-    path = DATA / (args.split + ".json")
-    if not path.exists():
-        sys.exit("Error: {} not found.".format(path))
-    conversations = json.loads(path.read_text(encoding="utf-8"))
+    conversations = load_conversations(args.split)
     if not 1 <= args.number <= len(conversations):
         sys.exit(
             "Error: choose a number from 1 to {} for {}.".format(
                 len(conversations), args.split
             )
         )
-
-    conversation = conversations[args.number - 1]
-    orders = conversation["expected_orders"]
-    cited = {line for order in orders for line in order.get("provenance") or []}
-
-    print(
-        "Conversation {} of {} in {} ({})\n".format(
-            args.number, len(conversations), args.split, conversation["id"]
-        )
-    )
-    for turn in conversation["transcript"]:
-        mark = ">" if turn["turn_id"] in cited else " "
-        print(
-            "{} {:>4}  {:<8} {}".format(
-                mark, turn["turn_id"], turn["speaker"], turn["transcript"]
-            )
-        )
-
-    print("\nReference orders: {}".format(len(orders)))
-    for i, order in enumerate(orders, start=1):
-        lines = ", ".join(str(n) for n in order.get("provenance") or [])
-        print("\n{}. {}".format(i, order["description"]))
-        print("   type:   {}".format(order["order_type"]))
-        print("   reason: {}".format(order.get("reason") or "(not stated)"))
-        print("   lines:  {}".format(lines or "(none)"))
+    print(format_conversation(conversations, args.number, args.split))
 
 
 if __name__ == "__main__":

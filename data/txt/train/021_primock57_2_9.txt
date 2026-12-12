@@ -1,0 +1,139 @@
+Conversation 21 of 63 in train (primock57_2_9)
+
+     1  DOCTOR   Hi there, good morning.
+     2  DOCTOR   Or good afternoon, sorry.
+     3  DOCTOR   Hi.
+     4  PATIENT  Hello there.
+     5  PATIENT  Uh, good afternoon.
+     6  PATIENT  This is Jack.
+     7  DOCTOR   Good afternoon.
+     8  DOCTOR   Hi.
+     9  DOCTOR   This, this is Doctor Deen Mirza from GP at Hand.
+    10  PATIENT  I do.
+    11  DOCTOR   All right.
+    12  DOCTOR   So before we start your appointment, could I please confirm your full name and date of birth?
+    13  PATIENT  Yes, uh, my name is Jack Armani.
+    14  DOCTOR   That's great, thank you.
+    15  PATIENT  And my date of birth is
+    16  PATIENT  twelve August nineteen fifty eight.
+    17  DOCTOR   That's great, thank you for that.
+    18  DOCTOR   Um, are you in a private place where you're OK to speak at the moment?
+    19  PATIENT  Yes, I am.
+    20  DOCTOR   OK.
+    21  DOCTOR   So, how can I help you today?
+    22  PATIENT  I am.
+    23  PATIENT  So, I woke up, um, this morning, and, um.
+    24  PATIENT  Hello?
+    25  DOCTOR   Yeah I'm still here, you'll tell .
+    26  DOCTOR   Yeah.
+    27  PATIENT  Uh so I'm a bit worried 'cause I woke up this morning, about an hour ago, and I couldn't move my left arm any more.
+    28  DOCTOR   OK.
+    29  DOCTOR   Uh, and how's your arm right now?
+    30  PATIENT  Um.
+    31  PATIENT  Well like, I feel no pain but just, uh, can't move it.
+    32  DOCTOR   That you still can't move.
+    33  DOCTOR   And, and what time did you wake up?
+    34  DOCTOR   You said it was an hour, you're sure about that?
+    35  PATIENT  Yes.
+    36  DOCTOR   OK, um.
+    37  DOCTOR   Now, can I just double check?
+    38  DOCTOR   Has this ever happened before?
+    39  PATIENT  No.
+    40  PATIENT  No, uh, it's really the first time.
+    41  DOCTOR   OK. And, did you sleep, anything, in an awkward position, or in a different bed, or anything like that last night?
+    42  PATIENT  Uh no, uhf, everything as usual.
+    43  DOCTOR   OK. Um, and um, is there any discoloration in your hand?
+    44  PATIENT  Um, no.
+    45  DOCTOR   K, um, does your hand feel cold?
+    46  PATIENT  Mmm, no, really the, mmm, the arm feels fine, apart from me not being able to move it.
+    47  DOCTOR   OK. And it's to your on your left side.
+    48  DOCTOR   Have you had any symptoms in your left leg at all?
+    49  PATIENT  No, but um, I feel a bit of tingling on the left side of my face.
+    50  DOCTOR   Right, OK. Um, and how long has that tingling been there for?
+    51  PATIENT  Uh, since I woke up.
+    52  PATIENT  Um, since I started to feel the , since, since the the arm really it stopped moving, so an hour ago.
+    53  DOCTOR   OK, um.
+    54  DOCTOR   Now, um, I can't see you.
+    55  DOCTOR   It's, it's telephone appointment.
+    56  DOCTOR   Have you noticed any kind of, um, asymmetry in your face, or did your face expression look different on one side compared to the other, or anything different at all?
+    57  PATIENT  Um.
+    58  PATIENT  Mmm, no, not really, it's just.
+    59  PATIENT  Uh, having like a bit of issues like, uh, I was trying to drink earlier and I'd be bold a bit and and the tingling on, on the left side.
+    60  DOCTOR   OK.
+    61  DOCTOR   So, um, you have some difficulties swallowing, is that right?
+    62  PATIENT  Um, yeah.
+    63  DOCTOR   OK. Any problems with your speech?
+    64  DOCTOR   Is your, is your, is your speech different to how it, um, sounds normally?
+    65  PATIENT  Um, yeah it feels a, a bit harder .
+    66  PATIENT  It's more complicated maybr, maybe um, be more slow.
+    67  PATIENT  I need to think more about it.
+    68  DOCTOR   OK. Is there anyone at home with you?
+    69  PATIENT  Uh, no.
+    70  DOCTOR   OK.
+    71  PATIENT  Is this something I should be worried about?
+    72  DOCTOR   Um, well, um, I'm I'm concerned that some of the symptoms you've got may be, um, symptoms of a stroke.
+    73  PATIENT  Hmm, wow.
+    74  DOCTOR   OK?
+    75  DOCTOR   So, um, that's something that can be dealt with, but it needs to be dealt with as an emergency in a hospital.
+    76  PATIENT  Would, should I call , would you be able to call the ambulance for me?
+    77  DOCTOR   Yeah I'm, I'm happy to do that.
+    78  DOCTOR   Um, what we need to do is to make sure that they've got access to you when you come.
+    79  DOCTOR   So, um, maybe you could, uh, leave the front door, um, unlocked, sit in the hallway.
+    80  DOCTOR   But I'm gonna arrange one of my colleagues next to me to, um, call an ambulance to your home address now.
+    81  PATIENT  OK.
+    82  PATIENT  OK. OK.
+    83  PATIENT  Thank you.
+    84  DOCTOR   So that's being done right now, as we speak.
+    85  DOCTOR   Uh, while we're waiting for that, I'm just gonna ask you a few more questions.
+    86  DOCTOR   Is that OK?
+    87  PATIENT  Sure.
+    88  DOCTOR   OK. Do you have any other illnesses at all?
+    89  PATIENT  Um.
+    90  PATIENT  I have, uh, type two diabetes and, uh, high blood pressure.
+    91  DOCTOR   OK. And, um, are you on any medication for that?
+    92  PATIENT  Um, I'm taking Metformin losartan and Amlodipine.
+    93  DOCTOR   OK. Do you have any, um, uh, allergies to any medication?
+    94  PATIENT  Um, only penicillin, I believe.
+    95  DOCTOR   OK.
+    96  DOCTOR   Um, are there any illnesses in your family at all?
+    97  PATIENT  Uh, my dad has got, um, heart disease.
+    98  PATIENT  But, uh, but don't, I don't know more detail.
+    99  DOCTOR   OK, anyone else?
+   100  PATIENT  Not really.
+   101  DOCTOR   And um, are you normally living alone?
+   102  PATIENT  Uh, yes.
+   103  DOCTOR   K. Do you smoke at all?
+   104  PATIENT  Uh, I used to.
+   105  DOCTOR   OK. How much alcohol do you drink?
+   106  PATIENT  Uh, I will have a few drinks over the weekend.
+   107  PATIENT  Um, maybe a, a couple more during the week.
+   108  DOCTOR   So, what, what drinks are we talking about?
+   109  PATIENT  Uh, uh, beers, uh, like pints.
+   110  DOCTOR   OK.
+   111  DOCTOR   OK.
+   112  DOCTOR   All right, um.
+   113  DOCTOR   How are you feeling now?
+   114  DOCTOR   Have you got the symptoms right now still, that, um
+   115  PATIENT  Yes, yes.
+   116  PATIENT  The the arm still can't move and I think the speech is getting a bit harder.
+   117  DOCTOR   OK, all right.
+   118  DOCTOR   So, the ambulance is on it's way, all right?
+   119  DOCTOR   Um, and what they're going to do is, they'll probably take you down to, um, the local hospital, A and E. And then, they'll they will ring through for the, um, the stroke doctor to assess you, to see whether they can give you any kind of, um
+   120  DOCTOR   Treatment for that OK?
+   121  DOCTOR   So no worry.
+   122  DOCTOR   They're they're on their way, um, and what I'm gonna do is, I'm gonna stay on the line until they reach there.
+   123  DOCTOR   Just to make sure that you're OK.
+   124  PATIENT  OK.
+   125  PATIENT  OK. Is there anything I should be doing now?
+   126  DOCTOR   Um, not at the moment, no, not at the moment, Just, uh, make sure the the front door's open.
+   127  DOCTOR   Sit in the hallway, by the front door so that they've got access if needs be, if for any reason you can't open the front door.
+   128  DOCTOR   OK, um.
+   129  PATIENT  OK.
+   130  DOCTOR   All right, then so I'll be staying on the line and we'll and we'll wait until the ambulance comes.
+   131  PATIENT  OK, I'm gonna go to the door.
+   132  DOCTOR   OK then, all right.
+   133  DOCTOR   Thank you.
+   134  PATIENT  Thank you.
+   135  DOCTOR   K, bye bye.
+
+Reference orders: 0

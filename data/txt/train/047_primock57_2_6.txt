@@ -1,0 +1,248 @@
+Conversation 47 of 63 in train (primock57_2_6)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hi there.
+     3  DOCTOR   I'm Doctor Deen Mirza from Babylon.
+     4  DOCTOR   Good morning.
+     5  PATIENT  Good morning.
+     6  PATIENT  Hi, .
+     7  DOCTOR   Good morning.
+     8  DOCTOR   .
+     9  DOCTOR   , sorry, , before we start.
+    10  DOCTOR   Could I get your full name and date of birth?
+    11  DOCTOR   Is that possible?
+    12  DOCTOR   Yes, it's, .
+    13  PATIENT  Yeah, sure.
+    14  PATIENT  Um, my name is John Doe.
+    15  PATIENT  Um, and I am twenty seven years old.
+    16  PATIENT  Um, so, I was born in nineteen ninety one, um, seventeenth of November.
+    17  DOCTOR   That's perfect, thank you for that.
+    18  DOCTOR   Are you, um, John, are you in a private place where you're OK to speak at the moment?
+    19  PATIENT  Yeah, yeah.
+    20  DOCTOR   , perfect, thank you for that.
+    21  DOCTOR   OK.
+    22  DOCTOR   So, tell me what the problem is.
+    23  DOCTOR   You've been having some difficulty breathing.
+    24  DOCTOR   Is that correct?
+    25  PATIENT  , yeah, exactly.
+    26  PATIENT  I've, I'm , kind of struggling to breathe at the moment.
+    27  PATIENT  I, I got stung by a wasp, um, recently.
+    28  PATIENT  Well, I'm not sure whether it's kind of bitten or stung.
+    29  PATIENT  Um, but I, uh, I'm feeling like slightly anxious that, uh, there's a bit of, I've got a bit of a, a rash on my arm where, i got stung.
+    30  PATIENT  Um, and, I've, kind of.
+    31  PATIENT  But yeah, as I say, I've got this difficulty breathing and potentially, um, there's a bit of swelling in my lips.
+    32  PATIENT  My tongue feels a bit weird.
+    33  DOCTOR   Right, OK.
+    34  DOCTOR   So, when did this bee sting or bee bite occur?
+    35  PATIENT  Um, it was, just a few minutes ago.
+    36  DOCTOR   Right, OK. Um, and, your, your lips don't seem swollen to me right now, but, do they, which.
+    37  DOCTOR   Can you show me with your finger where you feel it's swollen?
+    38  PATIENT  Yeah, it's just kind of on the right-hand side.
+    39  PATIENT  Um, and it, and it's just a bit sore, maybe it hasn't kind of , fully swollen up yet.
+    40  DOCTOR   Sure.
+    41  DOCTOR   Sure, OK.
+    42  DOCTOR   Uh, you said you've been having some difficulty breathing.
+    43  PATIENT  Yeah.
+    44  DOCTOR   Your breathing seems all right to me right now.
+    45  DOCTOR   Um, the reason why I'm, clarifying is, because we have to decide whether this is a, an acute emergency.
+    46  DOCTOR   Whether I need to send you in to hospital straight away.
+    47  PATIENT  Yeah.
+    48  DOCTOR   Or whether we, more time to ask questions, OK.
+    49  DOCTOR   So um, , do you feel like you've got difficulty breathing right now, this minute, as we speak?
+    50  PATIENT  Right.
+    51  PATIENT  I, I, I , I don't, feel like it's , like particularly acute, but i'm just kind of a bit anxious that it might get a bit worse.
+    52  PATIENT  I don't, I just wanted to speak to someone.
+    53  DOCTOR   Sure, sure.
+    54  DOCTOR   .
+    55  DOCTOR   Sure.
+    56  DOCTOR   No you, uh, you did the right thing and I, and I can understand it , it is quite anxiety provoking, OK. All right.
+    57  DOCTOR   Can I just double-check?
+    58  DOCTOR   Before we carry on asking other questions.
+    59  DOCTOR   Have you got history of anaphylaxis?
+    60  PATIENT  Uh, not that I know of.
+    61  DOCTOR   No, OK. Have you ever been given an EpiPen?
+    62  PATIENT  Uh, I haven't no.
+    63  DOCTOR   No, OK, all right.
+    64  DOCTOR   Let, let's, um, take a step back now.
+    65  DOCTOR   So, in terms of the bee sting, it was a .
+    66  DOCTOR   Did you see a bee or you're, you're just , um, assuming it was a bee?
+    67  PATIENT  Um, I, , I, I find it difficult to tell the difference between a bee and a wasp, but um, , yeah it was one of the two.
+    68  DOCTOR   .
+    69  DOCTOR   One of the two.
+    70  DOCTOR   , OK. And, um, the area of your body that it stung.
+    71  DOCTOR   Where was it?
+    72  DOCTOR   Did you say it was your arm?
+    73  PATIENT  Yeah, it was on my arm.
+    74  DOCTOR   All right.
+    75  DOCTOR   And you've got a rash there.
+    76  DOCTOR   Can I have a look?
+    77  PATIENT  Uh, yeah sure.
+    78  PATIENT  Um, it's just, just there.
+    79  DOCTOR   OK, all right.
+    80  DOCTOR   That looks OK to me right now.
+    81  DOCTOR   , does it look red to you at the moment?
+    82  PATIENT  Mm-hmm.
+    83  PATIENT  It's, it's slightly red, yeah and, and kind of there's, a bit of a, like a hole there, where I think that the wasp, stung me.
+    84  DOCTOR   Yeah, yeah, yeah.
+    85  DOCTOR   The puncture mark, yeah, OK, all right.
+    86  DOCTOR   Um, now, is, is there any swelling, around that area, that you can see?
+    87  DOCTOR   I, I couldn't see any.
+    88  PATIENT  Uh, .
+    89  PATIENT  Not particularly.
+    90  PATIENT  I, I guess it's just a bit kind of blotchy, uh, and a bit of a rash.
+    91  PATIENT  It doesn't feel like, particularly swollen.
+    92  PATIENT  Um.
+    93  DOCTOR   Sure.
+    94  DOCTOR   OK, all right.Um, now, have you taken any medication?
+    95  DOCTOR   It's probably a , you probably haven't, 'cause it was a few minutes ago.
+    96  DOCTOR   But have you?
+    97  DOCTOR   Is .
+    98  DOCTOR   , not taken , any , antihistamines or anything like that?
+    99  PATIENT  Not at the, not at the moment, no.
+   100  PATIENT  Nothing, nothing yet.
+   101  DOCTOR   OK. , now, um, if I can just go back.
+   102  DOCTOR   Do you have any history of any , any, kind of illnesses at all?
+   103  PATIENT  Um, I've, I've had eczema before.
+   104  PATIENT  Um.
+   105  DOCTOR   OK, .
+   106  PATIENT  , that's kind of the, the major thing, nothing, nothing really.
+   107  DOCTOR   , OK. Have you, got a history of any allergies to anything?
+   108  PATIENT  Uh, I'm allergic to penicillin.
+   109  DOCTOR   All right, good.
+   110  DOCTOR   Um, and in your family, is there any history of any illnesses, or, any history of any kind of acute reactions?
+   111  PATIENT  Um, not that I think is, particularly relevant, no.
+   112  PATIENT  I don't have, I don't have any.
+   113  DOCTOR   Right.
+   114  DOCTOR   , and, um, do you have allergies to any kind of, cats, or dogs, or pets, or anything like that?
+   115  PATIENT  Uh, not that I know of, I've , yeah, I've been around dogs and cats, .
+   116  DOCTOR   Yeah.
+   117  DOCTOR   , and you've got no food allergies as far as you're aware?
+   118  PATIENT  No.
+   119  DOCTOR   OK.
+   120  DOCTOR   Um, can I ask?
+   121  DOCTOR   Do you suffer from anxiety or panic attacks, or anything like that?
+   122  PATIENT  Uh, yeah, uh, sometimes, occasionally.
+   123  DOCTOR   Right, OK. Have you ever been on medication for that?
+   124  PATIENT  Um, no.
+   125  DOCTOR   OK.
+   126  PATIENT  No.
+   127  DOCTOR   Um, great.
+   128  DOCTOR   Now, um, I need to ask a few questions, maybe not directly related to this, but just, it's for, for general information purposes.
+   129  DOCTOR   So, um, , are you working at the moment?
+   130  PATIENT  Yes.
+   131  DOCTOR   What do you work as?
+   132  PATIENT  Uh, I am a, uh, computer scientist.
+   133  DOCTOR   OK. And, um, , you living alone?
+   134  PATIENT  Yes.
+   135  DOCTOR   OK. Do you have any pets at home?
+   136  PATIENT  Um, I have a cat, at home.
+   137  DOCTOR   A cat.
+   138  DOCTOR   OK, great.
+   139  DOCTOR   What I'd like to do now.
+   140  DOCTOR   If that's OK John?
+   141  DOCTOR   Is, I'd like to have a look inside your mouth, OK.
+   142  DOCTOR   Um, one of the things that, um, we'd be worried about if, someone's going to have an acute allergic reaction.
+   143  DOCTOR   Is to see whether there's any swelling, of the lips, or the tissues inside the mouth, or the.
+   144  PATIENT  Yep.
+   145  PATIENT  Yeah.
+   146  DOCTOR   Soft tissues of the airway.
+   147  DOCTOR   And, um, I can, I've got a fairly good view of your lips, but I'd like maybe if you can, bring your device closer to your mouth, and then put your head back, mouth open wide.
+   148  DOCTOR   Sit somewhere where there's good lighting.
+   149  DOCTOR   And I just wanna have a look inside the throat, if that's OK?
+   150  DOCTOR   Perfect, OK, great.
+   151  DOCTOR   Now, um, um, can, can I just get you to do it again?
+   152  DOCTOR   And, just say ah, this time.
+   153  PATIENT  Yup.
+   154  PATIENT  Ah.
+   155  DOCTOR   OK, fantastic, brilliant.
+   156  DOCTOR   OK. Um.
+   157  DOCTOR   Uh, John.
+   158  DOCTOR   Based on, um, how you look.
+   159  DOCTOR   How you're talking to me, and how you're breathing, and the appearance, and your wrist.
+   160  DOCTOR   Um, I don't feel that you're having , a, an, an, a life-threatening, uh, allergic reaction.
+   161  DOCTOR   Now it's very normal, to have, a rash, when you have some kind of insect bite.
+   162  DOCTOR   It's uh, it's a localised, um, uh, inflammatory reaction, that um, is normal and that , immediate reaction, that redness, and that maybe slight swelling, is usually temporary.
+   163  DOCTOR   What we're worried about, is when someone has, um, compromise of their breathing.
+   164  DOCTOR   So you mentioned, breathing difficulties and you mentioned swelling of your lip.
+   165  DOCTOR   Thankfully I can't see any of that right now.
+   166  PATIENT  Right.
+   167  DOCTOR   , but that's, the most, urgent and most pressing thing that we'd be watching out for.
+   168  DOCTOR   Given that it hasn't happened, initially, it's unlikely to happen later.
+   169  DOCTOR   OK we, so we have like a , stage one and stage two reaction, for these types of bites.
+   170  DOCTOR   And, usually if you're gonna have the reaction, it will happen straight away.
+   171  DOCTOR   So, , we may be coming out of the danger zone now, it's um.
+   172  DOCTOR   But I'm just going to warn you about what those signs and symptoms are, in case it happens.
+   173  DOCTOR   So for example.
+   174  DOCTOR   You would have, swelling of the lips, difficulty breathing.
+   175  DOCTOR   You might have something called stridor, which is an inspiratory sound that you, when you're trying, trying to breathe.
+   176  DOCTOR   It makes like a rasping sound, like this.
+   177  DOCTOR   OK. .
+   178  DOCTOR   Thankfully, you don't have anything like that right now.
+   179  DOCTOR   It seems to me like this is a localised allergic reaction.
+   180  DOCTOR   However, if anything changes, if anything deteriorates.
+   181  DOCTOR   Either make an appointment with us, or go straight to A and E.
+   182  PATIENT  Yeah.
+   183  DOCTOR   Um, uh, and in some cases, if it's, if it's, uh, progressing rapidly, it's better to go straight to A and E, rather than to, wait for a booked appointment with us, OK.
+>  184  DOCTOR   What I'd like you to do now, is I'd like you to try and take some antihistamines.
+   185  DOCTOR   So you can buy them over the counter.
+>  186  DOCTOR   You can get Piriton or Chlorphenamine, and you can take one tablet, four milligrams, um, up to about six times a day.
+   187  DOCTOR   OK.
+   188  PATIENT  Yeah.
+>  189  DOCTOR   Or you can just take a one-a-day one, whichever is your preference, that's, that's absolutely fine, there's no, no issue.
+   190  DOCTOR   That should be enough to control this.
+   191  DOCTOR   Um, if, the redness in your arm spreads, and you, it feels hot, or you, you know, you have signs of any localised infection.
+   192  DOCTOR   We may need to think about other treatments, like an antibiotic.
+   193  DOCTOR   And like I said if anything deteriorates, in terms of your breathing, that's urgent and we need to process that, , action needs to be taken urgently.
+   194  PATIENT  Yeah.
+   195  DOCTOR   Did you have any other, um, queries or was there anything else that you're worried about?
+   196  PATIENT  OK.
+   197  PATIENT  Uh, no, I think, I think that kind of, that makes me feel a bit better.
+   198  PATIENT  I guess, can I get that um, can I get the, uh, so the antihistamine from any shop, or like does it pharmacy?
+   199  DOCTOR   Yeah, that's, that's over the, yeah , over the counter.
+   200  DOCTOR   You don't need to, any chemist, will have it, you don't need a prescription for that.
+   201  DOCTOR   Yeah, it's probably cheaper to buy it over the counter actually, than to get it via prescription.
+   202  DOCTOR   OK. Um, now, um, uh, on the basis of what you've told me, I don't think you need any allergy testing.
+>  203  DOCTOR   I think this is just a , a straightforward localised reaction to a, an insect bite.
+   204  PATIENT  OK.
+   205  DOCTOR   However, if it was to happen that, you know, this, you're, you're having these kind of reactions on a regular basis or other, , non-specific rashes.
+   206  DOCTOR   We might need to think about blood testing, I don't think we're at, at that moment yet.
+   207  DOCTOR   OK.
+   208  DOCTOR   So uh, but , that's something to bear in mind in case this, becomes a recurrent pattern.
+   209  PATIENT  OK.
+   210  PATIENT  OK.
+   211  DOCTOR   OK then, so, we'll leave it like that for now, OK.
+   212  DOCTOR   I'm gonna leave a link to some information about anaphylactic reactions, just for you to read about it.
+   213  DOCTOR   I don't want you to panic, but just for you to be aware what symptoms are.
+   214  PATIENT  Great.
+   215  PATIENT  Yeah.
+   216  DOCTOR   If those kind of things happen, get back to us.
+   217  DOCTOR   If you're feeling worried, just have a lower threshold for , having a chat with us, sometimes a chat is all you need to calm things down.
+   218  PATIENT  OK, great.
+   219  PATIENT  Yeah, that makes sense.
+   220  DOCTOR   All right then John, OK.
+   221  DOCTOR   Uh, well we'll leave it like that, , come back to us if you have any further issues.
+   222  PATIENT  OK.
+   223  PATIENT  Thanks.
+   224  PATIENT  I appreciate your time.
+   225  DOCTOR   My pleasure.
+   226  DOCTOR   All right, take care then.
+   227  DOCTOR   All the best.
+   228  PATIENT  Bye bye, bye.
+   229  DOCTOR   Bye bye.
+
+Reference orders: 3
+
+1. antihistamines one a-day
+   type:   medication
+   reason: I think this is just a , a straightforward localised reaction to a, an insect bite
+   lines:  184, 189, 203
+
+2. Piriton one tablet four milligrams up to about six times a day
+   type:   medication
+   reason: I think this is just a , a straightforward localised reaction to a, an insect bite
+   lines:  186, 203
+
+3. Chlorphenamine one tablet four milligrams up to about six times a day
+   type:   medication
+   reason: I think this is just a , a straightforward localised reaction to a, an insect bite
+   lines:  186, 203

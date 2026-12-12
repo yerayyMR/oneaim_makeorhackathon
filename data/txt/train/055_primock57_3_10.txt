@@ -1,0 +1,175 @@
+Conversation 55 of 63 in train (primock57_3_10)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hello, hi, I'm Doctor Jacob and welcome to Babylon.
+     3  DOCTOR   Hello.
+     4  PATIENT  Nice to meet you.
+     5  DOCTOR   Nice to meet you too.
+     6  DOCTOR   So just before we start, is it all right if you could confirm your name for me please?
+     7  PATIENT  Michael John .
+     8  DOCTOR   And your date of birth?
+     9  PATIENT  Oh nine two nine eighty-three.
+    10  DOCTOR   OK, and your address for me please.
+    11  PATIENT  Two three one, Leonard, London street uh, sorry, London.
+    12  DOCTOR   OK and that's correct, and just to confirm that you're in a secure location and we can have a confidential conversation.
+    13  PATIENT  Yes.
+    14  DOCTOR   OK, uh, you've mentioned on our notes that you're suffering from bad diarrhea.
+    15  DOCTOR   I'm sorry to hear about it.
+    16  DOCTOR   So if you tell me a bit more about it, please.
+    17  PATIENT  Uh, it's been happening for about, three days now?
+    18  PATIENT  Um, yeah it, started off uh, was, I don't know it's just something that I thought would go away pretty quickly.
+    19  DOCTOR   OK.
+    20  PATIENT  I've had that from time to time after eating certain types of food or going on certain travels, but, uh nothing funky in my diet and no travels recently, um and it just kinda kept up.
+    21  PATIENT  I'm a bit confused as to what to do .
+    22  DOCTOR   Mmm.
+    23  DOCTOR   Mm-hmm.
+    24  DOCTOR   So you haven't had anything from outside?
+    25  DOCTOR   Nothing dodgy anything ?
+    26  DOCTOR   No.
+    27  PATIENT  No, no no no, just a little bit, yeah I I don't know I mean it's pretty standard diarrhoea, where it's was like a little bit of abdominal pain.
+    28  PATIENT  I threw up once, that was a little worrying, uh.
+    29  DOCTOR   Mm-hmm.
+    30  DOCTOR   Repeat that please, that wasn't clear.
+    31  DOCTOR   What did you say?
+    32  PATIENT  I threw up once, yeah.
+    33  DOCTOR   After that we'd said something.
+    34  PATIENT  Uh, nothing else was worrisome.
+    35  DOCTOR   OK, right, and with the diarrhea, how many times a day are you going to the toilet?
+    36  PATIENT  Uh, four to five.
+    37  DOCTOR   Four to five times, yeah.
+    38  DOCTOR   And is there any?
+    39  DOCTOR   And it's like water?
+    40  DOCTOR   Is it like water or is it just loose?
+    41  PATIENT  Uh, what do you mean?
+    42  DOCTOR   Are you going like water?
+    43  DOCTOR   Or is it just, you know bit, bit of solid stools, bit loose kind of thing?
+    44  PATIENT  It probably depends on the time of day to be honest, .
+    45  DOCTOR   Sure OK.
+    46  DOCTOR   Bit of both and is there any blood or mucus?
+    47  PATIENT  No blood.
+    48  PATIENT  What do you mean mucus?
+    49  DOCTOR   It's like the snotty stuff.
+    50  PATIENT  In the stool?
+    51  DOCTOR   Yeah, it looks like snot .
+    52  PATIENT  No.
+    53  DOCTOR   No, so no mucus, OK. Any fever at all?
+    54  PATIENT  Uh, maybe a little bit, but.
+    55  DOCTOR   Mm-hmm.
+    56  PATIENT  It hasn't been, that in particular hasn't been too worrying.
+    57  DOCTOR   Are you still able to eat, and drink?
+    58  PATIENT  Uh, a little bit of.
+    59  PATIENT  Appetite loss I guess worse than normal, but also not something I've, like I, if that was alone I wouldn't have, reached out.
+    60  DOCTOR   OK.
+    61  DOCTOR   Sure.
+    62  DOCTOR   So but you're you're still able to drink quite a bit yeah?
+    63  DOCTOR   You're drinking plenty.
+    64  PATIENT  Yeah yeah yeah.
+    65  DOCTOR   OK.
+    66  DOCTOR   Excellent.
+    67  PATIENT  Mostly it's been dry and red.
+    68  DOCTOR   OK, and, um, what have you take, have you taken anything so far for the diarrhea?
+    69  PATIENT  Nothing yet.
+    70  DOCTOR   Nothing yet, OK.
+    71  DOCTOR   Anything for the abdominal pain?
+    72  PATIENT  Uh, nothing yet.
+    73  DOCTOR   OK.
+    74  DOCTOR   Right, and any unfortunately we don't have any of your past medical history, is there anything you'd like to say?
+    75  PATIENT  Uh, I.
+    76  PATIENT  Probably I I had asthma.
+    77  DOCTOR   Mm-hmm.
+    78  PATIENT  Um or, or I don't know I guess I still have it.
+    79  DOCTOR   OK and uh, are you, any, uh, anything else other than asthma?
+    80  PATIENT  Uh, my dad had hypertension.
+    81  DOCTOR   OK.
+    82  PATIENT  Has hypertension.
+    83  PATIENT  Had hypertension.
+    84  PATIENT  Yeah he died of bowel cancer ten years ago.
+    85  DOCTOR   Yeah .
+    86  DOCTOR   Ohh dear, OK. Bowel cancer.
+    87  DOCTOR   Ten years ago.
+    88  DOCTOR   And how old was he when he died?
+    89  PATIENT  Uh, sixty-two.
+    90  DOCTOR   K, and um, you mentioned you had asthma, are you using any inhalers at all?
+    91  PATIENT  Yes.
+    92  DOCTOR   Which ones?
+    93  PATIENT  Lexapro.
+    94  DOCTOR   Sorry?
+    95  PATIENT  Lexapro.
+    96  DOCTOR   Laxepro.
+    97  PATIENT  Yes.
+    98  DOCTOR   OK, not heard of it may.
+    99  DOCTOR   Is it like Salbutamol?
+   100  DOCTOR   Is it like a blue colour?
+   101  PATIENT  Yellow.
+   102  DOCTOR   Yellow, OK.
+   103  DOCTOR   I'll have to check that one, not sure.
+   104  DOCTOR   Laxepro.
+   105  DOCTOR   OK. Um, that's fine.
+   106  DOCTOR   Any other medication that you're using?
+   107  DOCTOR   Over the counter, anything at all?
+   108  DOCTOR   OK.
+   109  DOCTOR   Right.
+   110  DOCTOR   Any allergies?
+   111  PATIENT  No.
+   112  PATIENT  Nothing, yeah, nothing.
+   113  DOCTOR   No allergies at all, righty .
+   114  DOCTOR   Fine so, obviously, you know you just have diarrhea it's about four to five times a day.
+   115  DOCTOR   Um, you're still drinking plenty and you look like you're not dehydrated which is a good sign, OK?
+   116  DOCTOR   Um, when we start worrying about diarrhea is if you're going more than eight times a day.
+   117  DOCTOR   That means probably you are, you know, whatever you're eating is going straight through, OK?
+   118  DOCTOR   You still need to drink plenty of water because you're losing a lot of fluids.
+   119  PATIENT  Mmm.
+   120  DOCTOR   OK, when you go to the toilet.
+   121  DOCTOR   Um, things that one would advise is a soft diet.
+   122  DOCTOR   So avoid dairy, fish, meat, eggs, while you're having the diarrhea.
+   123  DOCTOR   Go, sorry?
+   124  PATIENT  Soft .
+   125  PATIENT  What is a soft diet?
+   126  PATIENT  What does that ?
+   127  PATIENT  Like, outside of, not those things, what do you mean by soft?
+   128  DOCTOR   OK, so that will be like crackers, toast, jam, those kind of things that's easily digested.
+   129  DOCTOR   Like what we are good give babies yeah.
+   130  DOCTOR   When they start eating you give, simple food for babies.
+   131  DOCTOR   You don't give eggs or meat the first time they start feeding.
+   132  DOCTOR   So that's the kind of soft diet we're talking about, yeah?
+   133  DOCTOR   Once you are able to, you know keep most of it in, you can start off with some just boiled vegetables and mash.
+   134  DOCTOR   Once you're OK with that for about forty-eight hours then you can start having meat.
+   135  DOCTOR   So just don't have meat once you feel like you're slightly better, because you might go back to square one again, all right?
+   136  PATIENT  What do you mean OK with that diet, like once?
+   137  DOCTOR   Forty-eight hours you're not having any diarrhea, you're fine then you can go and start having meat, egg, fish and all.
+   138  DOCTOR   So that .
+   139  PATIENT  OK, if if the diarrhoea is getting better but isn't getting, or do you want it to go away completely at that point, or if it's like trending upwards?
+   140  DOCTOR   No, no, no preferably just don't because, what why do we say this?
+   141  DOCTOR   It's because it takes much more time for meat to get digested.
+   142  DOCTOR   So because your gut flora, you know, the, the, the bacteria in your gut is not you know as it should be, it takes a bit more effort for one to digest these food.
+   143  DOCTOR   While it doesn't take that much of an effort to, you know digest mash and vegetables.
+   144  DOCTOR   Does that make sense?
+   145  PATIENT  Yes.
+   146  DOCTOR   Yeah?
+   147  DOCTOR   So, um, at the same time you could have some, although you can't milk is not a good idea, yoghurts are a good idea because they are probiotics, it help to build up the normal, um gut, gut bacteria back.
+   148  DOCTOR   OK.
+   149  PATIENT  OK.
+   150  DOCTOR   So those kinda, now, things to look out for, if your diarrhoea doesn't go away in a week's time, or if you're passing blood, we need a stool sample, because that means you you may have , um, some particular bugs that might need treatment with antibiotics.
+   151  PATIENT  OK.
+   152  DOCTOR   OK.
+   153  DOCTOR   If you're again, as I've mentioned previously if you're going about six to eight times a day, that means there's a high chance that, uh, you are, having dehydration and you might need to go into hospital at that point in time.
+   154  DOCTOR   If that happens you get in touch with us again, all right?
+   155  PATIENT  OK.
+   156  DOCTOR   Any questions?
+   157  DOCTOR   You look a bit confused.
+   158  PATIENT  No, that's it.
+   159  DOCTOR   Yeah?
+   160  DOCTOR   OK and also you could get something called Dioralyte over the counter.
+   161  DOCTOR   So, it helps to uh, replenish your, the salts that you've been, that's lost through going to the toilet.
+   162  PATIENT  OK.
+   163  DOCTOR   OK?
+   164  DOCTOR   If you're a bit confused you know you can actually, uh, all this is all recorded in your app.
+   165  DOCTOR   So you can go back.
+   166  DOCTOR   I'll put that all in detail so if, you know I know sometimes it's a bit difficult to process everything, you can go back and read, read the notes.
+   167  PATIENT  Perfect, that's great.
+   168  DOCTOR   Is that OK?
+   169  DOCTOR   All right then, you take care.
+   170  PATIENT  Bye.
+   171  DOCTOR   Bye now, bye bye.
+
+Reference orders: 0

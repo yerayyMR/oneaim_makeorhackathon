@@ -1,0 +1,166 @@
+Conversation 17 of 63 in train (acibench_D2N031_virtscribe_train)
+
+     1  DOCTOR   sophia brown .
+     2  DOCTOR   date of birth , 3/17/1946 .
+     3  DOCTOR   this is a new patient visit .
+     4  DOCTOR   she's here to establish care for a history of dcis .
+     5  DOCTOR   we'll go over the history with the patient .
+     6  DOCTOR   hello , ms. brown .
+     7  PATIENT  hi .
+     8  PATIENT  yes , that's me .
+     9  DOCTOR   wonderful .
+    10  DOCTOR   i'm doctor stewart .
+    11  DOCTOR   it's lovely to meet you .
+    12  PATIENT  you as well .
+    13  DOCTOR   so , you've come to see me today because you had a right breast lumpectomy last year .
+    14  DOCTOR   is that right ?
+    15  PATIENT  yes .
+    16  PATIENT  on january 20th , 2020 .
+    17  DOCTOR   okay .
+    18  DOCTOR   and how have you been since then ?
+    19  DOCTOR   any problems or concerns ?
+    20  PATIENT  no , i'm feeling good .
+    21  PATIENT  i do my self breast exams religiously now and have n't felt anything since .
+    22  DOCTOR   perfect .
+    23  DOCTOR   i want to back up and go over your history so i can make sure everything in your chart is correct and i do n't miss anything .
+    24  DOCTOR   so , i'll tell you what we have in your chart from your other providers and you tell me if anything is wrong or missing .
+    25  DOCTOR   sound good ?
+    26  PATIENT  sounds good .
+    27  DOCTOR   great .
+    28  DOCTOR   so , i have that you were found to have a calcification in your right breast during a mammogram in october 2019 .
+    29  DOCTOR   was that just a normal screening mammogram , or was it done because you felt a lump ?
+    30  PATIENT  it was just a normal one you're supposed to get every so often .
+    31  DOCTOR   i see .
+    32  DOCTOR   and then it looks like you had an ultrasound of your right breast on november 3rd , 2019 , which revealed a mass at the two o'clock position , 11 centimeters from the nipple in the retroareolar region .
+    33  DOCTOR   the report states the mass was point four by two by three centimeters .
+    34  PATIENT  yes , that sounds right .
+    35  PATIENT  hard to remember now , though .
+    36  DOCTOR   yep , definitely .
+    37  DOCTOR   based on those results , they decided to do an ultrasound-guided core needle biopsy on december 5th , 2019 .
+    38  DOCTOR   pathology results during that biopsy came back as grade two , er positive , pr positive , dcis , or ductal carcinoma in situ .
+    39  PATIENT  yes .
+    40  PATIENT  unfortunately .
+    41  DOCTOR   i know .
+    42  DOCTOR   scary stuff .
+    43  DOCTOR   but you had a lumpectomy on january 20th , 2020 , which removed the eight millimeter tumor and margins were negative .
+    44  DOCTOR   the pathology confirmed dcis .
+    45  DOCTOR   looks like they also removed 5 lymph nodes , which , thankfully , were negative for malignancy .
+    46  DOCTOR   that's great !
+    47  PATIENT  yeah , i was definitely very relieved .
+    48  DOCTOR   and your last mammogram was in january 2021 ?
+    49  DOCTOR   and that was normal .
+    50  PATIENT  yes .
+    51  DOCTOR   okay .
+    52  DOCTOR   so , i feel like i have a good grasp of what's been going on with you now .
+    53  DOCTOR   and you're here today to establish care with me so i can continue to follow you and make sure you're doing well , right ?
+    54  PATIENT  yes .
+    55  PATIENT  fingers crossed .
+    56  DOCTOR   definitely .
+    57  DOCTOR   we'll keep a close eye on you and take good care of you .
+    58  PATIENT  okay , sounds good .
+    59  DOCTOR   i have a few more questions for you .
+    60  DOCTOR   when was your last colonoscopy ?
+    61  PATIENT  i had one in 2018 and , if i remember correctly , i had one polyp and that was removed and it was n't cancerous .
+    62  DOCTOR   okay , yes , i see that report now .
+    63  DOCTOR   one polyp in the sigmoid colon which had a benign tubular adenoma .
+    64  DOCTOR   okay .
+    65  DOCTOR   and when was your last menstrual period ?
+    66  PATIENT  gosh .
+    67  PATIENT  it was probably around 30 years ago .
+    68  DOCTOR   okay .
+    69  DOCTOR   do you have children ?
+    70  PATIENT  i do .
+    71  PATIENT  i have five .
+    72  DOCTOR   ah , big family then .
+    73  DOCTOR   that's nice .
+    74  PATIENT  yes .
+    75  PATIENT  and they're all having kids of their own now , so it's getting even bigger .
+    76  DOCTOR   i bet .
+    77  DOCTOR   sounds like fun .
+    78  PATIENT  it is .
+    79  DOCTOR   did you have any other pregnancies that were miscarriages or terminations ?
+    80  PATIENT  really , i did not .
+    81  DOCTOR   okay .
+    82  DOCTOR   so for the record , that's g5 p5 .
+    83  DOCTOR   and now that you're post-menopausal , are you currently or have you ever been on hormone replacement therapy ?
+    84  PATIENT  my primary care doctor gave me the option years ago but i decided against it .
+    85  DOCTOR   okay .
+    86  DOCTOR   and on your review systems form , you indicated that you've not had any recent weight loss or gain , headaches , bone pain , urinary symptoms , or blood in the stools .
+    87  DOCTOR   but you did indicate that you have some back pain , joint pain , and high cholesterol .
+    88  DOCTOR   tell me some more about those .
+    89  PATIENT  okay .
+    90  PATIENT  so i've seen doctors for all of those .
+    91  PATIENT  they've said , excuse me , the back and knee pain are age-related .
+    92  PATIENT  and the cholesterol is a fairly new diagnosis , but i am working on exercise and cutting back on fatty foods to see if i can get it lower without any medication .
+    93  DOCTOR   okay .
+    94  DOCTOR   and your primary care doctor is following you for that , right ?
+    95  PATIENT  that's correct .
+    96  DOCTOR   okay .
+    97  DOCTOR   for medications , i have that you take coq10 , vitamin d , vitamin c , fish oil , and elderberry fruit .
+    98  DOCTOR   is that all right ?
+    99  PATIENT  yes , and that's all .
+   100  DOCTOR   okay .
+>  101  DOCTOR   so for your medical history , it's high cholesterol and stage 0 er/pr positive invasive ductal carcinoma of the right breast .
+   102  DOCTOR   any surgeries other than the lumpectomy ?
+   103  PATIENT  i did have my tubes tied after my last baby , but that's all .
+   104  DOCTOR   okay .
+   105  DOCTOR   and how about family history ?
+   106  PATIENT  my mom had non-hodgkin's lymphoma and my dad had prostate cancer and heart disease , but i think that's it .
+   107  DOCTOR   all right .
+   108  DOCTOR   any family history of breast cancer ?
+   109  PATIENT  none .
+   110  DOCTOR   did any of your children have medical issues or siblings with medical problems ?
+   111  PATIENT  i do not have any siblings and , thankfully , my children are all healthy .
+   112  DOCTOR   wonderful .
+   113  DOCTOR   do you have any history of smoking , illicit drug use , heavy alcohol consumption ?
+   114  PATIENT  no drugs .
+   115  PATIENT  i do drink socially , but never more than that .
+   116  PATIENT  and i used to smoke , but really , everybody did back then and i probably quit about 30 years ago .
+   117  DOCTOR   excellent .
+   118  DOCTOR   i have that you're allergic to penicillin .
+   119  DOCTOR   any other allergies ?
+   120  PATIENT  nope , just penicillin .
+   121  DOCTOR   okay .
+   122  DOCTOR   i think that covers it .
+   123  DOCTOR   hop up here and let me take a look at you .
+   124  DOCTOR   okay , so let's use the normal new patient exam template .
+   125  DOCTOR   only change to make is the breast exam .
+   126  DOCTOR   there are no palpable masses , however , there is skin thickening at the medial inferior aspect of the right breast which may be radiation skin changes .
+   127  DOCTOR   in the result section , note that her ecog performance status today is zero .
+   128  DOCTOR   do you have ... did you have radiation after the lumpectomy ?
+   129  PATIENT  i did .
+   130  PATIENT  we also talked about endocrine therapy , but i decided against that .
+   131  DOCTOR   okay .
+   132  DOCTOR   so your exam looks good , no masses , just some skin changes from that radiation .
+   133  DOCTOR   now , let's go over the plan for you .
+   134  PATIENT  okay , sounds good .
+   135  DOCTOR   as you know , you've had dcis which we'll list in my note as stage zero , er/pr positive , invasive ductal carcinoma of the right breast .
+   136  DOCTOR   your status post-lumpectomy with removal of five lymph nodes that were benign .
+   137  DOCTOR   you also had , um , radiation therapy but declined endocrine therapy .
+   138  DOCTOR   today's clinical examination shows no evidence of recurrence with the dcis or other malignancy and your mammogram in january , 2021 was also negative for recurrence and malignancy .
+   139  DOCTOR   so , based on all of that , we can just continue to observe you .
+   140  PATIENT  okay .
+   141  PATIENT  that sounds great .
+>  142  PATIENT  and when do i come back in to see you ?
+>  143  DOCTOR   in a year , but you should have another mammogram in april of 2022 before you come back to see me .
+   144  PATIENT  okay , i can do that .
+   145  DOCTOR   wonderful .
+   146  DOCTOR   i'm glad to see you doing so well .
+   147  DOCTOR   do you have any questions or concerns i can address for you today ?
+   148  PATIENT  i do n't think so .
+   149  DOCTOR   okay , great .
+   150  DOCTOR   my nurse will be in shortly to discharge you .
+   151  DOCTOR   take care !
+   152  PATIENT  you as well .
+
+Reference orders: 2
+
+1. come back a year
+   type:   followup
+   reason: (not stated)
+   lines:  142, 143
+
+2. mammogram in april of 2022 before you come back to see m
+   type:   imaging
+   reason: stage 0 er/pr positive invasive ductal carcinoma of the right breast
+   lines:  101, 143

@@ -1,0 +1,243 @@
+Conversation 39 of 63 in train (primock57_4_10)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hello, hi, how you doing?
+     3  PATIENT  Hi.
+     4  PATIENT  Good, thank you.
+     5  PATIENT  How are you?
+     6  DOCTOR   Fine thanks, yeah.
+     7  DOCTOR   I'm Joe, I'm one of the doctors at Babylon.
+     8  DOCTOR   Can i just confirm your name please?
+     9  PATIENT  you.
+    10  PATIENT  Um, my name's Lizzy Irvine.
+    11  PATIENT  Um.
+    12  PATIENT  Twenty third of July, nineteen ninety five.
+    13  DOCTOR   Great, thank you, Lizzy.
+    14  DOCTOR   Um, and are you, in a, confidential and comfortable space to talk?
+    15  PATIENT  Yeah.
+    16  PATIENT  Especially on a Friday.
+    17  PATIENT  Comfortable.
+    18  DOCTOR   Great.
+    19  DOCTOR   Um, how can I help?
+    20  PATIENT  Yeah, just for the last couple of days, um, I've been, feeling, um, really sick in my, lower tummy.
+    21  PATIENT  Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty.
+    22  PATIENT  And it's yeah, getting really uncomfortable.
+    23  DOCTOR   OK, so you've been feeling, uh nauseous.
+    24  DOCTOR   Um, and you've had some, pain in your lower tummy?
+    25  DOCTOR   Or you say you've been feeling sick in your lower tummy?
+    26  PATIENT  Yeah, it's more of an ache.
+    27  PATIENT  So, like an ache in my lower tummy.
+    28  PATIENT  And then I, I think feeling hot and sweaty.
+    29  PATIENT  So think it's sickness, but, yeah, bit of an ache.
+    30  DOCTOR   OK.
+    31  DOCTOR   OK.
+    32  DOCTOR   So a bit um.
+    33  DOCTOR   Feeling, hot, sweaty, unwell, for three days.
+    34  DOCTOR   Uh, feeling sick, nausea, um, with an ache in your lower tummy.
+    35  DOCTOR   Any actual vomiting?
+    36  PATIENT  Um, so yeah, no just nauseous, no vomiting yet, luckily.
+    37  PATIENT  And it's only been for a couple of days, but yeah.
+    38  DOCTOR   Two days yeah.
+    39  DOCTOR   OK. Um, and uh, any problems with your waterworks or diarrhoea?
+    40  PATIENT  No, so I'm, I'm going , I'm going to the loo a little bit more often than usual.
+    41  PATIENT  Um, , I drink lots of water, but it does feel like more often.
+    42  DOCTOR   about.
+    43  PATIENT  Um.
+    44  PATIENT  Yeah, like nothing, nothing too out of the ordinary.
+    45  PATIENT  Um, and I was, I was a little bit like um, uh, I don't know constipated I guess, uh.
+    46  PATIENT  About a week ago, but I'm OK now.
+    47  DOCTOR   OK.
+    48  DOCTOR   So you've, bit constipated a week ago.
+    49  DOCTOR   Uh , things uh.
+    50  DOCTOR   You're having regular bowel motions now.
+    51  DOCTOR   You said you had a, bit of, diarrhoea, or a bit of watery, did you say?
+    52  PATIENT  No, it was more like I was just, a little bit bunged up, and then, about a week ago that kinda cleared, and I'm a, normal now.
+    53  DOCTOR   OK. And, you say you're going, you're drinking lots of water.
+    54  DOCTOR   You're going to the toilet more frequently, for a wee, is that?
+    55  PATIENT  Yes, yeah I'd say so.
+    56  PATIENT  I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.
+    57  DOCTOR   Hmm.
+    58  DOCTOR   Any pain when you pass urine?
+    59  PATIENT  Um, no, no pain.
+    60  DOCTOR   No stinging?
+    61  PATIENT  Uh, no.
+    62  PATIENT  Just , it seems, normal yeah.
+    63  DOCTOR   OK, and um, and sort of no foul smelling urine, or anything like that?
+    64  PATIENT  Um, no, nothing, nothing I can think of, no.
+    65  DOCTOR   You having, you're saying you, you're going a bit more frequently.
+    66  DOCTOR   And are you having to go with urgency, to the toilet, for a wee?
+    67  PATIENT  No, there's no urgency.
+    68  PATIENT  Um, yeah, no pain or urgency.
+    69  PATIENT  Just, yeah, peeing quite frequently, but it's all seeming normal.
+    70  PATIENT  Yeah, I probably wouldn't have, thought of, it being, linked but, yeah.
+    71  DOCTOR   OK.
+    72  DOCTOR   All right so you're.
+    73  DOCTOR   Um, so the main symptom is feeling sick, uh with this.
+    74  DOCTOR   Uh, and you've been feeling bunged up, and this this sort of, pain in your tummy.
+    75  DOCTOR   Just to ask a few more question about the pain in your tummy.
+    76  DOCTOR   Is it, how would you describe the pain?
+    77  PATIENT  Um, it's.
+    78  PATIENT  Yeah, it's like below my belly button.
+    79  PATIENT  Um, it's, it's aching.
+    80  PATIENT  Um, it does make me feel nauseous.
+    81  PATIENT  Um.
+    82  PATIENT  Yeah, so it's kinda more like a, I guess like an, an, a, a dull ache.
+    83  PATIENT  Um, just below the belly button, kind of, yeah, here.
+    84  DOCTOR   Um, and it's, it, is it constant?
+    85  DOCTOR   Or is it coming and going?
+    86  PATIENT  Um, it's, yeah it's, feeling pretty constant, over the last couple of day.
+    87  PATIENT  It.
+    88  DOCTOR   Um, and just need to ask a few questions about, uh, your periods and stuff.
+    89  DOCTOR   Uh, any chance you could be pregnant at the moment?
+    90  PATIENT  Um.
+    91  PATIENT  Ooh, I don't know.
+    92  PATIENT  Um, probably not, I don't think so.
+    93  PATIENT  I'm very careful.
+    94  DOCTOR   sexually active at the moment?
+    95  PATIENT  Yes, yeah.
+    96  DOCTOR   And, um, .
+    97  PATIENT  You mentioned about periods.
+    98  PATIENT  I did notice a bit of, um.
+    99  PATIENT  I don't know it's like , not necessarily like spotting, but in like, in my, my pee is like a little, I suppose.
+   100  PATIENT  I think I thought it was my period, it's like a little bit, pink.
+   101  DOCTOR   In your pee, did you say?
+   102  DOCTOR   Your, so your pee is slightly red?
+   103  DOCTOR   Or slightly pink?
+   104  PATIENT  But I am kind of like due, on my, didn't know if that was like, yeah, a part of it.
+   105  DOCTOR   OK.
+   106  DOCTOR   So, when was your last menstrual period?
+   107  PATIENT  Um, around a month ago, yeah, three and a, three and a bit weeks ago.
+   108  DOCTOR   Ah, OK. Um, so it's three .
+   109  DOCTOR   And, uh, did you say?
+   110  DOCTOR   So you're sexually active, you're using contraception?
+   111  DOCTOR   And what?
+   112  PATIENT  Mm-hmm, yeah.
+   113  PATIENT  I've got the arm, the implants.
+   114  DOCTOR   Um.
+   115  DOCTOR   And.
+   116  DOCTOR   Uh, , one sexual partner?
+   117  DOCTOR   Um, a regular, regular boyfriend or?
+   118  PATIENT  Yeah.
+   119  PATIENT  Yep.
+   120  DOCTOR   Um.
+   121  DOCTOR   , to go back to your symptom of, uh, constipation.
+   122  DOCTOR   Can I just clarify, when was the last time you had a bowel motion?
+   123  PATIENT  Uh, yesterday.
+   124  DOCTOR   OK, and, uh, do you feel like, you, are still quite bunged up at the moment?
+   125  PATIENT  Uh, no it seems to have cleared up.
+   126  PATIENT  So I was, about a week ago, but I'm OK, OK now, the last few days.
+   127  PATIENT  Yeah, I K.
+   128  DOCTOR   OK, all right.
+   129  DOCTOR   So you, just to sort of confirm your symptoms.
+   130  DOCTOR   Um, you're feeling sort of sick, nauseous, with tummy pain, which is fairly constant.
+   131  DOCTOR   Um, how, , did the tummy pain come on suddenly or gradually?
+   132  PATIENT  Um, it's only been for the last two days.
+   133  PATIENT  Um, so I guess yeah, quite recently.
+   134  DOCTOR   OK.
+   135  DOCTOR   So it's, it's come on gradually, has it?
+   136  PATIENT  Yeah.
+   137  DOCTOR   Not a sudden onset?
+   138  DOCTOR   OK, and uh, your last menstrual period was just three and a bit weeks ago.
+   139  DOCTOR   Um, and you, but you say you've had some .
+   140  DOCTOR   A little bit of spotting, possibly before um, in-between periods, or recently.
+   141  PATIENT  Yeah, and the last kind of week or so, yeah, the last couple of days really.
+   142  PATIENT  But, because I was due on.
+   143  PATIENT  Yeah, I, I think.
+   144  PATIENT  Yeah, just the last couple of days.
+   145  DOCTOR   OK, and, but you're expecting your period soon?
+   146  PATIENT  Yes, yeah.
+   147  DOCTOR   Sure.
+   148  DOCTOR   Um.
+   149  DOCTOR   OK, and just to ask a few questions.
+   150  DOCTOR   Are you, uh, do you have any other medical, uh, problems?
+   151  DOCTOR   Um, that I need to be aware of?
+   152  PATIENT  Uh.
+   153  DOCTOR   Don't .
+   154  PATIENT  I'm um, allergic to Amoxicillin.
+   155  DOCTOR   Allergic to Amoxicillin.
+   156  DOCTOR   Um, but no other medical problems, that you?
+   157  PATIENT  No, not that I'm aware of.
+   158  DOCTOR   Any drug allergies?
+   159  DOCTOR   Ohh, you mentioned Amoxicillin, but anything else?
+   160  PATIENT  No, that's it.
+   161  DOCTOR   Um, and, do you take any medications at the moment?
+   162  PATIENT  Um, no, no medications, but I'm on the implants.
+   163  PATIENT  I think it's called um, Implanon.
+   164  DOCTOR   Implanon, yeah sure.
+   165  DOCTOR   OK.
+   166  DOCTOR   Uh, do you smoke?
+   167  PATIENT  Or something.
+   168  PATIENT  No.
+   169  DOCTOR   OK, and uh, do you live with, uh, alone?
+   170  DOCTOR   With your partner?
+   171  PATIENT  With my boyfriend.
+   172  DOCTOR   With your boyfriend.
+   173  DOCTOR   And, um, any other medical, uh sorry, any, uh, diseases run in your, run in your family?
+   174  PATIENT  Um.
+   175  PATIENT  Not any that.
+   176  PATIENT  Spring to mind in my immediate family.
+   177  PATIENT  Um, my brother is a type one diabetic.
+   178  DOCTOR   Sure.
+   179  DOCTOR   great so, um, is there anything that you're particularly concerned about with, um, this nausea, and uh, the constipation?
+   180  PATIENT  Um, I don't know it just a really, like really horrible ache.
+   181  PATIENT  Um.
+   182  PATIENT  And I'm nauseous, hot, sweaty, feeling, I'm not really sure.
+   183  DOCTOR   Mmm.
+   184  PATIENT  I, yeah, why it's happening, um.
+   185  PATIENT  the last couple of days, that's probably all that's.
+   186  DOCTOR   yeah.
+   187  DOCTOR   Any.
+   188  PATIENT  Yeah, it's getting uncomfortable.
+   189  DOCTOR   Yeah.
+   190  DOCTOR   Anything that you'd hoped, particularly, to get out of having this consultation?
+   191  PATIENT  Anything , sorry?
+   192  DOCTOR   was there anything that you'd hoped to, get out of having this specific consultation?
+   193  DOCTOR   Other than a diagnosis, and getting better, and, you know, being on the right track to, to, feeling better?
+   194  PATIENT  Yeah, I know that's kind of, I just wanna, um, get back .
+   195  DOCTOR   Get to normal, yeah.
+   196  PATIENT  but a bit more .
+   197  DOCTOR   Yeah, sure, sure.
+   198  DOCTOR   OK, um, so, and then finally.
+   199  DOCTOR   I, I didn't ask you, do you have any discharge, or anything like that, from down below?
+   200  PATIENT  Uh, no, no, no discharge.
+   201  DOCTOR   No discharge.
+   202  DOCTOR   OK.
+   203  DOCTOR   All right.
+   204  DOCTOR   So, um, I , I, I think, uh.
+   205  DOCTOR   This could be a few different things.
+   206  DOCTOR   It could just be simple constipation.
+   207  DOCTOR   Uh, you mentioned that you were bunged up, but you did go yesterday.
+   208  DOCTOR   So it's, um, and your, your bowel habits, that you've been going regularly.
+   209  DOCTOR   Uh, but you did mention that you were bunged up.
+   210  DOCTOR   Um, but there could be a few other things going on.
+   211  DOCTOR   I would quite like to, uh, see you to do some further, to do an examination, and to do some, some tests as well.
+   212  DOCTOR   Um, we need to definitely rule out pregnancy, with you.
+   213  DOCTOR   And possibly, um, do some other examinations or, or further tests.
+   214  DOCTOR   So, would you be happy to actually see a GP face-to-face, um, soon?
+   215  DOCTOR   Today, ideally.
+   216  PATIENT  Yes, yeah.
+   217  DOCTOR   Yeah?
+   218  PATIENT  Sure, I can make time.
+   219  DOCTOR   Are you, and you're feeling hot, hot and, sweaty.
+   220  DOCTOR   Have you been feeling, um, light-headed at all?
+   221  DOCTOR   Or like you're going to faint?
+   222  PATIENT  No, no, not like I'm gonna faint.
+   223  DOCTOR   OK.
+   224  DOCTOR   Right well, we're just sort of, timing out, running out of time a little bit.
+   225  DOCTOR   But, um, I'd really like to see you, uh, for some more, uh, examination, investigations.
+   226  DOCTOR   If in the meantime um, between now and, and me, sort or a GP seeing you, you feel worse in any way, you get light-headed.
+   227  DOCTOR   Um, you, uh, uh you have, you develop any symptoms which are concerning to you.
+   228  DOCTOR   Um, then I think you should take them quite seriously, and, and see somebody more urgently if possible.
+   229  DOCTOR   Um, OK. Is that, uh, , was there anything else that you wanna talk about right now?
+   230  DOCTOR   I'm glad we got the ball rolling with this, and uh, we can , um, sort of see you again, to take this a little bit further.
+   231  PATIENT  Mm-hmm.
+   232  DOCTOR   OK.
+   233  PATIENT  Yeah, thank you, really appreciate that.
+   234  DOCTOR   OK.
+   235  DOCTOR   All right.
+   236  DOCTOR   Thanks for your time.
+   237  DOCTOR   OK.
+   238  PATIENT  cheers, bye.
+   239  DOCTOR   Thanks, bye.
+
+Reference orders: 0

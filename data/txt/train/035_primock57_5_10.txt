@@ -1,0 +1,181 @@
+Conversation 35 of 63 in train (primock57_5_10)
+
+     1  DOCTOR   Hi there.
+     2  DOCTOR   It's Doctor Smith from Babylon.
+     3  DOCTOR   Can you confirm your name, date of birth, and your home address, please?
+     4  PATIENT  Um, it's .
+     5  DOCTOR   .
+     6  DOCTOR   Um, I can't hear you at the moment actually.
+     7  DOCTOR   Could you turn it up, the, volume up?
+     8  PATIENT  Uh, can you hear me better now?
+     9  DOCTOR   .
+    10  DOCTOR   Yeah, that's better.
+    11  DOCTOR   Thank you.
+    12  PATIENT  Um, OK.
+    13  PATIENT  Sorry about that.
+    14  DOCTOR   Are you in a private place you can have a consultation?
+    15  PATIENT  Uh, yes.
+    16  DOCTOR   What can I do for you today?
+    17  PATIENT  Um, I've been having this, blinding headache for a few days.
+    18  PATIENT  Um, and it's like, really bothering me and , I find it very hard to focus or, like I can't even go to work.
+    19  DOCTOR   OK, and any headaches in the past before this?
+    20  PATIENT  Not really just they're, on and off.
+    21  PATIENT  Um, I recently had a, a one for like two days, um, but it just went away with Ibuprofen, so nothing like, more, longer than two days before.
+    22  DOCTOR   So, how did this start?
+    23  PATIENT  Um, it just started all of a sudden.
+    24  PATIENT  I woke up one morning with a headache, and that was three days ago, and I just keep having it.
+    25  PATIENT  Doesn't really go away with Ibuprofen either, I try that, but it just.
+    26  PATIENT  It gets a little bit better but like, doesn't go away.
+    27  DOCTOR   OK, and whereabouts in your head is the pain?
+    28  PATIENT  Um, it's kind of all over but, I feel like over my right eye, it's um bit, stronger.
+    29  DOCTOR   OK. Any problems with your vision?
+    30  DOCTOR   Or, any problems tolerating the light?
+    31  PATIENT  Um, lights definitely make me more sensitive.
+    32  PATIENT  Like, um, I don't really, like strong lights.
+    33  PATIENT  Um, and um, yeah, vision I think, I get this, shooting light sometimes.
+    34  PATIENT  Um, not sure how to explain it.
+    35  PATIENT  Just a bit of um, weird kind of vision.
+    36  DOCTOR   OK, and um, any, any nausea or vomiting?
+    37  PATIENT  Uh, no, feeling a bit sick, but no vomiting.
+    38  DOCTOR   Any tingling?
+    39  DOCTOR   Or numbness?
+    40  DOCTOR   Or weakness anywhere?
+    41  PATIENT  Um, no.
+    42  DOCTOR   Any change in your smell or taste?
+    43  PATIENT  No, none at all.
+    44  DOCTOR   Um, and, in the past, when you've had headaches, what have they been like?
+    45  PATIENT  Um, I was sick but I had no more headache, it's just um, a bit of a pressure, in between my eyes, um.
+    46  PATIENT  But nothing major.
+    47  DOCTOR   OK, and, with, with this, has it been there all the time?
+    48  DOCTOR   Or is it coming and going?
+    49  PATIENT  Kinda all the time.
+    50  PATIENT  Um, so when I take Ibuprofen it gets a bit better, so it's a bit, like less um, it, it bothered me less, but then I still have it, it's still there.
+    51  DOCTOR   Um, and what would you say, the severity is?
+    52  DOCTOR   If, if ten is the worst pain you've ever had, and zero is nothing, what would you say the pain is like?
+    53  PATIENT  I guess it's mostly, eight, and then it kinda comes down to maybe a five.
+    54  DOCTOR   OK, and what about at night-time, are you able to fall asleep?
+    55  PATIENT  Um, yeah, I'm, sleeping well.
+    56  DOCTOR   Is it waking you up in the night-time?
+    57  PATIENT  No, no, no.
+    58  PATIENT  But I can wake up with it in the morning.
+    59  DOCTOR   OK. Any worse when you change position, or bend over, or cough, or anything like that?
+    60  PATIENT  Mmm.
+    61  PATIENT  Sometimes when I stand up, quickly I get a bit of a, stabbing pain.
+    62  PATIENT  Um, or if I throw my head like, it I kind of feel like something is moving inside.
+    63  DOCTOR   OK. And have you had any, uh, eye checks recently?
+    64  PATIENT  Um, yeah, actually had one recently and, nothing changed my vision.
+    65  DOCTOR   OK. And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses?
+    66  DOCTOR   Any cough or flem?
+    67  PATIENT  No, no.
+    68  DOCTOR   No.
+    69  DOCTOR   Any, any nose bleeds, or coughing up any blood or anything?
+    70  PATIENT  No.
+    71  DOCTOR   And just recently, have you been well, or have you had any general problems?
+    72  DOCTOR   Any change in your weight?
+    73  DOCTOR   Or, tiredness, lack of energy, anything like that?
+    74  PATIENT  Um, no change of weight, maybe um, lack of energy but it might be because, I'm just having these headaches.
+    75  PATIENT  so I'm find it quite difficult to go through my daily activities , you know when you have this constant headache.
+    76  DOCTOR   Have you been at work recently?
+    77  PATIENT  Um, I work from home but, couldn't really manage to, do it all the time.
+    78  PATIENT  So sometimes I just took a day off.
+    79  DOCTOR   So, you've been, you've had a headache for three days.
+    80  DOCTOR   , how many days have you missed off work?
+    81  PATIENT  Um, so I worked from home all these three days and, um.
+    82  PATIENT  First day I worked from home and then, um, the second I just took the whole day off.
+    83  PATIENT  And, today I just tried to work from home the first half of the day but, I, I just stopped in the morning 'cause, I couldn't focus.
+    84  DOCTOR   OK. And, any other, medical problems in the past?
+    85  PATIENT  Um, I think I only had a, a pain, um, when I was younger but, no causes found and that went away, but that's, the only thing I know of.
+    86  DOCTOR   OK. Have you been abroad recently at all?
+    87  PATIENT  No.
+    88  DOCTOR   Do you take any medications?
+    89  PATIENT  Um, just the pill.
+    90  DOCTOR   Which one?
+    91  PATIENT  Um, .
+    92  DOCTOR   And when did you start that?
+    93  PATIENT  Um, about a year ago.
+    94  DOCTOR   Any side effects with that?
+    95  PATIENT  Uh, no I don't think so.
+    96  DOCTOR   Have you noticed any, any um, increased frequency of headaches since you started that?
+    97  PATIENT  Um, no, , these headaches just very recently, but nothing um, but nothing really changes.
+    98  DOCTOR   OK. And when you'd , when you've had, when you described your headaches in the past, you said they were just general.
+    99  DOCTOR   Did you have any visual symptoms?
+   100  DOCTOR   Flashing lights?
+   101  DOCTOR   Nausea, vomiting with them?
+   102  PATIENT  No.
+   103  PATIENT  No, no.
+   104  PATIENT  No nothing, none of those.
+   105  DOCTOR   Have you had your blood pressure checked recently with your pill?
+   106  PATIENT  Um, yeah, I had it checked in the pharmacy when I got the pill, and they say it was normal.
+   107  DOCTOR   And when was that?
+   108  PATIENT  Uh, a year ago.
+   109  DOCTOR   OK. Um, and any allergies to anything?
+   110  PATIENT  No.
+   111  DOCTOR   And who do you live with at home?
+   112  PATIENT  Sorry?
+   113  DOCTOR   Who do you live with at home?
+   114  PATIENT  Uh, just by myself.
+   115  DOCTOR   OK. And do you smoke?
+   116  PATIENT  Uh, no.
+   117  DOCTOR   Do you drink any alcohol regularly?
+   118  PATIENT  Yeah.
+   119  DOCTOR   How much in a normal week do you think?
+   120  PATIENT  Um, probably like, three , once a week.
+   121  DOCTOR   .
+   122  DOCTOR   OK. And do you take any other drugs at all?
+   123  PATIENT  Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.
+   124  DOCTOR   OK.
+   125  DOCTOR   Um.
+   126  DOCTOR   So, uh, I mean it's obviously the first time you've had such a bad headache.
+   127  DOCTOR   And you said you'd had some altered light in front of your eyes as well?
+   128  PATIENT  Yeah.
+   129  DOCTOR   But you haven't had a high temperature.
+   130  DOCTOR   Have you checked your temperature?
+   131  PATIENT  Uh, no I didn't, I don't really feel, feverish or anything.
+>  132  DOCTOR   OK. Um, I mean it, it, it could possibly be a migraine type headache.
+   133  DOCTOR   But, the fact it's still ongoing for three days, we probably should, book you into an appointment to get an examination.
+   134  DOCTOR   Um, obviously , if it settles, in the meantime then, we can cancel that.
+   135  DOCTOR   But we should do a neurological examination, look at the back of your eyes as well.
+   136  PATIENT  OK.
+   137  DOCTOR   Um, in terms of medication, I can prescribe you something, similar to Ibuprofen, but a bit stronger which you can take instead of Ibuprofen.
+>  138  DOCTOR   And you can also take Paracetamol at the same time.
+   139  PATIENT  OK.
+   140  DOCTOR   So if you're happy to book a, , appointment with us, with the support line, for us to do a full examination.
+>  141  DOCTOR   And start, the medication which I prescribe to you, take it with food.
+   142  DOCTOR   If, if you're, you said that when you go to bed your headache's, OK, and not waking you up in the night-time.
+   143  PATIENT  Yeah it's not, um but, you mentioned migraine and that um, reminded that, my mum, suffers from, like she has migraines, um.
+   144  DOCTOR   OK. Any other family history of medical problems?
+   145  PATIENT  Um, no I think that's it, but I know that my mum like, she has quite bad migraines, she's like, has the vomiting and everything, .
+   146  DOCTOR   OK that's fine.
+   147  DOCTOR   Um, I mean if, if in the meantime before your appointment your, headache is getting unbearable, getting worse or changing.
+   148  DOCTOR   Then , um, if it's that bad, then you should go to A and E and have an examination.
+   149  DOCTOR   Um, , you can call us for further advice on that.
+   150  PATIENT  OK.
+   151  PATIENT  Mm-hmm, OK.
+   152  DOCTOR   And when, when you have a, an examination with us, we'll check your blood pressure as well.
+   153  DOCTOR   Just to, make sure your pill's still appropriate for you, because sometimes if we, if we do think it's a migraine, then you would have to change your pill.
+   154  DOCTOR   If you've had these flashing lights, and things like that.
+   155  PATIENT  OK, .
+   156  PATIENT  Is there anything in the pill that can cause it?
+   157  PATIENT  Or is it?
+   158  DOCTOR   Well , some , so that pill if you were having , regular migraines with um, flashing lights, or , other symptoms.
+   159  DOCTOR   It wouldn't be suitable to stay on that pill, particularly, we'd have to change it to something else.
+   160  PATIENT  All right.
+   161  DOCTOR   But you can carry on with that for the moment.
+   162  PATIENT  OK.
+   163  DOCTOR   Have you got any other questions?
+   164  PATIENT  Um, so will you like, um, send me a referral to a specialist, or do I have to to confirm?
+   165  DOCTOR   Uh.
+   166  DOCTOR   Yeah, if you book an appointment with the support team, then we can do a full examination then.
+   167  PATIENT  OK.
+   168  PATIENT  Perfect.
+   169  DOCTOR   All right then.
+   170  DOCTOR   Take care.
+   171  PATIENT  Thank you very much.
+   172  DOCTOR   Bye.
+
+Reference orders: 1
+
+1. Paracetamol take it with food.
+   type:   medication
+   reason: could possibly be a migraine type headache.
+   lines:  132, 138, 141

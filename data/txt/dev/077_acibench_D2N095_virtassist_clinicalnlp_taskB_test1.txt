@@ -1,0 +1,147 @@
+Conversation 77 of 100 in dev (acibench_D2N095_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hi , cheryl .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm doing well .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm doing well .
+     6  DOCTOR   so i know the nurse told you a little bit about dax .
+     7  DOCTOR   i'd like to tell dax about you .
+     8  PATIENT  okay .
+>    9  DOCTOR   cheryl is a 34-year-old female with a past medical history significant for hypertension , who presents today with back pain .
+    10  DOCTOR   cheryl , what happened to your back ?
+    11  PATIENT  so i've been walking a lot lately .
+    12  PATIENT  i've been walking to ... 30 minutes to an hour or so a day .
+    13  PATIENT  and all of a sudden , um , when i was walking , my , um , back just kind of seized up on me .
+    14  PATIENT  and i do n't really know what it was .
+    15  PATIENT  maybe i was going a little bit faster .
+    16  PATIENT  but it just all kind of clenched .
+    17  DOCTOR   okay .
+    18  DOCTOR   so you felt like , maybe like a spasm or something like that ?
+    19  PATIENT  yeah .
+    20  DOCTOR   okay .
+    21  DOCTOR   and how many days ago was that ?
+    22  PATIENT  that was about six days ago now .
+    23  DOCTOR   okay .
+    24  DOCTOR   and what have you taken for the pain ?
+    25  PATIENT  i've been taking ibuprofen .
+    26  PATIENT  um , and then i've been putting some heat on it .
+    27  PATIENT  but it's still pretty stiff .
+    28  DOCTOR   okay .
+    29  DOCTOR   all right .
+    30  DOCTOR   um , and did you have any trauma before that happened ?
+    31  DOCTOR   were you doing anything strenuous like crossfit or lifting boxes or anything like that before you went for , for the walk ?
+    32  PATIENT  i have been lifting more , um , probably around three times a week .
+    33  PATIENT  so i do n't know if it was because i was doing deadlifts that day and then walked .
+    34  DOCTOR   okay .
+    35  PATIENT  um , maybe i was using my back more than my legs .
+    36  DOCTOR   okay .
+    37  DOCTOR   all right .
+    38  DOCTOR   and was it any particular area in your back ?
+    39  DOCTOR   was it the lower back ?
+    40  PATIENT  yeah , it was .
+    41  DOCTOR   okay .
+    42  DOCTOR   on one side versus the other ?
+    43  PATIENT  um , kind of both equally .
+    44  DOCTOR   okay .
+    45  DOCTOR   all right .
+    46  DOCTOR   and any numbing or tingling in your legs or your feet ?
+    47  PATIENT  no , i have n't felt anything like that .
+    48  DOCTOR   okay .
+    49  DOCTOR   any weakness in your lower extremities ?
+    50  PATIENT  no .
+    51  DOCTOR   okay .
+    52  DOCTOR   all right .
+    53  DOCTOR   and then in terms of your blood pressure , how are you doing ?
+    54  PATIENT  so i got that cuff that you suggested the ... our ... the last visit , and i've been doing readings at home .
+    55  PATIENT  and that's been looking great , too .
+    56  PATIENT  i've been watching my diet .
+    57  PATIENT  again , my boyfriend's been great and dieting with me so i do n't have to do it alone .
+    58  PATIENT  and everything's been good .
+    59  DOCTOR   okay .
+    60  DOCTOR   excellent .
+    61  DOCTOR   and you're taking the lisinopril ?
+    62  PATIENT  yes .
+    63  DOCTOR   okay .
+    64  DOCTOR   wonderful .
+    65  DOCTOR   okay .
+    66  DOCTOR   so i know you did a review of systems sheet with the nurse , and i know you endorse , you know , this back pain .
+    67  DOCTOR   um , do you have any other symptoms ?
+    68  DOCTOR   fever , chills , congestion , cough , chest pain , shortness of breath ?
+    69  PATIENT  i have a little bit of nasal congestion , but that's just from my seasonal allergies .
+    70  DOCTOR   okay .
+    71  DOCTOR   all right .
+    72  DOCTOR   well , let's go ahead .
+    73  DOCTOR   i want to do a quick physical exam on you .
+    74  PATIENT  okay .
+    75  DOCTOR   okay ?
+    76  DOCTOR   hey , dragon , show me the vital signs .
+    77  DOCTOR   so good- you know , here in the office , your vital signs look great .
+    78  DOCTOR   your blood pressure's really well controlled , which is good .
+    79  DOCTOR   so that's a good job .
+    80  DOCTOR   so i'm going to take a listen to your heart and lungs .
+    81  DOCTOR   i'm going to examine your back , and i'm going to let you know what i find .
+    82  DOCTOR   okay ?
+    83  PATIENT  okay .
+    84  DOCTOR   okay .
+    85  DOCTOR   all right .
+    86  DOCTOR   so on physical examination , you know , everything looks good .
+    87  DOCTOR   you know , on your heart exam , i do hear that slight two out of six systolic ejection murmur , but you've had that before .
+    88  DOCTOR   that seems stable to me .
+    89  DOCTOR   on your back exam , you do have some pain to palpation on the right lateral aspect of your lumbar spine , and you do have pain with flexion and extension as well , and you have a negative straight leg raise .
+    90  DOCTOR   so what does that mean ?
+    91  DOCTOR   so we're going to go over that .
+    92  DOCTOR   okay ?
+    93  DOCTOR   let's ... let me look at some of your results , though , first .
+    94  DOCTOR   okay ?
+    95  PATIENT  okay .
+    96  DOCTOR   we did an x-ray before you saw me , so let's look at that .
+    97  DOCTOR   hey , dragon , show me the back x-ray .
+    98  DOCTOR   so looking here at this x-ray of the lumbar spine , everything looks good .
+    99  DOCTOR   there's good boney alignment .
+   100  DOCTOR   there's no obvious fracture , you know , which is not surprising based on your history .
+   101  DOCTOR   okay ?
+   102  PATIENT  hmm .
+   103  DOCTOR   hey , dragon , show me the labs .
+   104  DOCTOR   and your labs that we did before you came in all look great .
+   105  DOCTOR   there's no elevated white blood cell count .
+   106  DOCTOR   there's no signs of infection .
+   107  DOCTOR   again , those are all really good .
+   108  DOCTOR   okay ?
+   109  DOCTOR   so let me go over with you about my assessment and my plan for you .
+>  110  DOCTOR   so for your first problem , this back pain , i think you have a lumbar strain , and , you know , that might've happened , you know , lifting something or exercising .
+>  111  DOCTOR   and so what i want to do is prescribe meloxicam , 15 milligrams once a day .
+   112  DOCTOR   uh , i want you ... you can ice the area , and you can also apply heat sometimes as well .
+   113  DOCTOR   um , you know , i'm going to refer you to physical therapy just to do some strengthening exercises of your back , um , because i do want you to continue to be able to work out and exercise .
+   114  DOCTOR   okay ?
+   115  PATIENT  okay .
+   116  DOCTOR   and for your last problem , your high blood pressure , again , everything looks great here .
+   117  DOCTOR   um , you know , i think you're doing a really good job with that as well .
+   118  DOCTOR   i want you to continue on the lisinopril , 10 milligrams a day .
+   119  DOCTOR   and then , uh , let me know if you notice any increases in your blood pressure readings .
+   120  DOCTOR   okay ?
+   121  PATIENT  okay .
+   122  DOCTOR   do you need a refill of the lisinopril ?
+   123  PATIENT  yes , i do , actually .
+   124  DOCTOR   okay .
+   125  DOCTOR   hey , dragon ?
+>  126  DOCTOR   order lisinopril 10 milligrams po daily .
+   127  DOCTOR   okay .
+   128  DOCTOR   uh , so the nurse will be in soon , and she'll get you checked out .
+   129  DOCTOR   okay ?
+   130  PATIENT  okay .
+   131  DOCTOR   all right .
+   132  DOCTOR   hey , dragon ?
+   133  DOCTOR   finalize the note .
+
+Reference orders: 2
+
+1. meloxicam 15 milligrams once a day
+   type:   medication
+   reason: back pain
+   lines:  110, 111
+
+2. lisinopril 10 milligrams po daily
+   type:   medication
+   reason: hypertension
+   lines:  9, 126

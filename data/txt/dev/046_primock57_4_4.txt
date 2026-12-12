@@ -1,0 +1,162 @@
+Conversation 46 of 100 in dev (primock57_4_4)
+
+     1  DOCTOR   Hi.
+     2  PATIENT  Hi.
+     3  DOCTOR   Hi.
+     4  DOCTOR   How are you?
+     5  PATIENT  Uh, , yeah.
+     6  PATIENT  I'm all right, thanks.
+     7  PATIENT  Um, though, I'm actually feeling a bit wheezy.
+     8  DOCTOR   OK. My name is Doctor .
+     9  PATIENT  Like .
+    10  DOCTOR   I'm one of that work for Babylon.
+    11  DOCTOR   Can I confirm your name and date of birth, please?
+    12  PATIENT  Uh, yeah.
+    13  PATIENT  My, my name is, um, uh, Tina Smith.
+    14  PATIENT  And, I'm forty years old.
+    15  DOCTOR   OK. And, are you in a space that's quiet and private?
+    16  PATIENT  Uh, yeah, yeah, yeah.
+    17  PATIENT  I'm just, I'm .
+    18  DOCTOR   OK. And, you mentioned that you are wheezy.
+    19  PATIENT  Mm-hmm.
+    20  DOCTOR   Can you tell me a little bit more about that?
+    21  PATIENT  Yeah.
+    22  PATIENT  So, um, it started, like, about two days ago.
+    23  PATIENT  Um, I don't know if it's because, you know, I was, like, cleaning the house.
+    24  PATIENT  And, like, um, all this dust came out of the, the carpet.
+    25  PATIENT  And, you know, I've always thought that maybe I've got, uh, an allergy to, like, dust.
+    26  PATIENT  Um, I think so.
+    27  PATIENT  So, if it was triggered by
+    28  PATIENT  Um, you know, two days later.
+    29  PATIENT  Still not gonna be better.
+    30  PATIENT  So.
+    31  PATIENT  Um, just getting a little bit worried about it now.
+    32  DOCTOR   OK.
+    33  DOCTOR   So, you were cleaning the house two days ago.
+    34  DOCTOR   And, that's when it first started?
+    35  PATIENT  Uh, yeah.
+    36  PATIENT  That's right.
+    37  DOCTOR   Did the wheezing start suddenly, or was it gradual?
+    38  PATIENT  Uh, so, it started after maybe, uh, an hour or so .
+    39  DOCTOR   And, has it got worse over the past two days?
+    40  PATIENT  Yeah.
+    41  PATIENT  So, it get's a bit worse, um, at night, I find.
+    42  DOCTOR   OK.
+    43  DOCTOR   And, have you taken anything for the wheeze?
+    44  PATIENT  Uh, no.
+    45  PATIENT  No, I haven't actually.
+    46  DOCTOR   OK. And so, and the wheeze has been getting worse.
+    47  DOCTOR   And, today you're particularly worried.
+    48  DOCTOR   Is it because you're finding it hard to breathe or finding it hard to talk?
+    49  PATIENT  Yeah, yeah.
+    50  PATIENT  A bit of both actually.
+    51  PATIENT  So, um, I'm feeling like a little bit, uh, uh, short of breath.
+    52  DOCTOR   OK.
+    53  PATIENT  Um, and, actually, when I'm, you know, talking, um, to my friends, I start finding that, uh, sometimes, um, I'm unable to , complete my sentences.
+    54  DOCTOR   OK.
+    55  PATIENT  Um, it can, it can get really bad, yeah.
+    56  DOCTOR   And, when you can breathe, and you take a deep breath, do you notice any pain?
+    57  PATIENT  Um.
+    58  PATIENT  Mmm, no, no.
+    59  PATIENT  No pain.
+    60  DOCTOR   OK. And, have you noticed yourself feeling dizzy or the rooms spinning more than normal?
+    61  PATIENT  Uh, no.
+    62  PATIENT  No dizziness.
+    63  PATIENT  Uh, none of that.
+    64  DOCTOR   OK. And, have you been eating and drinking OK, particularly water?
+    65  PATIENT  Yeah, yeah.
+    66  PATIENT  I think I'm having, like, you know, four or five glasses a day.
+    67  PATIENT  Yeah.
+    68  DOCTOR   OK. And, are you normally fit and well?
+    69  DOCTOR   Or do you have any other medical problems?
+    70  PATIENT  Um.
+    71  PATIENT  Well, actually, uh, I used to have, like, a bit of, um, asthma, uh, as a child.
+    72  PATIENT  Um, and, also in the summer I sometimes get, um, hay fever.
+    73  DOCTOR   And, when you get hay fever, do you take any medications for it?
+    74  PATIENT  Uh.
+    75  PATIENT  Not really.
+    76  DOCTOR   OK.
+    77  DOCTOR   And, your asthma, did it resolve when you were a child?
+    78  PATIENT  Uh, I think mostly, yeah.
+    79  PATIENT  I mean, sometimes when I, um, run for, like, long periods, it can, it can start up a bit.
+    80  PATIENT  But, um, I have, uh, I have, like, an asthma inhaler.
+    81  PATIENT  I use that.
+    82  DOCTOR   OK.
+    83  DOCTOR   So, do you still have your inhalers?
+    84  PATIENT  Um, I think I might have one from, like, a couple of months ago.
+    85  DOCTOR   OK.
+    86  PATIENT  Um.
+    87  DOCTOR   But, you don't see your doctor regularly for asthma?
+    88  PATIENT  Uh, no, I don't.
+    89  DOCTOR   OK.
+    90  DOCTOR   And, apart from this, do you know if you're allergic to anything?
+    91  PATIENT  Uh, not that I know of.
+    92  DOCTOR   OK. And, how far are you away from a doctor's surgery at the moment?
+    93  PATIENT  Sorry, could you repeat that?
+    94  DOCTOR   How far are you away from a doctor's surgery at the moment?
+    95  PATIENT  Uh, they may be minutes' drive away.
+    96  DOCTOR   OK, good.
+    97  DOCTOR   So, given that you've had a history of asthma when you were a child,
+    98  DOCTOR   And, you get hay fever sometimes in the summer.
+    99  DOCTOR   Your shortness of breath.
+   100  DOCTOR   Hi.
+   101  DOCTOR   I've lost, um, video signal.
+   102  DOCTOR   Can you still hear me?
+   103  PATIENT  Um, yeah.
+   104  PATIENT  We just turned off.
+   105  DOCTOR   So, given you've got a history of asthma and
+   106  DOCTOR   hay fever.
+   107  DOCTOR   This could be one of two things.
+   108  DOCTOR   But, we want to rule out asthma or an allergy first.
+   109  DOCTOR   So, what you'll need is visit one of our clinics, so we can do some more tests.
+   110  PATIENT  OK.
+   111  DOCTOR   Such as check your .
+   112  PATIENT  OK. Well what sort?
+   113  DOCTOR   So, the first thing we would do, is use a small device on your finger, to check the amount of oxygen in your blood.
+   114  PATIENT  OK.
+   115  DOCTOR   And, from that we can tell if it's asthma or something else.
+   116  PATIENT  Right, OK.
+>  117  DOCTOR   Before this happens, if you've got something, like an antihistamine, which you normally take for hay fever at home, I would take one, just in case it is an allergy you've had from the dust.
+   118  PATIENT  OK.
+   119  PATIENT  Uh, yeah.
+   120  PATIENT  I don't have any antihistamines at home, unfortunately.
+   121  DOCTOR   You might be able to get one on your way to the doctor's surgery.
+   122  DOCTOR   If not, they can prescribe you one.
+   123  PATIENT  OK, OK.
+   124  PATIENT  So, I can just get it over the counter then?
+   125  DOCTOR   Yes.
+   126  DOCTOR   And it, they're normally about four to six pounds.
+   127  PATIENT  Great.
+   128  DOCTOR   Is there anything else that you're particularly worried about, you want to ask me?
+   129  PATIENT  Um, um, not really.
+   130  PATIENT  I mean.
+   131  PATIENT  I have, before, taken steroids for asthma.
+   132  PATIENT  Um, I don't know if that's relevant.
+   133  DOCTOR   Yes, that is.
+   134  DOCTOR   And, you may need to take some steroids now.
+   135  DOCTOR   But, we cannot, we, we won't be able to know until we've done those tests first.
+   136  PATIENT  OK, OK.
+   137  DOCTOR   Cool.
+   138  DOCTOR   So, I'm gonna write a letter for your GP, just to let him know what's happened.
+   139  DOCTOR   And, the consultation with the GP in person shouldn't take too long.
+   140  PATIENT  All right.
+   141  PATIENT  How long do you think it will take?
+   142  DOCTOR   Probably ten minutes.
+   143  PATIENT  OK, that's great.
+   144  DOCTOR   Cool.
+   145  DOCTOR   Um, you should get the letter over the app.
+   146  DOCTOR   And then, we can, you can take yourself to the GP.
+   147  PATIENT  All right.
+   148  PATIENT  Thank you very much.
+   149  DOCTOR   Cool.
+   150  DOCTOR   OK, bye.
+   151  PATIENT  OK.
+   152  PATIENT  Thank you.
+   153  PATIENT  Bye bye.
+
+Reference orders: 1
+
+1. antihistamine
+   type:   medication
+   reason: in case it is an allergy you've had from the dust.
+   lines:  117

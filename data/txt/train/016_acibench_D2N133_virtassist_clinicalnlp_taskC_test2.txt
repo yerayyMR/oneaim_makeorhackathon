@@ -1,0 +1,114 @@
+Conversation 16 of 63 in train (acibench_D2N133_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   good morning rebecca , nice to see you .
+     2  PATIENT  nice to see you too .
+     3  DOCTOR   so , my nurse told you a little bit about dax , now i'm wondering if i can tell dax a little bit about you .
+     4  PATIENT  go for it .
+     5  DOCTOR   okay , so rebecca is a 27-year-old female patient .
+     6  DOCTOR   um , you have a history of carpal tunnel , um , uh , release done couple of years ago , you have some chronic back pain , some depression .
+     7  DOCTOR   why am i seeing you today ?
+     8  PATIENT  so last week , um , and over the course of the month , i have taken up swimming more regularly .
+     9  DOCTOR   okay .
+    10  PATIENT  i've been trying to get up and get active .
+    11  PATIENT  and i've- ... all of a sudden i've been feeling some really bad , um , knee pain-
+    12  DOCTOR   okay .
+    13  PATIENT  .
+    14  PATIENT  in my right knee .
+    15  DOCTOR   just in your right knee ?
+    16  PATIENT  yeah .
+    17  DOCTOR   okay .
+    18  DOCTOR   just when swimming ?
+    19  DOCTOR   are you swimming freestyle with your legs kicking straight or more like breaststroke where your legs kick out ?
+    20  PATIENT  yeah , it's only while swimming.
+    21  PATIENT  i use the breaststroke so i guess where the legs are kicking out like a frog ... it kinda starts hurting a little bit after i swim a couple laps , which a month ago when i started i was able to do ten .
+    22  DOCTOR   okay .
+    23  PATIENT  but after a couple of laps it starts to hurt .
+    24  DOCTOR   and no injury ?
+    25  DOCTOR   like you did n't fall or twist it or anything like that that you remember ?
+    26  PATIENT  no , not that i can remember .
+    27  DOCTOR   okay .
+    28  DOCTOR   so just swimming a lot and you feeling more and more discomfort ?
+    29  PATIENT  yeah .
+    30  DOCTOR   okay , good .
+    31  DOCTOR   so , um ... i know my nurse did a review of systems before you came in .
+    32  DOCTOR   there were really no significant issues .
+    33  DOCTOR   you have a history of chronic back pain , that's been doing well ?
+    34  PATIENT  yeah , it comes and goes , but right now it's been doing really well .
+    35  DOCTOR   okay , no pain going down your legs or anything like that ?
+    36  PATIENT  no .
+    37  DOCTOR   okay .
+    38  DOCTOR   and i know you have some depression , you've been on medication .
+    39  DOCTOR   how's that been going ?
+    40  PATIENT  that's been going really well .
+    41  DOCTOR   okay .
+    42  PATIENT  with the medication and therapy and then trying to get outside more it's been really helping me .
+    43  DOCTOR   sleeping well ?
+    44  PATIENT  yeah .
+    45  DOCTOR   eating well ?
+    46  DOCTOR   okay .
+    47  DOCTOR   do n't feel any concerns about hurting yourself or others or anything like that ?
+    48  PATIENT  no .
+    49  DOCTOR   okay , good .
+    50  DOCTOR   um , and the , you had ca- carpal tunnel done a few years ago .
+    51  DOCTOR   how's that doing ?
+    52  PATIENT  that's doing-
+    53  DOCTOR   any flare up with that ?
+    54  PATIENT  .
+    55  PATIENT  that's doing really well .
+    56  PATIENT  i've been getting full range of motion and it's felt a lot better .
+    57  DOCTOR   okay , great .
+    58  DOCTOR   do you mind if i do a quick exam ?
+    59  PATIENT  yeah , go for it .
+    60  DOCTOR   squeeze my fingers for me .
+    61  DOCTOR   good .
+    62  DOCTOR   okay .
+    63  DOCTOR   is it painful if i move your patella like that ?
+    64  PATIENT  yeah , that hurts .
+    65  DOCTOR   okay .
+    66  DOCTOR   and i'm gon na hold your leg out , i'm gon na hold , i want you to stiffen your upper ... does that hurt when i do that ?
+    67  PATIENT  yeah , that hurts too .
+    68  DOCTOR   okay , good , all right .
+    69  DOCTOR   um , let's take a quick look at your x-ray , okay ?
+    70  PATIENT  okay .
+    71  DOCTOR   hey dragon , show me the right knee x-ray .
+    72  DOCTOR   okay , so here's a picture of your right knee .
+    73  DOCTOR   actually normal x-ray , everything looks good , okay ?
+    74  DOCTOR   on my exam , um , you do n't really have any swelling in- in your joints , um , uh , of your knee .
+    75  DOCTOR   you have a little pain with , um , uh , range of motion of the knee .
+    76  DOCTOR   you have real pain when we do what we call patella in- ... patellar inhibition , okay ?
+    77  DOCTOR   so that's what caused most of that pain .
+    78  DOCTOR   so , um , your heart is regular , your lungs are clear , i do n't feel any adenopathy , your thyroid's , um , normal , your grips are equal , the rest of your exam is essentially normal , okay ?
+>   79  DOCTOR   so my assessment is , you have what we call chondromalacia of the patella , okay ?
+    80  DOCTOR   it's just from the overuse and all- all the swimming you've been doing , okay ?
+>   81  DOCTOR   so , um , to treat that we'll just use some anti-inflammatories , um , go ahead and take some ibuprofen , 600 milligrams four times a day with food .
+    82  DOCTOR   i do want you to do some straight leg raising exercises , that'll strengthen your quadriceps and that'll help with that pain , okay ?
+    83  PATIENT  okay .
+    84  DOCTOR   um , basically you want to avoid anything that puts extra pressure on your knees for a little while and it should be fine .
+    85  DOCTOR   if it's not getting any better in a couple weeks i wan na see you again , okay ?
+    86  DOCTOR   so no lunges , avoid the breaststroke .
+    87  DOCTOR   if you're comfortable, you can also do other swimming strokes where your knees are straight instead .
+    88  DOCTOR   or you can take the opportunity to have a little break .
+    89  PATIENT  all right .
+    90  DOCTOR   your second problem is your chronic back pain , that's been doing really well .
+    91  DOCTOR   um , keep swimming , that's okay after this gets better .
+    92  PATIENT  yeah .
+    93  DOCTOR   um , but i think , um , i think that's been under control .
+    94  DOCTOR   but if it flares up go ahead and , uh , give me a call , okay ?
+    95  PATIENT  mm-hmm .
+    96  DOCTOR   um , your third problem is your depression .
+    97  DOCTOR   that's been stable .
+    98  DOCTOR   we're gon na keep you on your current medication , not gon na change anything at this point , okay ?
+    99  DOCTOR   and as far as your carpal tunnel goes , that's relatively stable , so , um , uh , no changes there as well .
+   100  DOCTOR   okay ?
+   101  DOCTOR   so anything else i can do for you ?
+   102  PATIENT  no , that's it .
+   103  DOCTOR   okay , well we'll get you checked out .
+   104  PATIENT  all right .
+   105  DOCTOR   hey dragon , finalize the report .
+
+Reference orders: 1
+
+1. ibuprofen 600 milligrams four times a day with food
+   type:   medication
+   reason: chondromalacia of the patella
+   lines:  79, 81

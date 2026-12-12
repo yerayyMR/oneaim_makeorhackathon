@@ -1,0 +1,250 @@
+Conversation 62 of 63 in train (primock57_1_2)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hello.
+     3  PATIENT  Can you hear me well?
+     4  DOCTOR   Uh uh yes.
+     5  DOCTOR   I think.
+     6  DOCTOR   It's a bit better.
+     7  DOCTOR   It's a bit, it's a bit, it's not very clear.
+     8  DOCTOR   But let's continue anyway.
+     9  PATIENT  OK.
+    10  DOCTOR   Uh, OK. Let's start again.
+    11  DOCTOR   So how can I help you sir?
+    12  PATIENT  Yes.
+    13  PATIENT  So, it's been a few days now.
+    14  PATIENT  I have like a sore, and a red skin.
+    15  PATIENT  It's kind of, it's really itchy, and it's like super annoying.
+    16  PATIENT  So I'd like to find something quick to solve it.
+    17  DOCTOR   OK.
+    18  DOCTOR   No, no problem.
+    19  DOCTOR   I'm happy to help.
+    20  DOCTOR   Um whereabouts in your skin is it affected?
+    21  PATIENT  Uh, mostly like my chest, my, my hands, my arms.
+    22  PATIENT  Like, like really, it's it's super annoying.
+    23  PATIENT  Like it's itching a lot, like all the time.
+    24  PATIENT  And
+    25  PATIENT  I can't even sleep at night.
+    26  PATIENT  I really need something quickly to, to solve it.
+    27  PATIENT  Because even at work I, I can, when I'm in a meeting and I have to, like uh think about my work, I can't focus, I can't actually focus on my work.
+    28  PATIENT  It's really annoying because I can't actually think about, uh, what I have to say.
+    29  PATIENT  I'm always like, uh, disturbed by this disease.
+    30  DOCTOR   Yeah.
+    31  DOCTOR   No no, OK.
+    32  DOCTOR   I'm certain this is obviously affecting you.
+    33  DOCTOR   And uh we'll try our very best to get get this sorted out for you.
+    34  DOCTOR   Um, have you had anything like this before in the past?
+    35  PATIENT  Um so yes.
+    36  PATIENT  Uh earlier I was like prescribed for my eczema.
+    37  DOCTOR   OK.
+    38  PATIENT  And they gave me like some cream, and something to, uh when I like shower, when I was in the shower, had to put something.
+    39  PATIENT  But um
+    40  DOCTOR   OK.
+    41  DOCTOR   Did it help?
+    42  PATIENT  Um I mean, at that time yes.
+    43  PATIENT  That's, those symptoms, like these symptoms appear like, when the symptoms appeared again, I tried those and it didn't work.
+    44  PATIENT  I've tried a few things.
+    45  PATIENT  Like I bought a, a steroid cream at the pharmacy last night.
+    46  PATIENT  But it apparently didn't help, because it's still itching a lot today.
+    47  PATIENT  Uh, yeah.
+    48  DOCTOR   OK.
+    49  DOCTOR   OK.
+    50  DOCTOR   Do you remember the name of the cream you bought?
+    51  PATIENT  A steroid cream.
+    52  DOCTOR   OK, steroid, OK. um would you say these symptoms are very similar to your eczema symptoms, or different?
+    53  PATIENT  Um
+    54  PATIENT  it's much more like itchy.
+    55  PATIENT  And my eczema was more like only in the arm.
+    56  PATIENT  But now it's also on the chest.
+    57  PATIENT  And in the on the, on the hands as well.
+    58  DOCTOR   OK.
+    59  PATIENT  Like pretty, yeah when, like I like, for instance hiking, during the weekend.
+    60  PATIENT  And
+    61  PATIENT  I am, I can't really do it anymore, because it's like very like I wanted to do that last weekend.
+    62  PATIENT  And because super painful, and I I have to take like showers every day to be able to, cannot uh ease this itching part, which is very very annoying.
+    63  DOCTOR   Yes.
+    64  DOCTOR   No.
+    65  DOCTOR   Well OK. That's so you mentioned the itchiness.
+    66  DOCTOR   Um you also mentioned it's been quite sore.
+    67  PATIENT  Yeah.
+    68  DOCTOR   Um have you, have you noticed any uh bleeding or discharge from your skins?
+    69  PATIENT  .
+    70  PATIENT  OK.
+    71  PATIENT  No.
+    72  PATIENT  Um so my skin is a bit cracked in some parts, like kind of cracked, if you see what I mean.
+    73  PATIENT  But uh, yeah.
+    74  DOCTOR   OK.
+    75  DOCTOR   You've not, haven't uh seen any other uh pus or blood, coming out of your skin.
+    76  PATIENT  No.
+    77  DOCTOR   No.
+    78  DOCTOR   And you mentioned it all started three days ago.
+    79  DOCTOR   Are you, four days ago.
+    80  DOCTOR   Are you aware of any triggers, or anything that you may have done, that may have caused your symptoms to start?
+    81  PATIENT  Four days ago.
+    82  DOCTOR   So for example, have you changed your uh shower gel, any clothing?
+    83  DOCTOR   Have you been around anyone else?
+    84  PATIENT  No I .
+    85  PATIENT  It's actually like, it's really annoying, because I'm thinking about, maybe I should change something.
+    86  PATIENT  Because I I haven't, and I don't understand I cannot, um afraid of asking people around me because it's cannot you know um, I don't feel really comfortable asking about these questions.
+    87  PATIENT  It's kind of intimate that.
+    88  PATIENT  So I your help now.
+    89  DOCTOR   Mm.
+    90  DOCTOR   Mm.
+    91  DOCTOR   No no, OK. That's OK. Um
+    92  DOCTOR   Fine, so just to resummarize.
+    93  DOCTOR   For the last four days, you've had very itchy skin, very sore skin all over your body, mainly your chest.
+    94  DOCTOR   And did you also mention your arms and legs as well?
+    95  PATIENT  Yeah.
+    96  PATIENT  Uh, no.
+>   97  PATIENT  Just the chest, hands and like, like inside the elbows.
+    98  PATIENT  Yeah.
+    99  DOCTOR   OK. anything on your face at all?
+   100  PATIENT  Am I what?
+   101  DOCTOR   On your face?
+   102  PATIENT  On my face?
+   103  PATIENT  No.
+   104  DOCTOR   No, OK. And apart from this, any other symptoms have you noticed?
+   105  DOCTOR   For example, have you noticed any temperature or fevers?
+   106  PATIENT  No.
+   107  PATIENT  just very itchy.
+   108  PATIENT  Nothing else.
+   109  DOCTOR   Itchy.
+   110  DOCTOR   OK.
+   111  DOCTOR   So your, your bowels are working OK?
+   112  DOCTOR   Your chest is OK?
+   113  DOCTOR   No cough, no breathing difficulties?
+   114  PATIENT  No.
+   115  DOCTOR   You're passing urine OK.
+   116  PATIENT  I I think so.
+   117  DOCTOR   OK, alright.
+   118  DOCTOR   Um
+   119  DOCTOR   It's always good to know.
+   120  DOCTOR   So, I mean, do you have any ideas as to what could be causing your symptoms?
+   121  PATIENT  Any what?
+   122  DOCTOR   Any ideas, as to what could be causing your symptoms?
+   123  PATIENT  Um so I had eczema before.
+   124  PATIENT  So maybe it's disease, but it seems like more uh, like uh my eczema was only on the arms.
+   125  PATIENT  So, I'm I'm not sure.
+   126  PATIENT  I I really have no idea.
+   127  DOCTOR   OK. That's OK.
+   128  DOCTOR   So um, normally at this stage I like to examine you.
+   129  DOCTOR   Um
+   130  DOCTOR   To see the rash itself, to see exactly what type of rash it is.
+   131  DOCTOR   But from what you've told me, you mentioned it's, you've got some dry skin and some, uh cracked skin as well.
+   132  DOCTOR   Uh and has been very itchy.
+   133  DOCTOR   And so would your um
+   134  PATIENT  Yeah.
+   135  DOCTOR   Uh your your background of eczema.
+   136  DOCTOR   Um
+   137  DOCTOR   So
+   138  DOCTOR   Sorry to say, there's a couple of questions I wanted to ask you, which I completely forgot, my apologies.
+   139  DOCTOR   Um, apart from the eczema, do you have any other medical problems I should be aware of?
+   140  PATIENT  Uh, no.
+   141  PATIENT  I just had asthma in the past.
+   142  PATIENT  But not anymore.
+   143  DOCTOR   OK. Not anymore, OK. And do you take any regular medications at the moment?
+   144  PATIENT  Uh no.
+   145  DOCTOR   No, OK. Do you have any allergies to anything?
+   146  PATIENT  I like some , sorry?
+   147  PATIENT  Yeah?
+   148  DOCTOR   sorry I said do you have any allergies to anything?
+   149  DOCTOR   Hello?
+   150  PATIENT  Hello?
+   151  PATIENT  Yes.
+   152  DOCTOR   can you hear me?
+   153  DOCTOR   That's alright I think it .
+   154  DOCTOR   Uh do you have any allergies at all?
+   155  PATIENT  Ohh, allergies.
+   156  PATIENT  Uh, no.
+   157  DOCTOR   No, OK. Um and tell me about your um uh your situation at home.
+   158  DOCTOR   Who do you live with?
+   159  PATIENT  Uh so, I live with a few flatmates.
+   160  PATIENT  I'm a, so you know I'm thirty one.
+   161  PATIENT  Uh I, yeah I'm I have a full time job.
+   162  PATIENT  And so I'm living with a few people to save money.
+   163  DOCTOR   OK. And what do you do for work?
+   164  PATIENT  Uh I work uh at a pharmaceutical company.
+   165  PATIENT  So it's been a, it's been a few years now.
+   166  PATIENT  Uh it's uh, it's kind of interesting.
+   167  PATIENT  We're working I'm a, like a kind of project manager.
+   168  PATIENT  Uh I mean, do you want to, to know more about it?
+   169  DOCTOR   OK.
+   170  DOCTOR   Uh no no no that's , that's absolutely fine.
+   171  DOCTOR   Um just a couple of questions I want to ask you, which can sometimes affect your symptoms, is, do you smoke at all?
+   172  PATIENT  No.
+   173  DOCTOR   No.
+   174  DOCTOR   And do you drink much in the way of alcohol?
+   175  PATIENT  Uh you know, once in a while I can, I like hanging out with people once in a while.
+   176  PATIENT  So yeah I'd say a few, a few beers per week.
+   177  PATIENT  Something like this.
+   178  PATIENT  Nothing, nothing crazy.
+   179  PATIENT  I used to drink a lot more when I was younger.
+   180  PATIENT  But it's been, it's been a while.
+   181  DOCTOR   OK. OK. OK I've got to say, at this stage I've got to say this sound quality is not uh great.
+   182  DOCTOR   But I will continue because we've come this far.
+   183  DOCTOR   Um
+>  184  DOCTOR   So um, based on everything you mentioned Sarah , I do wonder whether this is a flare-up of your eczema.
+   185  DOCTOR   Um
+   186  DOCTOR   The reason being that you said it was quite itchy.
+   187  DOCTOR   Um it's mainly affecting your chest and your back.
+   188  DOCTOR   Um and uh, having looked at your skin, uh the the the rash does appear quite familiar.
+   189  DOCTOR   Um you mentioned using steroid creams, yesterday.
+   190  DOCTOR   Um from the pharmacy.
+>  191  DOCTOR   I wonder whether giving you a stronger prescription of a of a steroid may be beneficial.
+   192  DOCTOR   Uh, which I'm happy to prescribe to you today.
+>  193  DOCTOR   As well as, I'm going to give you something, some emollients, which helps to moisturize the skin.
+   194  PATIENT  OK.
+   195  PATIENT  OK.
+   196  DOCTOR   Um which use in the bath and shower.
+>  197  DOCTOR   And it's definitely worth um using that for the first seven to ten days.
+   198  PATIENT  OK.
+   199  DOCTOR   Uh before we make the decision on whether it's working or not.
+   200  PATIENT  OK.
+   201  DOCTOR   Um it's also worth um using antihistamines, which you can sometimes buy over counter.
+>  202  DOCTOR   Things like Loratadine or Piriton, which can help the itchiness of your skin.
+   203  PATIENT  OK.
+   204  DOCTOR   And uh, um it's also worth keeping a diary of any triggers which are affecting your symptoms, anything you wear or anything you use, in terms of shower gels or soap.
+   205  DOCTOR   Because if that's causing your symptoms, then we need to have a discussion about an eczema CU.
+   206  PATIENT  OK.
+   207  PATIENT  Yes, I have tried antihistamines, uh lately, but it didn't really help.
+   208  DOCTOR   Ohh, could you say that again, sorry?
+   209  PATIENT  I have tried uh antihistamines, but uh but it didn't really help.
+   210  DOCTOR   OK.
+   211  DOCTOR   OK.
+   212  DOCTOR   So it's something for you to think about.
+   213  DOCTOR   you can get different types of antihistamines.
+   214  DOCTOR   I can give you something a little bit stronger today as well.
+>  215  DOCTOR   Um, something like Fexofenadine, which I can give to you today.
+   216  DOCTOR   It's definitely worth trying, and it's not going to do you any harm.
+   217  PATIENT  OK.
+   218  DOCTOR   Um but I think using the steroids and the emollients, um on a regular basis
+   219  DOCTOR   Uh over the next week to ten days, should hopefully control your symptoms.
+   220  DOCTOR   But do come back and see me next week, if things don't get better.
+   221  PATIENT  That sounds good.
+   222  DOCTOR   OK?
+   223  DOCTOR   Um do you have any questions for me?
+   224  PATIENT  Uh, no that's it.
+   225  PATIENT  Thank you very much.
+   226  PATIENT  Bye.
+   227  PATIENT  Thank you as well.
+   228  PATIENT  Bye.
+   229  DOCTOR   OK. Well I wish you all the best.
+   230  DOCTOR   Thank you.
+   231  DOCTOR   Have a good day.
+
+Reference orders: 3
+
+1. steroid first seven to ten days
+   type:   medication
+   reason: chest, hands and like, like inside the elbows wonder whether this is a flare-up of your eczema
+   lines:  97, 184, 191, 197
+
+2. emollients first seven to ten days
+   type:   medication
+   reason: chest, hands and like, like inside the elbows wonder whether this is a flare-up of your eczema
+   lines:  97, 184, 193, 197
+
+3. Fexofenadine
+   type:   medication
+   reason: chest, hands and like, like inside the elbows itchiness of your skin
+   lines:  97, 202, 215

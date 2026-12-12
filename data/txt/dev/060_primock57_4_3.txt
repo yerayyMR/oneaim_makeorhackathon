@@ -1,0 +1,177 @@
+Conversation 60 of 100 in dev (primock57_4_3)
+
+     1  DOCTOR   Hi.
+     2  PATIENT  Hey.
+     3  DOCTOR   Hi.
+     4  DOCTOR   Can you hear me?
+     5  PATIENT  Yeah.
+     6  PATIENT  I can hear you.
+     7  DOCTOR   Good.
+     8  DOCTOR   Um, my name is Doctor Gohil.
+     9  DOCTOR   I'm one of the physicians that works here at Babylon.
+    10  PATIENT  OK.
+    11  DOCTOR   May I confirm your name and date of birth, please?
+    12  PATIENT  Uh, uh, my name is Sarah Smith.
+    13  PATIENT  And, my date of birth is the twentieth of April nineteen eighty.
+    14  PATIENT  Great.
+    15  DOCTOR   Nineteen eighty three.
+    16  DOCTOR   And, are you in a space that's private and quiet, and you can talk?
+    17  PATIENT  Yeah.
+    18  PATIENT  Yeah.
+    19  DOCTOR   Good.
+    20  DOCTOR   So, it says, erm, I've got a note to say, it says you're feeling short of breath.
+    21  DOCTOR   Is that correct?
+    22  PATIENT  Yeah, yeah.
+    23  DOCTOR   OK. Are you able to tell me a little bit more about that?
+    24  PATIENT  Yeah.
+    25  PATIENT  I was watching TV and, um, just like over the last hour, I've started to feel, like, a bit short of breath.
+    26  DOCTOR   That is, while you're sitting watching TV?
+    27  PATIENT  Yeah.
+    28  DOCTOR   OK. And, have you noticed anything like this before?
+    29  PATIENT  Um, no.
+    30  DOCTOR   OK. And, apart from the shortness of breath, have you noticed anything else?
+    31  PATIENT  Um, so, I , I started with a cough yesterday.
+    32  DOCTOR   OK.
+    33  PATIENT  Um.
+    34  PATIENT  Yeah.
+    35  PATIENT  I, I don't know if it's, um, relevant, but I had a C-section a few weeks ago.
+    36  DOCTOR   OK. And, how long ago was that?
+    37  DOCTOR   Just a few weeks?
+    38  PATIENT  Yeah, four weeks.
+    39  DOCTOR   OK. And, are you with baby at the moment?
+    40  PATIENT  Yes, I am.
+    41  DOCTOR   And, how is baby doing?
+    42  PATIENT  Yeah.
+    43  PATIENT  .
+    44  DOCTOR   OK. Any coughs or colds with, uh, them?
+    45  PATIENT  No, no.
+    46  PATIENT  He's fine.
+    47  DOCTOR   OK.
+    48  DOCTOR   So, you've noticed shortness of breath for just an hour, while sitting and watching TV?
+    49  PATIENT  Yep.
+    50  PATIENT  Mm-hmm.
+    51  DOCTOR   And, you had your C-section a couple of weeks ago?
+    52  PATIENT  Yeah.
+    53  DOCTOR   And, yesterday you noticed a cough?
+    54  PATIENT  Yeah.
+    55  DOCTOR   So, talk to me about the cough.
+    56  DOCTOR   Have you bought anything up?
+    57  PATIENT  Uh, no, I haven't, no.
+    58  DOCTOR   And, when was the last time you were ill with the flu, or symptoms like this?
+    59  PATIENT  Um, you know, I get coughs and colds quite a lot, but probably.
+    60  PATIENT  Good few months ago.
+    61  DOCTOR   OK. And, this shortness of breath you're having, is it getting worse?
+    62  PATIENT  Um.
+    63  PATIENT  No.
+    64  PATIENT  I mean, I don't know.
+    65  PATIENT  I feel like I'm getting really stressed out because, like, my heart, it's really going.
+    66  DOCTOR   OK.
+    67  DOCTOR   So, you're feeling your heart more than normal?
+    68  PATIENT  Yeah.
+    69  DOCTOR   And, the shortness of breath, does it cause any pain in your chest?
+    70  PATIENT  Um, no.
+    71  DOCTOR   How about when you take a very deep breath in?
+    72  PATIENT  Um, I mean, yeah.
+    73  PATIENT  My chest feels sore, but so does my C-section scar.
+    74  PATIENT  You know, it's, it's all tender.
+    75  DOCTOR   OK.
+    76  DOCTOR   And, since your C-section, did you have to take any medications?
+    77  PATIENT  Um, no.
+    78  PATIENT  Just some painkillers.
+    79  DOCTOR   All right.
+    80  DOCTOR   And, can you remember what the name of those were?
+    81  PATIENT  Uh, they gave me some, uh, Codeine.
+    82  DOCTOR   And, have you had to use that regularly?
+    83  PATIENT  Uh, yeah.
+    84  PATIENT  I, I've been taking that fairly, fairly regularly.
+    85  PATIENT  But, probably haven't taken it for a week.
+    86  DOCTOR   OK. And, apart from the C-section and the shortness of breath, have you got any other medical problems I should know about?
+    87  PATIENT  Yeah.
+    88  PATIENT  Um, no.
+    89  DOCTOR   And, you were .
+    90  PATIENT  tell you, I'm allergic to Ibuprofen, though.
+    91  DOCTOR   OK.
+    92  DOCTOR   And, what happens when you take Ibuprofen?
+    93  PATIENT  Um.
+    94  PATIENT  I don't know.
+    95  PATIENT  Sorry.
+    96  DOCTOR   So, I need you to do something for me.
+    97  DOCTOR   Have you measured the rate of your heart before?
+    98  PATIENT  Uh, yes.
+    99  DOCTOR   Have you measured it recently, either with an iWatch or something similar?
+   100  PATIENT  No, I haven't, no.
+   101  DOCTOR   OK. We might need to do that over the phone.
+   102  DOCTOR   So, are you able to put your right hand on your left wrist, just underneath your thumb?
+   103  DOCTOR   And, see if you can feel your heartbeat.
+   104  PATIENT  Yep.
+   105  PATIENT  Yep.
+   106  DOCTOR   So, uh, what I need you to do is, when I count to three, count down from three, just count the number of beats you've noticed.
+   107  DOCTOR   And, I'll tell you when to stop.
+   108  DOCTOR   Is that OK?
+   109  PATIENT  Mm-hmm.
+   110  PATIENT  Yep.
+   111  DOCTOR   So, we'll start in three, two, one.
+   112  DOCTOR   Go.
+   113  DOCTOR   Great.
+   114  DOCTOR   That should be enough.
+   115  DOCTOR   How many did you count?
+   116  PATIENT  Uh, I counted thirty.
+   117  DOCTOR   Good.
+   118  DOCTOR   So, your heart is running slightly fast at the moment, which is probably because of the shortness of breath and some of the pain that you're under.
+   119  PATIENT  Mm-hmm.
+   120  PATIENT  OK.
+   121  DOCTOR   Given that you've had a C-section, and you're short of breath, which has come on quite recently and quite quickly
+   122  DOCTOR   It might be worth you going into the hospital to get checked out the bit further.
+   123  PATIENT  OK.
+   124  DOCTOR   So, there's two ways of us doing this.
+   125  DOCTOR   The first is, I can call an ambulance.
+   126  DOCTOR   Or, you can take yourself to the hospital with baby.
+   127  PATIENT  Mm-hmm.
+   128  DOCTOR   Which one would you prefer?
+   129  PATIENT  Uh, it feels a bit dramatic to call an ambulance.
+   130  PATIENT  Um, I, I will, I will go.
+   131  PATIENT  I will, I will take myself.
+   132  DOCTOR   Sure.
+   133  DOCTOR   And, what I would suggest is, go fairly quickly and take some bits for baby at the same time.
+   134  PATIENT  OK.
+>  135  DOCTOR   And, if you're taking any medications like Codeine, don't, don't take them for the time being.
+   136  PATIENT  Mm-hmm, OK.
+   137  DOCTOR   Is anyone else with you at home?
+   138  PATIENT  Uh, no.
+   139  PATIENT  My partner's at work.
+   140  DOCTOR   OK.
+   141  DOCTOR   So, I think that's the best thing to do, for the time being.
+   142  PATIENT  Mm-hmm.
+   143  DOCTOR   So, what I'm worried about at the moment is, given that you've had a C-section
+   144  DOCTOR   Some people can suffer with clots.
+   145  DOCTOR   And, those can either be found in the legs or your chest, so in your lungs.
+   146  PATIENT  Yeah.
+   147  DOCTOR   It's quite a common thing to happen.
+   148  DOCTOR   And, it's not something to worry about.
+   149  DOCTOR   But, needs to be checked out in the hospital first.
+   150  PATIENT  OK.
+   151  DOCTOR   And, if it, if that does become the case, they can give you something to reduce the clot.
+   152  PATIENT  All right, OK. That makes sense.
+   153  DOCTOR   Fairly quick process.
+   154  PATIENT  OK. Yeah.
+   155  PATIENT  I mean, my mum's had, uh, clots in her legs before.
+   156  PATIENT  So, I guess, you know.
+   157  PATIENT  Yeah, that makes sense.
+   158  PATIENT  I know, I know what they are.
+   159  DOCTOR   Good.
+   160  DOCTOR   Are you, uh, are you particularly worried about anything, or do you want to ask me anything, before we go?
+   161  PATIENT  No, no.
+   162  PATIENT  I'm fine.
+   163  PATIENT  I'll, uh, I'll just take myself to the hospital.
+   164  DOCTOR   Great.
+   165  DOCTOR   Thank you so much.
+   166  PATIENT  All right.
+   167  PATIENT  Thank you.
+   168  PATIENT  Bye.
+
+Reference orders: 1
+
+1. Codeine don't take them for the time being
+   type:   medication
+   reason: (not stated)
+   lines:  135

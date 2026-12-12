@@ -1,0 +1,89 @@
+Conversation 31 of 63 in train (acibench_D2N005_virtassist_train)
+
+     1  DOCTOR   hey , ms. hill .
+     2  DOCTOR   nice to see you .
+     3  PATIENT  hi , dr. james , good to see you .
+     4  DOCTOR   hey , dragon , i'm seeing ms. hill .
+     5  DOCTOR   she's a 41-year-old female , and what brings you in today ?
+     6  PATIENT  um , i am having a lot of pain at the end of my right middle finger .
+     7  DOCTOR   what did you do ?
+     8  PATIENT  a little embarrassing .
+     9  PATIENT  um , i got rear-ended , slow motor , uh , vehicle accident , and i got really angry with the person who hit me , so i went to flip him the bird , but i was a little too enthusiastic .
+    10  PATIENT  and i hit the ceiling of the car .
+    11  DOCTOR   okay .
+    12  DOCTOR   when did this happen ?
+    13  PATIENT  uh , it was saturday , so about four , five days ago .
+    14  DOCTOR   five days ago .
+    15  DOCTOR   what were you doing ?
+    16  DOCTOR   were you , like , stopped at a stoplight ?
+    17  DOCTOR   a stop sign ?
+    18  PATIENT  yes .
+    19  PATIENT  so i was stopped at a four-way stop , and it was not my turn to go .
+    20  PATIENT  there were other cars going , and the person behind me just was n't watching .
+    21  PATIENT  i think they were texting and rear-ended me .
+    22  DOCTOR   how much damage to your car ?
+    23  PATIENT  uh , not too much .
+    24  PATIENT  the , the trunk crumpled up a little bit .
+    25  DOCTOR   okay .
+    26  DOCTOR   and no other injuries ?
+    27  DOCTOR   just the finger ?
+    28  PATIENT  just the middle finger .
+    29  DOCTOR   so you would've escaped this accident without any injuries ?
+    30  PATIENT  yes .
+    31  PATIENT  uh , i'm not proud .
+    32  DOCTOR   okay .
+>   33  DOCTOR   um , so four days of right middle finger pain-
+    34  PATIENT  yes .
+    35  DOCTOR   .
+    36  DOCTOR   after a motor vehicle accident .
+    37  PATIENT  yes .
+    38  DOCTOR   all right .
+    39  DOCTOR   um , let's look at your x-ray .
+    40  DOCTOR   hey , dragon , show me the last x-ray .
+    41  DOCTOR   so what i'm seeing here is on the tip of this middle finger , you actually have a fracture .
+    42  DOCTOR   so you have a distal phalanx fracture in the middle finger .
+    43  DOCTOR   very ...
+    44  PATIENT  great .
+    45  DOCTOR   very interesting .
+    46  DOCTOR   let me check it out .
+    47  DOCTOR   um , so does it hurt when i push right here ?
+    48  PATIENT  yes .
+    49  DOCTOR   and does that hurt ?
+    50  PATIENT  very much so .
+    51  DOCTOR   what about down here ?
+    52  PATIENT  no .
+    53  DOCTOR   okay .
+    54  DOCTOR   so generally , your exam is normal other than you've got tenderness over your distal phalanx of your right middle finger .
+>   55  DOCTOR   um , so your diagnosis is distal phalanx fracture of the middle finger or the third finger .
+    56  DOCTOR   and i'm gon na put you on a little bit of pain medicine just to help , just , like , two days' worth .
+>   57  DOCTOR   okay , so tramadol , 50 milligrams , every six hours as needed for pain .
+>   58  DOCTOR   i'm gon na dispense eight of those .
+    59  PATIENT  okay .
+>   60  DOCTOR   and then , um , i'm gon na put you in a finger splint and have you come back in two weeks to get a follow-up x-ray .
+    61  DOCTOR   any questions for me ?
+    62  PATIENT  yes .
+    63  PATIENT  so i'm taking digoxin for afib .
+    64  PATIENT  will the tramadol be okay with that ?
+    65  DOCTOR   it will be okay .
+    66  DOCTOR   so you have atrial fibrillation .
+    67  PATIENT  yes .
+    68  DOCTOR   you take digoxin .
+    69  DOCTOR   all right .
+    70  DOCTOR   any other questions for me ?
+    71  PATIENT  no , that's it .
+    72  PATIENT  thank you .
+    73  DOCTOR   you're welcome .
+    74  DOCTOR   hey , dragon , go ahead and finalize the recording , and , uh , come with me .
+    75  DOCTOR   we'll get you checked out .
+
+Reference orders: 2
+
+1. right middle finger two weeks x-ray
+   type:   imaging
+   reason: right middle finger distal phalanx fracture of the middle finger or the third finger
+   lines:  33, 55, 60
+
+2. tramadol 50 milligrams every six hours as needed eight
+   type:   medication
+   reason: right middle finger pain
+   lines:  33, 57, 58

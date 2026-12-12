@@ -1,0 +1,239 @@
+Conversation 42 of 63 in train (primock57_4_9)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Ohh hello.
+     3  DOCTOR   Hi, how you doing?
+     4  DOCTOR   Uh, my name's Joe.
+     5  DOCTOR   I'm one of the doctors here at Babylon.
+     6  DOCTOR   Can I just confirm your name please?
+     7  PATIENT  Hi.
+     8  DOCTOR   Yes.
+     9  DOCTOR   Brian .
+    10  PATIENT  Yeah, sure.
+    11  PATIENT  My name's Daniel .
+    12  DOCTOR   Hi Daniel.
+    13  DOCTOR   And your date of birth?
+    14  DOCTOR   .
+    15  PATIENT  Yeah.
+    16  PATIENT  May .
+    17  PATIENT  Nineteen ninety two.
+    18  DOCTOR   Ninety two.
+    19  DOCTOR   OK, Daniel.
+    20  DOCTOR   And uh, are you in a, a comfortable and confidential place to talk?
+    21  PATIENT  Yeah.
+    22  PATIENT  Totally.
+    23  DOCTOR   , happy to go ahead.
+    24  DOCTOR   Great.
+    25  DOCTOR   How can I help?
+    26  PATIENT  Um, yeah, I just, my chest has been feeling really tight.
+    27  DOCTOR   OK. And how long has this been going on for Daniel?
+    28  PATIENT  Uh, for about.
+    29  PATIENT  Three hours now.
+    30  DOCTOR   OK. And, so, tight chest, three hours.
+    31  DOCTOR   Um, and, so you're born in ninety two, so that makes you twenty six?
+    32  DOCTOR   Um, and, you are, uh.
+    33  DOCTOR   Any shortness of breath at all, with that?
+    34  PATIENT  Twenty six, yeah.
+    35  PATIENT  Yeah, like a little bit, um.
+    36  PATIENT  Yeah, a little bit short of breath, not too bad.
+    37  DOCTOR   Uh, any cough?
+    38  DOCTOR   Wheeze?
+    39  PATIENT  Yeah, I'm feeling a bit wheezy, as well.
+    40  PATIENT  Kind of cough , coughing, yeah.
+    41  DOCTOR   Slight cough, yeah.
+    42  DOCTOR   , sore throat?
+    43  DOCTOR   Runny nose?
+    44  DOCTOR   Sore ears?
+    45  PATIENT  Yeah.
+    46  PATIENT  You know I had a cold last week, and, it's not as bad as it was, but yeah, I had a sore throat, I had a runny nose.
+    47  PATIENT  Uh, just feeling under the weather.
+    48  DOCTOR   Mm-hmm.
+    49  DOCTOR   Are you feeling better now, other than the tight chest?
+    50  PATIENT  I mean I feel worse, but the runny nose isn't as bad any more.
+    51  PATIENT  .
+    52  DOCTOR   Right.
+    53  DOCTOR   OK, OK, but you now, now you've got this, this um.
+    54  DOCTOR   So you've still got, still got uh, symptoms of a cold, essentially?
+    55  PATIENT  Yeah, but the cough's kind of stuck around.
+    56  DOCTOR   Uh, ooh, yeah, OK.
+    57  DOCTOR   And are you coughing up anything?
+    58  PATIENT  Uh, no.
+    59  DOCTOR   And, um, do you have any other medical problems, like asthma?
+    60  PATIENT  Yeah, yeah, I have asthma, I've had it for a while now, um.
+    61  PATIENT  And then I have like, a hayfever, you know, and some allergies just to dust, stuff like that.
+    62  DOCTOR   , OK.
+>   63  DOCTOR   You have any, inhalers?
+    64  DOCTOR   Or any, any medications?
+    65  PATIENT  Um, yeah, so, uh, you know the um, uh, Ventolin.
+    66  PATIENT  It's called uh, Salbutamol.
+    67  DOCTOR   Yeah.
+    68  PATIENT  I got that one, and then I have a steroid, a Clenil, Clenil inhaler.
+    69  DOCTOR   Clenil, Clenil Modulite, yeah, OK.
+    70  PATIENT  Yeah, yeah.
+    71  DOCTOR   And um, uh, have you been using Clenil and the Ventolin?
+    72  DOCTOR   And how often have you been using them?
+    73  PATIENT  Um, well to be honest, I was away at uni last week, and I forgot to bring it with me, so I haven't really in the past week.
+    74  PATIENT  Uh.
+    75  DOCTOR   Both of them?
+    76  PATIENT  Because , because um, sorry, they ran out and I, I forgot to, go and grab the next one.
+    77  DOCTOR   Yeah, sure.
+    78  PATIENT  About a week ago.
+    79  PATIENT  Yeah.
+    80  DOCTOR   OK. All right, all right.
+    81  DOCTOR   So, so, so you've, you haven't got any Clenil, or any Ventolin at the moment?
+    82  PATIENT  Not with me right now, no, I ran out.
+    83  DOCTOR   OK. All right.
+    84  DOCTOR   Um, and , any drug allergies, that you know of?
+    85  PATIENT  No, no, not allergic to anything.
+    86  PATIENT  Just like, just the, dust and stuff, but nothing, no drugs.
+    87  DOCTOR   OK, great.
+    88  DOCTOR   Now, uh, do you, anyone in your family have any medical problems, that you know of?
+    89  PATIENT  Um, yeah, my mum has eczema, and my dad has asthma.
+    90  PATIENT  , ohh, when I was young, I also had eczema.
+    91  PATIENT  And I had a milk protein allergy, when I was young too.
+    92  DOCTOR   Hmm.
+    93  DOCTOR   OK. Um.
+    94  DOCTOR   Right.
+    95  DOCTOR   So, just uh, , do you have any other, sort of concerns?
+    96  DOCTOR   Or ideas about what might be going on?
+    97  DOCTOR   Or, um, hopes for this consultation?
+    98  PATIENT  Um.
+    99  PATIENT  Not really, like I feel like asthma's probably a part of it, and, probably getting my, inhalers would be helpful
+   100  PATIENT  Um.
+   101  PATIENT  It's just kinda scary, 'cause I haven't had, a time like this where I've been so, tight, uh, in a long time.
+   102  DOCTOR   Yeah, absolutely, I can, I can imagine.
+   103  DOCTOR   Um, well, it certainly sounds like uh, you've, you've had this cold, so you've got wheezy with a cough.
+   104  DOCTOR   Um, and it's non-productive cough, and you're short of breath.
+   105  DOCTOR   Uh, is the cough worse at night-time?
+   106  PATIENT  I mean, it gets a little bit worse at night but, basically, just pretty consistent, and it hasn't gone away.
+   107  DOCTOR   Yeah.
+   108  DOCTOR   OK. And you've got this tight, tight chest.
+   109  DOCTOR   But you, you wouldn't say you've got chest pains?
+   110  DOCTOR   It's more of a tight chest, is it?
+   111  PATIENT  No, not really pain, it's more like, tight.
+   112  PATIENT  It just feels like sometimes, I can't get a full breath in, you know.
+   113  DOCTOR   Yeah, sure.
+>  114  DOCTOR   Um, OK. Well, I, I would quite like to, uh, certainly get you some, uh, Ventolin, Clenil Modulite.
+   115  DOCTOR   Have you had asthma exacerbations in the past?
+   116  PATIENT  Not in a long time.
+   117  PATIENT  When I was young, a little bit, more like, back in high school.
+   118  PATIENT  Um, but, I've been pretty good at taking my , my inhalers, so, not, not so much any more.
+   119  DOCTOR   Yeah.
+   120  DOCTOR   Have you ever been to hospital, uh, as an inpatient?
+   121  DOCTOR   As in, you know, stayed in there overnight, for asthma?
+   122  PATIENT  Yeah, when I was in high school, I had to have a tube put down my throat.
+   123  DOCTOR   Ohh, OK.
+   124  DOCTOR   So you, so, so you, uh, you , you went to hospital, and had a, a, .
+   125  DOCTOR   So you stayed in hospital for a few days did you, with an asthma exacerbation?
+   126  PATIENT  Yeah I did, yeah.
+   127  DOCTOR   OK, but currently you're just on Ventolin and Clenil?
+   128  DOCTOR   And you haven't got any of those steroids, uh, those inhalers at the moment?
+   129  PATIENT  Yeah, I'm doing pretty good, I'm doing pretty good, just on the Clenil, and the Salbutamol.
+   130  DOCTOR   OK.
+   131  DOCTOR   When, sorry, how old were you when you had that severe asthma exacerbation?
+   132  PATIENT  Uh, I think I was like seventeen.
+   133  PATIENT  Sixteen maybe.
+   134  DOCTOR   Sure.
+   135  DOCTOR   OK. Um.
+   136  DOCTOR   Just to quantify how short of breath you are, um, I don't suppose you've got a peak flow with you?
+   137  DOCTOR   No, you won't have will you.
+   138  PATIENT  No, no.
+   139  DOCTOR   Um, are you able to, uh, like walk up, flights of stairs OK?
+   140  DOCTOR   Walk on the flat OK, without getting to short of breath?
+   141  DOCTOR   Or um, are you short of breath at rest?
+   142  PATIENT  Uh, I'm definitely not short of breath at rest, like, except for that feeling I was describing.
+   143  PATIENT  It does when I'm walking up stairs, I do feel like, I have a little bit, more short of breath than I would normally be.
+   144  DOCTOR   Sure.
+   145  DOCTOR   Yeah.
+   146  DOCTOR   OK, but you're not short of breath at rest at the moment?
+   147  PATIENT  No, no, no I'm not.
+   148  DOCTOR   OK, fine.
+   149  DOCTOR   So, what, what I think, um, and just to, just to go over, .
+   150  DOCTOR   Is there anything you had hoped about getting other than the uh, a, prescription for your inhalers?
+   151  DOCTOR   Was there anything else you'd hoped about getting from this?
+   152  PATIENT  Well I just wanna know that I'm OK, to just like keep.
+   153  PATIENT  I just don't wanna have to get, um, that, that intubation again.
+   154  DOCTOR   Sure, yeah, no, absolutely.
+   155  DOCTOR   Well, I'm really glad you have talked to me today.
+   156  DOCTOR   I think what we can do is, is give you a prescription for, uh, some more of the inhalers.
+   157  DOCTOR   We can get that to you, within the hour, I would hope.
+   158  PATIENT  Uh, .
+>  159  DOCTOR   Um, and, uh, I think, what, the other thing I'd like to do is just give you a, dose of steroids.
+>  160  DOCTOR   So this is, these are tablets which, um, you can take for five days.
+>  161  DOCTOR   Uh, two tablets in the morning.
+   162  DOCTOR   And, uh, that should just dampen down your asthmatic response, OK.
+   163  PATIENT  OK.
+   164  DOCTOR   Um, now there are some side effects to the steroids.
+   165  DOCTOR   Which I should really tell you about, but please read the label, that's associated with.
+   166  DOCTOR   Don't be too worried about the side effects.
+   167  DOCTOR   They're , most, you know , most of the time the steroids are, very well tolerated.
+   168  DOCTOR   And, uh, you .
+   169  DOCTOR   Have you had them in the past, do you know of?
+   170  PATIENT  Sorry, sorry, you were cutting in and out a little bit there.
+   171  PATIENT  What were you saying?
+   172  DOCTOR   .
+   173  DOCTOR   Have you had steroids in the past?
+   174  PATIENT  Um, I can't remember, probably.
+   175  PATIENT  I think so.
+   176  DOCTOR   Probably, yeah I would too.
+   177  DOCTOR   So, um, they, they can come, they can make you, your mood change, can be slightly low or too, slightly high.
+   178  DOCTOR   Can give you, a high blood sugar, um, and, uh, their.
+   179  DOCTOR   Uh, , they can also cause rash, nausea, um, headaches, but, mostly is well-tolerated, and it should help your asthma an awful lot.
+   180  DOCTOR   Um, uh, what I'd like to do is, is send you these, the, some prescriptions for your, uh, inhalers, , ongoing.
+>  181  DOCTOR   So you, um, you can, once you get better from this asthma attack, you can, you can, use the Clenil Modulite in the morning, with Ventolin as a PRN.
+>  182  DOCTOR   , so, a Ventolin when you need to, um, when you're getting wheezy.
+   183  PATIENT  OK.
+   184  PATIENT  OK.
+   185  DOCTOR   If you should start to use the Ventolin more than, uh, every three hours.
+   186  DOCTOR   Uh, at, at anytime, it's a good idea to seek medical attention.
+   187  DOCTOR   So, um, see a doctor, um, in some capacity.
+   188  PATIENT  Yeah.
+   189  DOCTOR   Uh, and, the other thing I'd like to send you is a spacer, which would allow the medication to actually, go into your lungs better.
+   190  DOCTOR   Have you, do you know what a spacer is?
+   191  DOCTOR   Have you used one before?
+   192  PATIENT  Yeah, yeah, I, somebody told me how to use one a while ago.
+   193  PATIENT  I don't, I don't really use it, to be honest, but.
+   194  DOCTOR   Have you got one?
+   195  PATIENT  I think I do, I have one somewhere.
+   196  DOCTOR   OK. All right.
+   197  DOCTOR   Well, um, I'll send you another one, and it has some instructions about how to use it, but essentially, uh, couple of puffs to prime it, inside, breathing in and out, um, uh, for five or , five or ten breaths.
+   198  PATIENT  OK.
+   199  DOCTOR   Uh, yeah.
+   200  DOCTOR   So.
+   201  DOCTOR   Uh, was there anything else that was on your mind?
+   202  DOCTOR   Or you're concerned about at this stage?
+   203  PATIENT  , I think you got me covered.
+   204  DOCTOR   OK, and, and uh, I might give you some time off work as well.
+   205  DOCTOR   You can self-certify first seven days, but uh, I think I would advise you just to, rest a little bit until you're feeling a bit better, if you're OK with that.
+   206  DOCTOR   All right?
+   207  PATIENT  OK, .
+   208  PATIENT  All righty.
+   209  PATIENT  Well, thank you very much.
+   210  DOCTOR   OK. No worries.
+   211  DOCTOR   Any deterioration in your symptoms, like worsening shortness of breath.
+   212  DOCTOR   Um, or just generally concerning symptoms, uh, pain in your chest tightness, uh, feeling light-headed.
+   213  DOCTOR   Uh, then, seek further medical attention anytime please.
+   214  DOCTOR   OK?
+   215  PATIENT  All right, sounds good.
+   216  DOCTOR   OK.
+   217  DOCTOR   Thank you.
+   218  PATIENT  OK, thank you.
+   219  PATIENT  Bye bye.
+   220  DOCTOR   Bye bye.
+
+Reference orders: 3
+
+1. inhalers Ventolin PRN
+   type:   medication
+   reason: asthma attack when you're getting wheezy
+   lines:  63, 114, 181, 182
+
+2. inhalers Clenil Modulite in the morning
+   type:   medication
+   reason: asthma attack
+   lines:  63, 114, 161, 181
+
+3. steroids tablets five days. two in the morning
+   type:   medication
+   reason: asthma attack
+   lines:  159, 160, 161, 181

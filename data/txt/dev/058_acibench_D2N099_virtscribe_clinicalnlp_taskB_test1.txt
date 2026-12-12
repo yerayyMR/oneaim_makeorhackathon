@@ -1,0 +1,190 @@
+Conversation 58 of 100 in dev (acibench_D2N099_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   next patient is randy gutierrez .
+     2  DOCTOR   date of birth , 8/10/2020 .
+     3  DOCTOR   please use review of symptoms .
+     4  DOCTOR   all text to write .
+     5  DOCTOR   physical exam , auto text uri .
+     6  DOCTOR   hello , how are you doing today ?
+     7  PATIENT  we're okay , thank you .
+     8  DOCTOR   that's good to hear .
+     9  DOCTOR   so , how many days has randy been feeling sick ?
+    10  PATIENT  well , i would say it started around supper time last night .
+    11  DOCTOR   last night , okay , and what's been going on ?
+    12  PATIENT  well , he started to get a runny nose .
+    13  DOCTOR   okay , and is he stuffy too ?
+    14  PATIENT  yeah .
+    15  PATIENT  yeah .
+    16  DOCTOR   okay , and have you noticed , is his mucous clear right now ?
+    17  PATIENT  it is , it is right now , yes .
+    18  DOCTOR   okay .
+    19  DOCTOR   and , does he also have a cough ?
+    20  PATIENT  yes , but it's not barky .
+    21  DOCTOR   and does he act like he has a sore throat or is he pulling on his ears ?
+    22  PATIENT  well , i know he's been pulling on his ears , yeah .
+    23  DOCTOR   okay .
+    24  PATIENT  you know , he also , he's also been going crazy rubbing at his nose too .
+    25  DOCTOR   okay .
+    26  DOCTOR   and , any fever you've noticed ?
+    27  PATIENT  i checked his rectal temperature and it was 100.3 .
+    28  DOCTOR   okay .
+    29  DOCTOR   so , a little bit of a low-grade fever there , definitely .
+    30  DOCTOR   and , how was his appetite ?
+    31  DOCTOR   did he eat last night ?
+    32  PATIENT  yes , he did .
+    33  PATIENT  yeah .
+    34  DOCTOR   and how about this morning ?
+    35  DOCTOR   did he eat his breakfast ?
+    36  PATIENT  uh , this morning he ate about seven ounces from the bottle .
+    37  DOCTOR   okay .
+    38  PATIENT  and then he got another bottle , and he barely ate that .
+    39  PATIENT  um , i offered him cereal and he would n't eat that either .
+    40  DOCTOR   okay .
+    41  PATIENT  so , he varies i guess .
+    42  DOCTOR   how is his energy ?
+    43  DOCTOR   does he seem like he wants to take more naps , or does he have pretty good energy ?
+    44  PATIENT  mmm , it seems like he's irritable .
+    45  DOCTOR   irritable because he is n't feeling good ?
+    46  PATIENT  yeah .
+    47  PATIENT  he is energetic , but it seems like he ca n't go to sleep , like , he's fighting it really hard .
+    48  DOCTOR   okay , and just for the chart , is there anyone , anybody else exposed to him who has been sick ?
+    49  PATIENT  yes , his older sister's been sick .
+    50  DOCTOR   thank you .
+    51  PATIENT  we also had a play date with my nephew , who i learned later had a sinus infection .
+    52  DOCTOR   and what medication have you tried for him ?
+    53  DOCTOR   anything at all ?
+    54  PATIENT  um , i've been doing the saline mist in his nose .
+    55  DOCTOR   good , good .
+    56  DOCTOR   that's a good choice .
+    57  PATIENT  i did give him tylenol really early this morning because he was warm when i took the sleeper off of him , and we had the ac on in the house , but his whole body was sweating .
+    58  DOCTOR   i see .
+    59  DOCTOR   and , any other medications ?
+    60  PATIENT  we did put some baby vick's on his feet last night to try and help him breathe .
+    61  PATIENT  and , i also used the humidifier .
+    62  DOCTOR   okay .
+    63  DOCTOR   that's good .
+    64  PATIENT  okay .
+    65  PATIENT  okay .
+    66  DOCTOR   so , there was another thing i wanted to bring up since we're here .
+    67  DOCTOR   it appears that his cradle cap has gotten a little worse .
+    68  DOCTOR   what are you using on it ?
+    69  PATIENT  i've been using the cradle cap brush , and then i use regular aveno shampoo .
+>   70  DOCTOR   is it a dandruff shampoo ?
+    71  PATIENT  no , i do n't think so .
+>   72  DOCTOR   okay , thank you .
+>   73  DOCTOR   well , let's complete his exam and then we'll talk about the next steps .
+    74  PATIENT  okay , sounds good .
+    75  DOCTOR   can you take a big breath randy .
+    76  PATIENT  where's mama ?
+    77  DOCTOR   do n't forget to breathe little one .
+    78  DOCTOR   okay .
+    79  DOCTOR   let's try the front too .
+    80  PATIENT  yeah , it's okay buddy .
+>   81  DOCTOR   excellent .
+    82  DOCTOR   he's doing excellent .
+    83  DOCTOR   next let's- let's check out those ears .
+    84  PATIENT  okay .
+    85  DOCTOR   let's try to make sure you do n't tip all the way over .
+    86  PATIENT  dino , you're doing so good .
+    87  DOCTOR   all right .
+    88  DOCTOR   ears look okay .
+    89  DOCTOR   we're going to slide you forward so you do n't bump your head when i lay you down .
+>   90  PATIENT  hey , you're- hey you're okay .
+    91  PATIENT  you're okay .
+    92  DOCTOR   okay , you can go ahead and sit him back up if you like .
+    93  PATIENT  all right .
+    94  PATIENT  thank you .
+    95  DOCTOR   all right .
+    96  DOCTOR   so , he's just kind of getting started with this , and i think we're seeing something viral right now .
+    97  DOCTOR   often sinus infections will start out as a virus and then will become bacterial infections if left alone and does n't go away .
+    98  DOCTOR   but , i do n't think he needs any antibiotics , at least not at this point in time .
+    99  DOCTOR   um , keep up with the fluids , rest , and i would watch him very carefully for a barking cough .
+   100  DOCTOR   if he does get a barky cough , then that tends to be a little bit more significant and a little more severe .
+   101  DOCTOR   so , if he develops a barky cough , i want you to give him a half a teaspoon of his sister's medicine .
+   102  DOCTOR   you know , i'm almost tempted to give you some of the medicine because they're probably sharing the same virus .
+   103  PATIENT  okay .
+   104  DOCTOR   actually , i will .
+   105  DOCTOR   i'll go ahead and just give you some as well .
+   106  PATIENT  okay .
+   107  PATIENT  okay .
+   108  DOCTOR   but , if he does n't become barky , you do n't have to use it .
+   109  DOCTOR   it only works for the barky cough .
+   110  PATIENT  mm-hmm , got it .
+   111  DOCTOR   okay .
+   112  DOCTOR   we'll do the same thing with him , as long as nothing gets worse , and we'll see him back in one week .
+   113  DOCTOR   so , it wo n't get rid of a regular cough .
+   114  DOCTOR   he can use zarbee's , but use the dose for kids under a year of age .
+   115  DOCTOR   so , if you wan na get some of that , you can definitely try that for him , it can help out a little bit with the regular cough .
+   116  PATIENT  i do have a question .
+   117  PATIENT  do you or do you not give honey to babies ?
+   118  DOCTOR   yes , that's a great question .
+   119  DOCTOR   you do n't give honey to kids under a year , instead , you can give them agave , which is a different type of nectar .
+   120  DOCTOR   um , now you can give honey to his older sister , that is okay , but for him , it would not be very good because his stomach acid's not good enough to break down the botulism spores .
+   121  DOCTOR   so , it'd cause him harm .
+   122  DOCTOR   um , you should look at the package of say , honey nut cheerios .
+   123  DOCTOR   it says right on there to not give it to a baby .
+   124  PATIENT  okay .
+   125  DOCTOR   now , whether that would really hurt a baby , i am unsure , but it has real honey in it .
+   126  DOCTOR   so , no honey for him , but agave is definitely fine .
+   127  PATIENT  okay .
+   128  PATIENT  so , zarbee's for the stuffy nose .
+   129  DOCTOR   yes , zarbee's .
+   130  PATIENT  and then you said , uh , which medicine to give him just in case ?
+   131  DOCTOR   i'm gon na give him the same medicine as his sister , and just hang onto it , um , just to watch and see .
+   132  DOCTOR   if this was a monday and we had a whole week to watch , i would say to just call us if things got worse , um , but since , um , if it's gon na be the weekend , and things might worsen tonight or tomorrow night , i'd rather you have just what you need on hand .
+   133  PATIENT  okay .
+   134  DOCTOR   right , does that make sense ?
+   135  PATIENT  yeah , yeah .
+   136  PATIENT  that makes sense .
+   137  DOCTOR   okay , great .
+   138  DOCTOR   and that way you do n't have to share , um , with his sister .
+   139  PATIENT  right , okay .
+   140  DOCTOR   and since he's about half her size , we'll do half the dose , which is a half a teaspoon .
+   141  PATIENT  okay .
+   142  PATIENT  will this information all be in the papers ?
+   143  DOCTOR   yes .
+   144  DOCTOR   and so , if he ends up starting the medicine , just give him a half a teaspoon for five days .
+   145  PATIENT  okay .
+   146  DOCTOR   yeah , that's the only thing it wo n't say is , " as needed , " or anything like that .
+   147  PATIENT  mm-hmm , understood , thank you .
+   148  DOCTOR   you're welcome .
+   149  PATIENT  and the cradle cap ?
+   150  DOCTOR   what i would do is use something like either head & shoulder's , or selsun blue , or nizoral ad .
+   151  DOCTOR   now , do n't get the extra strength stuff , just use the regular strength .
+   152  DOCTOR   um , cradle cap , it's just basically a fancy way of saying dandruff .
+   153  DOCTOR   so , those shampoos will help get rid of it .
+   154  DOCTOR   it's not an immediate thing 'cause they , um , they are all dead scales , and you still have to brush them off .
+   155  DOCTOR   so , continue to use the soft brush and some baby oil , or something that will help get the scales out , and those shampoos will actually help to prevent it as well .
+   156  DOCTOR   use it two times per week , not every day , but maybe twice a week .
+   157  DOCTOR   so , two days between shampooing , use what you normally use any other time .
+   158  DOCTOR   and then , often , within six weeks or so , you'll notice that the-the cradle cap is just , um , not coming back anymore .
+   159  DOCTOR   but , he has to be careful because it's not ph balanced for eyes .
+   160  DOCTOR   so , just make sure when you're rinsing his hair you avoid his eyes .
+   161  PATIENT  okay .
+   162  PATIENT  okay .
+   163  DOCTOR   all right .
+   164  DOCTOR   and , if it keeps getting worse , definitely let us know .
+   165  PATIENT  okay .
+   166  PATIENT  sounds good .
+   167  DOCTOR   good .
+   168  DOCTOR   and , since they do n't have covid-19 , you can go right ahead and check out .
+   169  PATIENT  okay .
+   170  PATIENT  and both appointments in the week ?
+   171  DOCTOR   correct .
+   172  DOCTOR   we'll see you all then .
+   173  DOCTOR   bye randy , feel better .
+   174  PATIENT  all right , great .
+   175  PATIENT  thank you so much .
+   176  DOCTOR   you are welcome , and have a good rest of your day .
+
+Reference orders: 2
+
+1. see him back in one week
+   type:   followup
+   reason: (not stated)
+   lines:  70
+
+2. zarbee's half a teaspoon for five days
+   type:   medication
+   reason: regular cough stuffy nose
+   lines:  72, 73, 81, 90

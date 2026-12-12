@@ -1,0 +1,207 @@
+Conversation 87 of 100 in dev (primock57_4_6)
+
+     1  DOCTOR   Ah.
+     2  DOCTOR   Hello.
+     3  PATIENT  Hello.
+     4  DOCTOR   Hi, uh, my name is Doctor Kumar.
+     5  DOCTOR   I'm one of the GPs here.
+     6  DOCTOR   Can I just get you to confirm your name and date of birth for me, please?
+     7  PATIENT  Uh, yeah, I'm Maria.
+     8  PATIENT  Yeah.
+     9  DOCTOR   Date of birth?
+    10  PATIENT  Sorry?
+    11  DOCTOR   And your date of birth?
+    12  PATIENT  Um, twenty second uh, of March, of um, ninety.
+    13  DOCTOR   Again, how can I help today?
+    14  PATIENT  Um, so, I'm having like a really, really strong headache.
+    15  PATIENT  I don't know what is happening.
+    16  PATIENT  I'm, quite concerned.
+    17  PATIENT  So, it started in the morning.
+    18  PATIENT  Um, I feel like um, uh, dizzy.
+    19  PATIENT  Uh, my vision is a little bit blurred.
+    20  PATIENT  Um, like, it's, it's really painful, and I'm getting really concerned.
+    21  PATIENT  Especially because I'm having like these, uh, changes in the vision.
+    22  DOCTOR   OK.
+    23  DOCTOR   So, it started this morning, was it a sudden onset headache, did it come on suddenly?
+    24  PATIENT  Yeah, yeah, yeah.
+    25  DOCTOR   OK. And did it come on really bad or did it start off, uh, like a slight headache and build up to a, a severe headache?
+    26  PATIENT  Uh, it came like, kind of suddenly.
+    27  DOCTOR   And if , if ten is the worst pain you've ever felt in your life, how bad would you say the pain was between one and ten?
+    28  PATIENT  Well, I had the kidney stone, so let's say that that's ten.
+    29  PATIENT  Um, I have now, , maybe five, well, six, six probably.
+    30  DOCTOR   It's not ten.
+    31  DOCTOR   Great!
+    32  PATIENT  But, it's more about me being really concerned, because this is very weird.
+    33  DOCTOR   OK. No, that's fine.
+    34  DOCTOR   Have you ever had a headache before?
+    35  PATIENT  Sorry?
+    36  DOCTOR   Have you ever had a headache like this in the past?
+    37  PATIENT  Um, well not, really.
+    38  DOCTOR   OK.
+    39  DOCTOR   So, it's a first .
+    40  PATIENT  Like this, I, yeah, like this, no, definitely.
+    41  PATIENT  It's something new.
+    42  DOCTOR   OK. OK.
+    43  DOCTOR   If you had to say where uh, uh, across the head, uh, the headache is, is it across the front, around the back?
+    44  PATIENT  It's in uh, one side, uh, the left side, only.
+    45  DOCTOR   And tell me what visual problems are you getting?
+    46  PATIENT  My vision is quite blurred.
+    47  PATIENT  Um, it, it's, it's really weird, like some zigzag lines.
+    48  DOCTOR   OK.
+    49  PATIENT  Kind of.
+    50  PATIENT  I don't know how to describe it properly.
+    51  DOCTOR   OK. And, um, have you tried any painkillers for this already?
+    52  PATIENT  Yeah, I tried Paracetemol, but uh, didn't work.
+    53  PATIENT  To be honest, I feel exactly the same.
+    54  DOCTOR   OK. Um, OK. Um, what time did you take the paracetamol?
+    55  DOCTOR   How long ago was it you'd taken it?
+    56  PATIENT  Uh, well, uh, the headache started like four year, four hours ago.
+    57  PATIENT  So, I would say like, maybe three hours ago, because I couldn't stand it.
+    58  DOCTOR   OK. Um, and your visual problem is still ongoing now?
+    59  PATIENT  Yeah, yeah, yeah.
+    60  PATIENT  I feel a little bit, a little bit better.
+    61  PATIENT  , I cannot stand screens.
+    62  PATIENT  Um, but, yeah, definitely.
+    63  PATIENT  And, when I move, like the thing is that if I, if I leave bed, I start to feel like, even worse if I move.
+    64  PATIENT  So, I just want to have my hay, my head like really, uh, not moving.
+    65  DOCTOR   OK. OK, Um, so, what about, , have you felt sort of nauseous or like you want to vomit?
+    66  PATIENT  Ohh yeah.
+    67  PATIENT  Ohh, I forgot to mention, definitely, I vomit twice.
+    68  PATIENT  Actually, as soon as the, the headache started, I also vomited.
+    69  PATIENT  So, initially, I thought it was something that I ate, but then the headache started to be really bad, and I still feel nausea.
+    70  DOCTOR   Still feel.
+    71  PATIENT  To be honest, I'm about to vomit, very soon, I think.
+    72  DOCTOR   All right.
+    73  DOCTOR   OK. You've mentioned, in the past, you've had kidney stones, any other medical problems?
+    74  PATIENT  Sorry?
+    75  DOCTOR   Uh, you've mentioned that in the past, you've had kidney stones.
+    76  DOCTOR   Have you had any other medical problems in the past?
+    77  PATIENT  Yes.
+    78  PATIENT  Uh, so, uh, uh, not actually.
+    79  PATIENT  Uh, my mother has migraines.
+    80  PATIENT  I'm not sure if that's relevant?
+    81  PATIENT  And uh, also, I have hypothyroidism in the family.
+    82  PATIENT  So, it might be.
+    83  PATIENT  I don't know, uh, I've, I don't know.
+    84  DOCTOR   , what else do you have in the family?
+    85  PATIENT  I think we are losing connection.
+    86  PATIENT  Sorry, I, I think we lost connection.
+    87  DOCTOR   Ohh, can you still hear me?
+    88  DOCTOR   Ohh, it's gone.
+    89  DOCTOR   You can hear me.
+    90  DOCTOR   Um, you said, you mentioned your mother has migraines.
+    91  DOCTOR   What else do you have in the family?
+    92  PATIENT  Yeah.
+    93  PATIENT  Yeah, yeah.
+    94  PATIENT  Hypothyroidism.
+    95  DOCTOR   Hyperthyroid
+    96  PATIENT  .
+    97  PATIENT  She also has Hypothyroidism.
+    98  DOCTOR   OK. Bye.
+    99  DOCTOR   OK. Um, and no other relevant family history?
+   100  PATIENT  Uh, no, not that I'm aware.
+   101  DOCTOR   And do you take any regular medications?
+   102  PATIENT  Uh, no.
+   103  DOCTOR   Are you allergic to any medications?
+   104  PATIENT  Not that I'm aware, uh.
+   105  PATIENT  Yeah, not that I'm aware.
+   106  DOCTOR   OK. Is there any chance you could be pregnant?
+   107  PATIENT  Uh, I really doubt it.
+   108  DOCTOR   Fine.
+   109  DOCTOR   And so, you're not allergic to any medications.
+   110  DOCTOR   Fine from.
+   111  DOCTOR   And what, what were you thinking might be going on?
+   112  DOCTOR   I know you seemed quite worried about it.
+   113  DOCTOR   Was there anything in particular you were worried about?
+   114  PATIENT  Well, I'm a little bit hypochondriac.
+   115  PATIENT  So, I feel that this can be some kind of brain tumour, tumour or something?
+   116  PATIENT  Because, I'm like this is, , really, the pain is so horrible that, or maybe a stroke.
+   117  PATIENT  I don't know, it's, it's just like you know, you hear so many stories.
+   118  PATIENT  That, you definitely start wonder, if i should go to A and E urgently, because , I might really have something serious.
+   119  DOCTOR   OK. OK, fine.
+   120  DOCTOR   Um, now just, uh, another, uh, question, have you noticed any weakness in your arms or legs, anything like that?
+   121  PATIENT  No, no , no, no.
+   122  DOCTOR   Uh, and when you're walking, you're able to walk fine in a straight line or is your, your uh walk, are you walking a bit funny?
+   123  PATIENT  Uh, not really.
+   124  DOCTOR   OK.
+   125  PATIENT  It's really about the head.
+   126  PATIENT  That's why I find it very weird.
+   127  DOCTOR   OK.
+   128  DOCTOR   So, just, just to clarify what, what you said .
+   129  DOCTOR   This morning, uh, you woke up and then later on in the, in the morning, about four hours ago, you've developed a headache?
+   130  DOCTOR   Um, on the left side of the head?
+   131  PATIENT  Yep.
+   132  PATIENT  Yeah.
+   133  DOCTOR   Left side of the head, is it behind the eye?
+   134  PATIENT  Exactly.
+   135  PATIENT  Sorry?
+   136  DOCTOR   Is it behind the eye?
+   137  DOCTOR   Is that where the pain is?
+   138  PATIENT  Uh, no, no it's, ugh, I don't know how to describe it.
+   139  PATIENT  But it's, just like, , kind of.
+   140  DOCTOR   Um, you've .
+   141  DOCTOR   OK. That's fine.
+   142  DOCTOR   You've noticed that your vision is blurry, there's funny lines, you feel a bit nauseous, you vomited twice.
+   143  DOCTOR   Um, and, uh, you feeling dizzy as well, but your, you've got no neurological symptoms.
+   144  DOCTOR   You're walking fine.
+   145  PATIENT  Yes.
+   146  DOCTOR   Um, and, and you've taken paracetamol and it hasn't helped.
+   147  DOCTOR   Is that all?
+   148  DOCTOR   OK.
+   149  PATIENT  No.
+   150  DOCTOR   So, it sounds like what you're suffering from is what's known as a migraine.
+   151  DOCTOR   Is that something you've heard of before?
+   152  PATIENT  Yeah.
+   153  PATIENT  Uh.
+   154  PATIENT  Uh, no, it's the first time.
+   155  DOCTOR   OK.
+   156  PATIENT  But, to be honest, I'm very familiar with the disease, because my mother has it, so.
+   157  PATIENT  Uh, well, but I never had it, and I thought that the onset of migraine will be, you know, in much, uh, early ages.
+   158  PATIENT  So, that's why I'm not sure, if migraine makes sense.
+   159  PATIENT  .
+   160  DOCTOR   OK.
+   161  DOCTOR   So, um, usually with, with migraines they can present at different times in people's lives, so, sometimes they can present as a child, sometimes they can present when they're older.
+   162  DOCTOR   Um, and sometimes they can present, you know, even postmenopausally.
+   163  DOCTOR   So, there's different, there's different ways you can get migraines.
+   164  DOCTOR   Uh, and the reason why this sounds like migraines is because it's on one side of the head.
+   165  DOCTOR   typical of a migraine, you've got blurry vision, again which is very typical, with the nausea and vomiting, that's also typical of a migraine.
+   166  PATIENT  Mm-hmm.
+   167  DOCTOR   Now, um, uh, obviously, if the headache is really severe, and I'll suggest some medications you can try, if that doesn't work, we would want to see you, um, as soon as possible, to do like a full neurological exam as well.
+   168  DOCTOR   to make sure that, you know, there's, you know, when we do a more specific examination that, um, everything all seems fine.
+   169  PATIENT  Ohh, that's great.
+   170  DOCTOR   Um, I I would recommend in the time between now and when we can see you, uh, if you take some medications, maybe something like ibuprofen?
+   171  PATIENT  Yeah.
+   172  PATIENT  OK.
+   173  PATIENT  So, and, uh, you're, you're saying that if this is a migraine, and if I try that medication.
+   174  PATIENT  This should go away, kind of, today?
+   175  DOCTOR   So, yes, a migraine, yeah, no, you know, even sooner than that, we can look at maybe half an hour to forty minutes, depending on what your response to it is, for some people,
+   176  DOCTOR   Uh, whatever medications they take the migraine doesn't improve, um, and they can last from anywhere from four hours to seventy two hours, migraines can last.
+   177  DOCTOR   Um, but .
+   178  PATIENT  Ugh.
+   179  PATIENT  OK. That doesn't sound good.
+   180  DOCTOR   No.
+   181  DOCTOR   So, what, there's lots of medication treatments so, there's, it can be ibuprofen with an anti-sickness, um, so and , which you can get from the pharmacy.
+   182  DOCTOR   Um, and you also to drink, uh, sugary and carbonated drinks, something like Coke.
+   183  PATIENT  OK.
+   184  DOCTOR   For the three of them is, uh, is a good sort of cocktail to start them, then we can go up the treatment ladder, you can get specific migraine relief medication.
+   185  DOCTOR   And that should be something to try between now and when we see you to do the, um, to do the assessment.
+   186  PATIENT  OK.
+   187  PATIENT  OK.
+   188  PATIENT  Sounds.
+   189  DOCTOR   assessment to where we can see you today at some point.
+   190  PATIENT  OK.
+   191  DOCTOR   And, but however, if you do take these medications and, you know, by the time your appointment time comes in and you feel much better in yourself, you can cancel it, um, you can give us a call and cancel it.
+   192  PATIENT  OK, sounds good, yeah.
+   193  PATIENT  Sounds, sounds a good plan.
+   194  DOCTOR   OK.
+   195  DOCTOR   Uh, any, any questions for me?
+   196  PATIENT  Uh, no, thank you very much.
+   197  PATIENT  You were very helpful.
+   198  DOCTOR   All right.
+   199  DOCTOR   OK. Um, any, any further problems between now and your appointment, please do let us know.
+   200  PATIENT  OK, yeah.
+   201  PATIENT  Thank you very much.
+   202  DOCTOR   OK. Bye.
+   203  PATIENT  Should I disconnect?
+
+Reference orders: 0

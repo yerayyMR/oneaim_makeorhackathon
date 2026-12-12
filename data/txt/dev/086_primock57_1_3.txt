@@ -1,0 +1,242 @@
+Conversation 86 of 100 in dev (primock57_1_3)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hello.
+     3  DOCTOR   Hello there.
+     4  DOCTOR   It's uh Doctor here.
+     5  DOCTOR   How can I help you this afternoon?
+     6  PATIENT  Ohh, I just got a terrible headache since mid-day.
+     7  PATIENT  Um on the left side.
+     8  PATIENT  It's just making me feel so ill.
+     9  PATIENT  I just feel like I need to vomit.
+    10  DOCTOR   I'm sorry to hear that.
+    11  DOCTOR   Um can you tell me a bit more about the headache?
+    12  PATIENT  Well you know, I noticed some zig-zag lines in my vision a few minutes before the headache started.
+    13  DOCTOR   Mm-hmm.
+    14  PATIENT  My vision blurred.
+    15  PATIENT  Um, you know, it just
+    16  PATIENT  I, yeah.
+    17  PATIENT  Pain's just horrible.
+    18  PATIENT  Just making me feel so unwell.
+    19  PATIENT  Um
+    20  DOCTOR   Mm, OK. And
+    21  PATIENT  just want you to do something.
+    22  DOCTOR   Well, let's try our best.
+    23  DOCTOR   Let's try and get you, let's try and get you well, soon.
+    24  DOCTOR   Um you mentioned it's on your left hand side.
+    25  DOCTOR   Is that right?
+    26  DOCTOR   And it started at mid-day, a few hours ago.
+    27  PATIENT  Yeah.
+    28  DOCTOR   OK. Um did the pain come on quite suddenly?
+    29  DOCTOR   Or was it more of a gradual build up?
+    30  PATIENT  Don't know, really.
+    31  PATIENT  It just happened.
+    32  DOCTOR   OK. And are you able to describe what kind of headache it was?
+    33  DOCTOR   For example, was it throbbing, or was it more of a sharp pain?
+    34  PATIENT  Yeah, I guess it's, yeah I guess it's throbbing, um on that left side.
+    35  DOCTOR   And is it moving anywhere else, at all?
+    36  PATIENT  No, but it's worse when I move.
+    37  DOCTOR   Uh OK. Is that when you move your neck?
+    38  PATIENT  Well, like if I lean forward, or like move my head or neck, yeah, headache gets worse.
+    39  DOCTOR   OK. Um
+    40  PATIENT  I'm just really worried.
+    41  PATIENT  Like I've just been googling and like I've read, you know if your headache gets worse if you move, it could be a sign of brain cancer.
+    42  DOCTOR   OK. Is that all you're worried about?
+    43  PATIENT  cancer.
+    44  DOCTOR   Is that, is that all your main worries today?
+    45  PATIENT  Ohh yeah, yeah and I'd like, you know
+    46  PATIENT  My, my friend's mum, she she recently died of a brain tumor.
+    47  PATIENT  So, it's really concerning me actually.
+    48  DOCTOR   Oh dear, I'm sorry to hear that.
+    49  DOCTOR   I can, I can understand why it's affecting you.
+    50  DOCTOR   Um
+    51  DOCTOR   But why don't we, why don't we take a good history first, and let me examine you.
+    52  DOCTOR   And then we can have a little chat afterwards, and see what's going on here.
+    53  DOCTOR   Um so you mentioned a few things.
+    54  DOCTOR   You mentioned a headache.
+    55  DOCTOR   You also mentioned some disease, like Lyme's, uh before the headaches came on.
+    56  DOCTOR   And your vision has been blurry as well.
+    57  DOCTOR   Is that right?
+    58  DOCTOR   Is that , is that on both eyes, or just in left, left eye?
+    59  PATIENT  Yeah.
+    60  PATIENT  Eh, feels like it some days.
+    61  DOCTOR   Both eyes, OK. Have you any difficulty with seeing bright lights, at all?
+    62  PATIENT  Yeah well I'm , wearing sunglasses right now.
+    63  PATIENT  It's just, you know, the light's really hurting my eyes.
+    64  DOCTOR   Ohh, I see OK. Um and you mentioned that you felt quite nauseous.
+    65  DOCTOR   Have you vomited at all?
+    66  PATIENT  Yeah.
+    67  PATIENT  I vomited twice.
+    68  DOCTOR   Twice, OK. Um earlier today, OK. Um, any temperatures or fevers?
+    69  PATIENT  Um, no I don't feel feverish.
+    70  DOCTOR   OK. Um, any other funny skin rashes that you may have noticed?
+    71  PATIENT  No, I haven't noticed anything like that.
+    72  DOCTOR   OK. Um fine.
+    73  DOCTOR   Um, and do you normally get headaches?
+    74  PATIENT  Um, I'm not really prone to them, no.
+    75  PATIENT  No but I did, I did have a similar headache a few weeks ago.
+    76  DOCTOR   OK. And what happened then?
+    77  PATIENT  Just similar.
+    78  DOCTOR   How long did it last for?
+    79  PATIENT  Couple of days.
+    80  DOCTOR   Did you do anything that made it better?
+    81  PATIENT  Um yeah I had to take painkillers, and had to go go to bed and rest and
+    82  DOCTOR   Yeah.
+    83  PATIENT  couple days off work, and I work in the fashion industry.
+    84  PATIENT  And you know, they're wondering what's going on, like I have to take sick days.
+    85  DOCTOR   Yeah.
+    86  DOCTOR   Yeah.
+    87  PATIENT  I need to get back to work today.
+    88  PATIENT  But you know, what if it is a brain tumour?
+    89  PATIENT  What's gonna happen with my future and my career?
+    90  DOCTOR   Yeah.
+    91  DOCTOR   Yeah.
+    92  PATIENT  You know, really about this.
+    93  PATIENT  never had headaches like this before.
+    94  PATIENT  Like why should I get them now?
+    95  DOCTOR   Yeah, sure.
+    96  DOCTOR   I mean I can see your concern obviously is a lot, there's a lot of worry there.
+    97  DOCTOR   Um but you know let let let, as I said let's take it step by step, um to see exactly what the cause of these headaches are first.
+    98  DOCTOR   Um, I'm just going to ask you some, um very uh yes no questions if that's OK, ma'am.
+    99  DOCTOR   Um
+   100  DOCTOR   Um have you noticed any problems with your speech at all, any difficulties with your words?
+   101  PATIENT  No.
+   102  DOCTOR   Any problems with your arms and legs?
+   103  DOCTOR   For example numbness or weakness?
+   104  PATIENT  No.
+   105  DOCTOR   Any difficulty with balance, your balance or coordination?
+   106  PATIENT  No.
+   107  DOCTOR   OK. And have you had any injuries to your head?
+   108  DOCTOR   Have you had a fall recently, or been knocked on the head?
+   109  PATIENT  No.
+   110  DOCTOR   OK, alright.
+   111  DOCTOR   Um and and you're feeling otherwise OK.
+   112  DOCTOR   So, for example your um
+   113  DOCTOR   Uh your your breathing's OK?
+   114  DOCTOR   You're not feeling breathless, or
+   115  DOCTOR   No, OK. Um do you have any other medical history I should be aware of?
+   116  PATIENT  No, nothing.
+   117  DOCTOR   No.
+   118  DOCTOR   So for example, have you had, has anyone told you you've had migraines in the past?
+   119  PATIENT  No.
+   120  DOCTOR   No, OK. Do you
+   121  PATIENT  No.
+   122  PATIENT  My mum, my mum has, has migraines.
+   123  PATIENT  But I've, I've not been diagnosed.
+   124  DOCTOR   OK.
+   125  DOCTOR   Right, my next question was that of family history.
+   126  DOCTOR   Is there anything in the family?
+   127  DOCTOR   So apart from migraines, is there anything else?
+   128  DOCTOR   Is there anything related to brain, for example?
+   129  PATIENT  as well.
+   130  DOCTOR   What was that, sorry?
+   131  PATIENT  My mom has an underactive thyroid as well.
+   132  DOCTOR   thyroid as well.
+   133  DOCTOR   OK. Um OK any other problems with for example, the brain, or?
+   134  DOCTOR   Um you mentioned brain cancer.
+   135  DOCTOR   Any other family history of ?
+   136  PATIENT  No.
+   137  DOCTOR   No, OK. Um in terms of medications, do you take anything on a regular basis?
+   138  PATIENT  Um I take the pill, Microgynon.
+   139  DOCTOR   OK. And how long have you been on that for?
+   140  PATIENT  three months.
+   141  DOCTOR   Three months, OK. And is that mainly for contraception, or is that for something else?
+   142  PATIENT  it's for contraception.
+   143  DOCTOR   OK, alright.
+   144  DOCTOR   That's something you meant to have a little discussion about today as well.
+   145  DOCTOR   Um
+   146  DOCTOR   Uh well my next question was about um your social, your situation at home.
+   147  DOCTOR   You mentioned you work in the fashion industry.
+   148  DOCTOR   And your work, is your job quite stressful at the moment?
+   149  PATIENT  Yeah it's really stressful, actually.
+   150  DOCTOR   Have you been
+   151  PATIENT  having problems at like work, you know managers like putting a lot of pressure on me to deliver and, uh yeah it's not a good time.
+   152  DOCTOR   .
+   153  DOCTOR   Is it getting you down?
+   154  PATIENT  I don't feel down, just a little bit stressed.
+   155  DOCTOR   OK, alright.
+   156  DOCTOR   And what kind of things do you do to alleviate your stress, normally?
+   157  PATIENT  Nothing really.
+   158  DOCTOR   OK. Do you do much in the way of exercise?
+   159  PATIENT  No.
+   160  DOCTOR   No, OK. Um who's at home with you?
+   161  PATIENT  Um, I live on my own.
+   162  DOCTOR   OK. Um are you coping OK at the moment?
+   163  PATIENT  Fine.
+   164  DOCTOR   Yeah?
+   165  DOCTOR   OK. Um do you smoke at all?
+   166  DOCTOR   and do you drink much in the way of alcohol?
+   167  PATIENT  No.
+   168  PATIENT  No.
+   169  DOCTOR   OK, alright.
+   170  DOCTOR   Um, so normally at this I'd like to kind of proceed to examination.
+   171  DOCTOR   Um
+>  172  DOCTOR   That's um based on your story, um I wonder whether you may, uh may have a migraine, uh migraine type headache.
+   173  DOCTOR   Uh it sounds
+   174  DOCTOR   Um, very classical of that, of that nature, the the the headache on one side, throbbing nature, the nausea, vomiting, um sensitivity to bright lights.
+   175  DOCTOR   Uh, I'm reassured that you don't have anything more serious, such as meningitis, or indeed
+   176  DOCTOR   Brain cancer, I know that was a big worry of yours initially.
+   177  DOCTOR   Um
+   178  PATIENT  thank you, uh thanks so much.
+   179  PATIENT  I was so worried that I had cancer.
+   180  PATIENT  And, ohh now you say migraine.
+   181  PATIENT  Yeah I guess my mum has similar symptoms to me and yeah, it does make sense.
+   182  DOCTOR   yeah.
+   183  DOCTOR   Yeah.
+   184  DOCTOR   Well, I hope that puts your, you know, mind at ease.
+   185  DOCTOR   Um, certainly this is the second migraine you've had in the space of a month.
+   186  DOCTOR   Um,
+   187  DOCTOR   So I think, moving forwards, there's a couple of options.
+   188  DOCTOR   I think keeping a headache diary would be quite important, uh to see exactly what's triggering these headaches.
+   189  DOCTOR   And in terms of trying to treat your headaches today, some strong painkillers would be advisable.
+>  190  DOCTOR   So, think about Paracetamol, or even Co-codamol.
+>  191  DOCTOR   Um, and some anti-inflammatories, such as Ibuprofen and Naproxen.
+   192  DOCTOR   How's that sound to you?
+   193  PATIENT  K that sounds good.
+   194  DOCTOR   Um and uh, you know if your headaches were to become more persistent, then we could maybe think about giving you some medications that will stop your headaches from happening in the first place, something prophylactic medicines.
+>  195  DOCTOR   then we could have a discussion next time I see you next week, perhaps.
+   196  PATIENT  OK.
+   197  PATIENT  OK.
+   198  DOCTOR   OK. Um, now a couple of things I want you to think about is, you know if your symptoms aren't getting better next two three days, or indeed they're getting worse.
+   199  DOCTOR   I'd like you to come back and see me, um straight away if possible.
+   200  DOCTOR   So if your headache's getting worse, not responding to medications
+   201  DOCTOR   Or your um neck pain is getting worse, or you develop any weakness in your arms and legs, or your vision, then I want you to come back and see me straight away.
+   202  DOCTOR   OK?
+   203  PATIENT  OK.
+   204  DOCTOR   Does that sound all OK?
+   205  PATIENT  Doctor, that's great.
+   206  DOCTOR   Great.
+   207  DOCTOR   Any questions for me?
+   208  PATIENT  No.
+   209  PATIENT  Thank you.
+   210  DOCTOR   OK. Have a good day!
+   211  PATIENT  K thanks.
+   212  PATIENT  Bye!
+   213  DOCTOR   Right.
+
+Reference orders: 5
+
+1. Paracetamol
+   type:   medication
+   reason: wonder whether you may, uh may have a migraine
+   lines:  172, 190
+
+2. Co-codamol
+   type:   medication
+   reason: wonder whether you may, uh may have a migraine
+   lines:  172, 190
+
+3. Ibuprofen
+   type:   medication
+   reason: wonder whether you may, uh may have a migraine
+   lines:  172, 191
+
+4. Naproxen
+   type:   medication
+   reason: wonder whether you may, uh may have a migraine
+   lines:  172, 191
+
+5. next time I see you next week, perhaps
+   type:   followup
+   reason: (not stated)
+   lines:  195

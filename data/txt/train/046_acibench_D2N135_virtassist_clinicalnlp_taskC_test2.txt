@@ -1,0 +1,139 @@
+Conversation 46 of 63 in train (acibench_D2N135_virtassist_clinicalnlp_taskC_test2)
+
+     1  PATIENT  um , i have high blood sugar .
+     2  PATIENT  yeah , osteoarthritis , arterial fibrillation , and reflux .
+     3  DOCTOR   hi , hannah .
+     4  DOCTOR   how are you ?
+     5  PATIENT  good , how are you ?
+     6  DOCTOR   i'm good .
+     7  DOCTOR   you ready to get started ?
+     8  PATIENT  yes , i am .
+     9  DOCTOR   so , hannah is a , uh , 52-year-old female here for evaluation of a high blood sugar .
+    10  DOCTOR   so , hannah , what ha- what happened ?
+    11  DOCTOR   i heard you were in the emergency room with a high blood sugar .
+    12  PATIENT  yes .
+    13  PATIENT  so , i've been eating a ton of sweets recently .
+    14  PATIENT  with the holidays it just feels like there is always something sweet available.
+    15  PATIENT  whether i am at work and there are holiday gift baskets or clients bringing in treats or when i visit my family for the holidays and there is every baked good imaginable, there is always something sweet i can be eating.
+    16  PATIENT  in the beginning i felt fine, but i have started to feel it after a couple of weeks, and this past week i just felt really light-headed and i could ... was seeing spots , really dizzy .
+    17  PATIENT  so i went into the emergency room and they said i had a high blood sugar .
+    18  PATIENT  um , so i wanted to come in and follow up with you to get that , um , get checked out .
+    19  DOCTOR   okay .
+    20  DOCTOR   all right .
+    21  DOCTOR   and how , how are you feeling now ?
+    22  DOCTOR   did they , did , did they treat you in the emergency room ?
+    23  DOCTOR   did they gi- they give you some iv fluids and things like that ?
+    24  PATIENT  yeah .
+    25  PATIENT  they gave me some fluids and they told me just to try to really cut out eating any extra sweets and get back into my normal routine and diet, but i am still staying with my family, and my mom and grandmother are big bakers so i think it will be really hard to get into a routine there so i just want to make sure i am nipping this high blood sugar thing in the bud.
+    26  DOCTOR   okay .
+    27  DOCTOR   and i saw you went through a review of systems sheet with a nurse .
+    28  DOCTOR   i just want to ask you a few more questions from that standpoint .
+    29  DOCTOR   so you have had any fever or chills ?
+    30  PATIENT  no .
+    31  DOCTOR   any chest pain or shortness of breath ?
+    32  PATIENT  n- uh , no .
+    33  DOCTOR   abdominal pain ?
+    34  PATIENT  no .
+    35  DOCTOR   any burning when you urinate ?
+    36  PATIENT  no .
+    37  DOCTOR   any joint pain or muscle aches ?
+    38  PATIENT  no .
+    39  DOCTOR   okay .
+    40  PATIENT  i do have osteoarthritis though , so that , when i say , " no , " it's not , like , nothing out of the norm-
+    41  DOCTOR   okay .
+    42  PATIENT  .
+    43  PATIENT  for me .
+    44  DOCTOR   perfect .
+    45  DOCTOR   um , and then , i know that you have this history of a-fib , atrial fibrillation .
+    46  DOCTOR   have you felt your heart racing at all , recently ?
+    47  PATIENT  only when i'm really anxious .
+    48  PATIENT  i , i feel it , um , pumping a little bit .
+    49  PATIENT  but other than that i have n't .
+    50  DOCTOR   okay .
+    51  DOCTOR   all right .
+    52  DOCTOR   and how are you doing with your reflux ?
+    53  PATIENT  i've been doing well .
+    54  PATIENT  i've been taking the medication that you prescribed to me and that's been helping a lot .
+    55  DOCTOR   okay , yeah .
+    56  DOCTOR   i see here you're on the protonix , 40 milligrams , once a day .
+    57  PATIENT  yes .
+    58  DOCTOR   so that's , you're doing well with that ?
+    59  PATIENT  yep .
+    60  DOCTOR   okay .
+    61  DOCTOR   all right .
+    62  DOCTOR   so let's go ahead and do a quick physical exam .
+    63  DOCTOR   so , listening to you , um , look , or looking at you , you appear in no distress .
+    64  DOCTOR   your thyroid is a little enlarged , but non-tender .
+    65  DOCTOR   there's no carotid bruits , your heart is in irregular rate and rhythm , and your lungs are clear .
+    66  DOCTOR   your abdomen is nice and soft , and you have no edema in your lower extremities .
+    67  DOCTOR   let's go ahead and look at some of your test results .
+    68  PATIENT  okay .
+    69  DOCTOR   hey , dragon ?
+    70  DOCTOR   show me the blood sugar .
+    71  DOCTOR   hey , dragon ?
+    72  DOCTOR   show me the blood glucose .
+    73  DOCTOR   hey , dragon ?
+    74  DOCTOR   show me the hemoglobin a1c .
+    75  DOCTOR   okay , so i see here that both your blood sugar and your hemoglobin a1c are elevated .
+    76  DOCTOR   so your blood sugars have probably been running high for probably a few months .
+    77  DOCTOR   okay ?
+    78  DOCTOR   um , let's go ahead and look at some of your other results .
+    79  DOCTOR   hey , dragon ?
+    80  DOCTOR   show me the diabetes labs .
+    81  DOCTOR   yeah .
+    82  DOCTOR   okay .
+>   83  DOCTOR   yeah , so , um , my impression of you at this time , um , for your high blood sugars , that you do have this diagnosis of diabetes .
+    84  DOCTOR   now , we're not sure if it's type i or type ii .
+    85  DOCTOR   even patients in , you know , in their mid-twenties can develop type i diabetes , so we're gon na go off and , we're gon na go ahead and , and send some labs to work that up .
+    86  DOCTOR   hey , dragon ?
+>   87  DOCTOR   order a complete metabolic panel .
+>   88  DOCTOR   and i'd like to start you on metformin , 500 milligrams , twice a day .
+    89  DOCTOR   that will help keep your blood sugars down .
+    90  PATIENT  okay .
+    91  DOCTOR   hey , dragon ?
+    92  DOCTOR   order metformin , 500 milligrams , twice a day .
+>   93  DOCTOR   and then if some of the autoimmune labs that come back show that you have an autoimmune disorder , meaning that you would have type i diabetes , then we would have to go ahead and put you on insulin .
+    94  DOCTOR   but i'm gon na hold off until we have those results , okay ?
+    95  PATIENT  okay .
+    96  DOCTOR   but in the meantime , i really want you to avoid , uh , foods high in sugar .
+    97  DOCTOR   um , and the , the nurse will come in and she'll give you a glucometer and teach you how to do blood sugar testing .
+    98  DOCTOR   okay ?
+    99  PATIENT  okay .
+>  100  DOCTOR   and then , from an atrial fibrillation standpoint , your heart , even though you're in atrial fibrillation right now , is in a good rate .
+>  101  DOCTOR   and we'll just continue you on your metoprolol , 25 milligrams , twice a day .
+   102  DOCTOR   do you need a refill on that ?
+   103  PATIENT  yes , i do .
+   104  DOCTOR   hey , dragon ?
+   105  DOCTOR   order a refill on metoprolol , 25 milligrams , twice a day .
+   106  DOCTOR   and for your reflux , we'll just continue you on the protonix , okay ?
+   107  PATIENT  okay .
+   108  DOCTOR   do you have any questions , hannah ?
+   109  PATIENT  no , not at this time .
+   110  DOCTOR   okay , so the nurse will come in and she'll go over all that stuff with you .
+   111  PATIENT  okay .
+   112  DOCTOR   take care .
+   113  PATIENT  thank you .
+   114  DOCTOR   hey , dragon ?
+   115  DOCTOR   finalize the note .
+
+Reference orders: 4
+
+1. milligrams twice a day metoprolol 25
+   type:   medication
+   reason: atrial fibrillation
+   lines:  88, 100, 101
+
+2. complete metabolic panel
+   type:   lab
+   reason: diabetes
+   lines:  83, 87
+
+3. metformin 500 milligrams twice a day
+   type:   medication
+   reason: diabetes
+   lines:  83, 88
+
+4. insulin
+   type:   medication
+   reason: if some of the autoimmune labs that come back show that you have an autoimmune disorder , meaning that you would have type i diabetes
+   lines:  93

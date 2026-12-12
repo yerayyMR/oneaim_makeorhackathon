@@ -1,0 +1,100 @@
+Conversation 13 of 63 in train (acibench_D2N131_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   hi , susan , how are you ?
+     2  PATIENT  good .
+     3  PATIENT  how are you ?
+     4  DOCTOR   good .
+     5  DOCTOR   are you ready to get started ?
+     6  PATIENT  yes , i am .
+     7  DOCTOR   so , susan is a 26-year-old female here for a high blood pressure check .
+     8  DOCTOR   susan , what's going on with your blood pressure ?
+>    9  PATIENT  so , i've always struggled with , um , high blood pressure , but it's seeming to get really out of control lately .
+    10  PATIENT  so , i wanted to come in and see if there's any type of new medication i can be on to help it get steady or if there is diet restrictions i should take , um , things like that .
+    11  DOCTOR   okay .
+>   12  DOCTOR   so , i know that we've had you on the norvasc and we had to increase your dose , so you're on 10 milligrams a day now .
+    13  DOCTOR   and what are your blood pressures running at home ?
+    14  DOCTOR   you c- ... like , have they been like over 150 ?
+    15  PATIENT  yeah , they have been .
+    16  DOCTOR   okay .
+    17  DOCTOR   all right .
+    18  DOCTOR   and , have you had any headaches ?
+    19  PATIENT  i have had some headaches .
+    20  PATIENT  i do n't know if that's just because of more stress at work or , um , because of the high blood pressure .
+    21  DOCTOR   okay .
+    22  DOCTOR   all right .
+    23  DOCTOR   so , you've had some headaches .
+    24  DOCTOR   have you had any chest pain , shortness of breath , anything like that ?
+    25  PATIENT  no , nothing like that .
+    26  DOCTOR   okay .
+    27  DOCTOR   um , and , you know , i know that you've had a kidney transplant a few years ago .
+    28  PATIENT  yes .
+    29  DOCTOR   everything is okay with that ?
+    30  PATIENT  everything's been good and solid there .
+    31  DOCTOR   and you're taking all of your auto , um , i- um , your immunosuppression medications ?
+    32  PATIENT  yes , i am .
+    33  DOCTOR   all right .
+    34  DOCTOR   so , let's go ahead and we'll do a quick physical exam .
+    35  DOCTOR   so , looking at you , you do n't appear any distress .
+    36  DOCTOR   your neck is nice and supple .
+    37  DOCTOR   your heart is irregular rate and rhythm .
+    38  DOCTOR   i do hear a slight , uh , two out of six systolic ejection murmur .
+    39  DOCTOR   your lungs are clear .
+    40  DOCTOR   i do see the scar on the left , uh , left plank for your kidney transplant which is healed .
+    41  DOCTOR   and you have no lower extremity edema .
+    42  DOCTOR   so , let's go ahead and look at some of your results , okay ?
+    43  PATIENT  okay .
+    44  DOCTOR   hey , dragon , show me the creatinine .
+    45  DOCTOR   so , your kidney function looks really good .
+    46  DOCTOR   so , that's really promising after your transplant .
+    47  DOCTOR   hey , dragon , show me the ekg .
+    48  DOCTOR   and your ekg looks great , uh , perfectly normal , so that's good .
+    49  DOCTOR   um , so , my impression of you at this time ... , let me see your blood pressure .
+    50  PATIENT  okay .
+    51  DOCTOR   hey , dragon , show me the blood pressure .
+    52  DOCTOR   yeah , and you're right , it-
+    53  PATIENT  hm .
+    54  DOCTOR   .
+    55  DOCTOR   it is high .
+    56  DOCTOR   so , there is something that we can do for that .
+    57  DOCTOR   so , let's go ahead and we'll put you on ... so , my impression of you is that your , your blood pressure is high and the norvasc is n't controlling it .
+    58  DOCTOR   and , you know , we can definitely get it under better control .
+>   59  DOCTOR   so , what i would like to do is prescribe you coreg 25 milligrams , twice a day .
+    60  DOCTOR   and that will help bring your blood pressure down , okay ?
+    61  PATIENT  okay .
+    62  DOCTOR   hey , dragon , order carvedilol 25 milligrams , twice a day .
+    63  DOCTOR   uh , i'd also like to go ahead and , uh , get a lipid panel and some routine labs on you just to make sure that everything is okay .
+    64  PATIENT  yeah .
+>   65  DOCTOR   hey , dragon , order a lipid panel .
+>   66  DOCTOR   hey , dragon , order a complete metabolic panel .
+    67  DOCTOR   all right .
+    68  DOCTOR   and then , um , from a transplant standpoint , everything looks fine .
+    69  DOCTOR   your kidney function looks great , so we're just gon na continue you on all of those medications .
+>   70  DOCTOR   so , the nurse will come in soon and she'll help you schedule all of the al- schedule a follow-up appointment with me , and we'll see what your blood pressure looks like in a couple weeks after taking that medication .
+    71  DOCTOR   okay ?
+    72  PATIENT  okay .
+    73  DOCTOR   all right .
+    74  DOCTOR   thanks , susan .
+    75  PATIENT  thank you .
+    76  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 4
+
+1. milligrams coreg 25 twice a day
+   type:   medication
+   reason: high blood pressure , but it's seeming to get really out of control
+   lines:  9, 12, 59
+
+2. lipid panel
+   type:   lab
+   reason: high blood pressure , but it's seeming to get really out of control
+   lines:  9, 65
+
+3. complete metabolic panel
+   type:   lab
+   reason: high blood pressure , but it's seeming to get really out of control
+   lines:  9, 66
+
+4. follow-up
+   type:   followup
+   reason: (not stated)
+   lines:  70

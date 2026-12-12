@@ -1,0 +1,101 @@
+Conversation 3 of 63 in train (acibench_D2N063_aci_train)
+
+     1  DOCTOR   so gloria is a 46 -year-old female today with past medical history of diabetes and back pain and today here for shortness of breath with chf and copd also so gloria tell me what's going on
+     2  PATIENT  i i i'm having a lot of trouble sleeping
+     3  DOCTOR   okay and and how long has this been going on for
+     4  PATIENT  really just for about the past two weeks i i just ca n't ca n't get comfortable you know when i when i lay down in bed i just ca n't ca n't fall
+     5  DOCTOR   is it because you're having you ca n't sleep or you're having shortness of breath or difficulty breathing or what's going on with that
+     6  PATIENT  yeah i i feel like i'm just i'm just choking a few minutes after i i lay down to sleep i just ca n't catch my breath
+     7  DOCTOR   okay and are you and how has your pulse ox been your oxygen level been at home i know you your oxygen level here is like ninety two right now in the office which is a little bit on the low side how is how has that been at home
+     8  PATIENT  i can breathe fine
+     9  DOCTOR   just when you lay down you get short of breath okay and is it worse when you have you noticed any shortness of breath during the day when you exert yourself when you climb stairs or do other stuff
+    10  PATIENT  i do n't i do n't do any of that usually i just i i sit on the couch and watch my shows
+    11  DOCTOR   okay fair enough and how about have you noticed any weight gain or swelling in your legs or calves or anything like that
+    12  PATIENT  yeah i i ca n't see my ankles anymore and and yeah i i do n't know what's going on with the scale i think the numbers are off because you know suddenly i gained about ten pounds
+    13  DOCTOR   wow okay alright and are you taking i know you were supposed to be taking lasix and we had you on you know diet control to to prevent to limit your salt intake how is that going
+    14  PATIENT  i i i do n't know how much salt is in freedoes but you know i i i'm really enjoying those in last weekend we got this really big party and yeah which color is that lasix pill
+    15  DOCTOR   yeah it's it's the white one the round one so it sounds like you're not maybe not taking it as regularly as you should
+    16  PATIENT  no sir i i do n't think i am
+    17  DOCTOR   okay alright and are you having any chest pain or tightness in your chest or anything like that or not really
+    18  PATIENT  no not really
+    19  DOCTOR   okay
+    20  PATIENT  just just when i ca n't breathe good at night you know
+    21  DOCTOR   okay got it
+    22  PATIENT  yeah
+    23  DOCTOR   so i'll examine you in a second so it's been a couple of weeks are you coughing up anything any fevers with this at all
+    24  PATIENT  no no fever kinda feel like i'm just bringing a whole bunch of yuck up once in a while though especially first thing in the morning
+    25  DOCTOR   okay alright and how have your blood sugars been doing this time i know you're taking the metformin are you checking your accu-cheks how has that been going
+    26  PATIENT  i i'm sorry what's an accu-chek
+    27  DOCTOR   for your blood sugar check are you checking that or not really
+    28  PATIENT  i i i did it a couple of weeks ago
+    29  DOCTOR   okay
+    30  PATIENT  and it was about it i i think about two thirty it was okay
+    31  DOCTOR   okay so your hemoglobin a1c last time was seven .
+    32  DOCTOR   five and we had talked about you know trying to improve your diet we had talked about you know we wan na avoid going to insulin but it sounds like it's been a challenge to kinda control the diet and also your blood sugars have been running a little bit high
+    33  PATIENT  yeah
+    34  DOCTOR   okay alright
+    35  PATIENT  yeah it's it's been a challenge
+    36  DOCTOR   alright and any nausea vomiting or diarrhea or anything like that are you peeing a whole lot or anything like that no
+    37  PATIENT  yeah i'm feeling like crazy
+    38  DOCTOR   okay alright
+    39  PATIENT  ca n't figure out why because i'm not drinking very much
+    40  DOCTOR   alright and how is your back then has that been okay i know you're sitting you said you're sitting on the couch a lot watching tv but
+    41  PATIENT  yeah
+    42  DOCTOR   besides that anything else
+    43  PATIENT  yeah you know it it just it just really hurts so you know and so that's why i sit on the couch so much
+    44  DOCTOR   okay alright no weakness or numbness in your legs right now
+    45  PATIENT  no
+    46  DOCTOR   okay
+    47  PATIENT  no
+>   48  DOCTOR   so let me examine you now gloria i'm gon na go ahead and do an exam and let's pretend i did my exam i'm just gon na verbalize some of my findings just so i can record this and put it into my my into my chart so neck exam you do have a little bit of swelling in your neck little bit of jvd no bruits your lung exam you have some crackles in both bases and some rales that i can hear and there are a little bit of intermittent wheezing as well on your heart exam you have a two over six systolic ejection murmur you've had that in the past otherwise regular rate and rhythm it does n't feel a regular your belly exam your belly's slightly distended there's no tenderness or guarding or anything like that so that does n't that looks pretty good on your leg exam you do have some one plus pitting edema or actually almost one and a half plus pitting edema in your both of your ankles no calf tenderness negative homans sign that means no blood clots otherwise neurologic exam is normal the rest of your exam is normal so what does this all mean so let me explain that so for the first problem the shortness of breath you know i think you have an exacerbation of your congestive heart failure what i'd like to do is increase your dose of lasix from twenty milligrams to sixty milligrams for the next four days i'm gon na have you check your weights everyday and also i'm gon na go ahead and have you use your albuterol and atrovent we had given you some inhalers in the past i can give you another refill if you need to help with that some of the breathing that you're having the shortness of breath so i'd like to get some of this fluid off you have you check your weights daily we'll have you increase your dose of lasix we'll have you use a breathing treatments and see if that helps your shortness of breath i'd like to have you come back in about couple days actually i wan na see how you're doing and if it does n't get better we may have to increase the dose or send you to the hospital okay
+    49  PATIENT  i do n't want to go to the hospital doctor
+>   50  DOCTOR   yeah so let's try to let's try to use the lasix and let's try to let's try to you know use the breathing treatments and and do that for the second problem the diabetes that we just talked about i like to go ahead and order another blood test another hemoglobin a1c i think we need to your blood sugars have been running a little bit high in the past and we've had a hard time but it's been a while since we checked your last one so i wan na check another one today to see where we are and when we have you come back in a couple days we should have the results back we can then adjust your metformin or we may have to adjust some of the you know add a different medication at that point but but right now i'm gon na order some blood tests we'll have you come back in a couple of days and then we can reassess at that point okay
+    51  PATIENT  so i had a piece of cake before i came in here is that gon na affect the the lab work
+>   52  DOCTOR   yeah we'll probably do a fasting blood sugar we'll we'll order the hemoglobin a1c that should n't be actually matter because that checks long term but if we need your blood sugar may be elevated today i i would n't be surprised alright and i forgot to examine your back by the way so on your back exam you do have some tenderness in the paraspinal areas of your back in the in the lower back mostly no midline tenderness you have good reflexes so i think this is all muscular pain right now for your back pain i'm gon na go ahead and put you on some naprosyn and some flexeril which is a muscle relaxer i'm gon na give you some exercises you can do to help you get off the couch it'll also help your blood sugar and why do n't we have you if that does n't work the the pain medicine and the physical we can start physical therapy and see if that helps okay
+    53  PATIENT  okay
+    54  DOCTOR   any questions about that
+    55  PATIENT  i do n't think so which color pills
+>   56  DOCTOR   i think it's a white pill and it's round
+    57  PATIENT  okay
+    58  DOCTOR   about this big
+    59  PATIENT  alright sounds good
+    60  DOCTOR   anything else gloria
+    61  PATIENT  no that's it
+    62  DOCTOR   alright thanks for coming in today
+
+Reference orders: 7
+
+1. come back couple days
+   type:   followup
+   reason: exacerbation of your congestive heart failure diabetes
+   lines:  48, 50
+
+2. bloo hemoglobin a1c today
+   type:   lab
+   reason: diabetes
+   lines:  50
+
+3. naprosyn
+   type:   medication
+   reason: back muscular pain
+   lines:  52
+
+4. flexeril
+   type:   medication
+   reason: back muscular pain
+   lines:  52
+
+5. lasix sixty milligrams four days pill
+   type:   medication
+   reason: exacerbation of your congestive heart failure
+   lines:  48, 56
+
+6. albuterol a
+   type:   medication
+   reason: shortness of breath
+   lines:  48
+
+7. atrovent inhalers
+   type:   medication
+   reason: shortness of breath
+   lines:  48

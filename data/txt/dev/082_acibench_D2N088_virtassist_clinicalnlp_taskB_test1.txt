@@ -1,0 +1,194 @@
+Conversation 82 of 100 in dev (acibench_D2N088_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hi , andrew .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hey , good to see you .
+     4  DOCTOR   i'm doing well , i'm doing well .
+     5  PATIENT  good .
+     6  DOCTOR   so , i know the nurse told you about dax .
+     7  DOCTOR   i'd like to tell dax a little bit about you .
+     8  PATIENT  sure .
+>    9  DOCTOR   uh , so , andrew is a 59-year-old male with a past medical history , significant for depression , type two diabetes , and hypertension who presents today with an upper respiratory infection .
+    10  DOCTOR   so , andrew , what's going on ?
+    11  PATIENT  yeah .
+    12  PATIENT  we were doing a bit of work out in the yard in the last week or so and i started to feel really tired , was short of breath .
+    13  PATIENT  um , we- we're not wearing masks as much at the end of the summer and i think i caught my first cold and i think it just got worse .
+    14  DOCTOR   okay .
+    15  DOCTOR   all right .
+    16  DOCTOR   um , now , have you had your covid vaccines ?
+    17  PATIENT  yeah , both .
+    18  DOCTOR   okay .
+    19  DOCTOR   all right .
+    20  DOCTOR   and , um , do you have any history of any seasonal allergies at all ?
+    21  PATIENT  none whatsoever .
+    22  DOCTOR   okay .
+    23  DOCTOR   all right .
+    24  DOCTOR   and when you say you're having some shortness of breath , did you feel short of breath walking around or at rest ?
+    25  PATIENT  uh , usually , it was lifting or carrying something .
+    26  PATIENT  we were doing some landscaping , so i was carrying some heavy bags of soil and i , i got really winded .
+    27  PATIENT  it really surprised me .
+    28  DOCTOR   okay .
+    29  DOCTOR   and are you coughing up anything ?
+    30  PATIENT  not yet , but i feel like that's next .
+    31  DOCTOR   okay .
+    32  DOCTOR   and fevers ?
+    33  PATIENT  uh , i felt a little warm , but i , i just thought it was because i was exerting myself .
+    34  DOCTOR   okay .
+    35  DOCTOR   all right .
+    36  DOCTOR   and any other symptoms like muscle aches , joint pain , fatigue ?
+    37  PATIENT  my elbows hurt quite a bit and my knees were pretty tired .
+    38  PATIENT  l- like i said , i really felt some tension around my knees , but , uh , i think that was a lot to do with , uh , lifting the bags .
+    39  DOCTOR   okay .
+    40  DOCTOR   all right .
+    41  DOCTOR   um , so , you know , how about , how are you doing in terms of your other medical problems , like your depression ?
+    42  DOCTOR   how are you doing with that ?
+    43  DOCTOR   i know we've , you know , talked about not putting you on medication for it because you're on medication for other things .
+    44  DOCTOR   what's going on ?
+    45  PATIENT  i- it's been kind of a crazy year and a half .
+    46  PATIENT  i was a little concerned about that but , for the most part , i've been , been doing well with it .
+    47  PATIENT  my , my wife got me into barre classes , to help me relax and i think it's working .
+    48  DOCTOR   okay .
+    49  DOCTOR   all right , great .
+    50  DOCTOR   and , and in terms of your diabetes , how are you doing watching your , your diet and your sugar intake ?
+    51  PATIENT  uh , i've been monitoring my sugar levels while i am going to work during the week .
+    52  PATIENT  uh , not so , uh , if its saturday or sunday i usually don't remember .
+    53  PATIENT  uh , the diet's been pretty good for the most part , except for , you know , some house parties and things like that .
+    54  PATIENT  but , uh , been good for the most part .
+    55  DOCTOR   okay and have they been elevated at all since this episode of your-
+    56  PATIENT  no .
+    57  DOCTOR   okay .
+    58  DOCTOR   and then , how , lastly , for your high blood pressure , have you been monitoring your blood pressures at home ?
+    59  DOCTOR   did you buy the cuff like i suggested ?
+    60  PATIENT  uh , same thing .
+    61  PATIENT  during the while i'm going to work, i'm regular about monitoring it, but if its a saturday or sunday, not so much .
+    62  PATIENT  but , uh , it's , it's been under control .
+    63  DOCTOR   but you're taking your medication ?
+    64  PATIENT  yes .
+    65  DOCTOR   okay .
+    66  DOCTOR   all right .
+    67  DOCTOR   well , you know , i know that , you know , you've endorsed , you know , the shortness of breath and some joint pain .
+    68  DOCTOR   um , how about any other symptoms ?
+    69  DOCTOR   nausea or vomiting ?
+    70  DOCTOR   diarrhea ?
+    71  PATIENT  no .
+    72  DOCTOR   anything like that ?
+    73  PATIENT  no .
+    74  DOCTOR   okay .
+    75  DOCTOR   all right .
+    76  DOCTOR   well , i wan na go ahead and do a quick physical exam , all right ?
+    77  DOCTOR   hey , dragon , show me the vital signs .
+    78  DOCTOR   so , your vital signs here in the office look quite good .
+    79  PATIENT  mm-hmm .
+    80  DOCTOR   you know , everything's looking normal , you do n't have a fever , which is really good .
+    81  DOCTOR   um , i'm just gon na go ahead and listen to your heart and your lungs and , kind of , i'll let you know what i hear , okay ?
+    82  PATIENT  sure .
+    83  DOCTOR   okay .
+    84  DOCTOR   so , on your physical exam , you know , your heart sounds nice and strong .
+    85  DOCTOR   your lungs , you do have scattered ronchi bilaterally on your lung exam .
+    86  DOCTOR   uh , it clears with cough .
+    87  DOCTOR   um , i do notice a little bit of , um , some edema of your lower extremities and you do have some pain to palpation of your elbows bilaterally .
+    88  DOCTOR   um , so , let's go ahead , i want to look at some of your results , okay ?
+    89  PATIENT  mm-hmm .
+    90  DOCTOR   hey , dragon .
+    91  DOCTOR   show me the chest x-ray .
+    92  DOCTOR   so , i reviewed the results of your chest x-ray and everything looks good .
+    93  DOCTOR   there's no airspace disease , there's no pneumonia , so that's all very , very good , okay ?
+    94  PATIENT  good .
+    95  DOCTOR   hey , dragon .
+    96  DOCTOR   show me the diabetic labs .
+    97  DOCTOR   and here , looking at your diabetic labs , you know , your hemoglobin a1c is a little elevated at eight .
+    98  PATIENT  mm-hmm .
+    99  DOCTOR   i'd like to see that a little bit better , around six or seven , if possible .
+   100  PATIENT  mm-hmm .
+   101  DOCTOR   um , so let's talk a little bit about my assessment and my plan for you .
+   102  PATIENT  mm-hmm .
+>  103  DOCTOR   so , for your first problem , this upper respiratory infection , i believe you , you have a viral syndrome , okay ?
+>  104  DOCTOR   we'll go ahead and we'll send a covid test , just to make sure that you do n't have covid .
+   105  PATIENT  mm-hmm .
+   106  DOCTOR   uh , but overall , i think that , um , you know , this will resolve in a couple of days .
+   107  DOCTOR   i do n't think you have covid , you do n't have any exposures , that type of thing .
+   108  PATIENT  mm-hmm .
+   109  DOCTOR   so , i think that this will improve .
+>  110  DOCTOR   i'll give you some robitussin for your cough and i would encourage you take some ibuprofen , tylenol for any fever , okay ?
+   111  PATIENT  you got it .
+   112  DOCTOR   for your next problem , your depression , you know , it sounds like you're doing well with that , but again , i'm happy to start on a med- , a medical regiment or ...
+   113  PATIENT  mm-hmm .
+   114  DOCTOR   .
+   115  DOCTOR   refer you to psychotherapy , if you think that that would be helpful .
+   116  PATIENT  mm-hmm .
+   117  DOCTOR   would you like that ?
+   118  PATIENT  u- u- um , maybe not necessarily .
+   119  PATIENT  maybe in a , uh , few months we'll check on that .
+   120  DOCTOR   okay .
+   121  DOCTOR   all right .
+>  122  DOCTOR   for your third problem , your type two diabetes , i want to go ahead and increase your metformin to 1000 milligrams , twice daily .
+   123  PATIENT  mm-hmm .
+>  124  DOCTOR   and i'm gon na get an- another hemoglobin a1c in four months , okay ?
+   125  PATIENT  okay , sure .
+   126  DOCTOR   hey , dragon .
+   127  DOCTOR   order a hemoglobin a1c .
+   128  DOCTOR   and lastly , for your high blood pressure , it looks like you're doing a really good job managing that .
+>  129  DOCTOR   i want to go ahead and continue you on the , um , lisinopril , 20 milligrams a day .
+   130  PATIENT  mm-hmm .
+>  131  DOCTOR   and i'm gon na go ahead and order a lipid panel , okay ?
+   132  PATIENT  sure .
+   133  DOCTOR   do you need a refill of the lisinopril ?
+   134  PATIENT  actually , i do .
+   135  DOCTOR   okay .
+   136  DOCTOR   hey , dragon .
+   137  DOCTOR   order lisinopril , 20 milligrams daily .
+>  138  DOCTOR   so , the nurse will be in , she'll help you , uh , make a follow-up appointment with me .
+>  139  DOCTOR   i want to see you again in about four months .
+   140  PATIENT  okay .
+   141  DOCTOR   let me know if your symptoms worsen and we can talk more about it , okay ?
+   142  PATIENT  you got it .
+   143  DOCTOR   all right .
+   144  DOCTOR   hey , dragon .
+   145  DOCTOR   finalize the note .
+
+Reference orders: 9
+
+1. metformin 1000 milligrams twice daily
+   type:   medication
+   reason: type two diabetes
+   lines:  122
+
+2. hemoglobin a1c in four months
+   type:   lab
+   reason: (not stated)
+   lines:  124
+
+3. lisinopril 20 milligrams a day
+   type:   medication
+   reason: hypertension
+   lines:  9, 129
+
+4. lipid panel
+   type:   lab
+   reason: hypertension
+   lines:  9, 131
+
+5. follow-up about four months
+   type:   followup
+   reason: (not stated)
+   lines:  138, 139
+
+6. covid test
+   type:   lab
+   reason: i believe you , you have a viral syndrome
+   lines:  103, 104
+
+7. robitussin
+   type:   medication
+   reason: cough
+   lines:  110
+
+8. ibuprofen
+   type:   medication
+   reason: fever
+   lines:  110
+
+9. tylenol
+   type:   medication
+   reason: fever
+   lines:  110

@@ -1,0 +1,166 @@
+Conversation 57 of 100 in dev (acibench_D2N027_virtscribe_train)
+
+     1  DOCTOR   eugene walker , n- date of birth 4/14/1960 .
+     2  DOCTOR   he's a 61-year-old male who presents today , uh , for a routine follow-up with chronic medical conditions .
+     3  DOCTOR   of note , the patient underwent an aortic valve replacement and ascending aortic aneurysm repair on 1/22/2013 .
+     4  DOCTOR   regarding his blood work from 4/10/2021 , the patient's alkaline phosphatate- phosphatase , excuse me , was elevated to 156 .
+     5  DOCTOR   his lipid panel showed elevated total cholesterol of 247 , hdl of 66 , ldl of 166 , and triglycerides at 74 .
+     6  DOCTOR   the patient's tsh was normal at 2.68 .
+     7  DOCTOR   his cbc was unremarkable .
+     8  DOCTOR   his most recent vitamin d level was at the high end of normal at 94 .
+     9  DOCTOR   good morning , mr. walker .
+    10  DOCTOR   how are you doing ?
+    11  DOCTOR   i mean , it's been a crazy year .
+    12  PATIENT  i'm doing fine , for the most part , but there are a few things i want to cover today .
+    13  DOCTOR   sure .
+    14  DOCTOR   go right ahead .
+    15  PATIENT  uh , well , i'm having more fatigue , but i do n't know if it's age or if it's just , you know , drained at the end of the day .
+    16  PATIENT  but i still ride my bike .
+    17  PATIENT  i ca n't go as fast as i used to .
+    18  PATIENT  i'm still riding , and , you know , after a long bike ride , i'll sit down and then boom .
+    19  PATIENT  i'm out , you know ?
+    20  DOCTOR   yeah .
+    21  DOCTOR   what's a long bike ride to you ?
+    22  PATIENT  uh , 20 to 30 miles .
+    23  DOCTOR   20 to 30 miles on a road bike ?
+    24  PATIENT  yeah , road bike .
+    25  PATIENT  i think it's a time thing .
+    26  PATIENT  if i had more time , i would try to do my 40 miles , but i have n't done that .
+    27  PATIENT  obviously , we're too early in the season so my typical ride is , like , 20 , 30 .
+    28  PATIENT  in years back , i could do 40 on a good day .
+    29  PATIENT  i can still do 20 but , you know , i'm tired and have to take a break when i get home .
+    30  DOCTOR   yeah , i understand .
+    31  PATIENT  and tyler's my buddy .
+    32  PATIENT  he's always nice and waits for me , but i used to be able to beat him .
+    33  PATIENT  but now , he waits for me all the time .
+    34  PATIENT  he's older than me and it- it kills me .
+    35  DOCTOR   yeah , i can imagine that would upset me too .
+    36  PATIENT  well , the last time , you know , you found a heart thing , then .
+    37  PATIENT  just making sure that the valve is holding out , you know ?
+    38  DOCTOR   right .
+    39  DOCTOR   so , when was your last stress test ?
+    40  PATIENT  it was september 9th , 2019 , because i'm eight years out from surgery , and back then , they said , you know , it's going to last eight years .
+    41  PATIENT  and i'm at that year , so i just want to make sure .
+    42  PATIENT  i asked dr. lewis for an echocardiogram to see how i'm doing .
+    43  DOCTOR   yeah .
+    44  PATIENT  but it's not ... like , nothing has changed drastically since i saw you .
+    45  DOCTOR   okay , good .
+    46  DOCTOR   do you still go down to hopkins at all ?
+    47  PATIENT  no , not at all .
+    48  PATIENT  i just get follow-ups intermittently , here .
+    49  PATIENT  going there is just ... it's too much stress .
+    50  DOCTOR   okay .
+    51  PATIENT  one more thing , i want to make sure i do n't forget .
+    52  PATIENT  my wife and friends tell me that when i walk , i purse my lips when i'm breathing .
+    53  PATIENT  other doctors have said , " did you notice your pursed lips breathing ? "
+    54  PATIENT  i do n't know if that's a bad habit or what .
+    55  DOCTOR   okay .
+    56  DOCTOR   is there any wheezing associated with that ?
+    57  PATIENT  no , no wheezing .
+    58  DOCTOR   and you're able to bike 30 miles and mostly keep up with your friend , tyler , correct ?
+    59  PATIENT  yeah .
+    60  PATIENT  the only other thing i want to mention is it's not like i do routine testicular exams , but i know i have this little nodule on my right testicle .
+    61  DOCTOR   on the testicle or the epididymis ?
+    62  PATIENT  epididymis .
+    63  PATIENT  uh , i really do n't know .
+    64  PATIENT  i'm not super concerned .
+    65  PATIENT  i read a little online .
+    66  PATIENT  just wanted to ask you .
+    67  DOCTOR   and did you have a vasectomy ?
+    68  PATIENT  no .
+    69  PATIENT  let me pull my notes out and make sure i mentioned everything i wanted to tell you .
+    70  PATIENT  those were the only things and it's not like my tiredness is depression or anything .
+    71  PATIENT  i'm a pretty happy guy overall , you know ?
+    72  PATIENT  i just know you would ask those questions .
+    73  DOCTOR   what time are you going to sleep , and about how many hours do you sleep a night ?
+    74  PATIENT  um , it varies .
+    75  PATIENT  usually , i get six to seven hours of sleep .
+    76  PATIENT  i get out of bed some days to be at work by 7:00 , lecture , and i try to work out in the morning .
+    77  PATIENT  i- i do n't ... i'm not ... i'm not always successful , and now what i do is i- i do make reservations twice a week for a 5:45 swim in the morning .
+    78  DOCTOR   okay , so you're getting six to seven hours of sleep , and has your wife ever mentioned if you snore or stop breathing at any time ?
+    79  PATIENT  i believe i snore a little bit , but she's never said anything about me not breathing .
+    80  DOCTOR   okay .
+    81  DOCTOR   so , you're currently taking vitamin d3 , around 5000 units on sundays , and two thous ... or 50,000 units on sundays , excuse me , and 2000s on the other six days , and then clindamycin prior to dental procedures , correct ?
+    82  PATIENT  yeah , that's right .
+    83  DOCTOR   have you had a covid-19 shot yet ?
+    84  PATIENT  i've received both .
+    85  PATIENT  my first dose on january 15th , '21 and my second on february 5th , '21 .
+    86  DOCTOR   good .
+    87  DOCTOR   if you'd hop up here on the table , we're just going to do a physical exam .
+    88  DOCTOR   well , mr. walker , overall you're doing well .
+    89  DOCTOR   i'm going to order an echocardiogram and a stress test .
+    90  DOCTOR   i also recommend that you follow up with cardiology , i think dr. vincent sanchez would be a great fit for you .
+    91  PATIENT  all right .
+    92  DOCTOR   also your recent labs showed an elevated alkaline phosphatase level at 156 .
+    93  DOCTOR   now this could be related to your liver but most likely related to your bone health .
+    94  DOCTOR   we're going to check a few labs today .
+    95  PATIENT  you're going to have them done today ?
+    96  DOCTOR   yes , sir , and we will send the results through your patient portal unless something is way off then we'll give you a call .
+    97  PATIENT  sounds good .
+    98  DOCTOR   now as far as your breathing , i observed the pursed lip breathing and your exhalation is low .
+    99  DOCTOR   i think you should do a pulmonary function test to further evaluate , and i'll order that as well .
+   100  DOCTOR   now the nodule in your right testicle should be evaluated by urology , and we will place that referral today , also .
+   101  PATIENT  sounds like i'm going to be busy getting this all checked out .
+   102  DOCTOR   yes , sir .
+   103  DOCTOR   now you are due for your mmr and i'm recommend you get the shingles vaccine as well .
+   104  DOCTOR   you have completed your covid-19 , so that's good .
+   105  DOCTOR   now i'm going to have , uh ... have you return in about a year for your wellness visit .
+   106  DOCTOR   we'll see you back sooner if needed after i review all those labs and those other studies .
+   107  DOCTOR   do you have any other questions for me ?
+   108  PATIENT  no , doc .
+   109  PATIENT  i think you covered it all .
+   110  DOCTOR   great .
+   111  DOCTOR   okay , the nurse will , uh , be back in a minute to give you mmr today , and the front desk will line up a time to do the shingles vaccine next month .
+   112  PATIENT  thanks , doc .
+   113  PATIENT  have a great day .
+   114  DOCTOR   all right , i used my general physical exam template for respiratory notate : pursed lip breathing , low exhalation phase , clear to oscillation , no wheezing .
+   115  DOCTOR   uh , genitalia notate : right testicle with two to three millimeters palpable nodule does not feel as if it will ... does not feel as if with the epididymis or variococele ; left testicle , normal ; no hernia .
+   116  DOCTOR   all other portions of the physical exam are normal default .
+   117  DOCTOR   assessment history of the aortic aneurysm repair : the patient underwent and aortic valve replacement and ascending aortic aneurysm repair on 1/20/2013 .
+   118  DOCTOR   he is doing well overall and currently asymptomatic .
+   119  DOCTOR   he is currently not seen by cardiology routinely .
+   120  DOCTOR   suggest the following up and suggested vincent sanchez as his physician .
+>  121  DOCTOR   we will perform an echocardiogram , eh , slash , stress test .
+   122  DOCTOR   elevated alkaline phosphatase level .
+   123  DOCTOR   most recent cmd showed elevation at 156 .
+   124  DOCTOR   this could be related to his liver but most likely re- related to his bone health .
+>  125  DOCTOR   i've ordered an alkaline phosphatase and again a gt .
+   126  DOCTOR   lung field abnormal finding on exona ... excuse me , on examination .
+   127  DOCTOR   the patient has been noted to purse his lips while breathing .
+   128  DOCTOR   he was found himself ... he has found himself feeling more fatigued at the end of the day .
+   129  DOCTOR   he does bicycle around 20 to 30 miles at a time .
+   130  DOCTOR   his exhal- exhalation phase is low on exam , and i've ordered pfts today to further ... for further evaluation .
+   131  DOCTOR   the right testicular nodule is about two to three millimeters , i've noted on the exam .
+   132  DOCTOR   there's no hernia palpable , and i have suggested reaching out to ro ... urology for a possible ultrasound .
+>  133  DOCTOR   preventative health : the most recent blood work was reviewed with no significant abnormalaries ... abnormalities other than the cmv .
+>  134  DOCTOR   uh , we will perform mmr titer today .
+   135  DOCTOR   i have suggested the shingles vaccine and he is fully vaccinated against covid-19 .
+>  136  DOCTOR   patient will return , uh , for a follow-up in one year for a wellness visit , sooner if needed .
+   137  DOCTOR   he is to call with any questions or concerns .
+
+Reference orders: 5
+
+1. blood mmr titer today
+   type:   lab
+   reason: (not stated)
+   lines:  133, 134
+
+2. follow-up in one year sooner if needed
+   type:   followup
+   reason: for a wellness visit
+   lines:  136
+
+3. echocardiogram
+   type:   imaging
+   reason: (not stated)
+   lines:  121
+
+4. alkaline phosphatase blood
+   type:   lab
+   reason: (not stated)
+   lines:  125, 133
+
+5. gt blood
+   type:   lab
+   reason: (not stated)
+   lines:  125, 133

@@ -1,0 +1,183 @@
+Conversation 5 of 63 in train (acibench_D2N070_virtassist_valid)
+
+     1  DOCTOR   hi logan .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hey , good to see you .
+     4  DOCTOR   it's good to see you as well .
+     5  DOCTOR   so i know the nurse told you about dax .
+     6  PATIENT  mm-hmm .
+     7  DOCTOR   i'd like to tell dax a little bit about you .
+     8  PATIENT  sure .
+>    9  DOCTOR   so logan is a 58 year old male , with a past medical history significant for diabetes type 2 , hypertension , osteoarthritis , who presents today with some back pain .
+    10  PATIENT  mm-hmm .
+    11  DOCTOR   so logan , what happened to your back ?
+    12  PATIENT  uh , we were helping my daughter with some heavy equipment and lifted some boxes a little too quickly , and they were a little too heavy .
+    13  DOCTOR   okay ... and did you strain your back , did something-
+    14  PATIENT  i thought i heard a pop when i moved and i had to lie down for about an hour before it actually relieved the pain .
+    15  PATIENT  and then it's been a little stiff ever since .
+    16  PATIENT  and this was- what , so today's tuesday .
+    17  PATIENT  this was saturday morning .
+    18  DOCTOR   okay , all right .
+    19  DOCTOR   and is it your lower back , your upper back ?
+    20  PATIENT  my lower back .
+    21  DOCTOR   your lower back , okay .
+    22  DOCTOR   and what- what have you taken for the pain ?
+    23  PATIENT  i took some tylenol , i took some ibuprofen , i used a little bit of icy heat on the spot but it really did n't seem to help .
+    24  DOCTOR   okay .
+    25  DOCTOR   and um ... do you have any numbing or tingling in your legs ?
+    26  PATIENT  uh ... i felt some tingling in my toes on my right foot until about sunday afternoon .
+    27  PATIENT  and then that seemed to go away .
+    28  DOCTOR   okay , and is there a position that you feel better in ?
+    29  PATIENT  uh ... it's really tough to find a comfortable spot sleeping at night .
+    30  PATIENT  i would- i tend to lie on my right side and that seemed to help a little bit ?
+    31  DOCTOR   okay , all right .
+    32  DOCTOR   well , um ... so how are you doing otherwise ?
+    33  DOCTOR   i know that , you know , we have some issues to talk-
+    34  PATIENT  mm-hmm .
+    35  DOCTOR   .
+    36  DOCTOR   about today .
+    37  DOCTOR   were you able to take any vacations over the summer ?
+    38  PATIENT  um ... some long weekends , which was great .
+    39  PATIENT  just kind of- trying to mix it up through the summer .
+    40  PATIENT  so lots of three day weekends .
+    41  DOCTOR   okay , well i'm glad to hear that .
+    42  DOCTOR   um ... so let's talk a little bit about your diabetes .
+    43  DOCTOR   how are you doing with that ?
+    44  DOCTOR   i know that- you know , i remember you have a sweet tooth .
+    45  DOCTOR   so ...
+    46  PATIENT  yeah ... i-i love peanut butter cups .
+    47  PATIENT  um ... and i have to say that when we were helping my daughter , we were on the fly and on the go and haven't had a home cooked meal in weeks, our diets were less than stellar .
+    48  PATIENT  and uh ... i-i think i need to go clean for a couple of weeks .
+    49  PATIENT  but other than that , it was been- it's been pretty good eating .
+    50  DOCTOR   okay , all right .
+    51  DOCTOR   and how about your high blood pressure ?
+    52  DOCTOR   are you monitoring your blood pressure readings at home , like i recommended ?
+    53  PATIENT  i'm good about it during the week while i am at home working, but on the weekends when i'm out of the house i tend to forget .
+    54  PATIENT  uh , and so it's not as regimented , but it's been pretty good and-and under control for the most part .
+    55  DOCTOR   okay , and you're you're taking your medication ?
+    56  PATIENT  yes , i am .
+    57  DOCTOR   okay .
+    58  DOCTOR   and then lastly , i know that you had had some early arthritis in your knee .
+    59  DOCTOR   how- how are you doing with that ?
+    60  PATIENT  uh ... it gets aggravated every once in a while .
+    61  PATIENT  if i- maybe if i run too much or if i've lift boxes that are a little too heavy , i start to feel the strain .
+    62  PATIENT  but it's been okay .
+    63  PATIENT  not great , but it's been okay .
+    64  DOCTOR   okay .
+    65  DOCTOR   all right , well ... let me go ahead and- you know , i know that the nurse did a review of systems sheet with you when you- when you checked in .
+    66  DOCTOR   i know that you were endorsing the back pain .
+    67  DOCTOR   have you had any other symptoms , chest pain , nausea or vomiting-
+    68  PATIENT  no .
+    69  DOCTOR   .
+    70  DOCTOR   fever , chills ?
+    71  PATIENT  no .
+    72  PATIENT  no none whatsoever .
+    73  DOCTOR   no .
+    74  DOCTOR   okay .
+    75  DOCTOR   all right , well let me go ahead , i want to do a quick physical exam .
+    76  PATIENT  mm-hmm .
+    77  DOCTOR   hey dragon ?
+    78  DOCTOR   show me the blood pressure .
+    79  DOCTOR   so it's a little elevated .
+    80  DOCTOR   your blood pressure's a little elevated here in the office , but you know you could be in some pain , which could make your-
+    81  PATIENT  mm-hmm .
+    82  DOCTOR   .
+    83  DOCTOR   blood pressure go up .
+    84  DOCTOR   let's look at the readings .
+    85  DOCTOR   hey dragon ?
+    86  DOCTOR   show me the blood pressure readings .
+    87  DOCTOR   yeah ... yeah you know they do run a little bit on the high side , so we'll have to address that as well .
+    88  PATIENT  mm-hmm .
+    89  DOCTOR   okay , well .
+    90  DOCTOR   let me- i'm just going to be listening your heart and your lungs and i'll check out your back and i'll let you know what i find , okay ?
+    91  PATIENT  sure .
+    92  DOCTOR   and kick against my hands .
+    93  DOCTOR   okay , good .
+    94  DOCTOR   all right .
+    95  DOCTOR   okay , so ... on physical examination , you know , i-i do hear a slight 2 out of 6 s- s- systolic heart murmur .
+    96  PATIENT  mm-hmm .
+    97  DOCTOR   on your heart exam .
+    98  DOCTOR   which you've had in the past .
+    99  PATIENT  mm-hmm .
+   100  DOCTOR   so that sounds stable to me .
+   101  DOCTOR   on your back exam , you know , you do have some pain to palpation of the lumbar spine .
+   102  DOCTOR   and you have pain with flexion and extension of the back .
+   103  DOCTOR   and you have a negative straight leg raise , which is which is good .
+   104  DOCTOR   so , let's- let's just look at some of your results , okay ?
+   105  PATIENT  mm-hmm .
+   106  DOCTOR   hey dragon ?
+   107  DOCTOR   show me the diabetes labs .
+   108  DOCTOR   okay , so ... in reviewing the results of your diabetes labs , your hemoglobin a1c is a little elevated at eight .
+   109  DOCTOR   i'd like to see it a little bit better , okay ?
+   110  PATIENT  sure .
+   111  DOCTOR   hey dragon ?
+   112  DOCTOR   show me the back x-ray .
+   113  DOCTOR   so in reviewing the results of your back x-ray , this looks like a normal x-ray .
+   114  DOCTOR   there's good bony alignment , there's normal uh- there's no fracture present .
+   115  DOCTOR   uh , so this is a normal x-ray of your back , which is not surprising based on-
+   116  PATIENT  mm-hmm .
+   117  DOCTOR   .
+   118  DOCTOR   the history , okay ?
+   119  PATIENT  mm-hmm .
+   120  DOCTOR   so let's just go ahead and we'll- we're going to go over , you know , my assessment and my plan for you .
+>  121  DOCTOR   so for your first problem , your back pain .
+   122  DOCTOR   you know , i think you have a lumbar strain from the lifting .
+   123  DOCTOR   so , let's go ahead .
+>  124  DOCTOR   we can prescribe you some meloxicam 15 mg once a day .
+   125  PATIENT  mm-hmm .
+   126  DOCTOR   i want you to continue to ice it , okay .
+   127  DOCTOR   i want you to try to avoid any strenuous activity and we can go ahead and- and refer you to physical therapy-
+   128  PATIENT  mm-hmm .
+   129  DOCTOR   .
+   130  DOCTOR   and see how you do , okay ?
+   131  PATIENT  you got it .
+   132  DOCTOR   for your next problem , your diabetes .
+   133  DOCTOR   y-you know , i think it's a little under- out of control .
+>  134  DOCTOR   so i want to increase the metformin to 1000 mg twice a day .
+>  135  DOCTOR   and i'm going to um ... um ... i'm going to repeat a hemoglobin a1c in about 6 months , okay ?
+   136  PATIENT  mm-hmm .
+   137  DOCTOR   hey dragon ?
+   138  DOCTOR   order a hemoglobin a1c .
+>  139  DOCTOR   so , for your third problem , your hypertension .
+>  140  DOCTOR   uh ... i-i'd like to go ahead increase the lisinopril from 10 mg to 20 mg a day .
+   141  PATIENT  mm-hmm .
+   142  DOCTOR   does that sound okay ?
+   143  DOCTOR   i think we need to get it under better control .
+   144  PATIENT  no that's fine .
+   145  PATIENT  i agree .
+   146  DOCTOR   hey dragon ?
+   147  DOCTOR   order lisinopril 20 mg daily .
+   148  DOCTOR   and for your last problem , your osteoarthritis , i-i think that you were doing a really good job , in terms of you know what , monitoring your knee and uh ...
+   149  PATIENT  mm-hmm .
+   150  DOCTOR   i do n't think we need to do any- any further , you know , work up of that at this time , okay ?
+   151  PATIENT  mm-hmm .
+   152  DOCTOR   do you have any questions logan ?
+   153  PATIENT  not at this point .
+   154  DOCTOR   okay .
+   155  DOCTOR   all right .
+   156  DOCTOR   so the nurse will come in to help you get checked out , okay ?
+   157  PATIENT  you got it .
+   158  DOCTOR   hey dragon ?
+   159  DOCTOR   finalize the note .
+
+Reference orders: 4
+
+1. hemoglobin a1c in about 6 months
+   type:   lab
+   reason: diabetes type 2
+   lines:  9, 135
+
+2. lisinopril 20 mg a day
+   type:   medication
+   reason: hypertension
+   lines:  139, 140
+
+3. meloxicam 15 mg once a day
+   type:   medication
+   reason: back pain
+   lines:  121, 124
+
+4. metformin 1000 mg twice a day
+   type:   medication
+   reason: diabetes type 2
+   lines:  9, 134

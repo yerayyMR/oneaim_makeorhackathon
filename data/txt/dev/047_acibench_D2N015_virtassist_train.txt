@@ -1,0 +1,132 @@
+Conversation 47 of 100 in dev (acibench_D2N015_virtassist_train)
+
+     1  DOCTOR   thanks , rachel .
+     2  DOCTOR   nice , nice to meet you .
+     3  PATIENT  yeah .
+     4  DOCTOR   um , as my nurse told you , we're using dax .
+     5  DOCTOR   so i'm just gon na tell dax a little bit about you .
+     6  PATIENT  mm-hmm .
+     7  DOCTOR   so rachel is a 48-year-old female here for shortness of breath .
+     8  DOCTOR   she has a history of depression , smoking , and chronic back pain .
+     9  DOCTOR   so tell me about this shortness of breath .
+    10  PATIENT  okay .
+    11  PATIENT  so there are times when i'm either doing very , very mild exercises or just walking , even if i'm just walking up , you know , my driveway , i find myself palpitating a lot , and there's a little bit of shortness of breath .
+    12  DOCTOR   mm-hmm .
+    13  PATIENT  i do n't know if it's got to do with the back pain , you know , whether that gets triggered as well at the same time .
+    14  DOCTOR   right .
+    15  PATIENT  but definitely i feel it happens more often lately .
+    16  DOCTOR   okay .
+    17  DOCTOR   and anything else change recently ?
+    18  DOCTOR   like , have you changed lifestyle , like you're exercising more than you used to , having any allergies , anything like that ?
+    19  PATIENT  probably exercising more to get rid of the covid 15 .
+    20  DOCTOR   the covid 15 .
+    21  DOCTOR   yeah .
+    22  DOCTOR   now last time i saw you , you were smoking two packs a day .
+    23  DOCTOR   how much are you smoking now ?
+    24  PATIENT  um , it's gone down quite a bit because , yeah , we said we have to make some , you know , changes as you get older .
+    25  DOCTOR   yeah .
+    26  PATIENT  so i would say it's probably , um , maybe , maybe a couple ... probably a coup- i do n't know .
+    27  PATIENT  probably once or day or something .
+    28  DOCTOR   just couple cigarettes a day ?
+    29  PATIENT  probably once a day , yeah .
+    30  DOCTOR   we're getting close .
+    31  PATIENT  yeah .
+    32  DOCTOR   that's awesome .
+    33  PATIENT  mm-hmm .
+    34  DOCTOR   that's great news .
+    35  DOCTOR   um , and then how's your depression doing ?
+    36  PATIENT  i have my moments .
+    37  DOCTOR   yeah .
+    38  PATIENT  there are some days when i feel , you know , i wake up and everything was great .
+    39  DOCTOR   uh- .
+    40  PATIENT  and then there are times , i do n't , i do n't know whether it's got to do with the weather or what else kind of triggers it .
+    41  DOCTOR   yeah .
+    42  PATIENT  there are some days when i feel extremely low .
+    43  DOCTOR   okay .
+    44  DOCTOR   and you had been taking the effexor for your depression .
+    45  DOCTOR   are you still taking that ?
+    46  PATIENT  yes , i am .
+    47  DOCTOR   okay , great .
+    48  DOCTOR   and then , um the chronic back pain , we've been giving you the gabapentin neurontin for that .
+    49  DOCTOR   is that helping control the pain ?
+    50  PATIENT  i think it is .
+    51  DOCTOR   yeah .
+    52  PATIENT  it is ... it's definitely , um , i feel better .
+    53  DOCTOR   uh- .
+    54  PATIENT  but it does come every now and then .
+    55  DOCTOR   right .
+    56  DOCTOR   what do you do when it's really bad ?
+    57  PATIENT  um , i try to just get as much rest as i can .
+    58  DOCTOR   okay .
+    59  DOCTOR   and you had talked about doing yoga .
+    60  DOCTOR   are you doing yoga anymore ?
+    61  PATIENT  i wish i said yes , but i have n't really made it a habit .
+    62  DOCTOR   okay .
+    63  DOCTOR   okay .
+    64  DOCTOR   well , um , you know , said ... you said you were coming in with shortness of breath , so we sent you to get some pulmonary function tests .
+    65  PATIENT  mm-hmm .
+    66  DOCTOR   so let's just look at those .
+    67  DOCTOR   hey , dragon , show me the pulmonary function tests .
+    68  DOCTOR   okay , so it looks like ... , it's interesting .
+    69  DOCTOR   it says that you might be having a little bit of asthma or , uh , copd .
+    70  DOCTOR   and if you are , we'll talk about that .
+    71  PATIENT  mm-hmm .
+    72  DOCTOR   let's look at our x-ray .
+    73  DOCTOR   hey , dragon , show me the most recent x-ray .
+    74  DOCTOR   okay , i said it wrong .
+    75  DOCTOR   hey , dragon , show me the most recent chest x-ray .
+    76  DOCTOR   okay , this is interesting .
+    77  DOCTOR   your ... kind of your diaphragm is a little bit flatter , and we'll see that in some , uh , copd , which happens with smokers often .
+    78  DOCTOR   so let's just do a quick physical exam .
+    79  DOCTOR   i know my nurse did the review of systems with you .
+    80  DOCTOR   is there anything else bothering you that we need to talk about today ?
+    81  PATIENT  no other issues .
+    82  DOCTOR   okay .
+    83  DOCTOR   great .
+    84  DOCTOR   let's do the exam .
+    85  DOCTOR   all right , so your physical exam looks pretty normal other than you've got kind of these mild wheezes in all your lung fields .
+    86  DOCTOR   and so i think you do have copd from your pulmonary function tests , your x-ray , and that .
+    87  DOCTOR   so i'm gon na diagnose you with copd .
+>   88  DOCTOR   chronic obstructive pulmonary disease .
+    89  DOCTOR   it means you're not able to exhale appropriately .
+    90  PATIENT  mm-hmm .
+>   91  DOCTOR   so we're gon na put you on a medicine called combivent .
+>   92  DOCTOR   okay , you're gon na do two puffs twice a day .
+    93  DOCTOR   it's gon na help open up your lungs .
+    94  DOCTOR   it's an inhaler .
+    95  PATIENT  mm-hmm .
+>   96  DOCTOR   i'm also gon na prescribe albuterol , which you use when you get really short of breath .
+    97  DOCTOR   it's like a rescue thing .
+    98  PATIENT  mm-hmm .
+>   99  DOCTOR   um , and then i'm gon na prescribe some steroids to help , also some prednisone .
+   100  DOCTOR   so let me just order those .
+   101  PATIENT  okay .
+   102  DOCTOR   hey , dragon , order combivent , uh , two puffs twice a day .
+>  103  DOCTOR   order albuterol , two puffs as needed .
+   104  DOCTOR   and order , uh , prednisone uh taper pack .
+   105  DOCTOR   okay , so and then it sounds like your depression's stable , so we're not gon na change anything .
+   106  DOCTOR   you're gon na keep taking the effexor .
+   107  DOCTOR   um , do yoga for depression and your back pain , so for your back pain , stay on the neurontin , and we just wo n't do anything different .
+   108  DOCTOR   any questions for me .
+   109  PATIENT  no , i think this is good .
+   110  PATIENT  thank you .
+   111  DOCTOR   perfect .
+   112  DOCTOR   hey , dragon , finalize the note .
+   113  DOCTOR   why do n't you ...
+
+Reference orders: 3
+
+1. combivent two puffs twice a day
+   type:   medication
+   reason: chronic obstructive pulmonary diseas
+   lines:  88, 91, 92
+
+2. albuterol two puffs as needed
+   type:   medication
+   reason: short of breath
+   lines:  96, 103
+
+3. prednisone
+   type:   medication
+   reason: chronic obstructive pulmonary diseas
+   lines:  88, 99

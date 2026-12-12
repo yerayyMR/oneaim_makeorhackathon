@@ -1,0 +1,112 @@
+Conversation 91 of 100 in dev (acibench_D2N151_aci_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   alright teresa i see here in your chart that you seem to be experiencing some elbow pain could you tell me where it hurts
+     2  PATIENT  yeah so it's hurting on the inside of my elbow
+     3  DOCTOR   mm-hmm
+     4  PATIENT  and when i i i've been doing some pottery i've been creating you know i have a pottery wheel and i've been i love my pottery and for my son's birthday i've been making a a ceramic bowl and i'm gon na paint it and i have to do some real full decorations but i've really been working on it a lot and my gosh this is hurting and i ca n't work on it right now because it's hurting so much
+     5  DOCTOR   i am so sorry so i mean that's really cool that you do parttery it's something that i've wanted to pick up you know but i do n't know that i have those skills yet does the pain radiate down your arm or up your shoulder or anything
+     6  PATIENT  yeah it does down my arm and along that inside of my arm
+     7  DOCTOR   okay so the medial aspect okay have you did you hit it on anything
+     8  PATIENT  no not that i recall
+     9  DOCTOR   okay and have you ever injured your elbow before
+    10  PATIENT  no i have n't
+    11  DOCTOR   okay alright so on a on a scale of one to ten with ten being your arm is actively being sought off by a chainsaw how bad is the pain
+    12  PATIENT  well i'd say it's about a seven
+    13  DOCTOR   wow that's pretty bad does it keep you up at night
+    14  PATIENT  yes it really does it's you know if i roll over and it it it just wakes me up
+    15  DOCTOR   okay have you done anything to relieve the pain
+    16  PATIENT  well i have been taking some ibuprofen but that is n't really helping
+    17  DOCTOR   okay and have you tried anything like ice or heat or anything else
+    18  PATIENT  i tried a little bit of ice at first
+    19  DOCTOR   mm-hmm
+    20  PATIENT  but and it's just it's been hurting for about four days now
+    21  DOCTOR   okay
+    22  PATIENT  did n't getting better
+    23  DOCTOR   okay okay so it's probably it do you think it's getting worse
+    24  PATIENT  well it's just not getting better
+    25  DOCTOR   okay no i understand okay so i know that you also have like a history of hypertension and that we have you on ten milligrams of lisinopril have you been checking your blood pressures regularly
+    26  PATIENT  yeah you know what i remember too i mean they they have been pretty good one teens to one thirties
+    27  DOCTOR   okay alright and okay do you think that you've been good about taking your medications do you usually take them everyday
+    28  PATIENT  yeah pretty much i i i you know set an alarm for that lisinopril
+>   29  DOCTOR   awesome that's great alright and so i see that you also we are treating you for diabetes as well and that we have you on five hundred milligrams of metformin twice a day how about that have you been taking that regularly
+    30  PATIENT  well sometimes i forget i mean having a medication twice a day you know sometimes i'm out doing stuff and i just forget to take it
+    31  DOCTOR   okay
+    32  PATIENT  and plus i kinda have a sweet tooth so you know sometimes they're a little bit higher you know like one fifty to one seventy so
+    33  DOCTOR   okay alright so when you say a sweet tooth what are we talking about there
+    34  PATIENT  i love to bak also besides my ceramics i'm really big and baking and i like to make cakes and and take them to you know parties and get togethers you know family get togethers and i like to make senna rules too i've been doing that since i was very young so i kinda noticed that
+    35  DOCTOR   okay cinnamon rolls can be kind of hard like do you for your cakes do you do you use fondant you know to like do any of the decorations
+    36  PATIENT  no i i mine are just pretty basic they're not overly fancy
+    37  DOCTOR   okay
+    38  PATIENT  simpon rolls i got that recipe out of a southern living magazine
+    39  DOCTOR   oof
+    40  PATIENT  a long time ago and
+    41  DOCTOR   so you know it's good
+    42  PATIENT  yeah
+    43  DOCTOR   alright well so i totally understand like baking and like the excitement of being able to give those to your family but we maybe wan na start cutting down on eating and taste testing ourselves is do you think that's something we could manage
+    44  PATIENT  yeah i know i need to get better on it i probably could use maybe a refresher on just managing what i should and should n't eat how like if i need to combine a protein you know if i do eat something a little bit sweet maybe pling a protein or something with it
+    45  DOCTOR   mm-hmm yeah that sounds like a
+    46  PATIENT  had some friends tell me something about that
+    47  DOCTOR   yeah that sounds like a great idea and i think if that's something that we can maybe discuss to get you in contact with someone who can offer you someone with a degree that can offer you some really good advice you know i do n't wan na as much as it's really helpful to have friends i do wan na be able to give you like a source of truth right
+    48  PATIENT  yeah i i had a diabetic consult a long time ago but yeah it it would be nice to see a dietitian again and go over those and maybe there is some new stuff too
+    49  DOCTOR   a hundred percent yeah you know like i one of the things that i struggle with is like are eggs good for you or bad for you you know like with cholesterol i feel like it changes every other year or something like that so you're right there may be some pieces of information that we do need to update and and you know over a fresh of course would n't hurt but if you do n't mind i'm gon na go ahead and start my physical exam i'm gon na call out my findings and just go let me know if you have any questions or if anything sounds anything that you you want me to expand on further but this is just for the recording sake so we can get everything documented okay
+    50  PATIENT  yeah and can i ask you what word what were my vital signs can you show me what my vital signs were
+    51  DOCTOR   yeah that's uh uh that's a really good question so our big and favorite one is gon na be your blood pressure right so you're right like we are seeing some some definite improvement today it was one twenty over seventy and honestly that's a great place to be so that tells me that your medication is working and that maybe we can start to evaluate a bit more your respiratory rate is completely normal so i see it here as eighteen that's wonderful you are not running a fever so ninety seven .
+    52  DOCTOR   nine and you're honestly that's within like a good enough range for me you're satting pretty well your oxygen saturation is a hundred percent again so that means that you're not experiencing any kind of difficulty getting in that oxygen to the rest of your body i do wan na say that you know pain is one of the vitals that we worry about and you're saying that at it's worst your the pain in your elbow is a seven out of ten so that's something that i'm gon na evaluate and then your pulse rate seems to be appropriate as well so those are all great do you have any questions about that so far
+    53  PATIENT  no that sounds good yeah i was just curious
+    54  DOCTOR   yeah
+    55  PATIENT  checked it in a while so
+    56  DOCTOR   mm-hmm i do wan na say that like looking at your the weight we do see like maybe a five pound increase from the last time that you were here but that's completely normal right to be able like to fluctuate you know give or take five pounds so i'm not i'm not i'm not like seriously worried about it but if we do come back and notice an additional five pounds then we might have to start talking about like actually you know what let's do that right now what kind of exercise regimen are you on
+    57  PATIENT  well i do go for some walks in the evening i try to get one in on the morning too
+    58  DOCTOR   mm-hmm
+    59  PATIENT  so not a whole lot other than that because i'm busy with my pottery or baking so but i do try to get out and walk daily
+    60  DOCTOR   okay that's awesome so like how about about how long are your walks
+    61  PATIENT  well i just walk around the neighborhood there is you know the sidewalks and there is kind of a little bit more of a nature type area that goes across the bridge and so it's probably you know maybe one to two miles a day
+    62  DOCTOR   wow that's intense i was not expecting that number that's awesome okay alright so maybe this five pounds is muscle we're gon na go for it okay but thank you but that's some really important information but i'm gon na start your physical exam now okay
+    63  PATIENT  okay
+    64  DOCTOR   alright so i know that you said that you are experiencing elbow pain could you tell me is it your left or your right elbow
+    65  PATIENT  it's my right
+    66  DOCTOR   okay alright right elbow when i touch it does it hurt on the inside
+    67  PATIENT  yes it does
+    68  DOCTOR   okay so moderate tenderness at the medial epicondyle when you turn like when you turn your wrist is if you're trying to open a door knob do you experience pain
+    69  PATIENT  no not really
+    70  DOCTOR   alright so turning out no pain but when you turn your wrist inwards do you have any pain
+    71  PATIENT  yeah
+    72  DOCTOR   okay so pain with resisted pronation of right forearm when you rest your arm on a table with the palm side up alright i want you to raise your hand by bending the wrist do you experiencing any pain
+    73  PATIENT  yeah that hurts
+    74  DOCTOR   alright alright so when you are when i'm pressing here and like flexing your wrist are you experiencing any pain
+    75  PATIENT  yes
+>   76  DOCTOR   alright pain with flexion and when bending the wrist alright when i listen to you you know i'm just gon na check your heart and lungs everything sounds sounds good no murmur no rub no gallop your lungs are clear bilaterally to bilaterally to auscultation i'm not noticing any rash for your at your elbow i do n't notice any bruising any swelling we do wan na note that tenderness but otherwise there is no discoloration no lesions so that's good your pulses and are equal bilaterally and i think i think we have an idea of what we are dealing with here okay so i'm gon na go ahead and give you my impression and plan for your your first problem like your primary problem that you are here for is right elbow pain it's consistent with medial epicondylitis and that it just means it's pain caused from overuse and damage to the tendons in your arm what we are gon na do is rest it i'm gon na order a sling for your right arm and you can wear this while you're awake well i want you to apply ice to your elbow for twenty minutes three times a day i'm going to i'm gon na ask you to take six hundred milligrams of ibuprofen that's three pills every six hours with food and you can take that for one week i know it's really important that you said that you have something that a gift that you wan na make for your son but we're gon na hold off on pottery for the next couple of weeks just to give your arm a chance to heal you know like it's awesome that you wan na be able to do these things for your family but sometimes you know your body is not where your where your where your heart is like where your heart and your head are right and then so
+    77  PATIENT  i'll i'll just let him know that that i maybe i'll take a picture of what i have so far
+>   78  DOCTOR   absolutely that's awesome and so it'll be like a a movie like coming soon to a shelf near you that's great for your second problem right we have this longstanding diabetes i want to increase your metformin to a thousand milligrams twice a day i know that you're saying you're having a hard time keeping up with that so i want you to do a good job of like checking and recording your blood sugars every day i do need you to follow up with me in a couple weeks i also wan na order something called an a1c since you are having a hard time with like the blood like the blood sugars everyday an a1c will give me a more accurate picture of like a longer period of time and then we might need to evaluate like what are what other options that we have if your sugars if we ca n't get them a bit more under control i do want you to follow up with me in a couple of weeks about the about your diabetes and for your third problem of hypertension we're just gon na continue you on your lisinopril at ten milligrams that's it seems to be doing it's job i'm really i'm really glad about that and it's probably due to the walking that you're doing i forgot to mention for your diabetes we are gon na i'm gon na recommend a a referral to diabetic counseling that way you can get like a bit more information on like the steps that you can take to help you with that
+    79  PATIENT  i was gon na ask you how about my x-ray the x-ray of my elbow how did that look
+    80  DOCTOR   your x-ray honestly looks great in that i do n't see any kind of fracture or bony abnormality so that's what makes me think that this is like a tendon related thing right so in reviewing your x-ray like it it does support the the the assessment and plan that i have given you i
+    81  PATIENT  okay
+    82  DOCTOR   do you
+    83  PATIENT  just true
+    84  DOCTOR   yeah absolutely i do think for your your primary problem the elbow that we might wan na get put you in some physical rehab if the problem is taking a little longer to heal but we'll discuss that at your next visit here okay
+    85  PATIENT  okay
+    86  DOCTOR   alright no problem any other questions
+    87  PATIENT  nope
+    88  DOCTOR   alright thank you for keeping me accountable
+
+Reference orders: 4
+
+1. increase your metformin thousand milligrams twice a day
+   type:   medication
+   reason: diabetes
+   lines:  29, 78
+
+2. follow up couple weeks
+   type:   followup
+   reason: diabetes
+   lines:  29, 78
+
+3. a1c
+   type:   lab
+   reason: diabetes
+   lines:  29, 78
+
+4. six hundred milligrams ibuprofen pills every six hours with food one week
+   type:   medication
+   reason: consistent with medial epicondylitis
+   lines:  76

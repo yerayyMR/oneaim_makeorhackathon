@@ -120,7 +120,7 @@ git clone https://github.com/yerayyMR/oneaim_challenge1.git ~/oneaim_challenge1
 ls ~/oneaim_challenge1/data
 ```
 
-You should see `README.md`, `dev.json`, `test.json` and `train.json`.
+You should see `README.md`, `dev.json`, `test.json`, `train.json` and `txt`.
 
 **Later**, to get the newest version:
 
@@ -132,7 +132,11 @@ git -C ~/oneaim_challenge1 pull
 
 ## 5. Read the conversations
 
-The files are made for computers and hard to read directly. This command shows a conversation as normal text, with its orders at the end:
+The three `.json` files are made for computers and hard to read directly. There are two easier ways.
+
+**Without commands:** the folder [`txt`](txt) has one text file per conversation, with its orders at the end. You can click through them on GitHub or open them on your computer. They are in two folders, `train` and `dev`. Please don't edit them, because they are created automatically and your changes would be lost.
+
+**In the terminal:** this command shows the same text:
 
 ```bash
 python3 ~/oneaim_challenge1/scripts/show_conversation.py 1
@@ -145,7 +149,7 @@ The `1` is the number of the conversation. Sentences that belong to an order are
 | Conversation 5 of `train.json` (1 to 63) | `python3 ~/oneaim_challenge1/scripts/show_conversation.py 5` |
 | Conversation 5 of `dev.json` (1 to 100) | `python3 ~/oneaim_challenge1/scripts/show_conversation.py 5 --split dev` |
 
-It doesn't show `test.json`, so you can't open the final test by accident.
+Both leave out `test.json`, so you can't read the final test by accident.
 
 ## 6. Optional: create the files again
 

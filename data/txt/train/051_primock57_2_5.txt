@@ -1,0 +1,216 @@
+Conversation 51 of 63 in train (primock57_2_5)
+
+     1  DOCTOR   Hi there.
+     2  DOCTOR   Good morning.
+     3  DOCTOR   I'm Doctor from GP at Hand.
+     4  DOCTOR   Nice to see you.
+     5  PATIENT  Hi.
+     6  DOCTOR   OK.
+     7  DOCTOR   So, um, before we start your appointment.
+     8  DOCTOR   Could I confirm your full name and date of birth please?
+     9  PATIENT  Yeah, it's John Smith, and I am thirty two years old.
+    10  DOCTOR   Sorry, I didn't catch your date of birth.
+    11  PATIENT  I'm thirty two years old.
+    12  DOCTOR   Thirty two years old, OK. Could you tell me the first line of your address, and your postcode please?
+    13  PATIENT  It's four Park Avenue, and it's AB one CB two.
+    14  DOCTOR   That's great, thank you so much for that.
+    15  DOCTOR   Are you in a private place where you're OK to speak at the moment?
+    16  PATIENT  Yes.
+    17  DOCTOR   OK.
+    18  DOCTOR   So how can I help you today?
+    19  DOCTOR   You've been having some problems with your asthma.
+    20  DOCTOR   Is that right?
+    21  PATIENT  Sorry, say that .
+    22  DOCTOR   How can I help you today?
+    23  PATIENT  So, um, I've been experiencing very weird symptoms, over the past month or so.
+    24  PATIENT  And I don't know what's causing them.
+    25  PATIENT  I have googled it and, um, nothing's coming up, so I thought I'd come and speak to you about it.
+    26  DOCTOR   OK.
+    27  DOCTOR   OK.
+    28  DOCTOR   So, tell me a bit more about these weird symptoms you've been having.
+    29  PATIENT  So, it started with, feeling very tired, but for a couple of days, and then I get back to normal.
+    30  PATIENT  And then I started losing feeling, in my hands and arms.
+    31  PATIENT  I get a weird sensation like, uh, I guess, pins and needles.
+    32  DOCTOR   Right again, the connection's not so great.
+    33  DOCTOR   You've been getting pins and needles in the hand.
+    34  DOCTOR   Is that right?
+    35  PATIENT  And.
+    36  PATIENT  Yeah, that's correct.
+    37  DOCTOR   OK. Is that the right or left hand?
+    38  PATIENT  My right hand.
+    39  DOCTOR   Is it always the right?
+    40  PATIENT  Yes.
+    41  DOCTOR   OK. Um, we've lost video now, maybe is there a, a, a button you can press?
+    42  DOCTOR   OK.
+    43  DOCTOR   Are you happy for us to carry on without the video?
+    44  DOCTOR   I can't see you at the moment.
+    45  PATIENT  Yes, that's fine.
+    46  DOCTOR   All right.
+    47  DOCTOR   Um, so, you've been having these pins and needles, and episodes of numbness, in the right hand.
+    48  DOCTOR   Is it just the hand, or does it go up the arm as well?
+    49  PATIENT  Uh, the pins and needles are in the hand, but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.
+    50  PATIENT  So, it's very weird.
+    51  DOCTOR   Right, OK. Um, is there any involvement of your leg at all?
+    52  PATIENT  Uh, my, colleague said, I'm walking slightly differently to normal.
+    53  PATIENT  And again, it's only for three days, or three or four days.
+    54  DOCTOR   OK. You, you said you've been having weird symptoms for about a month.
+    55  PATIENT  Yes.
+    56  DOCTOR   , so, what has been happening from the beginning of the month?
+    57  DOCTOR   What else has been happening?
+    58  PATIENT  Um, I generally feel tired, and weak.
+    59  PATIENT  And, sometimes I feel nauseous, and I don't feel like I want to do anything.
+    60  DOCTOR   Right, OK.
+    61  DOCTOR   Um, and, um.
+    62  DOCTOR   You know, , your colleague said you've, you've not been walking normally.
+    63  PATIENT  Yes.
+    64  DOCTOR   Do you feel anything different, on either side, in terms of your legs?
+    65  DOCTOR   Can , have you noticed anything different?
+    66  PATIENT  Yeah, so, at the same time I get my arm symptoms, my leg feels weaker.
+    67  DOCTOR   Right, OK.
+    68  DOCTOR   And.
+    69  DOCTOR   You know you, the abnormal gait.
+    70  DOCTOR   Has that been present, outside of these episodes?
+    71  PATIENT  No, it has not.
+    72  PATIENT  So normally, I'm, fit and well actually.
+    73  DOCTOR   Right, .
+    74  DOCTOR   All right, OK. Um, and, these, these episodes.
+    75  DOCTOR   How often have they been happening?
+    76  PATIENT  They have been getting more regular.
+    77  PATIENT  So at the start, it would be maybe once a week, uh, to every once , once a month, but now it's getting uh, uh, a couple of times a day.
+    78  DOCTOR   Right, OK. And, how long have these episodes been going on for?
+    79  DOCTOR   When, when did it all start?
+    80  DOCTOR   Was it a month ago?
+    81  PATIENT  , probably a month and a half, maybe two months.
+    82  DOCTOR   Right, OK.
+    83  DOCTOR   OK. And, along with these symptoms, of the weakness and numbness.
+    84  DOCTOR   Do you have any other symptoms at the same time?
+    85  DOCTOR   Like swallowing, or difficulty speaking, or vision problems?
+    86  PATIENT  So, recently I've noticed, I can't hold my cup of coffee.
+    87  PATIENT  And when I, do drink coffee, it's slightly harder to drink.
+    88  PATIENT  And that's only been in the last couple of days, I guess.
+    89  DOCTOR   Right.
+    90  DOCTOR   Is that during these episodes, or outside of these episodes?
+    91  PATIENT  Only during the episodes.
+    92  DOCTOR   OK.
+    93  DOCTOR   Do you have any difficulty swallowing at all?
+    94  PATIENT  Not currently, no.
+    95  DOCTOR   .
+    96  DOCTOR   During the episodes, do you have any difficulty swallowing?
+    97  PATIENT  I, I, I feel like there's something in my throat.
+    98  DOCTOR   OK. What about, um, difficulty speaking during these episodes?
+    99  DOCTOR   Any, any issues with that at all?
+   100  PATIENT  No, I can speak fine.
+   101  DOCTOR   OK. And any visual problems during these episodes?
+   102  PATIENT  I, I don't think so, but I wear glasses.
+   103  DOCTOR   OK, all right.
+   104  DOCTOR   Now um, can I just ask?
+   105  DOCTOR   , has, uh, is there any history of stroke, or mini-strokes in your family?
+   106  PATIENT  Uh, yes.
+   107  PATIENT  My, father has had a, operation to the side of his neck, to reduce the risk of stroke.
+   108  DOCTOR   Right, OK.
+   109  DOCTOR   Um, and, uh, how about yourself?
+   110  DOCTOR   Have you had any history of, mini-strokes or anything like that, along those lines?
+   111  DOCTOR   I know you're quite young.
+   112  PATIENT  No, so after my, dad had his operation, I was required to be checked, and my cholesterol , was fine.
+   113  DOCTOR   Good, excellent.
+   114  DOCTOR   So you had a, a blood test done.
+   115  DOCTOR   And did they check for diabetes as well?
+   116  PATIENT  Yeah.
+   117  PATIENT  They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.
+   118  DOCTOR   Fantastic, OK. Now, do you have any other illnesses at all?
+   119  PATIENT  No.
+   120  DOCTOR   No.
+   121  DOCTOR   Are you on any medication?
+   122  PATIENT  I take an aspirin, seventy five milligrams, once a day, but that's, because of something I read on the internet.
+   123  DOCTOR   OK.
+   124  DOCTOR   So, so, why is that?
+   125  DOCTOR   Why do you take that?
+   126  PATIENT  I think it's, meant to reduce your risk of stroke and heart attack.
+   127  DOCTOR   OK. Do, have you ever told a doctor before, your GP, that you're on Aspirin?
+   128  PATIENT  Yes I took, I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.
+   129  DOCTOR   OK.
+   130  DOCTOR   Uh, and, has any GP ever spoken to you about, the risks of Aspirin, and whether you should be on it?
+   131  DOCTOR   Or have you not , told the , the GP in the past?
+   132  PATIENT  No, I haven't.
+   133  DOCTOR   You haven't, OK. Um, all right.
+   134  DOCTOR   Um.
+   135  DOCTOR   Now, um, in terms of your uh, your kind of social situation.
+   136  DOCTOR   Um, are you working at the moment?
+   137  PATIENT  Yes, I am.
+   138  DOCTOR   , what do you work as?
+   139  PATIENT  Uh, I'm, uh, I'm actually a doctor.
+   140  DOCTOR   You're a , a, a medical doctor?
+   141  PATIENT  Yes.
+   142  DOCTOR   OK.
+   143  DOCTOR   Uh, which, specialty are you in?
+   144  PATIENT  I work in, uh, plastic surgery.
+   145  DOCTOR   Plastic surgery, OK, great.
+   146  DOCTOR   And, um, do you, have any, um, allergies to any medication at all?
+   147  PATIENT  I'm allergic to penicillin only.
+   148  DOCTOR   OK. And, um, are you, um, living alone?
+   149  PATIENT  No, I live with my wife.
+   150  DOCTOR   Right, OK. Um, fantastic.
+   151  DOCTOR   Uh , do you smoke at all?
+   152  PATIENT  No, I don't.
+   153  DOCTOR   Right, OK. Um, that's fine.
+   154  DOCTOR   Now, obviously you're a, you're a medic yourself.
+   155  DOCTOR   Did you have any thoughts as to what might be going on?
+   156  PATIENT  Uh, I've actually, got no idea.
+   157  DOCTOR   Right, OK. Um, well the, the way you're describing these episodes.
+   158  DOCTOR   They make me concerned about, mini-strokes or TIAs, , transient ischemic attacks.
+   159  DOCTOR   Um.
+   160  PATIENT  OK.
+   161  DOCTOR   And so, that's something quite urgent.
+   162  DOCTOR   And given that you've got a family history of um, stroke.
+   163  DOCTOR   Um, even though you're quite young, I think um, it's something that we need to exclude.
+   164  DOCTOR   So, what I'm probably going to do, uh, in fact what I am going to do, is I'm going to, refer you to a stroke, a TIA clinic.
+   165  DOCTOR   Um, now just to double-check.
+   166  DOCTOR   Do you have the symptoms right now?
+   167  PATIENT  No, I'm perfectly fine at the moment.
+   168  DOCTOR   OK.
+   169  DOCTOR   So, so, what I'm gonna do, is I'm uh, I'm gonna refer you to a, a mini-stroke clinic, or a TIA clinic.
+   170  DOCTOR   Um, I send that referral off now, and then you can attend them, they, they'll usually, call you in within the next one to two days, OK.
+   171  DOCTOR   Because it's something relatively urgent.
+   172  DOCTOR   Now, today it's Wednesday, so we've got a few days , before the weekend.
+   173  DOCTOR   So, um, uh, basically the deadline should be, Thursday, Friday.
+   174  DOCTOR   We're expecting you to be seen by the time, that's the kind of turnaround we're, we're looking at.
+   175  DOCTOR   And in that clinic, they'll be doing a number of things.
+   176  DOCTOR   Um, they'll be checking, they'll be doing a ultrasound of the, carotid arteries, like your, your father had.
+   177  DOCTOR   Um, and, they'll be doing a, maybe a, they might do a scan of your brain as well, to check if there's any signs of a bleed there.
+   178  DOCTOR   But, um, they'll be doing a range of tests in a short time frame, in order to exclude whether, you have um, any illness.
+   179  DOCTOR   OK, whether you have got any kind of stroke or, mini-stroke.
+   180  PATIENT  Sure.
+   181  DOCTOR   Now, if your symptoms return and they persist, they're prolonged.
+   182  DOCTOR   Then um, you may need to attend A and E.
+   183  DOCTOR   OK, because um, our presumptive, working diagnosis is, mini-stroke or TIA, OK.
+   184  DOCTOR   And if, a mini-stroke is prolonged then uh, then we end up thinking that this might be a stroke and in that case, that becomes even more of an emergency.
+   185  DOCTOR   So, we're not talking about waiting one or two days, we want you to go to hospital in that instance, as soon as possible, OK.
+   186  PATIENT  Sure.
+   187  DOCTOR   Now if , things happen again, feel free to contact us, we can assess you over the phone, we can give you direction and guidance over the phone.
+   188  DOCTOR   That's, that's, that's not a problem, you know, you, you've got easy access to us.
+   189  DOCTOR   OK.
+   190  DOCTOR   So, um, this is the plan going forward.
+   191  DOCTOR   Um, I'm going to, um, do that referral.
+   192  DOCTOR   You should hear back from the hospital, relatively soon.
+   193  DOCTOR   The hospital, you can actually ring them, on um, uh, the PALS number, and then there's also the TIA clinic number.
+   194  DOCTOR   I'm going to leave that number in the notes for this consultation, OK.
+   195  DOCTOR   So you'll have all the information you need, to chase this appointment.
+   196  PATIENT  OK.
+   197  DOCTOR   And um, if you want, you can ring them, either today or tomorrow morning.
+   198  DOCTOR   , today in the afternoon, wait uh, one or two hours.
+   199  DOCTOR   Or tomorrow morning just to find out when they got time to slot you in.
+   200  DOCTOR   And, just to make sure they've got you in the system, that they've got in the books, and they're going to be calling you in, OK.
+   201  DOCTOR   , this isn't, a, an immediate emergency that you need to rush down to A and E. But it's something quite urgent we need to, deal with in a short space of time, OK.
+   202  DOCTOR   So if there's, if there's any delay that, transpires for example, you can't make the appointment or, you know, they, you don't get called.
+   203  DOCTOR   , you, you get, get in contact back, back with us, OK.
+   204  DOCTOR   All right.
+   205  DOCTOR   Did you have any questions at all?
+   206  PATIENT  No, I think that covers, most of it.
+   207  DOCTOR   OK, great.
+   208  DOCTOR   So just bear with me a few minutes, and then I'll send that uh, all through and then you should, um, you should be able to help, you should have the information at your hands to, in order to take things further, OK.
+   209  PATIENT  , thank you.
+   210  DOCTOR   All the best.
+   211  DOCTOR   Take care now.
+   212  DOCTOR   Bye bye.
+
+Reference orders: 0

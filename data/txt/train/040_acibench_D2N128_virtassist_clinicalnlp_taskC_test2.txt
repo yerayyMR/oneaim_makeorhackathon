@@ -1,0 +1,106 @@
+Conversation 40 of 63 in train (acibench_D2N128_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   hi , carolyn .
+     2  DOCTOR   how are you ?
+     3  PATIENT  good .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm good .
+     6  DOCTOR   you're ready to get started ?
+     7  PATIENT  yes , i am .
+     8  DOCTOR   so carolyn is a 49-year-old female here for follow-up of her chronic problems .
+     9  DOCTOR   so , how are you doing , carolyn ?
+    10  PATIENT  i'm doing okay .
+    11  PATIENT  um , my osteoarthritis has been flaring up a little bit lately , um , so i wan na get- talk about that primarily .
+    12  PATIENT  so , it's mostly in um , my elbows and it's really been bothering me .
+    13  PATIENT  i've been sitting at the computer , at the desk more , um , in the office so i do n't know if it's being stagnant in that position all day has um , increased flare-ups for that , but i wanted to talk to you about that .
+    14  DOCTOR   okay , sure .
+    15  DOCTOR   and , are you right or left-handed ?
+    16  PATIENT  i'm right-handed .
+    17  DOCTOR   okay , and does one elbow bother you more than the other ?
+    18  PATIENT  my right elbow does bother me more than the other , but primarily , i'm typing all day versus writing , so it- it flares up in both .
+    19  DOCTOR   okay .
+    20  DOCTOR   all right , and um , any other joint pain ?
+    21  PATIENT  no , just- just really focused on my elbows .
+    22  DOCTOR   okay , and any numbing or tingling in your hands ?
+    23  PATIENT  uh , sometimes .
+    24  PATIENT  when i'm typing for long periods of time , i feel a little bit of numbing , um , i try to shake out my arms a little bit .
+    25  PATIENT  um , just to kind of relieve that um , sensation .
+    26  DOCTOR   okay .
+    27  DOCTOR   all right , and i know that you've had this also , had this history of gout .
+    28  DOCTOR   and the last episode you had was about three months ago .
+    29  DOCTOR   you had some inflammation of your toe .
+    30  DOCTOR   have you had any other issues with that ?
+    31  PATIENT  no , i have n't .
+    32  PATIENT  um , the medication you gave me really controlled it , and i have n't seen a flare-up since .
+    33  DOCTOR   okay .
+    34  DOCTOR   all right , and how are you doing with your psoriasis ?
+    35  PATIENT  that's been under control too .
+    36  PATIENT  that has n't been a- a major problem for me either .
+    37  DOCTOR   okay .
+    38  DOCTOR   i- i know that we had given you some clobetasol for your scalp .
+    39  DOCTOR   is that- so that's doing okay ?
+    40  PATIENT  yeah , that's doing a lot better .
+    41  DOCTOR   okay , great .
+    42  DOCTOR   um , all right , well , i'd like to go ahead and do a physical exam on you .
+    43  PATIENT  okay .
+    44  DOCTOR   let's first look at your vital signs .
+    45  DOCTOR   hey , dragon , show me the vital signs .
+    46  DOCTOR   great , so everything looks good from that perspective .
+    47  DOCTOR   um , so looking at you , i do n't appreciate any cervical lymphadenopathy .
+    48  DOCTOR   your heart is a nice regular rate and rhythm , and your lungs sound really clear .
+>   49  DOCTOR   on your right elbow , you do have some edema and inflammation of your right olecranon and there's some tenderness and an effusion right there .
+    50  DOCTOR   so um , does that hurt when i press it ?
+    51  PATIENT  yeah , that does hurt .
+    52  DOCTOR   okay , and when i turn your arm , do you have pain ?
+    53  PATIENT  yeah , that hurts a bit too .
+    54  DOCTOR   okay , so she has pain- to palpation of the olecranon bursa and pain with pronation and supination .
+    55  DOCTOR   and when you flex- and when you bend it and straighten it , does that hurt ?
+    56  PATIENT  yeah , it does and it's a bit stiff too .
+    57  DOCTOR   okay , so pain with flexion and extension of the right arm .
+    58  DOCTOR   uh , your abdomen is nice and soft , and there's no lower extremity edema .
+    59  DOCTOR   uh , let's go ahead and take a look at some of your labs .
+    60  DOCTOR   you know , you have a lot of arthritis for someone so young , so we had sent off that autoimmune panel .
+    61  DOCTOR   hey , dragon .
+    62  DOCTOR   show me the autoimmune labs .
+    63  DOCTOR   hey , dragon .
+    64  DOCTOR   show me the autoimmune profile .
+    65  DOCTOR   hey , dragon .
+    66  DOCTOR   show me the esr .
+    67  DOCTOR   okay , so that's good .
+    68  DOCTOR   hey , dragon .
+    69  DOCTOR   show me the uric acid .
+    70  DOCTOR   okay .
+    71  DOCTOR   all right , well , good .
+    72  DOCTOR   that's great .
+    73  DOCTOR   so , you know , it does n't look like you have any systemic arthritis , or sys- systemic inflammatory in process going on .
+    74  DOCTOR   so , my impression of you at this time is that from a gout standpoint , everything is nice and stable .
+    75  DOCTOR   i think that we should continue you on the colchicine 0.6 milligrams twice a day as needed for flare-ups of your gout .
+>   76  DOCTOR   um , and then for your osteoarthritis , i'd like to go ahead and order a right elbow x-ray .
+    77  DOCTOR   hey , dragon .
+>   78  DOCTOR   order a right elbow x-ray , and then i'd like to prescribe some meloxicam 15 milligrams once a day for the pain and the swelling .
+    79  PATIENT  okay .
+    80  DOCTOR   hey , dragon .
+    81  DOCTOR   order meloxicam 15 milligrams once a day .
+    82  DOCTOR   and then i'd like to um , just see those- how- the x-ray show- shows up and the results of that before we refer you for any type of physical therapy , okay ?
+    83  PATIENT  okay .
+    84  DOCTOR   and then from a psoriasis standpoint , i think everything is stable .
+    85  DOCTOR   we'll continue you on the steroid cream for your scalp , okay ?
+    86  PATIENT  that sounds good .
+    87  DOCTOR   all right , do you have any questions ?
+    88  PATIENT  no , that's it .
+    89  DOCTOR   all right , take care .
+    90  PATIENT  thank you .
+    91  DOCTOR   hey , dragon .
+    92  DOCTOR   finalize the note .
+
+Reference orders: 2
+
+1. right elbow x-ray x-ray
+   type:   imaging
+   reason: right elbow osteoarthritis
+   lines:  49, 76
+
+2. meloxicam 15 milligram once a day
+   type:   medication
+   reason: right elbow pain swelling
+   lines:  49, 78

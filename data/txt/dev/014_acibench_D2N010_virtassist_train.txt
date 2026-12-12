@@ -1,0 +1,138 @@
+Conversation 14 of 100 in dev (acibench_D2N010_virtassist_train)
+
+     1  DOCTOR   hi keith , how are you ?
+     2  PATIENT  ah , not too good .
+     3  PATIENT  my blood sugar is n't under control .
+     4  DOCTOR   and , uh , so keith is a 58-year-old male here for evaluation of high blood sugar .
+     5  DOCTOR   so , what happened ?
+     6  DOCTOR   ha- have you just been taking your blood sugars at home and noticed that they're really high ?
+     7  DOCTOR   or ?
+     8  PATIENT  yeah i've been taking them at home and i feel like they've been creeping up slightly .
+     9  DOCTOR   have- ... what have they been running , in like the 200's or 300's ?
+    10  PATIENT  300's .
+    11  DOCTOR   they've been running in the 300's ?
+    12  DOCTOR   and tell me about your diet .
+    13  DOCTOR   have you been eating anything to spark- ... spike them up ?
+    14  PATIENT  to be honest my diet has n't changed much .
+    15  DOCTOR   okay .
+    16  DOCTOR   have you- ... go ahead .
+    17  PATIENT  actually it has n't changed at all .
+    18  PATIENT  much of the same .
+    19  DOCTOR   okay and what do you con- consider the same ?
+    20  DOCTOR   are you eating lots of sugar ?
+    21  DOCTOR   like , teas and coffees and-
+    22  PATIENT  i do n't take sugar with my tea .
+    23  DOCTOR   okay , all right .
+    24  DOCTOR   and how about , um , like any added sugars into any kind of processed foods or anything like that ?
+    25  PATIENT  uh , i think most of my sugars come from fruit .
+    26  DOCTOR   from what ?
+    27  PATIENT  fruit .
+    28  DOCTOR   fruit , okay .
+    29  PATIENT  yeah .
+    30  DOCTOR   all right .
+    31  DOCTOR   um , and have you been feeling sick recently ?
+    32  DOCTOR   have you had any fever or chills ?
+    33  PATIENT  uh , i have not .
+    34  DOCTOR   body aches , joint pain ?
+    35  PATIENT  uh , a bit of joint pain .
+    36  DOCTOR   multiple joints , or just one joint ?
+    37  PATIENT  uh , my knee .
+    38  PATIENT  uh , sorry , right knee to be more exact .
+    39  DOCTOR   your right knee ?
+    40  PATIENT  yeah .
+    41  DOCTOR   okay .
+    42  DOCTOR   and what happened ?
+    43  PATIENT  ah , to be honest , nothing much .
+    44  PATIENT  i just noticed it when you said it .
+    45  DOCTOR   okay , all right .
+    46  DOCTOR   um , and how about any nausea or vomiting or belly pain ?
+    47  PATIENT  uh , i was nauseous a couple of days back but , uh , that's just because i was sitting in the back of a car .
+    48  PATIENT  i hate that .
+    49  DOCTOR   okay .
+    50  DOCTOR   all right .
+    51  DOCTOR   and no burning when you urinate or anything like that ?
+    52  PATIENT  not at all .
+    53  DOCTOR   okay .
+    54  DOCTOR   all right .
+    55  DOCTOR   so , um ... you know , i know that you've had this reflux in the past .
+    56  DOCTOR   how are you doing with that ?
+    57  DOCTOR   are you still having a lot of reflux symptoms or do you feel like it's better since we've put you on the protonix ?
+    58  PATIENT  i think it's a bit better .
+    59  PATIENT  uh , i do n't get up at night anymore with reflux and that's always a good thing .
+    60  DOCTOR   okay , all right .
+    61  DOCTOR   and i know you have this history of congestive heart failure .
+    62  DOCTOR   have you noticed any recent , uh , weight gain or fluid retention ?
+    63  PATIENT  um , not really .
+    64  DOCTOR   no ?
+    65  DOCTOR   okay .
+    66  DOCTOR   um , and any problems sleeping while laying flat ?
+    67  PATIENT  uh , i- i prefer to sleep on my side so i ca n't really say .
+    68  DOCTOR   okay , but even then , you're flat .
+    69  PATIENT  yup , yeah .
+    70  DOCTOR   okay .
+    71  DOCTOR   all right .
+    72  DOCTOR   and i know that we had an issue with your right rotator cuff , is that okay ?
+    73  PATIENT  it's surprisingly good now .
+    74  DOCTOR   okay , all right .
+    75  DOCTOR   all right , well let's go ahead and we'll do a quick physical exam .
+    76  DOCTOR   so ... feeling your neck , i do feel like your thyroid's a bit enlarged here .
+    77  DOCTOR   um , your heart is nice and regular .
+    78  DOCTOR   your lungs are clear .
+    79  DOCTOR   your abdomen , um , is nice and soft .
+    80  DOCTOR   your right knee shows that you have some erythema and- and an insect bite with associated fluctuants .
+    81  DOCTOR   and , um , you have some lower extremity edema on the right hand side .
+    82  DOCTOR   so let's go ahead and look at some of your results .
+    83  DOCTOR   i know the nurse had reported these things and we ordered some labs on you before you came in .
+    84  DOCTOR   hey dragon , show me the vital signs .
+    85  DOCTOR   okay , well your- your vital signs look good , which is good .
+    86  DOCTOR   hey dragon , show me the lyme titer .
+    87  DOCTOR   okay , so , you know , your lyme titer is a little elevated , so i think we'll have to go ahead and- and look into that a little bit , okay ?
+    88  PATIENT  makes sense .
+    89  DOCTOR   that can certainly cause your blood sugar to be elevated .
+    90  DOCTOR   um , hey dragon , uh , show me the rapid strep .
+>   91  DOCTOR   and you also have , uh , positive for strep .
+    92  DOCTOR   so i think we have some reasons as to why your blood sugar is so high .
+    93  DOCTOR   so my impression of you , you know , you have this hyperglycemia , which is probably related to some infections going on in your body .
+    94  DOCTOR   um , from a- a- a rapid strep standpoint we're gon na go ahead and treat you with penicillin or , i'm sorry , amoxicillin , 500 milligrams , three times a day .
+    95  DOCTOR   uh , make sure you take it all , even if you start feeling better , okay ?
+    96  PATIENT  for sure .
+>   97  DOCTOR   hey dragon , order amoxicillin , 500 milligrams , three times a day for 10 days .
+    98  DOCTOR   um ... okay .
+    99  DOCTOR   and from ... , and from all- ... a positive lyme titer aspect , we should go ahead and order a western blot , just pcr to see if you have any , um , to see if it's actually acute lyme , okay ?
+   100  PATIENT  okay .
+   101  DOCTOR   okay .
+>  102  DOCTOR   um , hey dragon , order a western blot pcr for lyme .
+   103  DOCTOR   okay .
+   104  DOCTOR   all right .
+   105  DOCTOR   well we'll go ahead and , um , the nurse will come in soon and she'll set you up with these tests , okay ?
+   106  PATIENT  yeah .
+   107  PATIENT  you said lyme .
+   108  PATIENT  is that related to lyme disease ?
+   109  DOCTOR   yes it is , yeah .
+   110  PATIENT  you're certain i do n't have alpha-gal syndrome though , right ?
+   111  PATIENT  i'm terrified of that one .
+   112  DOCTOR   have what ?
+   113  PATIENT  alpha-gal syndrome , the one where a tick bites you and you get an allergic reaction to meat .
+   114  DOCTOR   yeah , i do n't think so .
+   115  DOCTOR   have you eaten meat over the last couple of days ?
+   116  PATIENT  i have .
+   117  DOCTOR   okay .
+   118  DOCTOR   well i- ... it's , you know , your blood sugar's elevated so you might be having an inflammatory response to that , but we'll go ahead and order some tests to look into it , okay ?
+   119  PATIENT  that sounds good .
+   120  DOCTOR   all right .
+   121  DOCTOR   call me if anything happens , okay ?
+   122  PATIENT  definitely .
+   123  DOCTOR   all right .
+   124  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 2
+
+1. amoxicillin 500 milligrams three times a day 10 day
+   type:   medication
+   reason: positive for strep
+   lines:  91, 97
+
+2. western blot pcr
+   type:   lab
+   reason: lyme
+   lines:  102

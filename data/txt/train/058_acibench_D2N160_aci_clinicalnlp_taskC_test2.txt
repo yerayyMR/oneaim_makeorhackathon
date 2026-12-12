@@ -1,0 +1,58 @@
+Conversation 58 of 63 in train (acibench_D2N160_aci_clinicalnlp_taskC_test2)
+
+>    1  DOCTOR   hey good to see you philip so i see here you're coming in you had some right elbow pain also you have a past medical history of hypertension diabetes we are gon na check up on those as well so can you tell me what happened to your elbow
+     2  PATIENT  sure i hurt it about a week ago playing lacrosse with my kids just suddenly started hurting me when i was throwing the ball
+     3  DOCTOR   okay okay so how old are your kids
+     4  PATIENT  my oldest is thirteen and the other one is ten i was playing with a thirteen -year-old
+     5  DOCTOR   okay yeah i know i i play with my kids sometimes and i think i'm getting too old to do all that so i just i've hurt myself before as well alright so with your your elbow what part of your elbow would you say hurts
+     6  PATIENT  it's really like right at the point of the elbow right at right at like the tip of it
+     7  DOCTOR   okay
+     8  PATIENT  and it just it hurt hurts anytime i move it
+     9  DOCTOR   anytime i move it do you remember falling
+    10  PATIENT  no i do n't think so but my kid got pretty rough with me and was checking me several times with a sick
+    11  DOCTOR   okay
+    12  PATIENT  so i could have got hit there
+    13  DOCTOR   okay alright yeah that that that definitely makes sense so how would you describe the pain is it like a dull pain is it stabbing what what would you say
+    14  PATIENT  it it's a pretty sharp pain
+    15  DOCTOR   okay
+    16  PATIENT  anytime i move
+    17  DOCTOR   okay and does it radiate down your arm or does it stay in that one spot
+    18  PATIENT  it radiates down the forearm
+    19  DOCTOR   radiates down the forearm alright so have you taken any medications for it to make it better
+    20  PATIENT  i tried taking advil couple of days but i usually just forget about it
+    21  DOCTOR   okay when you took it did it did it help at all did it change your your pain score
+    22  PATIENT  yeah i i think it helped some
+    23  DOCTOR   okay that's good alright so we'll we'll do a physical exam on that elbow we'll take a look at it in a second but i do wan na talk to you about your your hypertension you came in today i know you have past medical history of hypertension came in today your blood pressure's a little bit high it was a one fifty over seven over ninety which is pretty high today i see you're on twenty of lisinopril have you been taking that daily
+    24  PATIENT  yes
+    25  DOCTOR   okay so maybe you just have a little little white coat syndrome i know i have that myself and even though i'm a physician i i still do n't like to go to the doctor so i definitely understand how about your diet i know we talked a little bit about that before and you said kinda during the pandemic you fell off a little bit how you been doing that have you been lowering your salt intake
+    26  PATIENT  yeah but i only eat low salt items avoid adding salt to food kind of the whole whole family follows like a you know like a mediterranean diet
+    27  DOCTOR   okay
+    28  PATIENT  we try to be pretty good about it
+    29  DOCTOR   okay yeah that's good that that's that's definitely good yeah i know a lot of people during the pandemic it was you know sitting at home and and eating more than we should but that's i'm very happy that you've been compliant and you have that low salt diet so let's talk about your diabetes i think you see here on on five hundred of metformin are you taking that as well daily
+    30  PATIENT  yes
+    31  DOCTOR   okay and your blood sugars how have they been
+    32  PATIENT  since i do n't take insulin i do n't check it everyday when i have checked it it's usually running somewhere between eighty to a hundred
+    33  DOCTOR   okay yeah that's that's really good yeah so i that's that's pretty good so what we're gon na do we're gon na get a a1c just to see you know that range and it's possibility we can we can you know lower that metformin dosage but we will do that after your visit then we will take a look at that so lem me go ahead and will do that quick exam of your elbow but first i want to make sure you're not having any chest pain or anything like that
+    34  PATIENT  no
+    35  DOCTOR   no belly pain
+    36  PATIENT  no
+    37  DOCTOR   alright so listen to your lungs so your lungs are clear bilaterally listen to your heart so your heart exam you do still have that grade two out of six systolic ejection murmur but we know it about that before so let me take a look at your elbow so when i press right here on the back of your elbow is that painful
+    38  PATIENT  yes
+    39  DOCTOR   alright so when i have you you you flex and extend it it's painful does that does that hurt
+    40  PATIENT  yes it does
+>   41  DOCTOR   alright so your right elbow exam shows you have pain to palpation of the olecranon area of the posterior elbow you do have mild pain with flexion and extension but you do have also normal range of motion at that elbow so we we did do an x-ray before you came in and luckily nothing's broken no fracture no bony abnormality so it's a normal x-ray which is really good so let me just talk to you a little bit about my assessment and plan for you so you have a elbow contusion i believe your son did hit you with the lacrosse stick and it caused that that pain i see some swelling little inflammation there as well you have a little bit of a bruise i think that's that's what happened so for that i know you're having some pain i'm gon na prescribe you eight hundred milligrams of ibuprofen you can take that twice a day and that should help with some of that swelling and pain i also want you to ice it three times a day for twenty minutes at a time that should also help with the swelling and pain and just for the time being for the next couple of weeks just you know maybe you know not play lacrosse with your son just to help that heal then you can get back on on the field so for your your high blood pressure we're just gon na keep you on the hypertension we'll just keep you on that twenty milligrams of lisinopril looks like you're doing great with that and your diet and then for your diabetes we will keep you on the five hundred milligrams of metformin and we will also get a a1c just to check your levels and see if we do need to adjust the medication in the future alright so do you have any questions for me
+    42  PATIENT  no sounds good
+    43  DOCTOR   alright so we will see you next time and my nurse will be in with those prescriptions
+    44  PATIENT  alright thank you
+
+Reference orders: 2
+
+1. eight hundred milligrams ibuprofen twice a day
+   type:   medication
+   reason: right elbow pain
+   lines:  1, 41
+
+2. a1c
+   type:   lab
+   reason: diabetes
+   lines:  41

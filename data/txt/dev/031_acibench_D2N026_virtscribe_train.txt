@@ -1,0 +1,201 @@
+Conversation 31 of 100 in dev (acibench_D2N026_virtscribe_train)
+
+     1  DOCTOR   dictating on donald clark .
+     2  DOCTOR   date of birth , 03/04/1937 .
+     3  DOCTOR   chief complaint is left arm pain .
+     4  DOCTOR   hello , how are you ?
+     5  PATIENT  good morning .
+     6  DOCTOR   it's nice to meet you .
+     7  DOCTOR   i'm dr. miller .
+     8  PATIENT  it's nice to meet you as well .
+     9  DOCTOR   so , i hear you are having pain this arm .
+    10  DOCTOR   is that correct ?
+    11  PATIENT  that's correct .
+    12  DOCTOR   okay .
+    13  DOCTOR   and it seems like it's worse at night ?
+    14  PATIENT  well , right now the hand is .
+    15  DOCTOR   mm-hmm .
+    16  PATIENT  and the thing started about two weeks ago .
+    17  PATIENT  i woke up about two o'clock in the morning and it was just hurting something awful .
+    18  DOCTOR   uh- .
+    19  PATIENT  and then i laid some ice on it and it finally did ease up .
+    20  DOCTOR   okay , that's good .
+    21  PATIENT  so i got up , i sat on the side of the bed and held my arm down , thinking it would , like , help the circulation , but it did n't .
+    22  DOCTOR   okay , i see .
+    23  PATIENT  and so , after a while , when it eased off , maybe about four , five am , i laid back down and it did n't start up again .
+    24  DOCTOR   mm-hmm , okay .
+    25  PATIENT  um .
+    26  PATIENT  i went back to sleep but for several nights this happened , like , over and over .
+    27  PATIENT  so , i finally went to see the doctor , and i do n't really recall her name .
+    28  DOCTOR   okay .
+    29  DOCTOR   yeah , i think i know who you're talking about , though .
+    30  PATIENT  um , she's the one who sent me to you , so , i , i would , i would think so .
+    31  PATIENT  but when i went to her after the third time it happened and she checked me out , she said it was most likely coming from a pinched nerve .
+    32  DOCTOR   probably .
+    33  DOCTOR   uh , do you notice that moving your neck or turning your head seems to bother your arm ?
+    34  PATIENT  uh , no .
+    35  DOCTOR   okay .
+    36  DOCTOR   is moving your shoulder uncomfortable at all ?
+    37  PATIENT  no .
+    38  DOCTOR   and do you notice it at other times besides during the night ?
+    39  PATIENT  um , some days .
+    40  PATIENT  if it bothers me at night , then the day following , it usually will bother me some .
+    41  DOCTOR   okay .
+    42  DOCTOR   and do you just notice it in the hand , or does it seem to be going down the whole arm ?
+    43  PATIENT  well , it starts there and goes all the way down the arm .
+    44  DOCTOR   okay .
+    45  DOCTOR   have you noticed any weakness in your hand at all ?
+    46  PATIENT  uh , yes .
+    47  DOCTOR   okay .
+    48  DOCTOR   like , in terms of gripping things ?
+    49  PATIENT  yeah .
+    50  DOCTOR   okay .
+    51  PATIENT  uh , this finger , i hurt it some time ago as well .
+    52  DOCTOR   really ?
+    53  PATIENT  yeah .
+    54  PATIENT  it does n't work properly .
+    55  PATIENT  or , it works very rarely .
+    56  DOCTOR   gotcha .
+    57  DOCTOR   and did i hear that she gave you some prednisone and some oral steroids , or ?
+    58  PATIENT  uh , well , she gave me some numbing medicine .
+    59  PATIENT  it helped a little bit .
+    60  PATIENT  the other two were a neck pill and gabapentin .
+    61  PATIENT  uh , you should have my full list in your notes , though .
+    62  PATIENT  since then it has n't really bothered me at night .
+    63  PATIENT  also , just so you know , i am a va and i'm one percent disabled from this leg , um , issues from my knees down to my feet .
+    64  DOCTOR   okay .
+    65  DOCTOR   is it neuropathy ?
+    66  PATIENT  uh , yep .
+    67  DOCTOR   gotcha .
+    68  DOCTOR   that is good to know .
+    69  DOCTOR   all right , well , let's go ahead and take a look .
+    70  PATIENT  okay .
+    71  DOCTOR   all right .
+    72  DOCTOR   so , to start , i'm gon na have you do something for me .
+    73  DOCTOR   uh , just go ahead and tilt your chin as far as you can down to your chest .
+    74  DOCTOR   okay , good .
+    75  DOCTOR   and now , go the other way , tilting your chin up as far as you can .
+    76  DOCTOR   now , does that seem to bother you at all ?
+    77  DOCTOR   okay .
+    78  DOCTOR   and now , come back to normal , just look and turn your head as far as you can that way .
+    79  DOCTOR   great .
+    80  DOCTOR   and now , as far as you can towards that wall .
+    81  DOCTOR   uh , does that seem to bother you at all ?
+    82  PATIENT  no .
+    83  PATIENT  well , actually , i do feel a little strain .
+    84  DOCTOR   okay .
+    85  DOCTOR   so , you feel it in the neck a little bit ?
+    86  PATIENT  yeah , just a little strain .
+    87  DOCTOR   okay .
+    88  DOCTOR   uh , now squeeze my fingers as hard as you can with both hands .
+    89  DOCTOR   great .
+    90  DOCTOR   now , hold your arms like this .
+    91  PATIENT  okay .
+    92  DOCTOR   and i'm going to try to strain your arms and try to keep them as stiff as you can .
+    93  DOCTOR   do n't let me strain it .
+    94  DOCTOR   okay , good .
+    95  DOCTOR   good .
+    96  DOCTOR   now , when i , i'm just touching your hands like this .
+    97  DOCTOR   does it seem to feel about the same in both hands ?
+    98  PATIENT  uh , yes .
+    99  DOCTOR   okay .
+   100  DOCTOR   all right .
+   101  DOCTOR   so , i do agree with betty .
+   102  DOCTOR   uh , more than likely , this seems like it would be coming from your neck .
+   103  DOCTOR   that's the most common reason that causes what , what you're experiencing .
+>  104  DOCTOR   and i looked at an x-ray of your neck , and you do seem to have a lot of arthritis there , and there does seem to be potential for a disc to be pushing on a nerve .
+>  105  DOCTOR   and now , what i do n't have is an mri , which would show me , uh , kind of exactly where the nerve roots are getting pinched off .
+   106  PATIENT  i see .
+   107  DOCTOR   so , gabapentin can help a little bit with the nerve pain , and what i would like to do is potentially set you up for an epidural .
+   108  DOCTOR   and what that is is it , it's a focused anti-inflammatory medicine , excuse me , that works behind the nerve roops that , nerve roots that we are thinking might be getting squished off .
+>  109  DOCTOR   it can often help alleviate your symptoms , and i do need to get an mri of your neck .
+   110  DOCTOR   um , i know we have had one of your lower back , but i need one of your neck to see exactly where the roots are getting pinched off .
+>  111  DOCTOR   so , what i can do is tentatively set you up for an epidural , but before you do that , we do need to get that mri so i can see right where i need to put the medicine for your epidural .
+   112  DOCTOR   uh , what do you think of that ?
+   113  PATIENT  i think that sounds good to me .
+   114  DOCTOR   okay , good .
+   115  DOCTOR   and just to confirm , do you take any blood thinners ?
+   116  DOCTOR   i do n't think i saw any on your medicine list .
+   117  PATIENT  uh , no , i do n't .
+   118  DOCTOR   okay , good .
+   119  DOCTOR   and what i would have you do is continue with the gabapentin .
+   120  DOCTOR   um , are you taking 300 or 100 ?
+   121  PATIENT  um , not sure .
+   122  PATIENT  my lady friend helps me handle this stuff .
+   123  DOCTOR   okay .
+   124  PATIENT  i am taking eliquis , though .
+   125  DOCTOR   okay .
+   126  DOCTOR   um , so whatever you are doing you can just keep doing it , and i'm going to set you up for the epidural and imaging study , um , just so i know right where to put the medicine .
+>  127  DOCTOR   and i will follow up with you after s- um , that's in .
+   128  DOCTOR   we can do the shot , just to make sure your arm is feeling better .
+   129  DOCTOR   sound good ?
+   130  PATIENT  sounds good .
+   131  PATIENT  for the last couple of nights , though , my neck has not been bothering me .
+   132  DOCTOR   okay .
+   133  DOCTOR   s- um , so , presumably what's happening , then , is when you're sleeping your neck is kind of gets off-tilt , uh , kilter , and it compresses the nerve roots there .
+   134  DOCTOR   now , if you think you're doing fine , we could hold off , but at the very la- least , i'd like to update that mri of yours and see what's going on , because probably this is something that will likely flare up again .
+   135  PATIENT  yeah , it , it has been for the last week , so , i understand .
+   136  DOCTOR   okay .
+   137  DOCTOR   all right .
+   138  DOCTOR   well , do you want to do that work-up and do the epidural , or do you think you're doing fine and you want to wait ?
+   139  PATIENT  well , my hand is still bothering me .
+   140  DOCTOR   okay .
+   141  DOCTOR   so , you're saying your neck is not bothering you but the hand is .
+   142  DOCTOR   okay .
+   143  DOCTOR   so then , let's just stick with the plan .
+   144  DOCTOR   mri of the neck , so we can see where the nerve roots may be compressed , that's giving your hand the issue .
+   145  DOCTOR   and then , we're going to set you up with the epidural .
+   146  PATIENT  okay .
+   147  PATIENT  sounds good .
+   148  DOCTOR   all right .
+   149  DOCTOR   so , keep going with the gabapentin .
+   150  DOCTOR   i will order the imaging of your neck , and the shot will hopefully help some with those symptoms in your hand , and then we'll follow up afterwards .
+   151  PATIENT  all right .
+   152  PATIENT  is the mri today ?
+   153  DOCTOR   um , you probably ca n't do it today , but let me talk with roy and see how soon we can get it done .
+   154  DOCTOR   just give me a quick minute , and then roy will come in and get things scheduled as soon as we can .
+   155  PATIENT  all right .
+   156  DOCTOR   all right .
+   157  DOCTOR   well , it was nice meeting you , my friend .
+   158  PATIENT  you as well .
+   159  PATIENT  thank you .
+   160  DOCTOR   physical exam , elderly white gentleman presents in a wheelchair .
+   161  DOCTOR   no apparent distress .
+   162  DOCTOR   per the template , down through neuro- neurologic .
+   163  DOCTOR   one plus bilateral biceps .
+   164  DOCTOR   triceps brachioradialis .
+   165  DOCTOR   reflexes bilateral all negative .
+   166  DOCTOR   follow up and take out the lower extremities .
+   167  DOCTOR   gait not assessed today .
+   168  DOCTOR   strength and sensation is per the template .
+   169  DOCTOR   uh , upper and lower extremities .
+   170  DOCTOR   musculoskeletal , he is non-tender over his cervical spine .
+   171  DOCTOR   he does have mildly restricted cervical exte- extension .
+   172  DOCTOR   right and left lateral rotation which is symmetric , which gives him mild lateral neck pain but no radi- radicular pain .
+   173  DOCTOR   spurling's maneuver is benign .
+   174  DOCTOR   paragraph , diagnostics .
+   175  DOCTOR   cervical x-ray 6421 .
+   176  DOCTOR   cervical x-ray reveals significant disc degeneration at c56 , and to a lower extent c45 and c34 .
+   177  DOCTOR   significant lower lumbar facet arthropathy c67 and c7-t1 is difficult to visualize in the current x-rays .
+   178  DOCTOR   paragraph , impression .
+   179  DOCTOR   number one , left upper extremity neuropathy suspicious for cervical radicularopathy .
+   180  DOCTOR   possible contribution of peripheral neuropathy .
+   181  DOCTOR   number two , neck pain in the setting of arthritis disc degeneration .
+   182  DOCTOR   paragraph , plan .
+   183  DOCTOR   i suspect that this is a flare of cervical radicularopathy .
+   184  DOCTOR   i'm going to set him up for a cervical mri , and we'll tentatively plan for a left c7-t1 epidural afterwards , although the exact location will be pending the mri results .
+   185  DOCTOR   he'll continue his home exercise program as well as twice a day gabapentin .
+   186  DOCTOR   we'll follow up with him afterwards to determine his level of relief .
+   187  DOCTOR   he denies any blood thinners .
+
+Reference orders: 2
+
+1. mri mri of your neck neck
+   type:   imaging
+   reason: here does seem to be potential for a disc to be pushing on a nerve so i can see right where i need to put the medicine for your epidural
+   lines:  104, 105, 109, 111
+
+2. follow up
+   type:   followup
+   reason: (not stated)
+   lines:  127

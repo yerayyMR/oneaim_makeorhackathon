@@ -1,0 +1,160 @@
+Conversation 24 of 63 in train (primock57_1_12)
+
+     1  DOCTOR   Uh no, it is, yes.
+     2  DOCTOR   Hello?
+     3  PATIENT  Hi.
+     4  DOCTOR   Can you hear me OK?
+     5  DOCTOR   Great.
+     6  DOCTOR   Hello there.
+     7  DOCTOR   Um, before I go any further, can I confirm you name and your age please?
+     8  PATIENT  Yes.
+     9  PATIENT  So, my name is Robert.
+    10  DOCTOR   Robert?
+    11  PATIENT  Yep.
+    12  DOCTOR   OK.
+    13  PATIENT  Um, I'm forty eight.
+    14  DOCTOR   OK. Great.
+    15  DOCTOR   Excellent.
+    16  DOCTOR   And how can I help you this afternoon, sir?
+    17  PATIENT  Right, so, uh, I've been having, uh, diarrhoea, for like, let's say past three days, more or less.
+    18  DOCTOR   OK, well I'm sorry to hear that.
+    19  DOCTOR   Uh can you tell me a bit more about your diarrhoea?
+    20  PATIENT  Yeah, so it's been a, very bad diarrhoea, so it keeps me like, I keep going back and forth, to, to the toilet very often.
+    21  DOCTOR   Right.
+    22  PATIENT  Um, yeah it started like three days ago.
+    23  DOCTOR   Mm-hmm.
+    24  PATIENT  And uh, uh, so it started with vomiting, so I vomited a couple of times.
+    25  PATIENT  Uh, but then, that went away, and, uh, yeah it's just diarrhoea now.
+    26  DOCTOR   OK. And you mentioned you've been um going to the toilet very often.
+    27  DOCTOR   How many times are you going a day?
+    28  PATIENT  Yeah, around, five to six times a day.
+    29  DOCTOR   OK. And uh uh can you tell me, I know it's not nice to talk about, but is it quite watery, your stools, loose?
+    30  PATIENT  Yes, it's definitely, definitely watery, uh, loose stools, yeah.
+    31  DOCTOR   OK.
+    32  DOCTOR   K. Any blood in your stools?
+    33  PATIENT  No, not that I could see.
+    34  DOCTOR   OK. And uh uh uh with the diarrhea have you noticed any other symptoms, like tummy pain?
+    35  PATIENT  Uh, not, not really, no.
+    36  PATIENT  Uh, but I, I, I feel like, um, I can't, really drink too much, so I feel very dehydrated.
+    37  DOCTOR   OK.
+    38  DOCTOR   When you say you can't drink too much, why is that?
+    39  PATIENT  Uh, yeah because, really I, uh I, um, I'm like, I feel like I don't drink enough, like I'm, I'm drink, I'm trying to drink, but then I just go to the loo, and I like, I, uh I, I, I do everything and I feel dehydrated again.
+    40  DOCTOR   OK, alright.
+    41  DOCTOR   Um have you managed to eat anything, solids?
+    42  PATIENT  Uh, not much, not much.
+    43  PATIENT  So just a little bit, but I don't feel, um, I don't really feel like, uh, I have appetite.
+    44  DOCTOR   OK. You .
+    45  DOCTOR   OK. Um with your um, the vomiting has now stopped.
+    46  DOCTOR   Is that right?
+    47  DOCTOR   You said
+    48  PATIENT  Yes, yes.
+    49  DOCTOR   OK, alright.
+>   50  DOCTOR   Have you had any other symptoms, like fever or temperature?
+    51  PATIENT  Uh, so, not, really I , I feel a little bit warm, um, probably at, at the beginning I was feeling I had a bit of temperature, but now I feel, I feel kind of fine.
+    52  DOCTOR   OK.
+    53  PATIENT  I feel very weak though.
+    54  DOCTOR   OK. Alright.
+    55  DOCTOR   Any headaches or muscle pains?
+    56  PATIENT  Not, not really, no.
+    57  DOCTOR   OK, alright.
+    58  DOCTOR   And you mentioned three days ago.
+    59  DOCTOR   What were you doing when the symptoms started?
+    60  DOCTOR   Are you aware of any triggers?
+    61  PATIENT  , not that I, I remember, what was I doing, I, I was at home I was working, on my computer and.
+    62  PATIENT  Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.
+    63  DOCTOR   Yeah.
+    64  DOCTOR   Did you have any takeaway food, or any dodgy restaurant food?
+    65  PATIENT  Uh, not that I remember, no.
+    66  DOCTOR   OK. Have you been around anyone unwell, with diarrhea recently, last week or so?
+    67  PATIENT  Hmm, not that I know, not that I.
+    68  DOCTOR   OK. OK. Um, right.
+    69  DOCTOR   So moving on, um are you otherwise fit and well?
+    70  PATIENT  Yeah, yeah, .
+    71  DOCTOR   Uh OK. And do you take any regular medications?
+    72  PATIENT  Um, so I, I do suffer of asthma.
+    73  PATIENT  So, I do have my inhalers, uh, that I you know, I need, I use infrequently, let's say only when I have, uh, a bit of .
+    74  DOCTOR   Is that, is that inhaler?
+    75  PATIENT  Sorry?
+    76  DOCTOR   Is that the blue inhaler?
+    77  DOCTOR   Blue inhaler.
+    78  DOCTOR   OK, alright.
+    79  DOCTOR   Any other medications that you take?
+    80  PATIENT  Yes it is, yeah.
+    81  PATIENT  Uh, no, nothing.
+    82  DOCTOR   OK. Do you have any allergies to medications?
+    83  PATIENT  Um, not that I know of.
+    84  DOCTOR   OK. And any family history of any medical problems?
+    85  PATIENT  Um, so, my father has, high uh, well used to have high blood pressure.
+    86  PATIENT  He actually, so he actually died, of, bowel cancer, like ten years ago.
+    87  DOCTOR   OK.
+    88  DOCTOR   Sorry to hear that.
+    89  DOCTOR   Um, OK. And uh what about your mother?
+    90  PATIENT  Ohh yes, so uh, probably is worth mentioning uh, she has diabetes.
+    91  DOCTOR   Diabetes.
+    92  DOCTOR   Do you know if that's type one or type two?
+    93  PATIENT  Uh, it's type two.
+    94  DOCTOR   OK. Alright.
+    95  DOCTOR   Fine.
+    96  DOCTOR   And um, just a little bit more about your life in general, sir.
+    97  DOCTOR   Um who, who's at home with you?
+    98  DOCTOR   Who lives at home with you?
+    99  PATIENT  Sorry?
+   100  DOCTOR   Who lives at home with you, sir?
+   101  PATIENT  Ohh I, I live alone.
+   102  DOCTOR   You live alone, OK. Are you currently working at the moment?
+   103  PATIENT  Uh, well I haven't been able to work in the past few days, but yes , like given, uh, my uh.
+   104  DOCTOR   What's your employment?
+   105  DOCTOR   What do you do for work?
+   106  PATIENT  I'm a software engineer.
+   107  DOCTOR   .
+   108  DOCTOR   OK, alright.
+   109  DOCTOR   Have you taken time off work recently?
+   110  PATIENT  Uh, yes, yes I have, uh.
+   111  PATIENT  Uh, these last three days I've been feeling, really unwell, so I couldn't work.
+   112  DOCTOR   OK, alright.
+   113  DOCTOR   And just the last couple of questions with, regarding your smoking and alcohol.
+   114  DOCTOR   Do you do either of those?
+   115  PATIENT  Uh, not really, I drink infrequently, like socially let's say, and I don't smoke.
+   116  DOCTOR   OK, alright.
+   117  DOCTOR   Um fine.
+   118  DOCTOR   uh Robert um
+   119  DOCTOR   having listened to your story, I think you're probably suffering from what we call gastroenteritis, uh which essentially is just a, a tummy bug.
+   120  DOCTOR   It's an infection of your, your tummy.
+   121  DOCTOR   Um and normally lasts about three to five days, and gets better.
+   122  PATIENT  OK.
+   123  PATIENT  All right.
+   124  DOCTOR   the things you can do to really help yourself get better soon, um are you can drink plenty of fluids.
+   125  DOCTOR   Really try and flush the toxins out of your body.
+   126  PATIENT  OK.
+   127  DOCTOR   Uh you can get things from the pharmacy, which is called Dioralyte, which can help replenish any uh minerals and vitamins you may have lost.
+   128  DOCTOR   Uh, it's called Dioralyte.
+   129  DOCTOR   Um it's, it's a, it's a type of fluid replacement drink.
+   130  PATIENT  I'm sorry, what's the name of that?
+>  131  DOCTOR   Um, you can take some Paracetamol if you're feeling feverish and weak.
+   132  PATIENT  All right.
+   133  DOCTOR   I would probably advise you to continue taking time off work for next day or two, until you get better.
+   134  DOCTOR   normally you have to be diarrhea-free for about twenty four to forty eight hours, before you return back to work.
+   135  PATIENT  OK.
+   136  DOCTOR   Um, let's see how the next few days go.
+   137  DOCTOR   And if you're still not better next week, I want you to come back and see me.
+   138  DOCTOR   And we can have another look at your symptoms, OK?
+   139  PATIENT  That sounds good, that sounds good.
+   140  PATIENT  Uh, thanks so much.
+   141  DOCTOR   Thanks.
+   142  DOCTOR   do you have any questions for me, or?
+   143  PATIENT  Um, no I think that's fine.
+   144  PATIENT  Uh, yeah I'll, I'll try to , and drink , drink plenty of fluid and I hope it go away.
+   145  PATIENT  Uh, if it doesn't I'll uh, I'll call, I'll call back.
+   146  PATIENT  Is that OK?
+   147  DOCTOR   I really hope you get better soon.
+   148  PATIENT  Thanks a lot.
+   149  PATIENT  Thanks so much, for your time.
+   150  DOCTOR   OK. Bye bye.
+   151  PATIENT  OK. Bye.
+
+Reference orders: 1
+
+1. Paracetamol
+   type:   medication
+   reason: fever weak
+   lines:  50, 131

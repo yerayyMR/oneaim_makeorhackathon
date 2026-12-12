@@ -1,0 +1,110 @@
+Conversation 52 of 63 in train (acibench_D2N072_virtassist_valid)
+
+     1  DOCTOR   hi , ms. brooks .
+     2  DOCTOR   i'm dr. baker .
+     3  DOCTOR   how are you ?
+     4  PATIENT  hi , dr. baker .
+     5  DOCTOR   is your , is your right finger hurting ?
+     6  PATIENT  yes .
+     7  DOCTOR   okay .
+     8  DOCTOR   hey , dragon , uh , sharon brooks is a 48 year old female here for right finger pain .
+     9  DOCTOR   all right .
+    10  DOCTOR   so , tell me what happened .
+    11  PATIENT  well , i was skiing over the weekend-
+    12  DOCTOR   okay .
+    13  PATIENT  .
+    14  PATIENT  and as i was , um , coming down the hill , i tried moguls , which jumping over those big hills , i tend to get my strap caught on my finger-
+    15  PATIENT  .
+    16  PATIENT  and it kind of bent it back a bit .
+    17  DOCTOR   okay .
+    18  PATIENT  yeah .
+    19  DOCTOR   and when did this happen ?
+    20  PATIENT  it happened , uh ... that was sunday .
+    21  DOCTOR   okay .
+    22  DOCTOR   and have you tried anything for this or anything made it better or worse ?
+    23  PATIENT  i tried , um , putting ice on it .
+    24  DOCTOR   okay .
+    25  PATIENT  uh , and then i- i've been taking ibuprofen , but it's still very painful .
+    26  DOCTOR   okay .
+    27  DOCTOR   and , uh , is it worse when you bend it ?
+    28  DOCTOR   or anything make it ... so , just wh-
+    29  PATIENT  yeah , movement .
+    30  DOCTOR   okay .
+    31  PATIENT  yes .
+    32  DOCTOR   okay .
+    33  DOCTOR   so , it sounds like you were skiing about four about days ago and you went over a mogul and got it hyper extended or got it bent backwards a little bit , ?
+    34  DOCTOR   okay .
+    35  DOCTOR   do you have any other past medical history at all ?
+    36  PATIENT  um , i have been suffering from constipation recently .
+    37  DOCTOR   okay .
+    38  DOCTOR   all right .
+    39  DOCTOR   and do you take ... what medicines do you take for constipation ?
+    40  PATIENT  um , i've just been taking , um , mel- um ...
+    41  DOCTOR   miralax ?
+    42  PATIENT  miralax .
+    43  PATIENT  that's it .
+    44  DOCTOR   okay .
+    45  DOCTOR   miralax is sufficient .
+    46  PATIENT  miralax .
+    47  PATIENT  yes .
+    48  DOCTOR   and any surgeries in the past ?
+    49  PATIENT  i did have my appendix taken out when i was 18 .
+    50  DOCTOR   okay .
+    51  DOCTOR   let's do your exam .
+    52  DOCTOR   uh , so , it's this finger right here .
+    53  DOCTOR   and does it hurt here on your , on this joint up here ?
+    54  PATIENT  no .
+    55  DOCTOR   okay .
+    56  DOCTOR   and how'bout right there ?
+    57  DOCTOR   no ?
+    58  PATIENT  no .
+    59  DOCTOR   right here ?
+    60  PATIENT  that hurts .
+    61  DOCTOR   all right .
+    62  DOCTOR   uh , can you bend your finger for me ?
+    63  PATIENT  yeah .
+    64  DOCTOR   all right .
+    65  DOCTOR   and how about extend it ?
+    66  DOCTOR   all right .
+    67  DOCTOR   and can you touch your thumb with it ?
+    68  PATIENT  yes .
+    69  DOCTOR   all right .
+    70  DOCTOR   so , on exam , you do have some tenderness over your distal phalanx , which is the tip of your finger .
+    71  DOCTOR   there is , uh , some tenderness over that joint itself .
+    72  DOCTOR   i do n't feel any tenderness over your proximal joint or your metacarpophalangeal joint , which is right above your knuckle .
+    73  DOCTOR   uh , you have some pain flexion as well .
+    74  DOCTOR   so , let's look at your x-rays .
+    75  DOCTOR   hey , dragon , show me the x-rays .
+    76  DOCTOR   all right .
+    77  DOCTOR   so , on this x-ray.
+    78  DOCTOR   everything looks normal right now .
+    79  DOCTOR   uh , i do n't see any fractures .
+    80  DOCTOR   everything lines up pretty well .
+    81  DOCTOR   uh , so , your x-ray looks normal with no fractures .
+    82  DOCTOR   so , based on the x-ray and your exam , you have some tenderness right here .
+    83  DOCTOR   i think you've got a little contusion right here .
+    84  DOCTOR   there's no fracture on the tip of your finger .
+>   85  DOCTOR   uh , so , the diagnosis would be a right hand , uh , index finger contusion on the tip of your finger , okay ?
+>   86  DOCTOR   so , i would recommend we get you a s- uh , aluminum foam splint and we'll get you some motrin .
+>   87  DOCTOR   uh , we'll give you 600 milligrams every six hours and we'll take that for about a week .
+    88  DOCTOR   and if it does n't get better , why do n't you call us and come back at that point ?
+    89  PATIENT  okay .
+    90  DOCTOR   okay .
+    91  DOCTOR   do you have any questions ?
+    92  PATIENT  no .
+    93  PATIENT  i think that sounds good .
+    94  DOCTOR   okay .
+    95  DOCTOR   hey , dragon , order the medication and procedures we discussed .
+    96  DOCTOR   all right .
+    97  DOCTOR   and why do n't you come with me and we'll get you signed out .
+    98  PATIENT  okay .
+    99  PATIENT  thank you .
+   100  DOCTOR   all right .
+   101  DOCTOR   finalize report , dragon .
+
+Reference orders: 1
+
+1. motrin 600 milligrams every six hours about a week
+   type:   medication
+   reason: right hand , uh , index finger contusion on the tip of your finger
+   lines:  85, 86, 87

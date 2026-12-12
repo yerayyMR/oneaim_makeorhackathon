@@ -1,0 +1,254 @@
+Conversation 42 of 100 in dev (primock57_1_13)
+
+     1  DOCTOR   There's no .
+     2  DOCTOR   , hello?
+     3  PATIENT  .
+     4  PATIENT  Hi there.
+     5  DOCTOR   Hello there.
+     6  DOCTOR   Um, thanks for, thanks for, being here.
+     7  DOCTOR   Um, before I go any further, can I uh, confirm your name and your age please?
+     8  PATIENT  Yes, it's um Adriana Katherine .
+     9  PATIENT  And I'm twenty six year old.
+    10  DOCTOR   OK, Adriana, and how can I help you this afternoon?
+    11  PATIENT  Well, I have this like really crazy headache that's been going on for a few days.
+    12  PATIENT  And it really annoys me.
+    13  DOCTOR   Ohh dear, OK. , when, when did it exactly start, this headache?
+    14  PATIENT  Eh, around three days ago, maybe.
+    15  DOCTOR   Three days ago, OK. And whereabout in your head, is this pain?
+    16  PATIENT  Um, it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.
+    17  PATIENT  Um
+    18  DOCTOR   , OK. Um, and is the, headache there all the time, or does it come and go?
+    19  PATIENT  Um it's, it kind of comes and goes.
+    20  PATIENT  Um but, I mean it is there all the time, but like sometimes it's stronger.
+    21  DOCTOR   OK, so it comes and, fine, OK. And if I was to ask you on a scale of one to ten, um, ten being the worst type of pain you ever had.
+    22  DOCTOR   How would you rate this headache?
+    23  PATIENT  Ohh it's probably a eight.
+    24  DOCTOR   Eight.
+    25  DOCTOR   And if I was to ask you describe the headache to me, um, in terms of the nature of the pain.
+    26  DOCTOR   Is it sharp?
+    27  DOCTOR   Is it dull?
+    28  DOCTOR   Is it crampy?
+    29  DOCTOR   Is it throbbing?
+    30  PATIENT  Um, it's kind of, it's dull but sometimes it gets a bit sharper.
+    31  PATIENT  So basically it like, it developed gradually, I guess.
+    32  PATIENT  It's like the first day it just started when I was at work.
+    33  DOCTOR   Mm-hmm.
+    34  PATIENT  And by the end of the day it was like pretty, pretty, like it was a lot, basically.
+    35  PATIENT  And then I was thinking OK, maybe I'll just go to sleep.
+    36  PATIENT  And when I woke up the next morning like, it was even, even worse basically.
+    37  PATIENT  So
+    38  DOCTOR   Mm-hmm.
+    39  DOCTOR   So, you think the headache is getting worse over the last three days?
+    40  PATIENT  Yeah.
+    41  DOCTOR   OK. Have you tried anything which has made the headache better?
+    42  PATIENT  Um so I tried uh Ibuprofen.
+    43  PATIENT  Um so I took, like a few.
+    44  PATIENT  Um for the last two days, basically.
+    45  DOCTOR   Did that help?
+    46  PATIENT  But it doesn't really help, no.
+    47  PATIENT  In in the past it did help me, which is why I decided to try it.
+    48  PATIENT  But
+    49  DOCTOR   OK, all right.
+    50  DOCTOR   And except for the headaches, any other symptoms at all?
+    51  PATIENT  Um
+    52  DOCTOR   So, example any, problems your eyesight or your vision?
+    53  PATIENT  Not really, but just when it started, I I got this like weird shooting lights.
+    54  PATIENT  And like now like light is quite annoying, my eyes.
+    55  DOCTOR   So when you say annoying, does it hurt to look, uh, look at bright lights?
+    56  PATIENT  Yeah, yeah.
+    57  PATIENT  It hurts.
+    58  PATIENT  So
+    59  DOCTOR   , OK. And um, have you had any loss of vision or blurry vision?
+    60  PATIENT  Not loss of vision, I wouldn't say.
+    61  PATIENT  It's just like some lights from, shooting lights .
+    62  DOCTOR   Mmm, , OK. Any nausea or any vomiting?
+    63  PATIENT  Um, well I'm like basically, I I'm sick with the headache.
+    64  PATIENT  But I, no vomiting.
+    65  DOCTOR   When you say sick, you mean you feel sick?
+    66  DOCTOR   OK. Yeah, no vomiting, OK. Any neck pain or neck stiffness?
+    67  PATIENT  Yeah.
+    68  PATIENT  No.
+    69  DOCTOR   OK. And any difficulty with speaking or, um, speech?
+    70  PATIENT  No.
+    71  DOCTOR   Any difficulty , with weakness in your arms and legs?
+    72  PATIENT  No, it's hard to focus though.
+    73  PATIENT  So, I I had to take a couple of days off work, actually.
+    74  DOCTOR   Ohh really?
+    75  DOCTOR   OK. OK, yeah probably, well I'll, I'll ask you a bit more about your work later on.
+    76  DOCTOR   Um, any recent head injuries at all?
+    77  PATIENT  Uh, no.
+    78  DOCTOR   OK. And have you had anything like this before in the past?
+    79  PATIENT  Yeah I mean, headaches, you mean.
+    80  DOCTOR   Or, uh, or similar, similar to, similar to this kind of headache, ?
+    81  PATIENT  Yeah.
+    82  PATIENT  I mean I had.
+    83  PATIENT  But, usually after I I take uh Ibuprofen it kind of goes away.
+    84  PATIENT  So, but this time it's just not.
+    85  PATIENT  .
+    86  DOCTOR   not, OK. All right.
+    87  DOCTOR   Um, any temperatures, or fevers?
+    88  PATIENT  No.
+    89  DOCTOR   Any rashes at all, on your skin?
+    90  PATIENT  Mm, no not that I've noticed.
+    91  DOCTOR   OK. And just moving forwards.
+    92  DOCTOR   Are you otherwise fit and well, Adriana?
+    93  PATIENT  Am I what, sorry?
+    94  DOCTOR   You fit and well?
+    95  DOCTOR   , do you have any other medical history?
+    96  PATIENT  Yeah, I think so.
+    97  PATIENT  It's just the headache.
+    98  DOCTOR   Any history of migraines at all?
+    99  PATIENT  Not myself, I've never had a migraine.
+   100  PATIENT  But my sister and my mom have them quite frequently.
+   101  DOCTOR   OK. Um, fine.
+   102  DOCTOR   I'll ask you a bit more about that in just a second.
+   103  DOCTOR   Before I go any further, can I ask, do you take any regular medication?
+   104  PATIENT  Uh, no no.
+   105  DOCTOR   Are you on the pill?
+   106  DOCTOR   OK. Do you have any allergies to any medications?
+   107  PATIENT  Mm not that I know of.
+   108  DOCTOR   OK.
+   109  DOCTOR   So you mentioned your mother and sister both have migraines.
+   110  PATIENT  Yeah.
+   111  DOCTOR   Are they, is that normally well-controlled or are they um, having difficulty, controlling their symptoms?
+   112  PATIENT  Um so my sister's, like better.
+   113  PATIENT  Like it's kind of, it's very rare.
+   114  PATIENT  But my mom's is like quite bad, um usually when there's like a season changing and stuff like that.
+   115  PATIENT  It's, yeah.
+   116  DOCTOR   Mm-hmm, OK.
+   117  PATIENT  Takes her out for a few days, basically.
+   118  DOCTOR   Ohh right, OK, fine.
+   119  DOCTOR   Um, socially, tell me a bit more about your life, outside of, um, outside of, work.
+   120  DOCTOR   So , who lives at home with you?
+   121  PATIENT  Uh I live with housemates.
+   122  PATIENT  So, three of them.
+   123  PATIENT  So we're four .
+   124  DOCTOR   OK.
+   125  DOCTOR   Excellent.
+   126  DOCTOR   And are you working at the moment?
+   127  DOCTOR   You mentioned this , impacting on your work.
+   128  PATIENT  Yeah so I work, well I work in IT.
+   129  PATIENT  So I work with computers a lot.
+   130  PATIENT  So it kind of is difficult to focus.
+   131  PATIENT  Um I had to like reduce the uh, brightness of my screen.
+   132  DOCTOR   Mmm.
+   133  DOCTOR   OK. Do you wear glasses?
+   134  PATIENT  Yes, I do.
+   135  DOCTOR   Have you had any, uh, have you had any recent eye check, done?
+   136  DOCTOR   Eye test?
+   137  PATIENT  No, uh I've been wearing them since I was five , five year old.
+   138  PATIENT  So, it's quite a long time.
+   139  DOCTOR   OK, all right.
+   140  DOCTOR   Something for you to bear in mind if you feel that you are, your eyes are straining.
+   141  DOCTOR   Um I would always recommend having a repeat eye test done.
+   142  DOCTOR   Um, have you been feeling more stressed or anxious at work recently?
+   143  PATIENT  Well, it's been a bit stressful, kicking off a new project.
+   144  PATIENT  But um, yeah nothing out of the ordinary, really.
+   145  DOCTOR   OK, all right.
+   146  DOCTOR   Great.
+   147  DOCTOR   Um, regarding smoking or alcohol.
+   148  DOCTOR   Do you drink or smoke at all?
+   149  PATIENT  I socially smoke.
+   150  PATIENT  And I drink only socially.
+   151  DOCTOR   But only socially?
+   152  DOCTOR   OK.
+   153  DOCTOR   Right.
+   154  DOCTOR   Now um, Adriana, do you have any ideas as to what could be causing your symptoms?
+   155  DOCTOR   Have you, have you read anything online, or spoken to people?
+   156  PATIENT  Um
+   157  PATIENT  Not really.
+   158  PATIENT  Um at first I thought it's stress, or maybe I didn't drink enough water.
+   159  PATIENT  Because sometimes when I don't drink enough water, I I like get headaches.
+   160  PATIENT  Um
+   161  DOCTOR   Mm-hmm.
+   162  PATIENT  But, I don't think that's it.
+   163  PATIENT  And I'm like worried, it's, I don't want it to be a migraine.
+   164  PATIENT  Because I know what it's like, from my mom and my sister.
+   165  DOCTOR   Mmm.
+   166  PATIENT  And it's really annoying.
+   167  PATIENT  So I I really don't want to have that.
+   168  PATIENT  And I know it's genetic.
+   169  PATIENT  So I've researched that.
+   170  PATIENT  Um but I don't know if that is the case.
+   171  PATIENT  So, yeah.
+   172  DOCTOR   OK. Is it anything in particular you were hoping I could do for you today?
+   173  PATIENT  Yeah maybe just kinda, if you have any recommendations of that I can take something stronger.
+   174  PATIENT  Because apparently, Ibuprofen doesn't help me.
+   175  PATIENT  Uh
+   176  DOCTOR   OK.
+   177  PATIENT  Usually it gets resolved if I have headache in like, after like one or two days.
+   178  PATIENT  But currently it, it didn't help me.
+>  179  DOCTOR   How many tablets did you take of Ibuprofen?
+   180  PATIENT  Uh, three a day.
+   181  DOCTOR   Three a day, OK. All right.
+   182  DOCTOR   Um, so uh, Adriana, so um, really what I think is going on here.
+>  183  DOCTOR   I , uh, unfortunately I do think this could be, a headache very similar to a migraine.
+   184  DOCTOR   Um, the reason I say that is because the history is very suggestive of it, given your mum and your sister also migraines.
+   185  DOCTOR   I think it's something for us to think about.
+   186  DOCTOR   Um, now I'm not saying it's gonna, keep happening, but, it may just be a one-off.
+   187  DOCTOR   But it's certainly worth treating it today stronger analgesia or painkillers.
+   188  DOCTOR   Um, now moving forward, we have some options which we can discuss.
+   189  DOCTOR   Uh, you tried the Ibuprofen.
+   190  DOCTOR   Now, my only worry is, I'm not sure whether you're taking, the correct dose.
+>  191  DOCTOR   You can take up to two tablets, three times a day.
+   192  PATIENT  Ohh right.
+   193  DOCTOR   So, so , there's definitely room for, improvement there.
+>  194  DOCTOR   Or, I can prescribe you something stronger, like Naproxen, which is another anti-inflammatory, which can be helpful.
+   195  PATIENT  Mm-hmm.
+>  196  DOCTOR   Um, we can also add in other, painkillers like, Paracetamol, or Codeine.
+   197  DOCTOR   Which might be helpful as well.
+   198  PATIENT  Mm, yeah.
+   199  PATIENT  I think is what my mom takes for when she has um, um migraines.
+   200  DOCTOR   OK. And I think it's , certainly worth looking into that, so I can give you a , prescription for that today.
+   201  DOCTOR   Um, with regards to um, the next few days.
+   202  DOCTOR   It may be worth keeping a headache diary so we can try and work out what's, you know, if there's any triggers which could be causing your headaches to become worse.
+   203  PATIENT  Mm-hmm.
+>  204  DOCTOR   And, and, you know I'd like you to come back and see me, in about uh, a week's time, week to two weeks' time.
+   205  DOCTOR   If you are having , more frequent episodes of these type of headaches.
+   206  DOCTOR   We can think about giving you medications as, prophylactic.
+   207  DOCTOR   Which basically means, medications to stop you from having these headaches on a regular basis.
+   208  DOCTOR   But we can have that discussion next time.
+   209  PATIENT  Mm, OK.
+   210  DOCTOR   OK.
+   211  DOCTOR   In the meantime if your headaches aren't getting any better, or they're getting worse.
+   212  DOCTOR   Um, you know, I want you to give me a call, or come back and see me sooner.
+   213  DOCTOR   OK?
+   214  PATIENT  OK. Yeah.
+   215  DOCTOR   So, if you're having any problems with your vision, or weakness in your arms and legs, or you're just not feeling very well.
+   216  DOCTOR   Just give me a call, and come back and see me.
+   217  PATIENT  OK.
+   218  DOCTOR   All right?
+   219  PATIENT  Great.
+   220  DOCTOR   Great.
+   221  DOCTOR   Well, have a good day.
+   222  PATIENT  Thank you.
+   223  PATIENT  You too.
+   224  PATIENT  Bye!
+   225  DOCTOR   Bye.
+
+Reference orders: 5
+
+1. Ibuprofen two tablets three times a day
+   type:   medication
+   reason: headache very similar to a migraine
+   lines:  179, 183, 191
+
+2. Naproxen
+   type:   medication
+   reason: headache very similar to a migraine
+   lines:  183, 194
+
+3. Paracetamol
+   type:   medication
+   reason: headache very similar to a migraine
+   lines:  183, 196
+
+4. Codeine
+   type:   medication
+   reason: headache very similar to a migraine
+   lines:  183, 196
+
+5. come back and see me week to two weeks' time
+   type:   followup
+   reason: (not stated)
+   lines:  204

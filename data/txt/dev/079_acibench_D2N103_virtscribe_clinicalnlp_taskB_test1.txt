@@ -1,0 +1,122 @@
+Conversation 79 of 100 in dev (acibench_D2N103_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   next patient is melissa sanchez .
+     2  DOCTOR   date of birth , 9/23/1962 .
+     3  DOCTOR   mrn : 5484367 .
+     4  DOCTOR   she is being seen in office today for status post mitral valve repair done on 8/3/2020 .
+     5  DOCTOR   at her previous follow-up on 9/17 , we felt that she was doing quite well from a cardiac standpoint , and so we recommended she continue with the same medication .
+     6  DOCTOR   ecg taken on 12/26/2020 reveals atrial fibrillation with a controlled ventricular response .
+     7  DOCTOR   t-wave inversion anteriorly .
+     8  DOCTOR   compared to the previous study , there are no significant changes , and please add in the history , patient has a history of mitral regurgitation and atrial fibrillation , history of diabetes , asthma , and recurrent chest discomfort with negative cardiac workup for coronary artery disease .
+     9  DOCTOR   ms. sanchez , it's good to see you again .
+    10  PATIENT  yeah , it's good seeing you too dr. hughes .
+    11  PATIENT  you look like you're doing well .
+    12  DOCTOR   i am , thank you .
+    13  DOCTOR   you too .
+    14  DOCTOR   you're looking great .
+    15  DOCTOR   how have you been feeling ?
+    16  PATIENT  pretty good .
+    17  PATIENT  i'm definitely feeling better , thank goodness .
+    18  PATIENT  i was having a rough time before surgery , um , but i think i'm overall pretty good now though .
+    19  DOCTOR   okay .
+    20  DOCTOR   well , that's really good to hear .
+    21  DOCTOR   i'm glad .
+    22  DOCTOR   are you having any new symptoms right now ?
+    23  PATIENT  no , not really .
+    24  PATIENT  but , you know , i'm still getting some chest pains sometimes , and my breathing gets shallow .
+    25  PATIENT  but , i guess i'm learning what i can and ca n't do .
+    26  PATIENT  uh , so if i feel like that , if i'm , like , exerting myself , i slow down a bit which helps , and then when i go back to it later , i can usually finish whatever i was doing .
+    27  DOCTOR   okay .
+    28  DOCTOR   so , it does go away though ?
+    29  DOCTOR   how long does an episode seem to last ?
+    30  PATIENT  uh , only a few minutes i guess .
+    31  PATIENT  then it disappears for a while .
+    32  PATIENT  it's weird .
+    33  DOCTOR   what is a while ?
+    34  PATIENT  it goes away for a couple weeks .
+    35  PATIENT  um , so when it happens , i just take the day nice and slow , i do n't push myself .
+    36  DOCTOR   okay .
+    37  DOCTOR   so , maybe it's a couple times a month you feel this way ?
+    38  PATIENT  yeah , just often enough for me to notice .
+    39  DOCTOR   understood .
+    40  DOCTOR   okay .
+    41  DOCTOR   are you taking your medications regularly ?
+    42  PATIENT  uh- .
+    43  PATIENT  i've been trying to keep up with that .
+    44  PATIENT  there's a lot of extra pills now , but i have a reminder app , so i do pretty well .
+    45  DOCTOR   okay .
+    46  DOCTOR   that's great .
+    47  DOCTOR   and so , you're taking coumadin , right ?
+    48  PATIENT  yeah , also lasix and the atenolol .
+    49  DOCTOR   are you having any side effects from the medications at all ?
+    50  PATIENT  not really .
+    51  PATIENT  uh , i notice that the atenolol is making me irritable in the beginning , but i guess i've gotten used to it , does n't seem to bother me as much now .
+    52  DOCTOR   okay .
+    53  DOCTOR   well , that sounds good .
+    54  DOCTOR   sounds like you're well on the mend .
+    55  DOCTOR   so , why do n't i start out , um , with the physical exam , and just check you out .
+    56  PATIENT  okay .
+    57  DOCTOR   you're going to hear me describe things in detail or repeat things as i go to reference later for my notes .
+    58  PATIENT  okay .
+    59  DOCTOR   okay then .
+    60  DOCTOR   i'm going to be using my status post template , ms. sanchez , please lie down on the table here and we'll get started .
+    61  DOCTOR   all right .
+    62  DOCTOR   can you turn your head to the left .
+    63  DOCTOR   head and neck no jvd detected .
+    64  DOCTOR   you can turn back now and just take a couple of deep breaths for me please .
+    65  DOCTOR   okay , that's good .
+    66  DOCTOR   and lungs have reduced breath , but auscultation and percussion are clear .
+    67  DOCTOR   okay .
+    68  DOCTOR   breath normally , i'm just going to listen to your heart .
+    69  DOCTOR   rhythm is irregularly irregular .
+    70  PATIENT  that's a funny statement .
+    71  PATIENT  what does that mean ?
+    72  DOCTOR   yeah , it does sounds kind of weird , right ?
+    73  DOCTOR   it's when your heart does n't beat with the correct rhythm , and whatever rhythm it does n't have a pattern to it .
+    74  DOCTOR   so , it's part of the atrial fibrillation .
+    75  PATIENT  wow , that sounds like a mess .
+    76  DOCTOR   yeah , it's not ideal .
+    77  DOCTOR   but , many people have a-fib are able to keep it under control with medicine and lifestyle changes .
+    78  PATIENT  agh , i see .
+    79  PATIENT  that's good to know .
+    80  DOCTOR   okay .
+    81  DOCTOR   so , s1 slightly accentuated , no s3 .
+    82  DOCTOR   i'm going to touch your belly , and does any of that hurt .
+    83  PATIENT  nope .
+    84  DOCTOR   how about there ?
+    85  DOCTOR   and your feet ?
+    86  PATIENT  no , not really .
+    87  DOCTOR   okay , great .
+    88  DOCTOR   and trace peripheral edema on extremities .
+    89  DOCTOR   all right ms. sanchez , you can sit up now .
+    90  DOCTOR   so , it looks like your heart valves are working well and you are recovering from the surgery nicely .
+    91  PATIENT  good .
+    92  DOCTOR   yes .
+    93  DOCTOR   we are , we looked at your ecg taken earlier today , and we are seeing the a-fib , but it's being well controlled with the medicine , and you're taking coumadin , four milligrams , lasix at four milligrams a day , and the atenolol , you're taking that every day as well , right ?
+    94  PATIENT  yes .
+    95  PATIENT  the 50 milligrams every day .
+    96  DOCTOR   great .
+    97  DOCTOR   it sounds like you're well on your way to recovery .
+    98  PATIENT  great .
+    99  DOCTOR   so , let's continue on your current meds .
+   100  DOCTOR   i'm glad that you're figuring out what your body can handle .
+   101  DOCTOR   definitely try to keep active as that will certainly help .
+   102  PATIENT  i'll do my best .
+   103  DOCTOR   and that's about it .
+   104  DOCTOR   do you have any questions for me ?
+   105  PATIENT  um , i do .
+   106  PATIENT  when do i need to come back and get checked out ?
+   107  DOCTOR   well , i do n't think you need to come back soon .
+   108  DOCTOR   everything from a cardio perspective is fine .
+>  109  DOCTOR   so , i think let's do a followup in about six to nine months .
+   110  PATIENT  all right , thank you .
+   111  PATIENT  it was good to see you again dr. hughes .
+   112  DOCTOR   you as well ms. sanchez , do take care .
+   113  PATIENT  you too .
+
+Reference orders: 1
+
+1. followup six to nine months
+   type:   followup
+   reason: (not stated)
+   lines:  109

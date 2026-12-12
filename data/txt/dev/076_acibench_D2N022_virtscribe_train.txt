@@ -1,0 +1,159 @@
+Conversation 76 of 100 in dev (acibench_D2N022_virtscribe_train)
+
+     1  DOCTOR   this is philip gutierrez , date of birth 1/12/71 .
+     2  DOCTOR   he is a 50-year-old male here for a second opinion regarding the index finger on the right hand .
+     3  DOCTOR   he had a hyperextension injury of that index finger during a motor vehicle accident in march of this year .
+     4  DOCTOR   he was offered an injection of the a1 polyregion , but did not want any steroid because of the reaction to dexamethasone , which causes his heart to race .
+     5  DOCTOR   he was scheduled to see dr. alice davis , which it does n't appear he did .
+     6  DOCTOR   he had an mri of that finger , because there was concern about a capsular strain plus or minus rupture of , quote , " fds tendon , " end quote .
+     7  DOCTOR   he has been seen at point may orthopedics largely by the physical therapy staff and a pr , pa at that institution .
+     8  DOCTOR   at that practice , an mri was obtained on 4/24/2021 , which showed just focal soft tissue swelling over the right index mcp joint , partial-thickness tear of the right fds , and fluid consistent with tenosynovitis around the fdp and fds tendons .
+     9  DOCTOR   radial and ulnar collateral ligaments of the index mcp joint were intact , as the mcp joint capsule .
+    10  DOCTOR   extensor tendons also deemed intact .
+    11  DOCTOR   his x-rays , four views of the right hand today , show no bony abnormalities , joint congruency throughout all lesser digits on the right hand , no soft tissue shadows of concern , no arthritis .
+    12  DOCTOR   hi , how are you , mr .
+    13  DOCTOR   gutierrez ?
+    14  PATIENT  i'm good , how about you ?
+    15  DOCTOR   well , how can i help you today ?
+    16  PATIENT  so i was a passenger in , uh , a car that was rear-ended , and we were hit multiple times .
+    17  PATIENT  i felt two bumps , which slung me forward and caused me to stretch out my right index finger .
+    18  DOCTOR   so hitting the car in front of you all made that finger go backwards ?
+    19  PATIENT  um , i do n't really know .
+    20  PATIENT  i just felt , like , it felt like i laid on my finger , and so , i felt like it went back , and it's been hurting since about march .
+    21  PATIENT  and it's been like that ever , ever since the wreck happened .
+    22  PATIENT  so i , and i ca n't make a fist , but sometimes the pain's unbearable .
+    23  PATIENT  and , like , even driving hurts .
+    24  DOCTOR   okay , so this was march of this year , so maybe about three months ago ?
+    25  PATIENT  yeah , and it's still swollen .
+    26  PATIENT  so i was seeing , uh , an orthopedist , and they sent me to an occupational therapist .
+    27  PATIENT  and i've been doing therapy with them , and then they sent me to go back and get an mri .
+    28  PATIENT  so i went and got the mri .
+    29  PATIENT  uh , then they told me that the mri came back , and it said i had a tear in my finger , but he was n't gon na give me an injection , because the injection was going to make the tear worse .
+    30  DOCTOR   mm-hmm .
+    31  PATIENT  and then , after he got the mri , he said that i have , uh , a tear in my finger , and that he did n't wan na do surgery , but he would do an injection .
+    32  PATIENT  then i'm thinking that you told me you would n't do an injection in there , and then the oper- , occupational therapy says it's because of the tear .
+    33  PATIENT  and then , they do n't want me to keep rubbing the thing , and doing things with my hand .
+    34  PATIENT  so i feel like i'm not getting medical care , really .
+    35  DOCTOR   yeah , i see that .
+    36  PATIENT  so i came to see if you could do anything for this hand , because i am right-handed , and i kinda need that hand .
+    37  DOCTOR   what do you do for a living ?
+    38  PATIENT  uh , i'm an x-ray tech .
+    39  DOCTOR   well , um , so do you have any diabetes or rheumatoid arthritis ?
+    40  PATIENT  nope .
+    41  DOCTOR   uh , do you take any chronic medications of su- , significance ?
+    42  PATIENT  uh , i do take a blood pressure pill , and that's it .
+    43  DOCTOR   okay , and it looks like you suffer from itching with the methylprednisolone ?
+    44  PATIENT  uh , that's correct .
+    45  DOCTOR   all right , well , i'm gon na scoot up closer and just take a quick look at your hand .
+    46  DOCTOR   all right , so , lean over here .
+    47  DOCTOR   all right , so on this exam today , we have a very pleasant , cooperative , healthy male , no distress .
+    48  DOCTOR   his heart rate is regular rate , rhythm , 2+ radial pulse , no swelling or bruise , bruising in the palm over the volar surface of his index finger , normal creases , slightly diminished over the pip of the index finger compared to the middle finger .
+    49  DOCTOR   his index finger rests in a 10-degree pip-flexed , uh , position .
+    50  DOCTOR   all right , is that uncomfortable to correct that , and is it uncomfortable now here ?
+    51  PATIENT  yeah , uh , when you push on it , yeah .
+    52  DOCTOR   all right , how about here ?
+    53  PATIENT  um , there , it's not .
+    54  DOCTOR   okay , not as bad ?
+    55  PATIENT  yeah , it feels , uh , a little numb .
+    56  DOCTOR   gotcha , all right .
+    57  DOCTOR   bend , bend the tip of this finger .
+    58  DOCTOR   bend it as hard as you can .
+    59  DOCTOR   keep bending .
+    60  DOCTOR   keep bending .
+    61  DOCTOR   all right , straighten it out .
+    62  DOCTOR   all right , and now , bend it for me as best you can .
+    63  PATIENT  my goodness .
+    64  PATIENT  it feels like it's , it's tearing in there .
+    65  DOCTOR   okay , okay .
+    66  DOCTOR   well , bend the tip of this finger , and bend it as hard as you can .
+    67  DOCTOR   keep bending .
+    68  DOCTOR   all right , straighten that out , and now , bend it for me as best you can .
+    69  DOCTOR   all right , good .
+    70  DOCTOR   now , bend that finger , and i'm going to pull , put it down like this .
+    71  DOCTOR   and then bend that finger for me .
+    72  DOCTOR   okay , sorry , can you bend it for me ?
+    73  DOCTOR   all right .
+    74  DOCTOR   now , make a fist .
+    75  DOCTOR   great , so relax the finger .
+    76  DOCTOR   all right , so just keep it , keep , when i bend the finger , we're just going to bend that finger where it meets the hand .
+    77  DOCTOR   is that okay there ?
+    78  PATIENT  ow , .
+    79  DOCTOR   okay , okay .
+    80  DOCTOR   so all the hurt , it seems , is stretching , because you have n't been doing this for so long .
+    81  DOCTOR   so , you know what i mean ?
+    82  DOCTOR   so , um , you're going to have to start really doing that .
+    83  PATIENT  well , i've tried .
+    84  PATIENT  i even bought myself a splint .
+    85  DOCTOR   well , but a splint does n't help move you .
+    86  DOCTOR   it actually immobilizes you .
+    87  PATIENT  okay .
+    88  PATIENT  i thought it would straighten it out .
+    89  DOCTOR   no , no .
+    90  DOCTOR   so , so you really need to start bending the finger right here for me , as hard as you can , and keep going , going .
+    91  DOCTOR   all right , so , so you're okay .
+    92  DOCTOR   all right , so i would say the following , that there is a partial tear in one of the two flexor tendons .
+    93  DOCTOR   there is the fdp and the fds , and the fds is the least important of the two .
+    94  DOCTOR   so the mri shows that it's the fds , the flexor digitorum superficialis , which is the least important of the two .
+    95  PATIENT  okay .
+    96  DOCTOR   uh , now , there's two halves of it .
+    97  DOCTOR   so it's a partial tear of one half of a whole tendon .
+    98  DOCTOR   that's not that important , and the other one is just fine .
+    99  PATIENT  so the good one is good ?
+   100  DOCTOR   yes , correct .
+   101  DOCTOR   so the one that goes all the way to the tip is good .
+   102  PATIENT  okay , good .
+   103  DOCTOR   yeah , so you know , i think what you have got so much scar tissue and inflammation around the fds tendon blocking excursion of these other tendons , that they ca n't get through to the pulley .
+   104  PATIENT  okay , all right .
+   105  DOCTOR   so what i would recommend what we try is a cortisone injection , and i would avoid the dexamethasone , because i saw you have a little reaction to that .
+   106  DOCTOR   but we could use the betamethasone , which is a celestone .
+   107  PATIENT  i've gotten another , uh , methylprednisolone , and that itched me like crazy .
+   108  DOCTOR   did it ?
+   109  DOCTOR   yeah , this one is water-soluble , and i think it's fairly low toxicity , but high benefit , and i think decreasing the pain will encourage you to move that finger .
+   110  PATIENT  all right , we'll give it a try .
+   111  DOCTOR   good .
+   112  DOCTOR   so , you do the shot , and it's going to take about three to five days before it starts feeling better .
+   113  DOCTOR   and then probably over the next couple of weeks , it'll start feeling even better .
+   114  PATIENT  perfect .
+   115  DOCTOR   all right , so take advantage of that .
+   116  DOCTOR   you've got ta start moving the finger .
+   117  DOCTOR   you're not going to tear anything or break a bone , uh , because your intensors , extensors are intact .
+   118  DOCTOR   but your collateral ligaments are intact , so you've got a stiff , sore finger .
+   119  DOCTOR   i'm going to try to help as much as i can with this soreness part , and then you have to do all the stiff part .
+   120  PATIENT  the lady in occupational therapy tried some maneuvers to straighten the finger out , but it even hurt after i left .
+   121  PATIENT  the whole thing just swelled up .
+   122  DOCTOR   hmm .
+   123  DOCTOR   okay , so it was injured , and you had scar tissue .
+   124  DOCTOR   and then , you had post-traumatic inflammation .
+   125  DOCTOR   and so , this will help some with all of that .
+   126  DOCTOR   it's not going to make it to where your finger is like , , my finger does n't hurt at all , but it will make it to where at least tolerable , to where you can make some gains .
+   127  DOCTOR   and we actually might need to repeat this as well .
+   128  PATIENT  will i be able to drive ?
+   129  PATIENT  i drove myself here today , so ...
+   130  DOCTOR   yeah , it may feel a little weird , but it's totally safe for you to drive .
+   131  PATIENT  okay , good .
+   132  DOCTOR   so for mr .
+   133  DOCTOR   gutierrez , just put that he has a post-traumatic rather severe stenosing tenosynovitis of his right index finger , and the plan is steroid injection today , do a trigger injection , but i'm using a cc of betamethasone .
+   134  DOCTOR   so , mr .
+   135  DOCTOR   gutierrez , do you have , um , therapy scheduled or set up ?
+   136  PATIENT  uh , not at the moment .
+   137  DOCTOR   all right , well , i mean , you know that you need to move that finger , and i think to the degree that they can help you do that .
+   138  DOCTOR   so i want you to move that finger , finger , but i think it would be , uh , beneficial for you to have an accountability , um , so at least you know to check in with them once a week with somebody .
+   139  PATIENT  um , okay .
+   140  PATIENT  that's kinda why i'm here , for you to tell me what needs to be done , you know ?
+   141  DOCTOR   yeah , so i'll write you out , um , an outpatient prescription .
+   142  DOCTOR   i think if you go back to the same people where you were before , i'm hoping that after this injection , you're going to be able to do a whole lot more with them .
+   143  DOCTOR   so let's do outpatient once a week for six weeks , um , and then full active and passive range of motion is the goal with no restrictions .
+   144  PATIENT  all right , sounds like a plan .
+   145  DOCTOR   all right , well , i will have the nurse set up the injection procedure , and we'll , and i'll be back shortly .
+   146  PATIENT  thanks , doc .
+   147  DOCTOR   right trigger finger injection template .
+   148  DOCTOR   attempted to inject one cc of celestone with f- , a half a cc of lidocaine .
+   149  DOCTOR   however , the patient had a dramatic and violent painful reaction to the introduction of the needle , with contortions of the hand , and with dangerously withdrawing the hand with concerns for secondary needle stick .
+   150  DOCTOR   needle was withdrawn .
+   151  DOCTOR   the patient was counseled as to the importance of attempting to get some therapeutic steroid in the flexor tendon sheath .
+   152  DOCTOR   we attempted a second time for a similar injection using the same technique with one cc of celestone and half a cc of lidocaine .
+   153  DOCTOR   a small parma- , uh , palmar vein bled a scant amount , which was cleaned up and band-aid applied .
+   154  DOCTOR   reassured on multiple occasions that no harm was done to his finger .
+   155  DOCTOR   recommended icing in it this evening , and taking ibuprofen .
+
+Reference orders: 0

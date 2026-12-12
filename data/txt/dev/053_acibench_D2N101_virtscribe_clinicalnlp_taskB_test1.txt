@@ -1,0 +1,210 @@
+Conversation 53 of 100 in dev (acibench_D2N101_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   patient is julia jones , date of birth 5/16/1996 .
+     2  DOCTOR   she is a new breast reduction consult .
+     3  DOCTOR   hello , how are you doing today ?
+     4  DOCTOR   i'm dr. gonzalez .
+     5  DOCTOR   it's nice to meet you .
+     6  PATIENT  nice to meet you , ma'am .
+     7  PATIENT  how are you ?
+     8  DOCTOR   i'm doing good , thank you .
+     9  DOCTOR   so you're here to discuss a breast reduction , correct ?
+    10  PATIENT  yes .
+    11  PATIENT  that's right .
+    12  DOCTOR   okay .
+    13  DOCTOR   perfect .
+    14  DOCTOR   let me just get logged in , here .
+    15  DOCTOR   have you met with anyone before about a breast reduction ?
+    16  PATIENT  no , i have n't .
+    17  DOCTOR   okay .
+    18  DOCTOR   and how long have you been considering this ?
+    19  PATIENT  it's probably been about six or seven years .
+    20  PATIENT  but i mean , it's always been in the back of my mind .
+    21  DOCTOR   well , i perform a lot of breast reduction surgeries , pretty much every week , so it is a very common procedure .
+    22  PATIENT  okay , that's reassuring .
+    23  DOCTOR   yeah .
+    24  DOCTOR   so what i wan na do first is just get a little bit of history about the sort of symptoms that you're having .
+    25  DOCTOR   and then i'll do a quick exam .
+    26  PATIENT  okay .
+    27  PATIENT  that sounds good .
+    28  DOCTOR   and then we'll talk more about the surgery and what it entails .
+    29  DOCTOR   and , um , at this point , who is your insurance provider ?
+    30  PATIENT  i have blue cross blue shield .
+    31  PATIENT  well , actually , my husband just accepted a new job , and i will be on his plan , uh , which i believe is not going to be blue cross , but it may be changing .
+    32  DOCTOR   okay .
+    33  DOCTOR   what we typically do when we do a breast reduction consult , i'll document your symptoms , symptoms , we'll take some pictures , then , um , they get sent to the insurance company .
+    34  DOCTOR   and what they'll do is decide whether it's approved , or medically necessary , or not .
+    35  DOCTOR   but we wan na make sure we send it to the right insurance .
+    36  DOCTOR   do you know when you'll be on the new plan ?
+    37  PATIENT  most likely july .
+    38  DOCTOR   okay .
+    39  DOCTOR   so we may just wait until july to submit for approval at that time .
+    40  PATIENT  okay .
+    41  DOCTOR   so regarding your symptoms , do you experience back pain ?
+    42  PATIENT  well , i've been going to the chiropractor for a few years .
+    43  PATIENT  i do have a lotta pain here and here .
+    44  PATIENT  but i do n't know if it's all from my breasts or not .
+    45  PATIENT  it gets painful and builds up .
+    46  PATIENT  so i think i could attribute it to my breasts , when i'm working at my desk all day .
+    47  DOCTOR   okay .
+    48  DOCTOR   and in your neck and your upper back .
+    49  DOCTOR   and how long has this been going on ?
+    50  DOCTOR   would you say five years , 10 years , or even since puberty ?
+    51  PATIENT  i would say since i was in high school .
+    52  DOCTOR   okay .
+    53  DOCTOR   and do you have the bra strap indentations in your shoulders ?
+    54  DOCTOR   um , i saw that you're wearing about a g cup .
+    55  PATIENT  yes .
+    56  PATIENT  i do get indentations , but i do n't really wear a regular bra that often .
+    57  PATIENT  i mostly were a 34 e sports bra because it's more comfortable .
+    58  PATIENT  and the others are expensive in my size .
+    59  DOCTOR   yeah , i have heard that as well .
+    60  DOCTOR   and , um , have you had any children , or are you planning to have any children in the future ?
+    61  PATIENT  no , i do not have any kids now .
+    62  PATIENT  but we might plan to in the future .
+    63  DOCTOR   okay .
+    64  DOCTOR   and at this time , are you experiencing any numbness or tingling in the s- in the hands or any nipple pain ?
+    65  PATIENT  sometimes , yes .
+    66  DOCTOR   okay .
+    67  DOCTOR   and rashes , do you get any rashes underneath your breasts ?
+    68  DOCTOR   and , and it could be from sweating .
+    69  PATIENT  no , but they are always sweaty .
+    70  DOCTOR   okay .
+    71  DOCTOR   and then do you feel like your activities are limited because of the size ?
+    72  PATIENT  there's certain things i do when i have to hold them , like working out and any jumping or running .
+    73  PATIENT  and it hurts .
+    74  DOCTOR   and it hurts , okay .
+    75  DOCTOR   and , and you saw a chiropractor .
+    76  DOCTOR   but what about physical therapy for your back pain ?
+    77  DOCTOR   or do you take any pain medicine for it ?
+    78  PATIENT  y- no , but i do take a migraine medication , propranolol .
+    79  DOCTOR   that's okay .
+    80  DOCTOR   so let's see .
+    81  DOCTOR   i know that you have a history of breast cancer in your family .
+    82  DOCTOR   have you had any mammograms ?
+    83  DOCTOR   and how old was your mother when she had it ?
+    84  PATIENT  mom was 40 .
+    85  PATIENT  and they recommended me starting at age 30 for mammogram .
+    86  PATIENT  i'm still ... i mean , i'm 25 .
+    87  PATIENT  so i'm still a little bit young .
+    88  DOCTOR   okay .
+    89  DOCTOR   and otherwise , it seems like you're really healthy ?
+    90  PATIENT  yes , for the most part .
+    91  PATIENT  i lost about 10 pounds over the past few months , and i still would like to lose about 20 more pounds .
+    92  DOCTOR   congratulations .
+    93  DOCTOR   that's great .
+    94  DOCTOR   and then , um-
+    95  PATIENT  thank you .
+    96  DOCTOR   .
+    97  DOCTOR   so then ... you're welcome .
+    98  DOCTOR   and so do you use any tobacco , drugs , or alcohol ?
+    99  DOCTOR   and then , um , you said that you were going to school .
+   100  DOCTOR   what are you going to school for ?
+   101  PATIENT  uh , i drink a little wine on occasion , and for school , i'm currently studying psychology .
+   102  DOCTOR   okay , that's great .
+   103  DOCTOR   all right .
+   104  DOCTOR   so what we'll do is we'll go ahead and take a look .
+   105  DOCTOR   i'm gon na take a couple of measurements .
+   106  DOCTOR   and we'll kinda talk about the surgery afterwards .
+   107  DOCTOR   um , so go ahead and stand up for me , julia .
+   108  DOCTOR   okay .
+   109  DOCTOR   so , looking at the measurements , it looks like one breast is a little lower than the other .
+   110  PATIENT  yeah .
+   111  DOCTOR   okay .
+   112  DOCTOR   well , thank you so much .
+   113  DOCTOR   it looks like i have all the measurements that we need .
+   114  DOCTOR   you can go ahead and cover up now .
+   115  PATIENT  okay .
+   116  DOCTOR   so i think you're a great candidate for a breast reduction .
+   117  DOCTOR   when we talk about a breast reduction , what happens is that we remove the tissue out of the breast .
+   118  PATIENT  okay .
+   119  PATIENT  that's fine .
+   120  DOCTOR   and we would then lift them and elevate the nipple position in order to help with your back pain , neck pain , and because i'm a plastic surgeon , of course i want them to look nice as well .
+   121  PATIENT  right .
+   122  DOCTOR   so typically , when you do the breast reduction , we make an incision around the nipple straight down and then underneath .
+   123  DOCTOR   and it kinda looks like , um , an anchor below .
+   124  DOCTOR   then straight down , and underneath , and through that incision , we're able to f- to lift the breast .
+   125  DOCTOR   and we'll take off any extra fat and breash- breast tissue .
+   126  DOCTOR   so that way it becomes smaller in size .
+   127  DOCTOR   and i noticed that you would like to be a b cup .
+   128  DOCTOR   so i do tell every patient we can make you as small as your blood supply allows .
+   129  DOCTOR   and what that means is we must move the nipple without cutting off any of its blood supply during the surgery .
+   130  PATIENT  okay .
+   131  PATIENT  well , thank you for explaining that .
+   132  DOCTOR   you're welcome .
+   133  DOCTOR   and in your case , you'll probably be a small c. um , a b cup might be a little bit small , but we'll see once i'm doing the , the procedure for you .
+   134  PATIENT  okay .
+   135  DOCTOR   and typically the surgery takes about three hours .
+   136  DOCTOR   you will have drains , one in each side .
+   137  DOCTOR   and that helps prevent fluid from building up in the breast .
+   138  DOCTOR   and that stays in for about a week .
+   139  DOCTOR   and then we'll remove them in the clinic .
+   140  DOCTOR   and you'll have a clear plastic tape over your incision that should help with the scars .
+   141  DOCTOR   and , um , we've seen that patients who have lighter skin , the scars will tend to be red at first .
+   142  DOCTOR   and then it takes about a year for a scar to mature in line .
+   143  PATIENT  okay .
+   144  PATIENT  well , i'm not too worried about the scars .
+   145  DOCTOR   okay .
+   146  DOCTOR   and i do like to keep patients overnight .
+   147  DOCTOR   it's just going to be for one night in the hospital .
+   148  DOCTOR   and we just wan na make sure your pain is controlled , make sure you're not nauseated , all of that stuff .
+   149  DOCTOR   some patients wan na go home that same day .
+   150  DOCTOR   but you know that some people get nauseated , and the last thing that i want is for you to be vomiting at home alone without the , the support here at the facility .
+   151  PATIENT  okay , yeah , that sounds good .
+   152  DOCTOR   okay .
+   153  DOCTOR   and then about 30 % of patients say that they can not breastfeed after a breast reduction , and the reason is the breast is made up of fat .
+   154  DOCTOR   and it's also made up of a gland .
+   155  DOCTOR   and the gland is what produces the milk .
+   156  PATIENT  okay .
+   157  DOCTOR   and so in order to reduce the size of the breast , we have to take out both the fat and the glands .
+   158  DOCTOR   so it just depends on how much is left , whether you can breastfeed in the future .
+   159  DOCTOR   and then also , the breast will change over time .
+   160  DOCTOR   if you , um , gain weight , they will get larger , things like that .
+   161  PATIENT  yeah , okay .
+   162  DOCTOR   and if you have children , they will change as well .
+   163  DOCTOR   they will enlarge , especially if you can breastfeed .
+   164  DOCTOR   but they'll go back down and will appear , um , a little bit deflated .
+   165  PATIENT  yeah .
+   166  PATIENT  i do n't know if i'm interested in breastfeeding .
+   167  DOCTOR   okay .
+   168  DOCTOR   um , the hormones of pregnancy , though , will change the breasts , so that's just something to be aware of , and i tell all younger patients that .
+   169  PATIENT  okay , yeah .
+   170  PATIENT  absolutely .
+   171  DOCTOR   and then typically nipple sensation is fine after a breast reduction , but there is a slight chance that you'll have an alteration in the nipple sensation or not have any sensation in the nipple .
+   172  DOCTOR   generally the nipple is just fine unless it is a massive reduction .
+   173  DOCTOR   and it's quite normal after surgery to be a little bit bruised , and then it just takes some time for that to go away .
+   174  PATIENT  yeah , okay .
+   175  DOCTOR   but other than that , you know , most patients are very happy after the breast reduction because the symptoms of the back pain , the neck pain , you can feel relief almost immediately .
+   176  DOCTOR   so do you have any questions , julia , about the process or anything like that ?
+   177  PATIENT  no , not really .
+   178  DOCTOR   okay .
+   179  DOCTOR   and , i do think you're a good candidate for it .
+   180  DOCTOR   and i think you'll benefit from it as well .
+   181  PATIENT  good .
+   182  PATIENT  i look forward to a relief .
+   183  DOCTOR   i think you just have to do it when you are ready , when you know that you feel like it's a good time , because it is a commitment , and you will have some activity restrictions for about six weeks after surgery , uh , no heavy lifting .
+   184  DOCTOR   and i do say no driving for two to three weeks .
+   185  DOCTOR   and the drains stay in , like i said , for about a week .
+   186  PATIENT  okay .
+   187  PATIENT  well , i am ready as soon as my insurance is switched over .
+   188  DOCTOR   okay .
+   189  DOCTOR   well , i think from this point , if you want to , we can take photos today , while you're here .
+   190  DOCTOR   i have all the documentation now in the note about your symptoms , and that's what the insurance company is going to look for .
+   191  DOCTOR   so thank you for answering those questions .
+   192  DOCTOR   so once we have the new provider , we'll go ahead and get that submitted .
+   193  DOCTOR   and then , when they approve it , um , what the office will do , is they'll work with you on a surgery date , and then we'll meet again right before the surgery to answer any last minute questions and go over the instructions in more detail , things like that .
+   194  PATIENT  okay .
+   195  PATIENT  well , i will notify the office as soon as i have the insurance information .
+   196  DOCTOR   that sounds great .
+   197  DOCTOR   and then we can get it all in process .
+   198  DOCTOR   and it was so nice to meet you .
+   199  DOCTOR   and catherine will be right in to get your photos .
+   200  DOCTOR   julia jones is a 25 year old female with symptomatic macromastia , presenting for evaluation of breast reduction .
+   201  DOCTOR   the patient has attempted nonsurgical treatments , but the minimal relief , and is an ideal candidate for bilateral reduction mammoplasty .
+   202  DOCTOR   her minimum required resection , based on a bsa of 2.65 , with the schnur scale is 1,792 grams , which should be attainable .
+   203  DOCTOR   given her extremely large breasts and the measurements above , there is potential for using a nipple graft .
+   204  DOCTOR   physical exam findings of breast , inspection reveals asymmetrical breasts with severe ptosis bilaterally .
+   205  DOCTOR   there is no nipple retraction or discharge bilaterally .
+   206  DOCTOR   no breast tenderness , masses , or axillary lymphadenopathy is palpable .
+
+Reference orders: 0

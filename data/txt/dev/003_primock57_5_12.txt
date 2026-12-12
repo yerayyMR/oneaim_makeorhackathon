@@ -1,0 +1,132 @@
+Conversation 3 of 100 in dev (primock57_5_12)
+
+     1  PATIENT  Hi.
+     2  DOCTOR   Hi there.
+     3  DOCTOR   It's Doctor Smith from Babylon.
+     4  PATIENT  Hey.
+     5  PATIENT  How are you?
+     6  DOCTOR   How are you doing?
+     7  DOCTOR   .
+     8  DOCTOR   Good thank you.
+     9  DOCTOR   Can you confirm your name, date of birth, and your, home address please?
+    10  PATIENT  Um, yes I can.
+    11  PATIENT  Uh, it's, Mary Smith.
+    12  PATIENT  Um, I'm twenty eight, and I live at apartment four oh five, nine C, Clerkenwell Road.
+    13  DOCTOR   OK that's fine.
+    14  DOCTOR   Are you in a private place so you can have a consultation today?
+    15  PATIENT  Yes I am.
+    16  DOCTOR   What can I do for you?
+    17  PATIENT  Um, I keep having a headache.
+    18  DOCTOR   OK, and when did it start?
+    19  PATIENT  It started yesterday, um.
+    20  PATIENT  Uh, it's unusual for me, to have a headache.
+    21  DOCTOR   OK. Can you just tell me whereabouts in your head it is?
+    22  PATIENT  It's on the left side at the back, sort of here.
+    23  DOCTOR   .
+    24  DOCTOR   OK. Just on the left side.
+    25  PATIENT  Yes.
+    26  DOCTOR   And, when did it start?
+    27  DOCTOR   What time of day did it start yesterday?
+    28  PATIENT  About mid-morning.
+    29  DOCTOR   And how did it feel when it first started?
+    30  PATIENT  Um, just quite, intense, and kinda quite throbbing.
+    31  PATIENT  It kind of built up gradually after, over.
+    32  PATIENT  A short period of time.
+    33  DOCTOR   OK. And did you get uh, have you got any other symptoms along with that?
+    34  DOCTOR   Any nausea, vomiting, tingling, numbness, weakness, anywhere?
+    35  PATIENT  No, nothing.
+    36  DOCTOR   OK, and, uh.
+    37  DOCTOR   Sorry .
+    38  DOCTOR   Um, any blurred vision, or any pain over your eyes?
+    39  PATIENT  Um.
+    40  PATIENT  No.
+    41  DOCTOR   Any , any funny lights or, anything like that in your vision area?
+    42  DOCTOR   Any problems when you look into the light?
+    43  PATIENT  No, .
+    44  PATIENT  No.
+    45  DOCTOR   Um, and have you been eating and drinking OK?
+    46  PATIENT  Yes, yes, like normal.
+    47  DOCTOR   .
+    48  DOCTOR   Are you feeling sick, or vomiting, or anything?
+    49  PATIENT  No, nothing like that, .
+    50  DOCTOR   Any high fevers?
+    51  DOCTOR   Are you feeling shivery?
+    52  DOCTOR   Sweaty?
+    53  PATIENT  No, no fever, no .
+    54  DOCTOR   Any , any rashes at all?
+    55  PATIENT  No.
+    56  DOCTOR   And, in the past, have you had any headache before?
+    57  PATIENT  Not really.
+>   58  DOCTOR   OK. How bad would you say the headache is from, zero to ten, if ten is the worst pain that you could have, and zero is nothing?
+    59  PATIENT  I'd say about eight.
+    60  DOCTOR   OK. And have you taken any pain killers?
+    61  PATIENT  Um, I took some, um, um, Nurofen, yesterday.
+    62  DOCTOR   OK, and did that make any difference?
+    63  PATIENT  Not really.
+    64  DOCTOR   And last night, did you manage to sleep through the night OK?
+    65  PATIENT  Uh, yes I did.
+    66  DOCTOR   Has it been worse at any particular time of the day?
+    67  PATIENT  No, it hasn't made any difference, the time of the day.
+    68  DOCTOR   Any difference if you lie down, stand up, bend over, cough or sneeze, or anything like that?
+    69  PATIENT  Um, no.
+    70  DOCTOR   And, have you got any other medical problems?
+    71  PATIENT  Um, no I haven't.
+    72  DOCTOR   Anything you take medication for?
+    73  PATIENT  No I don't.
+    74  DOCTOR   Um, any over-the-counter medications or allergies?
+    75  PATIENT  No, only the, Nurofen I took yesterday, Ibuprofen.
+    76  DOCTOR   That's fine.
+    77  DOCTOR   And any stomach problems, or asthma at all?
+    78  PATIENT  No.
+    79  DOCTOR   Anyone in your family got any medical problems?
+    80  PATIENT  Uh, my mother's had hypertension, and she does get migraines.
+    81  DOCTOR   .
+    82  DOCTOR   And, have you had your blood pressure checked ?
+    83  PATIENT  Um, no, not recently.
+    84  DOCTOR   And who do you live with at home?
+    85  PATIENT  Sorry?
+    86  DOCTOR   Who do you live with at home?
+    87  PATIENT  My partner.
+    88  DOCTOR   And what's your job, day-to-day?
+    89  PATIENT  I'm a designer.
+    90  DOCTOR   Have you had to miss any work at all?
+    91  PATIENT  Uh, no, but I don't feel that, I'm finding it really hard to , to do any of, my work, or, normal things.
+    92  DOCTOR   OK. Um, and do you smoke at all normally?
+    93  PATIENT  No I don't.
+    94  DOCTOR   Do you drink any alcohol regularly?
+    95  PATIENT  No.
+    96  DOCTOR   Um, and any other drugs?
+    97  PATIENT  No.
+    98  DOCTOR   No, OK. Um, I mean the fact that you haven't had headaches before, um, is, is unusual the fact that they've developed.
+    99  DOCTOR   Is there anything you think's changed?
+   100  DOCTOR   Any increased stress, , change in your diet or lifestyle?
+   101  PATIENT  Not that I can, not that I can think of.
+   102  DOCTOR   OK.
+   103  DOCTOR   So, what we would suggest is, trying a slightly stronger, pain relief.
+   104  DOCTOR   Uh, so, similar to Ibuprofen, but taking instead of Ibuprofen not at the same time, and taking that regularly with food.
+   105  PATIENT  OK.
+   106  DOCTOR   Um, hopefully that will settle it down.
+>  107  DOCTOR   You can take Paracetamol along with that.
+   108  PATIENT  Yes.
+   109  DOCTOR   Try and um, take rest, have lots of good hydration.Um, but if the pain's getting worse, or you get new symptoms, fever, rash, vomiting, neck stiffness.
+   110  DOCTOR   Um, or you keep getting episodes of the same type of thing, then we need to speak to you, and, and make a plan for, for what we can do next.
+   111  PATIENT  OK.
+   112  PATIENT  Thank you.
+   113  DOCTOR   Have you got any other questions?
+   114  PATIENT  How long do you think it will last for?
+   115  DOCTOR   Well I should think it should down, if it's getting worse or not settling in the next day or two.
+   116  DOCTOR   Then certainly give us a call back, if, when you've tried the medication that I've prescribed from the pharmacy.
+   117  PATIENT  OK.
+   118  DOCTOR   OK?
+   119  PATIENT  Thank you.
+   120  DOCTOR   All right then.
+   121  DOCTOR   Thanks a lot.
+   122  DOCTOR   Bye.
+   123  PATIENT  , bye.
+
+Reference orders: 1
+
+1. Paracetamol
+   type:   medication
+   reason: headache
+   lines:  58, 107

@@ -1,0 +1,93 @@
+Conversation 56 of 63 in train (acibench_D2N057_aci_train)
+
+     1  PATIENT  hi good afternoon joseph how are you doing today
+     2  DOCTOR   i'm doing well but my my big toe hurts and it's a little red too but it really hurts okay how long has this been going on i would say you know off and on for about two weeks but last week is is when it really became painful i was at a a trade show convention and i could n't walk the halls i could n't do anything i just had to stand there and it really hurt the whole time i was there
+     3  PATIENT  okay does it throb ache burn what kind of pain do you get with it
+     4  DOCTOR   it's almost like a throbbing pain but occasionally it becomes almost like a a sharp stabbing pain especially if i move it or spend too much time walking i i find myself walking on my heel just to keep that toe from bending
+     5  PATIENT  okay sorry i got a text and
+     6  DOCTOR   well that's okay you know what i i you know i what i really you know i love to ride bikes have you you ride bike at all
+     7  PATIENT  no i hate riding a bike i'm more of a runner
+     8  DOCTOR   my gosh i love to ride i ride the lot of rails the trails i mean i go all the last year i put in over eight hundred miles on rails the trails
+     9  PATIENT  yeah those those are nice
+    10  DOCTOR   yeah
+    11  PATIENT  does it does riding your bike bother your big toe
+    12  DOCTOR   no because i i kinda pedal with the the back of my feet you know on that side
+    13  PATIENT  okay do do you wear clips or are you just wearing a regular shoe and on a regular pedal
+    14  DOCTOR   i'm on a regular shoe some most of the time i'm in my flip flops
+    15  PATIENT  okay okay the how is there anything that you were doing out of the ordinary when this started
+    16  DOCTOR   no i do n't that's the thing i do n't remember an injury if it was something that i injured i think i would have just ignored it and would n't have showed up here but when it got red and warm to touch that's when i i was really concerned
+    17  PATIENT  okay do does even light pressure to it bother it like at night when you're laying in bed do the sheets bother
+    18  DOCTOR   absolutely i was just gon na say when i'm in bed at night and those sheets come down on it or i roll over yeah that hurts a lot
+    19  PATIENT  okay have you done anything to try to get it to feel better any soaks or taking any medicine
+    20  DOCTOR   i take you know like a two ibuprofen a day and that does n't seem to help
+    21  PATIENT  okay
+    22  DOCTOR   alrighty
+    23  PATIENT  let me see your your foot here and let me take your big toe through a range of motion if i push your top to bottom
+    24  DOCTOR   yeah ouch
+    25  PATIENT  big toe joint that okay and let me move it up where as i bend it up does that hurt
+    26  DOCTOR   it hurts but not as much as when you moved it down
+    27  PATIENT  okay so i'm moving it down here and it i've got about ten degrees of plantar flexion does that hurt
+    28  DOCTOR   yeah it a little when you take it a little further
+    29  PATIENT  if i go a little bit further to twenty degrees does that hurt
+    30  DOCTOR   that hurts more yeah
+    31  PATIENT  okay if i push in on your big toe and move it back and forth does that hurt
+    32  DOCTOR   yes it does and it it's almost like those joints that when you push it back it's almost like it's grinding a little bit too
+    33  PATIENT  okay if i push in between your big toe and your second toe here does that hurt
+    34  DOCTOR   a little bit but not terrible
+    35  PATIENT  okay what about if i push on the other side here
+    36  DOCTOR   yeah yeah right there on the outside of it absolutely
+    37  PATIENT  okay
+    38  DOCTOR   yep
+>   39  PATIENT  okay and i'm feeling a little bit of bone spur here as well let me let me get an x-ray
+    40  DOCTOR   okay
+    41  PATIENT  and after we take a peek at that we'll develop a plan
+    42  DOCTOR   okay
+    43  PATIENT  so at this point what would i do if i'm going out of the room and then coming back
+    44  DOCTOR   you could hit pause or hit the stop button and just restart it the next time you come in
+>   45  PATIENT  okay alrighty so taking a look at your x-ray and you do have you you have a large spur there on the top of your big toe joint
+    46  DOCTOR   oh
+    47  PATIENT  and you've lost a lot of the cartilage
+    48  DOCTOR   oh
+>   49  PATIENT  and so you you've got some arthritis in there we we call this hallux rigidus and treatment for this to start off with we we put an insert in your shoe called an orthotic and we give you a little bit of anti-inflammatory medication or like a drug called meloxicam you only have to take it once a day
+    50  DOCTOR   okay
+    51  PATIENT  it's usually pretty well tolerated have you ever had any trouble with your stomach
+    52  DOCTOR   no never never had any problems with my stomach i love the i love the mexican's food the hotter the better so i hope i never get a problem with my stomach
+    53  PATIENT  i hope you do n't either one of the things that we get concerned about with an anti-inflammatory like that is that it can irritate the stomach so if you do start to notice that you're getting heartburn or pain right there
+    54  DOCTOR   yeah
+    55  PATIENT  below your your sternum you would need to stop taking the medicine and give me a call
+    56  DOCTOR   okay
+    57  PATIENT  okay
+    58  DOCTOR   okay
+>   59  PATIENT  and i wan na see you back in two weeks to see how you're doing with that if you're not seeing significant improvement then we may have to talk about doing things that are a little more invasive like doing a shot
+    60  DOCTOR   okay
+    61  PATIENT  or even surgery to clean out the joint sometimes
+    62  DOCTOR   is that surgery
+    63  PATIENT  i have to
+    64  DOCTOR   would that be
+    65  PATIENT  i'm sorry
+    66  DOCTOR   would that be surgery clean out the joint
+    67  PATIENT  yeah that would
+    68  DOCTOR   okay
+    69  PATIENT  that would be surgery if if we went in and cleaned out the joint sometimes in really severe cases we even just have to fuse the big toe joint we put it in a position of optimal function and we fuse it there and then your pain goes away you lose some motion but you've already lost quite a bit of motion and and the pain goes away so that that surgery really is very effective but let's try to run from my knife a little bit longer
+    70  DOCTOR   okay well you know i do n't think i'm gon na be able to do my work job i'm on my feet every day and i it's and and quite frankly it's fishing season so do you think you can give me a couple weeks off so i can get out and get some fishing done
+    71  PATIENT  no i want you to be doing your regular activities i want to know how this because if i put you out of work can you come back in and say it feels better well is was it because of the treatment or because of the rest so no i want you to keep working i want you to do your regular activities and i really want you to put these orthotics to the test and this medicine to the test and we will see how you're doing in two weeks
+    72  DOCTOR   okay where i really like catching blue going croppy so okay we'll we'll i'll i'll keep working then i'll find time to do that later
+    73  PATIENT  very good we will see you in two weeks
+    74  DOCTOR   okay thank you
+
+Reference orders: 3
+
+1. x-ray
+   type:   imaging
+   reason: large spur there on the top of your big toe joint hallux rigidus
+   lines:  39, 45, 49
+
+2. meloxicam once a day
+   type:   medication
+   reason: hallux rigidus
+   lines:  49
+
+3. see you two weeks
+   type:   followup
+   reason: (not stated)
+   lines:  59

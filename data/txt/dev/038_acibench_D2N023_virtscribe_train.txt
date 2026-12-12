@@ -1,0 +1,156 @@
+Conversation 38 of 100 in dev (acibench_D2N023_virtscribe_train)
+
+     1  DOCTOR   next patient is paul edwards , date of birth is january 15th 1962 .
+>    2  DOCTOR   so he's a 59 year old hiv positive gentleman here for hypogonadism .
+     3  DOCTOR   patient was last seen on november 24th 2020 .
+     4  DOCTOR   his notable things are number one , he is on 1 milliliter every 10 days , uh , his levels were less than 300 to begin with .
+>    5  DOCTOR   he's on finasteride currently .
+>    6  DOCTOR   he also takes cialis daily so he takes all his pills just from me .
+>    7  DOCTOR   um , patient's other area of concern is gynecomastia which is ... which we will discuss with him today .
+     8  DOCTOR   his last psa was 0.66 and his last testosterone was greater than 1,500 .
+     9  DOCTOR   hey , how are you today ?
+    10  PATIENT  all right , how have you been ?
+    11  DOCTOR   i'm good .
+    12  PATIENT  good , good .
+    13  DOCTOR   have you lost some weight or are you at least putting on some muscle ?
+    14  DOCTOR   you look trim .
+    15  PATIENT  no , i think i'm pretty much the same as i've always been .
+    16  DOCTOR   really ?
+    17  DOCTOR   okay , maybe it's just your black shirt .
+    18  DOCTOR   makes you look thin .
+    19  PATIENT  yeah , i guess that's it .
+    20  DOCTOR   so health wise , how is everything going ?
+    21  PATIENT  good , the testosterone's going well .
+    22  DOCTOR   that's great .
+    23  PATIENT  uh , it helped me out .
+    24  PATIENT  i feel good , more vigorous , sleeping well and i think it's having some positive effects .
+>   25  PATIENT  not so much physically because like i said i've- i've been this way my whole life , but i'm seeing some good improvements in my bloodwork .
+    26  DOCTOR   okay , well that's good .
+>   27  PATIENT  so the finasteride i'm only taking half a pill , it's the 5 milligram one .
+    28  DOCTOR   yeah , i remember you telling me that .
+>   29  PATIENT  and cialis , on the days i work out i take 5 milligrams otherwise i take two and a half milligram pills , but , uh , i have been out of it .
+    30  DOCTOR   okay .
+    31  PATIENT  but overall i'm doing well , i'm actually taking the correct steps to get my life together .
+    32  DOCTOR   good .
+    33  DOCTOR   it's always great to hear .
+    34  DOCTOR   well let's take a look .
+    35  DOCTOR   uhm , i'm gon na listen to your heart and lungs .
+    36  PATIENT  okay .
+    37  DOCTOR   please use my general exam template , all right .
+    38  DOCTOR   just take a few breaths .
+    39  PATIENT  okay .
+    40  DOCTOR   in and out .
+    41  PATIENT  okay .
+    42  DOCTOR   all right , everything sounds good , no concerns there .
+    43  PATIENT  great .
+    44  PATIENT  so i wanted to show you something .
+    45  DOCTOR   sure .
+    46  PATIENT  look at this .
+    47  DOCTOR   okay , this is your cholesterol ?
+    48  PATIENT  yeah , my cholesterol and triglycerides .
+    49  PATIENT  uh , i used to have high triglycerides , you see they were 265 milligrams per deciliter , and i took my first dose of the testosterone on the 28th .
+    50  DOCTOR   right .
+    51  PATIENT  now 5 months later look at my numbers .
+    52  DOCTOR   wow , that's remarkable .
+    53  PATIENT  is it the test ?
+    54  PATIENT  it's the only change .
+    55  DOCTOR   i do n't know , i have n't honestly seen many guys over the years that have cholesterol problems and this .
+    56  DOCTOR   i mean there's a big correlation between diabetic control and testosterone replacement , meaning those who get good levels of their test see their diabetic control improve .
+    57  PATIENT  yeah .
+    58  DOCTOR   but i have n't seen a lot of data on the impact on cholesterol .
+    59  DOCTOR   regardless , we will take it .
+    60  PATIENT  i agree .
+    61  PATIENT  i was very impressed with my triglycerides and was just wondering if the test may be what's helping .
+    62  DOCTOR   yeah , that's an unbelievable difference .
+    63  PATIENT  145 milligrams per deciliter from 265 milligrams per deciliter is awesome .
+    64  PATIENT  i also read that it- it's cardioprotective .
+    65  DOCTOR   absolutely .
+    66  PATIENT  my red blood cell count has increased .
+    67  DOCTOR   yeah , i saw that .
+    68  DOCTOR   it's fine though .
+    69  PATIENT  stable .
+>   70  DOCTOR   your psa today is also , uh , is good also .
+    71  DOCTOR   it's , uh , .6 i think .
+    72  PATIENT  yeah .
+    73  PATIENT  , is it ?
+    74  DOCTOR   yeah , it was .5 last year and anything under 4 is good .
+    75  PATIENT  nice , that's good news .
+>   76  DOCTOR   so it just needs to be checked every year or so .
+    77  PATIENT  so in terms of , uh , estrogen control i've been hearing that indole-3-carbinol , or broccoli extract , supposedly can improve my estrogen levels .
+    78  PATIENT  have you ever heard of it ?
+    79  DOCTOR   yeah , i've heard of it but i have n't had anybody consistently use it .
+    80  DOCTOR   i mean , your levels are fine and we checked your estra- estradiol and it was not elevated , so .
+    81  PATIENT  okay .
+    82  DOCTOR   i would argue that we could test that in the fall if you want , but we do n't need to do , uh , do any more tests ... any more than test once a year , excuse me .
+    83  PATIENT  okay , what about increasing my testosterone to 175 milligrams ?
+>   84  PATIENT  i'm at 140 now .
+    85  DOCTOR   well , your levels are high .
+    86  PATIENT  are they right now ?
+    87  DOCTOR   well , i mean they were last time .
+    88  PATIENT  yeah but i just- just injected though , or i had right before that was taken .
+    89  DOCTOR   i know .
+    90  DOCTOR   i know you had then , uh , when did you inject this time ?
+    91  PATIENT  i figure i'm on my eighth day today .
+    92  DOCTOR   okay .
+    93  PATIENT  so i'm due to dose on thursday or friday .
+    94  DOCTOR   all right .
+    95  PATIENT  i have a little med calendar and i put checks and ts on it .
+    96  PATIENT  that helps me .
+    97  DOCTOR   that's a great idea .
+    98  DOCTOR   so look , the biggest issue i've seen , even if your levels today are around 700 , is that your peaks are getting greater than 1,500 , putting you at a higher chance of needing to come off due to blood thickness .
+    99  DOCTOR   and your risk will only astronomically go up the higher the dose that we go on .
+   100  PATIENT  okay .
+   101  DOCTOR   you look well , your levels are good and you're feeling well .
+   102  PATIENT  yeah , i'm feeling good .
+   103  DOCTOR   i'm going to be blunt .
+   104  DOCTOR   unfortunately this happens often where you're feeling good but you want to feel really good .
+   105  DOCTOR   i mean , i get it and this is why people get into problems with this stuff , right ?
+   106  DOCTOR   it's like , back in the day when it was n't prescribed by doctors and people would get it at gyms and stuff and they would take huge doses .
+   107  DOCTOR   and then they would have a heart attack at 50 .
+   108  PATIENT  yeah , they have to be taking a lot .
+>  109  DOCTOR   likely they are taking more than testosterone , but still .
+   110  PATIENT  and they are taking stuff for a long time .
+   111  DOCTOR   true .
+   112  DOCTOR   but right now i would not change your dose .
+   113  PATIENT  okay .
+   114  DOCTOR   make sense ?
+   115  PATIENT  it does , i appreciate the discussion .
+   116  DOCTOR   no problem .
+   117  DOCTOR   what pharmacy are you using ?
+   118  DOCTOR   have you changed it or anything ?
+   119  PATIENT  no changes , i use walmart pharmacy .
+   120  PATIENT  i do need more cialis and finasteride .
+   121  DOCTOR   okay .
+   122  PATIENT  i would prefer the paper prescription .
+   123  DOCTOR   for all of them ?
+   124  PATIENT  sure .
+   125  DOCTOR   all right , will do .
+   126  DOCTOR   i'm gon na get your prescriptions .
+   127  PATIENT  okay , thank you .
+
+Reference orders: 5
+
+1. blood psa needs to be checked every year or so
+   type:   lab
+   reason: (not stated)
+   lines:  25, 70, 76
+
+2. finasteride half pill 5 milligram
+   type:   medication
+   reason: (not stated)
+   lines:  5, 27
+
+3. 140 testosterone
+   type:   medication
+   reason: hypogonadism . gynecomastia
+   lines:  2, 7, 84, 109
+
+4. cialis daily 5 milligrams
+   type:   medication
+   reason: (not stated)
+   lines:  6, 29
+
+5. cialis daily two and a half milligram pills
+   type:   medication
+   reason: (not stated)
+   lines:  6, 29

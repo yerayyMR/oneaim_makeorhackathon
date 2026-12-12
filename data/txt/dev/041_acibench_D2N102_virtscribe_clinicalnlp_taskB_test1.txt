@@ -1,0 +1,86 @@
+Conversation 41 of 100 in dev (acibench_D2N102_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   kelly wood .
+     2  DOCTOR   date of birth , february 15th , 1979 .
+     3  DOCTOR   established patient here for renal ultrasound because of hematuria .
+     4  DOCTOR   urine dipstick today .
+     5  DOCTOR   negative for leukocytes , nitrates , protein , ketone , bilirubin and glucose .
+     6  DOCTOR   color yellow and clear , urobilinogen 0.2 , ph 5.5 and specific gravity 1.020 .
+     7  DOCTOR   there is a trace amount of blood in the urine and intact .
+     8  DOCTOR   renal ultrasound impression .
+     9  DOCTOR   right kidney is 10 cm in length by five centimeter wide .
+    10  DOCTOR   there are no stones , masses or hydronephrosis .
+    11  DOCTOR   the left kidney is 10.8 centimeters in length and five centimeters wide .
+    12  DOCTOR   there is a six millimeter left renal stone non-obstructing .
+    13  DOCTOR   533 milliliters pre-void and 0 milliliters post-void .
+    14  DOCTOR   hi , mrs. wood .
+    15  DOCTOR   i see you're just finished your ultrasound .
+    16  PATIENT  yes , ma'am .
+    17  DOCTOR   well , it looks like you have one stone in the left kidney but it's not obstructing anything .
+    18  PATIENT  i knew it had to be a kidney stone .
+    19  PATIENT  i passed what looked like two small stones last week after i scheduled this appointment .
+    20  PATIENT  and then for the past six weeks , i've had a few episodes of bright red urine the color of , like , cherry kool-aid .
+    21  PATIENT  and last week , i was constantly having to pee and it hurt something terrible .
+    22  DOCTOR   how bad was your pain on a scale of zero to 10 ?
+    23  DOCTOR   zero being no pain and 10 being worse , as you can imagine .
+    24  PATIENT  um , at the time , i'd say an eight .
+    25  DOCTOR   are you having any flank pain now or tenderness in your lower back ?
+    26  PATIENT  no , after passing those stones , things have felt a lot better .
+    27  DOCTOR   that's good to hear .
+    28  DOCTOR   now , it looks like you're only taking alavert 10 milligrams a day and have no drug allergies .
+    29  DOCTOR   is that correct ?
+    30  PATIENT  that's right .
+    31  DOCTOR   all right , let's take a look at you today .
+    32  DOCTOR   let's use my default pe .
+    33  DOCTOR   well , mrs. wood , we know that the blood in your urine was due to the kidney stones .
+    34  DOCTOR   fortunately , you passed two last week and the blood has nearly subsided .
+    35  DOCTOR   you do still have one stone in the left kidney .
+    36  DOCTOR   since it's not obstructing or causing pain , i do n't recommend any surgical intervention at this time .
+    37  PATIENT  i'd like to know what i can do to stop getting these stones .
+    38  DOCTOR   as we discussed last time , the formation of kidney stones can not be attributed to a particular cause .
+    39  DOCTOR   but several factors increase the risk , such as dehydration , family history , certain foods , digestive tract disease and certain medical conditions .
+    40  PATIENT  yeah , i know i do n't drink near the amount of water that i should .
+    41  PATIENT  i drink more mountain dew than anything .
+    42  DOCTOR   you should drink about half of your body weight in ounces of water a day .
+    43  PATIENT  so , if i weight 250 pounds , i should drink ?
+    44  DOCTOR   that would be 125 ounces of water a day and you should avoid drinking sugary drinks like mountain dew .
+    45  PATIENT  okay .
+    46  PATIENT  is there any food i should n't eat ?
+    47  DOCTOR   great question .
+    48  DOCTOR   you should avoid food rich in sodium oxalate and animal protein .
+    49  DOCTOR   so that would be salty , processed food because they're high in sodium .
+    50  DOCTOR   ideally , you should consume less than 1,000 milligrams of sodium a day and reduce the amount of beef , poultry , fish , and pork .
+    51  PATIENT  what's oxalate ?
+    52  DOCTOR   it's an organic acid found in plants , that when digested , it binds to minerals that stones are formed from .
+    53  DOCTOR   foods like spinach , chocolate , beets , rhubarb and soy products .
+    54  PATIENT  well , i'll do whatever it takes to try to avoid getting these stones again .
+    55  DOCTOR   great .
+    56  DOCTOR   and here's a handout that you can look over .
+    57  DOCTOR   it goes over the dietary recommendations and what to avoid .
+    58  PATIENT  okay , good .
+    59  PATIENT  i like to have things in writing to help me remember .
+    60  DOCTOR   perfect .
+    61  DOCTOR   well , if you have any more questions .
+    62  DOCTOR   if you do n't have any more questions , you're all set .
+>   63  DOCTOR   i wo n't need to see you back until next year , as long as you do n't have any more issues like bleeding or pain .
+    64  DOCTOR   if you do have any issues , you can always call the office sooner .
+    65  DOCTOR   and if you experience any severe pain or bright red blood in your urine , you should go to the emergency room .
+    66  PATIENT  all right .
+    67  PATIENT  well , let's hope we do n't have to do either of those and i see you next year .
+    68  DOCTOR   yes , let's hope .
+    69  DOCTOR   come right this way and i'll walk you to check out .
+    70  DOCTOR   update pe abdomen .
+    71  DOCTOR   no flank pain .
+    72  DOCTOR   anti gu .
+    73  DOCTOR   normal vaginal exam .
+    74  DOCTOR   primary diagnosis is hematuria .
+    75  DOCTOR   secondary diagnosis is chronic urol ... urolithiasis .
+    76  DOCTOR   thank you .
+    77  DOCTOR   this completes mrs. wood encounter .
+
+Reference orders: 1
+
+1. see you back next year
+   type:   followup
+   reason: (not stated)
+   lines:  63

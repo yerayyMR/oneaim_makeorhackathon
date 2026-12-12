@@ -1,0 +1,214 @@
+Conversation 34 of 63 in train (primock57_1_4)
+
+     1  DOCTOR   Alex.
+     2  DOCTOR   Ohh.
+     3  DOCTOR   Hello?
+     4  DOCTOR   Hi, can you hear me?
+     5  PATIENT  Yeah.
+     6  DOCTOR   OK great.
+     7  DOCTOR   Um how can I help you this morning, sir?
+     8  PATIENT  Alright, so I've been feeling, I've been feeling kind of uh under the weather for the past four days.
+     9  PATIENT  Um it started with the um, uh sore throat and runny nose, and
+    10  PATIENT  It's sort of, um, it's sort of going into a cough now.
+    11  PATIENT  Um, the sort throat is kind of going away, but, um, I'm starting to cough.
+    12  DOCTOR   Mm-hmm.
+    13  DOCTOR   OK.
+    14  PATIENT  And uh kind of uh bad and tired.
+    15  DOCTOR   Sorry to hear that .
+    16  DOCTOR   Mm.
+    17  DOCTOR   OK.
+    18  DOCTOR   I'm sorry to hear that.
+    19  DOCTOR   Seems like there's a lot going on there.
+    20  DOCTOR   Um so let's start with your, your sore throat first.
+    21  DOCTOR   Um tell me a bit more about that, if you can.
+    22  PATIENT  Um ,so I, I , you know I think I, it all started with, uh, this colleague of mine, she just kept sneezing next to me, all the time.
+    23  PATIENT  I think her kids are catching something from the
+    24  PATIENT  uh from their kindergarten or something.
+    25  PATIENT  And uh, you know the it it started as normal sore throat, and uh was quite painful for a couple days, but then it was past.
+    26  DOCTOR   OK.
+    27  DOCTOR   OK. OK. And did you have any uh difficulty or pain on swallowing?
+    28  PATIENT  Um yeah.
+    29  PATIENT  Yeah it was uh, it was quite painful to swallow, for one or two days.
+    30  DOCTOR   OK.
+    31  DOCTOR   You , did you manage to have a look at the back of your throat in the mirror?
+    32  PATIENT  Um no, not really.
+    33  DOCTOR   No.
+    34  DOCTOR   OK you didn't, you didn't notice any abnormal white spots, redness at the back of your throat?
+    35  PATIENT  Um
+    36  PATIENT  No.
+    37  PATIENT  Um I I didn't think about uh .
+    38  DOCTOR   that's OK. That's OK. And you mentioned a runny nose.
+    39  DOCTOR   Um again what kind of discharge is coming out?
+    40  DOCTOR   Is it clear, or is it a bit more coloured?
+    41  PATIENT  Yeah yeah, it's uh it's clearing up .
+    42  PATIENT  Sort of um, sort of getting my nose stuffed all the time.
+    43  PATIENT  It's very had to, uh to get it free.
+    44  DOCTOR   OK. You feel quite congested, do you?
+    45  PATIENT  Yeah, quite congested.
+    46  DOCTOR   OK, fine.
+    47  DOCTOR   Um you also mentioned a cough as well.
+    48  DOCTOR   Can you tell me a bit more about that?
+    49  PATIENT  Um yeah that started recently, like just uh um maybe yesterday.
+    50  PATIENT  And um it's uh, it's dry for now, it's it's not very painful but it's sort of there, all the time.
+    51  DOCTOR   OK.
+    52  DOCTOR   OK. And is it worse any particular time of the day?
+    53  PATIENT  Sorry?
+    54  DOCTOR   Is it, is it worse any particular time of the day?
+    55  DOCTOR   For example in the evenings, night time, mornings?
+    56  PATIENT  Um
+    57  DOCTOR   throughout the day.
+    58  PATIENT  No it's it's um, it's sort of, it's sort of constant.
+    59  PATIENT  Um I forgot to mention, that um I'm also having uh night sweats.
+    60  DOCTOR   OK.
+    61  DOCTOR   Night first, OK.
+    62  PATIENT  That's, that's very odd actually.
+    63  PATIENT  makes me a bit tired, um makes my uneasy.
+    64  DOCTOR   Mm.
+    65  DOCTOR   I can imagine, yes.
+    66  DOCTOR   Uh and this has again, been going on for last uh three four days, has it?
+    67  PATIENT  Yeah, yes.
+    68  DOCTOR   OK. Um right, OK. Have you noticed any fevers or temperatures at all?
+    69  PATIENT  Um I I had some some fever in the beginning, but it's now sort of uh going down.
+    70  PATIENT  I I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.
+    71  DOCTOR   OK.
+    72  DOCTOR   That's very sensible.
+    73  DOCTOR   Um very good.
+    74  DOCTOR   Um in terms of your chest otherwise, have you any difficulty breathing, or any pain in your chest?
+    75  PATIENT  Um so no pain in chest, but uh I noticed that I um um so I feel a bit winded on exertion.
+    76  PATIENT  So if I I I haven't been going, going to the gym thus uh, because of that.
+    77  DOCTOR   When you say winded, do you feel, uh do you feel more short of breath would you say, on exertion?
+    78  DOCTOR   Is that when you, OK. Um and and that's mainly on exercise.
+    79  DOCTOR   But when you're resting, there's no problem.
+    80  PATIENT  yeah.
+    81  PATIENT  Yeah, yeah.
+    82  PATIENT  When when when I'm resting it's OK.
+    83  PATIENT  So I've been actually going to work, um sort of managing.
+    84  DOCTOR   OK.
+    85  DOCTOR   OK, fine.
+    86  DOCTOR   Just a couple other questions , if you don't mind.
+    87  DOCTOR   Any pain in, in your ears at all?
+    88  PATIENT  Um no.
+    89  DOCTOR   No, you don't feel blocked, or any discharge coming out of your ears?
+    90  PATIENT  No, I don't think so.
+    91  DOCTOR   OK, fine.
+    92  DOCTOR   Um what I'm gonna do, I'm just gonna run through a few uh yes no questions, if you if you don't mind, just a review of your systems.
+    93  DOCTOR   Any, any headaches at all?
+    94  PATIENT  Um, yeah, yeah.
+    95  PATIENT  That that's still, that's still there.
+    96  DOCTOR   Whereabouts are the head, headaches?
+    97  PATIENT  Um it's sort of general.
+    98  PATIENT  Uh and uh they're not, they're not always there, but you know every now and then they will come and go.
+    99  DOCTOR   OK. And with those headaches have you had any problems with your, with your eyesight, your vision?
+   100  PATIENT  Um no.
+   101  DOCTOR   Uh any difficulty with seeing bright lights?
+   102  PATIENT  No, I don't think so.
+   103  DOCTOR   No, OK. Um and just moving down now, in terms of any, any feeling nausea or any vomiting?
+   104  PATIENT  No, none of that.
+   105  DOCTOR   OK. Tell me about your bowels.
+   106  DOCTOR   Are your bowels working OK?
+   107  PATIENT  Uh yeah, yeah.
+   108  PATIENT  Think so.
+   109  DOCTOR   You're passing urine OK?
+   110  PATIENT  Yeah, yeah.
+   111  DOCTOR   How's your appetite, sir?
+   112  PATIENT  Yeah I've been, I've been drinking a lot more than the usual.
+   113  PATIENT  But uh so other than that, so
+   114  DOCTOR   OK. Um and you're eating and drinking, uh you're eating OK otherwise.
+   115  PATIENT  Um maybe a bit less than uh than what I, I would usually have.
+   116  DOCTOR   OK. Um have you noticed any, any funny rashes at all, on your skin?
+   117  PATIENT  Um no, no.
+   118  DOCTOR   No.
+   119  DOCTOR   And any general muscle pain or aches, joint pain, ?
+   120  PATIENT  Yeah, yeah.
+   121  PATIENT  Yeah that's, that sort of started in the past couple days.
+   122  DOCTOR   Yeah, OK. Alright um and uh just having a look at the rest of your history, are you otherwise fit and well?
+   123  DOCTOR   Or do you have any other medical problems I should be aware of?
+   124  PATIENT  Um, so otherwise that, uh, I'm I'm fine.
+   125  PATIENT  There's um, there isn't anything that I'm taking or, I'm being treated for.
+   126  DOCTOR   OK. Um
+   127  PATIENT  Um
+   128  DOCTOR   So you are otherwise fit and well.
+   129  DOCTOR   Uh any, any allergies at all to any medications, I should be aware of?
+   130  PATIENT  Um, no
+   131  DOCTOR   No, OK. Um
+   132  DOCTOR   Any family history at all?
+   133  DOCTOR   So anything relevant in the family that I should be aware of?
+   134  DOCTOR   Anything like diabetes, high blood pressure?
+   135  PATIENT  Um, yeah my grandma has diabetes.
+   136  PATIENT  Um, and, my grandma.
+   137  DOCTOR   Your brother?
+   138  DOCTOR   you say grandma, sorry my apologies.
+   139  DOCTOR   Grandma, OK.
+   140  DOCTOR   Uh do you know what type of diabetes it is?
+   141  DOCTOR   Is it type one, type two?
+   142  PATIENT  I think , I think it's type two.
+   143  DOCTOR   OK.
+   144  DOCTOR   Um anything else which you think is significant?
+   145  PATIENT  Yeah, I, I think um, one of my uh, great grandads had an eczema.
+   146  DOCTOR   Excellent, OK. OK. Um just moving on to what we social history, just to get to know you a bit more as a person.
+   147  DOCTOR   Tell me, who do you live with at home?
+   148  PATIENT  Ohh um, I live alone.
+   149  DOCTOR   OK. And you said you're working at the moment?
+   150  PATIENT  Yeah, yeah.
+   151  DOCTOR   What do you do for work?
+   152  PATIENT  I'm an, I'm an accountant.
+   153  DOCTOR   OK, and how's your work going at the moment?
+   154  DOCTOR   Uh over the last, has it, has it been affecting your work?
+   155  PATIENT  Um, a little bit.
+   156  PATIENT  I've been a bit slower.
+   157  PATIENT  And you know, it's uh, it's, it's a bit of a stressful period just around the um, end of the year.
+   158  PATIENT  Right.
+   159  DOCTOR   Mm, OK. Is that stress, is that affecting your um, your mood at all any, in any way?
+   160  PATIENT  Um, no I think I think it's, it's the, you know it's the good kind of stress.
+   161  PATIENT  It's um, it's good work.
+   162  DOCTOR   OK.
+   163  DOCTOR   Well if there's anything you want to talk to me about, you can always come see me about your mood, um stress, anxiety.
+   164  DOCTOR   happy to help.
+   165  PATIENT  I don't know.
+   166  PATIENT  I, I like my job.
+   167  PATIENT  It's just you know, it's a bit more work than usual.
+   168  DOCTOR   OK. OK. And just very briefly, just in terms of smoking uh, do you smoke at all?
+   169  PATIENT  Um, yeah occasionally, you know, cigars and things on company parties.
+   170  DOCTOR   OK so not, not regular.
+   171  DOCTOR   Um and what about alcohol?
+   172  PATIENT  No.
+   173  PATIENT  Um, occasionally yeah I would have some.
+   174  PATIENT  I'm, I'm not a very big drinker.
+   175  DOCTOR   socially with work.
+   176  PATIENT  Yeah.
+   177  DOCTOR   Um OK. Um so um
+   178  DOCTOR   just having listened to your story, um uh really just to summarize you know since the last four days you've been feeling generally quite unwell, sore throat, runny nose, bit of a dry cough, bit of muscle pain, weakness.
+   179  DOCTOR   Um had initial fever, but now settled.
+   180  DOCTOR   Um I don't think there's a lot to worry about.
+   181  DOCTOR   I think you probably have, you know a bit of a viral, what we say viral illness, maybe a viral upper respiratory tract infection, or maybe early signs of a flu.
+   182  DOCTOR   Um these normally last about seven to days and just gets better really, um over time.
+   183  DOCTOR   But things you can do to really help yourself, um is get plenty of rest.
+   184  DOCTOR   I'd probably advise you taking a day or two off work if you can.
+   185  DOCTOR   Um
+   186  DOCTOR   Making yourself, pushing fluids and make yourself well-hydrated.
+   187  DOCTOR   Continue with the regular Paracetamol, Ibuprofen.
+   188  DOCTOR   Um and and you should see how things go, really.
+   189  DOCTOR   Um if next week you're still not better, I'd like you to come back and see me.
+   190  DOCTOR   Um is that clear?
+   191  DOCTOR   Does that, does that make, does that make
+   192  PATIENT  Yeah, yeah, that's that's , it makes sense.
+   193  PATIENT  Uh, I think I'll take a couple days off, and see how it goes.
+   194  DOCTOR   Yeah, yeah.
+   195  DOCTOR   and things to look out for if you're really not getting better, if you if you have a high fever, or your breathing is becoming a bit more labored, or chest pain, I'd like you to come back and see me much sooner, give me a call.
+   196  DOCTOR   Um and we can help you out.
+   197  DOCTOR   OK?
+   198  PATIENT  Yeah.
+   199  PATIENT  Yeah, yeah I understand.
+   200  PATIENT  Uh, I'll uh, I'll take care.
+   201  DOCTOR   Great.
+   202  DOCTOR   Have a great day.
+   203  DOCTOR   Good luck with your work.
+   204  DOCTOR   Thank you.
+   205  DOCTOR   Bye bye.
+   206  DOCTOR   Bye bye.
+   207  PATIENT  Thank you.
+   208  PATIENT  Thank you.
+   209  PATIENT  You too.
+   210  PATIENT  Bye bye.
+
+Reference orders: 0

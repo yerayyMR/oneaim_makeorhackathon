@@ -1,0 +1,183 @@
+Conversation 30 of 63 in train (primock57_5_8)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hi there, it's Doctor Smith from Babylon.
+     3  DOCTOR   Can you confirm your name, date of birth and your address, please?
+     4  PATIENT  Uh, date of birth twenty second of december, nineteen ninety.
+     5  PATIENT  Uh, address, uh, sixteen avenue.
+     6  DOCTOR   OK, that's fine.
+     7  DOCTOR   Are you in a private place so you can have a consultation?
+     8  PATIENT  Yeah, sure.
+     9  DOCTOR   What can I do for you today?
+    10  PATIENT  So, um, recently I'm wheezy.
+    11  PATIENT  Uh, I have feel like kind of short of breath.
+    12  DOCTOR   OK, and how long has that been going on for?
+    13  PATIENT  Mmm, two, three days.
+    14  PATIENT  Yeah, quite recently.
+    15  DOCTOR   And have you ever had similar symptoms in the past?
+    16  PATIENT  Um, I think so.
+    17  PATIENT  It was a while before, yeah, but I can't remember.
+    18  DOCTOR   As, was that as an adult or as a child?
+    19  PATIENT  Sorry?
+    20  PATIENT  Oh, as a , as a adult, yeah.
+    21  DOCTOR   How long ago was that?
+    22  PATIENT  Sorry?
+    23  DOCTOR   How long ago was that, that you had similar symptoms?
+    24  PATIENT  I can't remember, sorry.
+    25  DOCTOR   And any problems with wheezing when you were a child or any asthma?
+    26  PATIENT  Uh, yes, I had asthma.
+    27  PATIENT  I also had, uh, hay fever and eczema , sorry.
+    28  DOCTOR   OK, and when you were a child how bad was your asthma?
+    29  PATIENT  Uh, it's quite bad.
+    30  DOCTOR   Did you have to take medication?
+    31  PATIENT  Yeah, I take the asthma inhaler.
+    32  DOCTOR   Do you know which ones you took?
+    33  PATIENT  No, I can't remember.
+    34  DOCTOR   And did you ever have to go to hospital with it?
+    35  PATIENT  Yeah, sometimes.
+    36  DOCTOR   Did you ever get severely unwell, have to be on intensive care unit or anything like that?
+    37  PATIENT  No, not that bad but still, sometimes, need to go to hospital to check if it goes well.
+    38  DOCTOR   Did you have to miss school?
+    39  PATIENT  Uh, yeah, occasionally.
+    40  DOCTOR   OK. And when do you think it last, when do you think that asthma stopped?
+    41  DOCTOR   At what age did you get to a point where you weren't taking medication anymore?
+    42  PATIENT  Mmm.
+    43  PATIENT  Few years ago, like, three or four years ago I think?
+    44  PATIENT  Yeah.
+    45  DOCTOR   And so this time, how did it start?
+    46  DOCTOR   Did you have any other symptoms?
+    47  DOCTOR   Any chest pain, temperature, cold symptoms, anything like that?
+    48  PATIENT  Yeah, so I have, I have cough and cough a lot, and I have a fever.
+    49  PATIENT  Um, I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.
+    50  PATIENT  Occasionally.
+    51  DOCTOR   Right.
+    52  DOCTOR   Have you coughed any phlegm up or anything like that?
+    53  PATIENT  No.
+    54  DOCTOR   Any, any, um, blood in there when you cough?
+    55  PATIENT  No, I don't think so.
+    56  DOCTOR   OK. And any chest pain?
+    57  PATIENT  No chest pain, no.
+    58  DOCTOR   Have you been woken up at night time at all?
+    59  PATIENT  No, just daytime working, yeah.
+    60  DOCTOR   Have you been able to do any exercise?
+    61  PATIENT  No, I can't.
+    62  DOCTOR   OK, and do you have a peak flow meter at home, where you measure your breathing?
+    63  PATIENT  Sorry?
+    64  DOCTOR   You have what's called a peak flow meter, which you breathe into to get a score on your breathing?
+    65  PATIENT  No, no.
+    66  DOCTOR   And do you normally take any asthma inhalers over the last few years?
+    67  PATIENT  Yes, yeah.
+    68  DOCTOR   You do?
+    69  DOCTOR   So you said you stopped them three to four years ago?
+    70  PATIENT  Ohh, um, when I had asthma I used to take this inhaler, yeah.
+    71  DOCTOR   OK. How about over the last three to four years?
+    72  PATIENT  Yeah.
+    73  DOCTOR   Have you taken any medication?
+    74  PATIENT  Um, I took salbutamol?
+    75  PATIENT  Salbutamol?
+    76  PATIENT  Yeah.
+    77  DOCTOR   OK, so you, you normally take that do you?
+    78  DOCTOR   Or is that just recently?
+    79  PATIENT  Normally, yeah.
+    80  DOCTOR   OK, and how often do you normally need it?
+    81  PATIENT  Every, every few weeks?
+    82  PATIENT  I'm not sure.
+    83  DOCTOR   OK. What about when you exercise normally, do you have to use medication?
+    84  DOCTOR   Uh, inhalers?
+    85  PATIENT  Yeah, yeah, a bit.
+    86  DOCTOR   Pardon?
+    87  PATIENT  Yeah.
+    88  DOCTOR   OK, um, and do you take any other medications?
+    89  PATIENT  No, nothing else.
+    90  DOCTOR   Any other medical problems?
+    91  PATIENT  Uh, I have, uh, hay fever as well.
+    92  DOCTOR   OK, do you take anything for that?
+    93  PATIENT  No.
+    94  DOCTOR   And any allergies to medications?
+    95  PATIENT  No, no allergies.
+    96  DOCTOR   Do you smoke?
+    97  PATIENT  No, I don't smoke.
+    98  DOCTOR   Do you drink any alcohol regularly?
+    99  PATIENT  Yeah, one glass.
+   100  DOCTOR   How often?
+   101  DOCTOR   Have a glass of what?
+   102  PATIENT  Today, yeah.
+   103  PATIENT  Uh, one glass of wine.
+   104  DOCTOR   Every, how often did you say?
+   105  PATIENT  Every two or three days?
+   106  PATIENT  Depends, yeah.
+   107  DOCTOR   And who do you live with at home?
+   108  PATIENT  Yeah.
+   109  DOCTOR   Who do you live with at home?
+   110  PATIENT  Yeah, .
+   111  DOCTOR   Who do you live with, do you live on your own, or do you live with
+   112  PATIENT  I live with my partner.
+   113  DOCTOR   OK, and what's your job, day-to-day?
+   114  PATIENT  Uh, I'm engineer.
+   115  DOCTOR   And have you been at work in the last few days?
+   116  PATIENT  No I can't because I used to walk walk to work, but recently I, I work from home or sometimes I take sick leave, yeah.
+   117  DOCTOR   OK, and when, at the moment, are you, um, feeling short of breath when you're sitting still?
+   118  DOCTOR   Or just when you walk?
+   119  PATIENT  No.
+   120  PATIENT  Just walk or sometimes, but currently I feel, I feel well.
+   121  DOCTOR   Are you able to get up and down the stairs OK?
+   122  PATIENT  Yeah.
+   123  DOCTOR   Right, OK. Um, and did you say you were finding it hard to complete your sentences?
+   124  PATIENT  Yeah, sometimes.
+   125  DOCTOR   OK, um.
+   126  PATIENT  Yeah, , days, yeah.
+>  127  DOCTOR   Right, OK. Um, I mean, it sounds like you've had a flare up of your asthma.
+   128  DOCTOR   It could be, um, triggered by, if there's more pollen around, or there may be, you may have a viral infection, causing it to get worse.
+   129  PATIENT  Mm-hmm.
+   130  PATIENT  Mm-hmm.
+   131  DOCTOR   Did you say you checked your temperature already?
+   132  PATIENT  Yes, I checked, I have fever .
+   133  DOCTOR   Was it normal?
+   134  PATIENT  Yeah, yeah.
+   135  DOCTOR   What was your temperature?
+   136  PATIENT  Uh, thirty seven, yeah.
+   137  DOCTOR   OK, that's fine.
+   138  DOCTOR   Um, have you got an asthma inhaler at home?
+   139  PATIENT  Yeah.
+   140  DOCTOR   OK.
+   141  DOCTOR   So what I would suggest is you take it more regularly than you are doing at the moment.
+   142  DOCTOR   Have you got, um, a spacer at home?
+   143  PATIENT  Mm-hmm.
+   144  PATIENT  Um, do you want to show me how to do it or somehow?
+   145  DOCTOR   Um, do you have a spacer at home?
+   146  PATIENT  No.
+   147  DOCTOR   OK. Um, what I can do is, I can prescribe you a peak flow meter so we can check your breathing level and a spacer to use your inhaler a bit more efficiently, which the pharmacist can show you how you use that when you pick it up.
+   148  PATIENT  Yeah, sure.
+   149  DOCTOR   Um, and if you increase it so you're taking it two to four puffs, like, every four hours?
+   150  PATIENT  Mm-hmm.
+   151  DOCTOR   Initially, um, if you get a high temperature or your wheezing is getting worse, you need to call us back straightaway so we can just advise you further with that.
+   152  PATIENT  OK.
+   153  DOCTOR   And it will be a good idea when you're feeling better if we can arrange just a review, just to see how your asthma is, because we may need to start some other medication for you.
+   154  PATIENT  OK, sounds good, yeah.
+>  155  DOCTOR   You could arrange a review in a week or so, um, but, but before that and if you're, if you're feeling worse.
+   156  PATIENT  In a week, right?
+   157  PATIENT  OK.
+>  158  DOCTOR   OK, and the other thing to do would be to take a regular antihistamine.
+   159  PATIENT  Mm-hmm.
+   160  DOCTOR   Which you can get from the pharmacy, I can put a on your notes about what to take.
+   161  PATIENT  Yeah.
+   162  PATIENT  Yeah, they'll be helpful.
+   163  DOCTOR   And then if you, when you get the peak flow meter, if you can take, the pharmacist can show you how to use it, and if you can record a value first thing when you wake up.
+   164  PATIENT  Mm-hmm.
+   165  DOCTOR   And in the evening over the next week, and then we can discuss that over the phone when we look at the figures and see whether you need to go on another inhaler as well.
+   166  PATIENT  Oh, awesome, thank you.
+   167  DOCTOR   Have you got any questions?
+   168  PATIENT  Um, no, that's fine, yeah, thank you very much.
+   169  DOCTOR   Thanks a lot, bye.
+
+Reference orders: 2
+
+1. arrange a review in a week
+   type:   followup
+   reason: (not stated)
+   lines:  155
+
+2. antihistamine
+   type:   medication
+   reason: flare up of your asthma
+   lines:  127, 158

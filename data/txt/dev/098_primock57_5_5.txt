@@ -1,0 +1,160 @@
+Conversation 98 of 100 in dev (primock57_5_5)
+
+     1  DOCTOR   Hi there, I'm Doctor Smith from Babylon.
+     2  DOCTOR   Hi.
+     3  DOCTOR   Can you just confirm your name, date of birth and your address, please?
+     4  PATIENT  Yes.
+     5  PATIENT  Italy.
+     6  PATIENT  And,
+     7  DOCTOR   I see, sounds a bit .
+     8  DOCTOR   Um.
+     9  DOCTOR   Are you in a private place so you can have a consultation today?
+    10  PATIENT  Sorry?
+    11  DOCTOR   Are you in a private place so you can have a consultation today?
+    12  PATIENT  Uh, yes.
+    13  DOCTOR   What can I do for you?
+    14  PATIENT  So, I have had a pain in my lower tummy the last two days.
+    15  PATIENT  I feel kind of hot and sweaty.
+    16  DOCTOR   OK. And any pain like this in the past?
+    17  PATIENT  Uh, not yet, no.
+    18  DOCTOR   OK, can you just describe to me whereabouts it is?
+    19  PATIENT  Um, so, I don't, what, sorry?
+    20  DOCTOR   Can you describe to me whereabouts the pain is?
+    21  DOCTOR   Is it, is it.
+    22  PATIENT  So it's my lower tummy.
+    23  DOCTOR   Yeah.
+    24  DOCTOR   Is it in the middle or to one side?
+    25  PATIENT  Uh, not, um, with a needle.
+    26  DOCTOR   In the middle, OK. And any other symptoms along that, with that?
+    27  DOCTOR   Have you had any nausea or any vomiting?
+    28  PATIENT  Uh, no.
+    29  PATIENT  I'm just a bit nausea but no vomiting.
+    30  DOCTOR   OK. Any change in your bowel habit recently, or any diarrhoea?
+    31  DOCTOR   Constipation?
+    32  PATIENT  Uh, I had been constipated in, like, in the last, um, last week, but now it's fine.
+    33  PATIENT  And, yeah, like
+    34  DOCTOR   to the toilet?
+    35  PATIENT  Sorry?
+    36  DOCTOR   When did you last go to the toilet?
+    37  PATIENT  Uh, like two hours ago.
+    38  DOCTOR   And was it normal?
+    39  PATIENT  Yeah.
+    40  DOCTOR   Any blood in the stool?
+    41  PATIENT  Um, so there was some, like, slight, uh, blood in the urine, but, like, it was a little bit pink but.
+    42  DOCTOR   OK. And has this ever happened in the past before?
+    43  PATIENT  Um, no.
+    44  DOCTOR   Right.
+    45  DOCTOR   Any pain when you pass water?
+    46  PATIENT  Uh, no, that's fine.
+    47  DOCTOR   Are you having to go more often than normal?
+    48  PATIENT  Uh, yeah, a little bit, but I wasn't drinking a lot in these days.
+    49  DOCTOR   Are you more thirsty than normal?
+    50  PATIENT  Uh, yeah.
+    51  DOCTOR   And you said you felt hot and cold.
+    52  DOCTOR   Have you measured your temperature?
+    53  PATIENT  Uh, yes, I measured it but it's fine, like, around thirty seven.
+    54  DOCTOR   What was it?
+    55  DOCTOR   Thirty seven.
+    56  DOCTOR   Have you measured it at any other time when it's been raised?
+    57  PATIENT  Yeah.
+    58  PATIENT  Sorry?
+    59  DOCTOR   Have you measured it at any other time when it's been raised?
+    60  PATIENT  Um, no, no, I just measured, like, one hour ago.
+    61  DOCTOR   OK, that's fine.
+    62  DOCTOR   And, are you getting any pain higher up in your stomach?
+    63  DOCTOR   Any acid coming up into your throat or anything like that?
+    64  PATIENT  No, no, but like just a bit of nausea but not vomiting.
+    65  DOCTOR   OK. And any other discharge below?
+    66  PATIENT  Uh, no.
+    67  DOCTOR   OK. Um, and have you been abroad recently?
+    68  PATIENT  Um, no, no.
+    69  DOCTOR   No.
+    70  DOCTOR   And no similar problems to this before?
+    71  PATIENT  No.
+    72  DOCTOR   Have you had any other medical problems in the past?
+    73  PATIENT  Um, no, no, nothing sore.
+    74  PATIENT  I mean, depends what, like, normal stuff like cold, flu.
+    75  DOCTOR   OK, nothing significant.
+    76  DOCTOR   Any allergies to medications?
+    77  PATIENT  Uh, yes, amoxycillin.
+    78  DOCTOR   OK. Do you take any regular medications?
+    79  PATIENT  Uh, no.
+    80  DOCTOR   Any over the counter medications?
+    81  PATIENT  No.
+    82  PATIENT  I have had the just, the, uh, internal uh, contraceptive implant, but like, for one year, now, no more.
+    83  DOCTOR   OK. Um, and do you have regular periods?
+    84  PATIENT  Uh, yeah.
+    85  DOCTOR   Any bleeding in between periods or after intercourse?
+    86  PATIENT  Um, no, no, no.
+    87  DOCTOR   OK.
+    88  PATIENT  Just like
+    89  DOCTOR   Right.
+    90  DOCTOR   Um, and you haven't felt shivery or sweaty?
+    91  DOCTOR   You said you had felt a bit sweaty.
+    92  PATIENT  Yeah.
+    93  PATIENT  , yeah.
+    94  DOCTOR   OK. And any, any back pain or strong smell to the urine?
+    95  PATIENT  Uh, no back pain.
+    96  PATIENT  No, I typically don't suffer from back pain, so, no.
+    97  DOCTOR   Right, OK.
+    98  DOCTOR   Anyone in your family had any medical problems before?
+    99  PATIENT  Uh, so, actually my mom had the breast cancer.
+   100  PATIENT  Uh, but, again, not so important.
+   101  PATIENT  I mean, just, like, the beginning it was , uh, cured in time.
+   102  DOCTOR   OK.
+   103  DOCTOR   OK. And who do you live with at home?
+   104  PATIENT  Um, sorry?
+   105  DOCTOR   Who do you live with at home?
+   106  PATIENT  Uh, with my parents.
+   107  DOCTOR   And, do you smoke or drink alcohol regularly?
+   108  PATIENT  Uh, yes.
+   109  DOCTOR   How much in a normal week?
+   110  PATIENT  Uh, so, I don't smoke.
+   111  PATIENT  I drink, I .
+   112  PATIENT  Four times per week.
+   113  DOCTOR   And how much?
+   114  PATIENT  Uh, yeah, a beer like, per time, let's say.
+   115  PATIENT  .
+   116  DOCTOR   What per time?
+   117  PATIENT  Uh, let's say a beer.
+   118  DOCTOR   OK.
+   119  PATIENT  Four times a week on average, yeah.
+>  120  DOCTOR   Right, OK. Um, so, it, it may be possible that you might be having an infection in the urine.
+   121  PATIENT  Uh-huh.
+   122  DOCTOR   If you feel like you're, you're going, you're having a little bit of difficulty when you're passing urine.
+   123  PATIENT  Yeah.
+>  124  DOCTOR   Um, it might be worth taking a three day course of antibiotics.
+   125  DOCTOR   To clear that.
+   126  DOCTOR   Um, but, if the pain is getting worse, or you have a high temperature or back pain or develop any new symptoms, we feel like it's not getting better, then, um, we should speak to you again, because we might need to see you face-to-face for an examination.
+   127  PATIENT  Uh-huh.
+   128  PATIENT  Uh-huh, OK.
+   129  DOCTOR   Um, have you allocated a pharmacy with Babylon?
+   130  PATIENT  Uh, yes.
+   131  DOCTOR   OK.
+   132  DOCTOR   So, are you happy to take a course of antibiotics, if I send it through to the pharmacy?
+   133  PATIENT  Uh, yeah, that's fine.
+   134  PATIENT  If it helps, yeah.
+   135  PATIENT  OK.
+   136  DOCTOR   OK, so I can do that for you.
+>  137  DOCTOR   Start taking them as soon as you get them, it's just twice a day for three days.
+   138  DOCTOR   Um, if your pain's getting worse,
+   139  PATIENT  OK.
+   140  DOCTOR   um, or you've got new symptoms, just contact us straightaway, or if you're getting a recurrence of the same problem again.
+   141  PATIENT  Uh-huh, OK. Sure.
+   142  PATIENT  OK.
+   143  DOCTOR   OK?
+   144  DOCTOR   Alright then, have you got any other questions?
+   145  PATIENT  Uh, no, that's fine.
+   146  PATIENT  Yeah.
+   147  PATIENT  Thank you.
+   148  PATIENT  Thank you.
+   149  PATIENT  Bye.
+   150  DOCTOR   OK, thanks a lot.
+   151  DOCTOR   Bye.
+
+Reference orders: 1
+
+1. three day antibiotics twice a day
+   type:   medication
+   reason: may be possible that you might be having an infection in the urine.
+   lines:  120, 124, 137

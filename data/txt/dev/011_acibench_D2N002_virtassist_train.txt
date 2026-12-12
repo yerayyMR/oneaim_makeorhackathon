@@ -1,0 +1,169 @@
+Conversation 11 of 100 in dev (acibench_D2N002_virtassist_train)
+
+     1  DOCTOR   hi , andrew , how are you ?
+     2  PATIENT  hi .
+     3  PATIENT  good to see you .
+     4  DOCTOR   it's good to see you as well .
+     5  DOCTOR   so i know that the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  PATIENT  sure .
+     8  DOCTOR   okay ?
+>    9  DOCTOR   so , andrew is a 62-year-old male with a past medical history significant for a kidney transplant , hypothyroidism , and arthritis , who presents today with complaints of joint pain .
+    10  DOCTOR   andrew , what's going on with your joint ?
+    11  DOCTOR   what happened ?
+    12  PATIENT  uh , so , over the the weekend , we've been moving boxes up and down our basements stairs , and by the end of the day my knees were just killing me .
+    13  DOCTOR   okay .
+    14  DOCTOR   is , is one knee worse than the other ?
+    15  PATIENT  equally painful .
+    16  DOCTOR   okay .
+    17  PATIENT  both of them .
+    18  DOCTOR   and did you , did you injure one of them ?
+    19  PATIENT  um , uh , i've had some knee problems in the past but i think it was just the repetition and the weight of the boxes .
+    20  DOCTOR   okay .
+    21  DOCTOR   all right .
+    22  DOCTOR   and , and what have you taken for the pain ?
+    23  PATIENT  a little tylenol .
+    24  PATIENT  i iced them for a bit .
+    25  PATIENT  nothing really seemed to help , though .
+    26  DOCTOR   okay .
+    27  DOCTOR   all right .
+    28  DOCTOR   um , and does it prevent you from doing , like , your activities of daily living , like walking and exercising and things like that ?
+    29  PATIENT  uh , saturday night it actually kept me up for a bit .
+    30  PATIENT  they were pretty sore .
+    31  DOCTOR   mm-hmm .
+    32  DOCTOR   okay .
+    33  DOCTOR   and any other symptoms like fever or chills ?
+    34  PATIENT  no .
+    35  DOCTOR   joint pain ... i mean , like muscle aches ?
+    36  PATIENT  no .
+    37  DOCTOR   nausea , vomiting , diarrhea ?
+    38  PATIENT  no .
+    39  DOCTOR   anything like that ?
+    40  PATIENT  no .
+    41  DOCTOR   okay .
+    42  DOCTOR   all right .
+    43  DOCTOR   now , i know that you've had the kidney transplant a few years ago for some polycystic kidneys .
+    44  PATIENT  mm-hmm .
+    45  DOCTOR   um , how are you doing with that ?
+    46  DOCTOR   i know that you told dr. gutierrez-
+    47  PATIENT  mm .
+    48  DOCTOR   .
+    49  DOCTOR   a couple of weeks ago .
+    50  PATIENT  yes .
+    51  DOCTOR   everything's okay ?
+    52  PATIENT  so far , so good .
+    53  DOCTOR   all right .
+    54  DOCTOR   and you're taking your immunosuppressive medications ?
+    55  PATIENT  yes , i am .
+    56  DOCTOR   okay .
+    57  DOCTOR   all right .
+    58  DOCTOR   um , and did they have anything to say ?
+    59  DOCTOR   i have n't gotten any reports from them , so ...
+    60  PATIENT  no , n- nothing out of the ordinary , from what they reported .
+    61  DOCTOR   okay .
+    62  DOCTOR   all right .
+    63  DOCTOR   um , and in terms of your hyperthyroidism , how are you doing with the synthroid ?
+    64  DOCTOR   are you doing okay ?
+    65  PATIENT  uh , yes , i am .
+    66  DOCTOR   you're taking it regularly ?
+    67  PATIENT  on the clock , yes .
+    68  DOCTOR   yes .
+    69  DOCTOR   okay .
+    70  DOCTOR   and any fatigue ?
+    71  DOCTOR   weight gain ?
+    72  DOCTOR   anything like that that you've noticed ?
+    73  PATIENT  no , nothing out of the ordinary .
+    74  DOCTOR   okay .
+    75  DOCTOR   and just in general , you know , i know that we've kind of battled with your arthritis .
+    76  PATIENT  mm-hmm .
+    77  DOCTOR   you know , it's hard because you ca n't take certain medications 'cause of your kidney transplant .
+    78  PATIENT  sure .
+    79  DOCTOR   so other than your knees , any other joint pain or anything like that ?
+    80  PATIENT  every once in a while , my elbow , but nothing , nothing out of the ordinary .
+    81  DOCTOR   okay .
+    82  DOCTOR   all right .
+    83  DOCTOR   now i know the nurse did a review of systems sheet when you checked in .
+    84  DOCTOR   any other symptoms i might have missed ?
+    85  PATIENT  no .
+    86  DOCTOR   no headaches ?
+    87  PATIENT  no headaches .
+    88  DOCTOR   anything like that w- ... okay .
+    89  DOCTOR   all right .
+    90  DOCTOR   well , i wan na go ahead and do a quick physical exam , all right ?
+    91  DOCTOR   hey , dragon , show me the vital signs .
+    92  DOCTOR   so here in the office , your vital signs look good .
+    93  DOCTOR   you do n't have a fever , which is good .
+    94  PATIENT  mm-hmm .
+    95  DOCTOR   your heart rate and your , uh , blood pressure look fine .
+    96  DOCTOR   i'm just gon na check some things out , and i'll let you know what i find , okay ?
+    97  PATIENT  perfect .
+    98  DOCTOR   all right .
+    99  DOCTOR   does that hurt ?
+   100  PATIENT  a little bit .
+   101  PATIENT  that's tender .
+   102  DOCTOR   okay , so on physical examination , on your heart exam , i do appreciate a little two out of six systolic ejection murmur-
+   103  PATIENT  mm-hmm .
+   104  DOCTOR   .
+   105  DOCTOR   which we've heard in the past .
+   106  DOCTOR   okay , so that seems stable .
+>  107  DOCTOR   on your knee exam , there is some edema and some erythema of your right knee , but your left knee looks fine , okay ?
+   108  DOCTOR   um , you do have some pain to palpation of the right knee and some decreased range of motion , um , on exam , okay ?
+   109  DOCTOR   so what does that mean ?
+   110  DOCTOR   so we'll go ahead and we'll see if we can take a look at some of these things .
+   111  DOCTOR   i know that they did an x-ray before you came in , okay ?
+   112  PATIENT  mm-hmm .
+   113  DOCTOR   so let's take a look at that .
+   114  PATIENT  sure .
+   115  DOCTOR   hey , dragon , show me the right knee x-ray .
+   116  DOCTOR   so here's the r- here's your right knee x-ray .
+   117  DOCTOR   this basically shows that there's good bony alignment .
+   118  DOCTOR   there's no acute fracture , which is not surprising , based on the history .
+   119  PATIENT  mm-hmm .
+   120  DOCTOR   okay ?
+   121  DOCTOR   hey , dragon , show me the labs .
+   122  DOCTOR   and here , looking at your lab results , you know , your white blood cell count is not elevated , which is good .
+   123  DOCTOR   you know , we get concerned about that in somebody who's immunocompromised .
+   124  PATIENT  mm-hmm .
+   125  DOCTOR   and it looks like your kidney function is also very good .
+   126  DOCTOR   so i'm , i'm very happy about that .
+   127  PATIENT  yeah .
+   128  DOCTOR   okay ?
+   129  DOCTOR   so i just wan na go over a little bit about my assessment and my plan for you .
+   130  PATIENT  mm-hmm .
+>  131  DOCTOR   so for your knee pain , i think that this is an acute exacerbation of your arthritis , okay ?
+>  132  DOCTOR   so i wan na go ahead and if ... and prescribe some ultram 50 milligrams every six hours as needed .
+   133  PATIENT  okay .
+   134  DOCTOR   okay ?
+>  135  DOCTOR   i also wan na go ahead and just order an autoimmune panel , okay ?
+   136  DOCTOR   hey , dragon , order an autoimmune panel .
+   137  DOCTOR   and you know , i , i want , i want you to just take it easy for right now , and if your symptoms continue , we'll talk about further imaging and possibly referral to physical therapy , okay ?
+   138  PATIENT  you got it .
+>  139  DOCTOR   for your second problem , your hypothyroidism , i wan na go ahead and continue you on this ... on the synthroid , and i wan na go ahead and order some thyroid labs , okay ?
+   140  PATIENT  sure .
+>  141  DOCTOR   hey , dragon , order a thyroid panel .
+   142  DOCTOR   and then for your last problem , the arthritis , you know , we just kinda talked about that .
+   143  DOCTOR   you know , it's gon na be a struggle for you because again , you ca n't take some of those anti-inflammatory medications because of your kidney transplant , so ...
+   144  PATIENT  mm-hmm .
+   145  DOCTOR   you know , let's see how we do over the next couple weeks , and again , we'll refer you to physical therapy if we need to , okay ?
+   146  PATIENT  you got it .
+   147  DOCTOR   you have any questions ?
+   148  PATIENT  not at this point .
+   149  DOCTOR   okay .
+   150  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 3
+
+1. thyroid panel
+   type:   lab
+   reason: hypothyroidism
+   lines:  139, 141
+
+2. ultram 50 milligrams every six hours as needed
+   type:   medication
+   reason: right knee acute exacerbation of your arthritis
+   lines:  107, 131, 132
+
+3. autoimmune panel
+   type:   lab
+   reason: kidney transplant
+   lines:  9, 135

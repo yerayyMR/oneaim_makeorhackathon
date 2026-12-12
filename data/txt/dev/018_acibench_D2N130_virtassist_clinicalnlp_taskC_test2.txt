@@ -1,0 +1,153 @@
+Conversation 18 of 100 in dev (acibench_D2N130_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   hi , anna , how are you ?
+     2  PATIENT  i'm doing okay .
+     3  PATIENT  how are you ?
+     4  DOCTOR   i'm doing well .
+     5  DOCTOR   uh , so i know the nurse told you a little bit about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  PATIENT  okay .
+     8  DOCTOR   all right .
+     9  DOCTOR   so , uh , anna is a 26-year-old female with a past medical history , significant for epilepsy , depression , and , uh , peptic ulcer disease , who presents with , uh , some joint pain .
+    10  DOCTOR   so , anna , what's going on with your , uh , what's going on with your joints ?
+    11  PATIENT  so , um , it's my left elbow that's really been bothering me .
+    12  PATIENT  uh , i sit at my desk a lot for work , and type , and i stay in this motion specifically all day .
+    13  PATIENT  and then after , um , work , it's really hard for me to , uh , open and , and close my , my elbow here , my left elbow , and it's been just really stiff and , and hurts .
+    14  DOCTOR   okay .
+    15  DOCTOR   have you noticed any swelling there on the-
+    16  PATIENT  yeah , i have .
+    17  DOCTOR   okay , and is it right here on the , on the tip ?
+    18  PATIENT  yep , it is .
+    19  DOCTOR   okay , and are you right or left-handed ?
+    20  PATIENT  i am right-handed .
+    21  DOCTOR   okay , so it's your non-dominant hand ?
+    22  PATIENT  yeah , which is good .
+    23  DOCTOR   yeah .
+    24  PATIENT  so , i can still write , which is great , but typing is , is difficult .
+    25  DOCTOR   okay , and any numbing or tingling in your hands at all ?
+    26  PATIENT  no , i have n't felt numbing or tingling .
+    27  DOCTOR   and any weakness in your arm ?
+    28  PATIENT  a little bit of weakness , uh , but nothing too significant .
+    29  DOCTOR   okay , and ... and how about ..
+    30  DOCTOR   and how about , um , any fever or chills ?
+    31  PATIENT  no fever or chills .
+    32  DOCTOR   okay .
+    33  DOCTOR   all right , well , let's talk a little bit about your epilepsy , okay ?
+    34  PATIENT  okay .
+    35  DOCTOR   um , have you had any recent seizures ?
+    36  PATIENT  uh , no , i have n't .
+    37  PATIENT  i think my last seizure was a year ago .
+    38  DOCTOR   okay , good .
+    39  PATIENT  yeah .
+    40  DOCTOR   and you're still taking the keppra ?
+    41  PATIENT  yes , i am .
+    42  DOCTOR   okay , great .
+    43  DOCTOR   and then , tell me a little about your depression .
+    44  DOCTOR   how're you doing with that ?
+    45  DOCTOR   i know that you went into therapy last year , and you tried to avoid medication since you're already on the keppra .
+    46  DOCTOR   how's that doing ?
+    47  PATIENT  uh , therapy , therapy's been good .
+    48  PATIENT  it , it has definitely helped .
+    49  PATIENT  uh , i still feel a little down , uh , and , and stressed .
+    50  DOCTOR   okay .
+    51  DOCTOR   all right , but no , no feelings of wanting to hurt yourself or somebody else ?
+    52  PATIENT  no , nothing like that .
+    53  DOCTOR   okay .
+    54  DOCTOR   all right .
+    55  DOCTOR   and then , how are you doing with your , with your ulcer ?
+    56  DOCTOR   i know that you , you know , you had so much stress a year ago and , you know , you were having some issues there .
+    57  DOCTOR   we did the endoscopy-
+    58  PATIENT  mm-hmm .
+    59  DOCTOR   .
+    60  DOCTOR   and they showed that .
+    61  DOCTOR   so , how are you doing with that ?
+    62  PATIENT  i'm doing , i'm doing better .
+    63  PATIENT  i have n't had any , um , issues with that , um , since we did the procedure , and everything's been good .
+    64  DOCTOR   okay , well great .
+    65  DOCTOR   let's go ahead and ... i'm gon na go ahead with , um ... and , you know , i know that the nurse did a review of systems sheet on you when you came in , and i know that you were endorsing that left elbow pain .
+    66  PATIENT  mm-hmm .
+    67  DOCTOR   any other symptoms , you know , chest pain , shortness of breath , abdominal pain , nausea or vomiting ?
+    68  PATIENT  no , nothing like that .
+    69  PATIENT  i have a little bit of nasal , nasal congestion from allergies , uh , but that's it .
+    70  DOCTOR   okay , so you're endorsing some nasal congestion ?
+    71  PATIENT  yeah .
+    72  DOCTOR   okay .
+    73  DOCTOR   all right , well , let's go ahead to a physical exam , okay ?
+    74  PATIENT  okay .
+    75  DOCTOR   hey , dragon , show me the vital signs .
+    76  DOCTOR   good , here in the office , everything looks great with your vital signs .
+    77  DOCTOR   i think that's great , so i'm just gon na take a listen to your heart and your lungs , and take a look at your elbow and , and we'll go from there , okay ?
+    78  PATIENT  okay .
+    79  DOCTOR   all right , so , so on physical examination of your left elbow , you do have some erythema and edema of your left elbow .
+    80  DOCTOR   does it hurt when i touch ?
+    81  PATIENT  yeah , it does .
+    82  DOCTOR   okay , he ... she has some pain to palpation of the olecranon .
+    83  DOCTOR   of the left olecra- olecranon , and it is warm to palpation .
+    84  DOCTOR   um , can you straighten your elbow for me ?
+    85  PATIENT  yeah , it , it hurts , and it's , uh , it's a bit stiff .
+    86  DOCTOR   okay , so she has pain with flexion and extension of the left elbow .
+    87  DOCTOR   there's a palpable right ... or s- ... palpable left radial pulse .
+    88  DOCTOR   okay , um , so let's go over ... i just wan na take a look at some of your results , okay ?
+    89  PATIENT  okay .
+    90  DOCTOR   hey , dragon , show me the left elbow x-ray .
+    91  DOCTOR   hey , dragon , show me the elbow x-ray .
+    92  DOCTOR   hey , dragon , show me the left arm x-ray .
+    93  DOCTOR   okay , so , in reviewing the results of your left arm x-ray , there's no evidence of any elbow fracture , which is not surprising , okay ?
+    94  DOCTOR   hey , dragon , show me the endoscopy results .
+    95  DOCTOR   hey , dragon , show me the endoscopy .
+    96  DOCTOR   okay , well , your recent endoscopy showed that you ... hey , dragon , show me the endoscope .
+    97  DOCTOR   all right , so here it looks like , you know ... your endoscopy results look like you had an episode of gastritis .
+    98  DOCTOR   that's for your , your peptic ulcer disease , and so everything , you know ... you took your , your protonix , and i think everything resolved at that point , okay .
+    99  PATIENT  okay .
+   100  DOCTOR   so , let's talk a little bit about my assessment and my plan for you .
+>  101  DOCTOR   so for your first problem , this left elbow pain , you know , i think you have olecranon bursitis , and we're just gon na , you know , have you , you know , get a little pillow for your elbow there .
+   102  DOCTOR   it's just caused by repetitive trauma .
+   103  PATIENT  mm-hmm .
+   104  DOCTOR   so , maybe you're slamming your elbow down a little bit on the desk , so just get a little rest there-
+   105  PATIENT  yeah .
+   106  DOCTOR   .
+>  107  DOCTOR   and we'll give you some melo- meloxicam , 15 mg , once a day .
+   108  DOCTOR   you can ice the area , okay ?
+>  109  DOCTOR   um , for your next problem , the epilepsy , sounds like you're doing really well .
+>  110  DOCTOR   i would go ahead and continue with the keppra , 500 mg , twice a day .
+   111  DOCTOR   do you need a refill of that ?
+   112  PATIENT  yes , i do .
+   113  DOCTOR   hey , dragon , order a refill of keppra , 500 mg , twice daily .
+>  114  DOCTOR   for your third problem , the depression , it sounds like you're doing well with the therapy and , if you want , we can talk about medical treatment options .
+   115  PATIENT  yeah , i think that would be great .
+>  116  DOCTOR   okay , well , let's go ahead and we'll start you on some lexapro , 10 mg , once a day , and we'll see how you do on that , okay ?
+   117  PATIENT  okay .
+   118  DOCTOR   all right , and then , for your last problem , the peptic ulcer disease , um , i want you to continue on the protonix , 40 mg , once a day before meals , okay ?
+   119  PATIENT  okay .
+   120  DOCTOR   do you have any questions ?
+   121  PATIENT  no , i do n't .
+   122  DOCTOR   okay .
+   123  DOCTOR   all right .
+>  124  DOCTOR   well , the nurse will come in soon and see you , okay , and i'll , i'll see you in a couple of weeks .
+   125  PATIENT  okay .
+   126  DOCTOR   all right , take care .
+   127  DOCTOR   bye .
+   128  PATIENT  bye .
+   129  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 4
+
+1. mg once a day lexapro 10
+   type:   medication
+   reason: depression
+   lines:  107, 114, 116
+
+2. see you couple of weeks
+   type:   followup
+   reason: (not stated)
+   lines:  124
+
+3. meloxicam 15 mg once a day
+   type:   medication
+   reason: olecranon bursitis
+   lines:  101, 107
+
+4. 15 keppra 500 twice a day
+   type:   medication
+   reason: epilepsy
+   lines:  107, 109, 110

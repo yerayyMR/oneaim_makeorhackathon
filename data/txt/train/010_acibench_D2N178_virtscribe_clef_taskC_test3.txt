@@ -1,0 +1,234 @@
+Conversation 10 of 63 in train (acibench_D2N178_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   okay .
+     2  DOCTOR   maria martin , date of birth 03/05/1946 , has been informed and consents to have this visit recorded .
+     3  DOCTOR   the patient is here for follow-up .
+     4  DOCTOR   hi , maria .
+     5  DOCTOR   how have you been doing ?
+     6  PATIENT  same i guess .
+     7  PATIENT  pretty good .
+     8  DOCTOR   okay , so you got my letter last time on the results .
+     9  DOCTOR   your sugars are not very well controlled .
+    10  PATIENT  yeah , i got them .
+    11  DOCTOR   okay .
+>   12  DOCTOR   so did you increase your glimepiride ?
+    13  PATIENT  did i increase it ?
+    14  DOCTOR   yeah .
+    15  PATIENT  i'm still taking the two milligrams .
+    16  DOCTOR   yeah .
+>   17  DOCTOR   so we want you to , as the letter said , from the last time , when your a1c was 9.9 , we wanted you to increase it to four milligrams twice a day , so let's start that .
+    18  PATIENT  okay , sure .
+    19  PATIENT  so you want me to take two of the pills , now twice a day ?
+    20  DOCTOR   yes .
+    21  DOCTOR   uh , how much of it do you have ?
+    22  PATIENT  well , i just filled it .
+    23  DOCTOR   okay , good .
+    24  DOCTOR   so yeah , you can take two of them twice a day , of what you have .
+    25  DOCTOR   the new prescription will be for four milligrams twice a day .
+    26  PATIENT  okay .
+    27  DOCTOR   great .
+    28  DOCTOR   and are you trying to eat healthier : less sugars , less carbohydrates ?
+    29  PATIENT  uh , well ...
+    30  DOCTOR   not really ?
+    31  PATIENT  .
+    32  PATIENT  well , i have n't had any pasta ; i just do n't really like it , so we do n't have any in the house .
+    33  PATIENT  we do n't often have bread , and if we do , we buy wheat bread .
+    34  DOCTOR   okay .
+    35  DOCTOR   but even the wheat bread , try to cut down on the number of slices you eat per day .
+    36  PATIENT  i just usually have two in the morning .
+    37  PATIENT  i do n't care for sandwiches much ; maybe peanut butter sandwiches once in a while .
+    38  DOCTOR   yeah .
+    39  PATIENT  i hardly drink , drink any sodas .
+    40  DOCTOR   well , that's great .
+    41  PATIENT  i drink club soda .
+    42  DOCTOR   okay .
+    43  PATIENT  seltzer water , that's what i prefer , so that's my water .
+    44  PATIENT  i do n't drink regular water .
+    45  DOCTOR   okay , that's fine .
+    46  DOCTOR   how about your eye exams ?
+    47  DOCTOR   are they up-to-date ?
+    48  PATIENT  yep .
+    49  PATIENT  i just got new glasses .
+    50  DOCTOR   okay .
+    51  DOCTOR   who do you go see ?
+    52  PATIENT  i go to liberty road , the group up there .
+    53  DOCTOR   okay .
+    54  DOCTOR   the , um , the optimum optometrists , right ?
+    55  PATIENT  they keep changing doctors each time i go .
+    56  DOCTOR   a new doc each time ?
+    57  PATIENT  yeah .
+    58  PATIENT  i got a really nice one i used to see a year ago .
+    59  DOCTOR   was that dr. sanchez ?
+    60  PATIENT  yeah .
+    61  DOCTOR   okay .
+    62  DOCTOR   and you saw him not too long ago ?
+    63  PATIENT  yeah .
+    64  PATIENT  i just got my prescription from him .
+    65  PATIENT  well , see , i had the iodine for my eyes .
+    66  DOCTOR   cataracts , yep , okay .
+    67  PATIENT  so he did that and then i had to wait for a month to get healed up and then he wrote my prescription .
+    68  DOCTOR   perfect .
+    69  DOCTOR   and then you've got the high blood pressure .
+    70  PATIENT  yeah .
+    71  PATIENT  a couple of weeks ago , it was 116 on the dot .
+    72  DOCTOR   okay .
+    73  DOCTOR   well , we will recheck it .
+    74  DOCTOR   you're on a combination of medications .
+    75  DOCTOR   you are on the met- met- uh , metoprolol , 50 milligrams once a day , you're on the lisinopril with hydrochlorothiazide , at 20 , with 25 milligrams once a day , and you're on the amlodipine , 10 milligram once a day .
+    76  DOCTOR   are you taking all of those ?
+    77  PATIENT  well , yeah .
+    78  DOCTOR   perfect .
+    79  DOCTOR   and then you've got the high cholesterol and the vascular disease in your legs .
+    80  DOCTOR   you're on atorvastatin .
+    81  DOCTOR   are you tolerating it okay ?
+    82  PATIENT  yeah , but honestly , my feet feel like hell .
+    83  DOCTOR   yeah .
+    84  PATIENT  all the time , my legs are bugging me ; i ca n't do much walking .
+    85  DOCTOR   okay .
+    86  DOCTOR   yeah , the feet i think is what we call peripheral neuropathy .
+    87  PATIENT  also , i have the pain up to my hip .
+    88  DOCTOR   okay .
+    89  DOCTOR   you have pain in the hips and upper legs ?
+    90  PATIENT  yeah , all of it .
+    91  DOCTOR   okay .
+    92  DOCTOR   so those do seem relatively stable , right ?
+    93  DOCTOR   and are you trying to get the walking in ?
+    94  PATIENT  yeah .
+    95  DOCTOR   okay .
+    96  DOCTOR   and you are smoking still ?
+    97  PATIENT  yeah , still smoking .
+    98  DOCTOR   not ready to quit ?
+    99  PATIENT  no , not really .
+   100  DOCTOR   it's a bad combination .
+   101  PATIENT  i know .
+   102  PATIENT  i'll think about it .
+   103  DOCTOR   okay .
+   104  DOCTOR   now , let's do my review of systems .
+   105  DOCTOR   you're not having any headaches or dizziness ?
+   106  PATIENT  headaches or dizziness , no .
+   107  DOCTOR   okay .
+   108  PATIENT  nothing , feeling totally normal .
+   109  DOCTOR   good , good .
+   110  DOCTOR   and the vision is better with the cataract surgery ?
+   111  DOCTOR   that's been good ?
+   112  PATIENT  yeah .
+   113  PATIENT  not happy with this lens ; it's kinda funny .
+   114  PATIENT  the other one is good .
+   115  DOCTOR   hmm , sometimes they can go in and clean up the eye with laser , but we'll see what they say .
+   116  PATIENT  okay .
+   117  DOCTOR   okay .
+   118  DOCTOR   no shortness of breath or coughing ?
+   119  PATIENT  i've been coughing here lately because i've been congested .
+   120  DOCTOR   what does it look like when it comes up ?
+   121  PATIENT  it's relatively clear .
+   122  DOCTOR   no fever , chills , no shortness of breath ?
+   123  PATIENT  no .
+   124  DOCTOR   okay .
+   125  DOCTOR   no chest pains or pressure or tightness ?
+   126  PATIENT  no .
+   127  DOCTOR   nausea , vomiting , gi symptoms ?
+   128  PATIENT  no .
+   129  DOCTOR   okay .
+   130  DOCTOR   peeing okay ?
+   131  PATIENT  not good .
+   132  PATIENT  it's , you know , i'm old ; it takes me a little more time .
+   133  DOCTOR   slower stream but stable ?
+   134  PATIENT  yes , but i do pee ...
+   135  DOCTOR   okay .
+   136  PATIENT  .
+   137  PATIENT  several times per day .
+   138  DOCTOR   mm-hmm .
+   139  DOCTOR   how many times do you have to get up at night ?
+   140  PATIENT  not too bad , just once in a while .
+   141  DOCTOR   okay .
+   142  PATIENT  then i have to pee by morning .
+   143  PATIENT  i do tend to drink my drinks in the evening .
+   144  DOCTOR   okay .
+   145  DOCTOR   all right , let's have a look at you .
+   146  PATIENT  okay .
+   147  DOCTOR   physical exam : carotids are normal , pulse is no buits .
+   148  DOCTOR   heart exam : rhythm is regular , normal rate , s1 and s2 are crisp .
+   149  DOCTOR   i do not hear any murmurs today , okay .
+   150  DOCTOR   have you lean forward for me .
+   151  DOCTOR   take some deep breaths , in and out .
+   152  DOCTOR   okay , lungs are clear .
+   153  DOCTOR   i do n't hear any rasps or wheezing today .
+   154  PATIENT  my coughing got better this morning .
+   155  DOCTOR   you cleared out the lungs ?
+   156  DOCTOR   all right , let me take a look at your feet .
+   157  PATIENT  okay .
+   158  DOCTOR   okay .
+   159  DOCTOR   extremities are without edema .
+   160  DOCTOR   pulses are palpable on the dorsalis pedis posterial tibial .
+   161  DOCTOR   she has thickened nails .
+   162  PATIENT  yeah .
+   163  DOCTOR   yeah .
+   164  DOCTOR   mildly dry skin , no skin breakdown .
+   165  DOCTOR   l- let me know if you can feel this .
+   166  PATIENT  okay .
+   167  PATIENT  i closed my eyes .
+   168  PATIENT  yeah , yeah , okay .
+   169  DOCTOR   mildly decreased sensation in the tips of the first and second toes .
+   170  DOCTOR   okay , we're done with your exam .
+   171  PATIENT  okay .
+   172  DOCTOR   okay .
+   173  DOCTOR   so again , try to keep the feet moisturized .
+   174  PATIENT  yeah .
+   175  DOCTOR   you do have a little bit of periphe- peripheral neuropathy .
+   176  DOCTOR   um , there is a medication we can use if they get really bad , but you're already on so many medications .
+   177  PATIENT  my girl that i talk to and stuff , she uses on her feet ; she really likes it .
+   178  PATIENT  it's , like , a foot scrub or some type of cream .
+   179  PATIENT  i put it on when i think of it after the shower .
+   180  PATIENT  so i could get my own instead .
+   181  DOCTOR   that sounds good .
+>  182  DOCTOR   so for now , your sugars , we're gon na check your ... we're going to recheck your blood work today , but the sugars last time we checked , the a1c , your blood sugar average was above nine .
+   183  DOCTOR   i really want you to increase the glimepiride .
+   184  DOCTOR   so the ones you have at home , the two milligram , take two of them twice a day .
+   185  PATIENT  okay .
+   186  DOCTOR   okay .
+   187  DOCTOR   watch for low sugars , weak , shaky , sweaty .
+   188  DOCTOR   if that happens , let us know , and i do n't expect it to .
+   189  PATIENT  okay .
+   190  DOCTOR   okay .
+>  191  DOCTOR   the new prescription that i'm going to write is gon na be for the , uh , four milligram pill .
+   192  DOCTOR   so when you get the new one , just one pill twice a day .
+   193  DOCTOR   also , continue the metformin , okay ?
+   194  DOCTOR   blood pressure , when i rechecked it , i got 140 over 60 s- so the numbers at home are better , so we're gon na continue the combination of medications .
+>  195  DOCTOR   we'll check kidney function today .
+   196  DOCTOR   for your cholesterol though , you're on the high dose of atorvastatin or lipitor to protect the arteries , so we really wan na keep you on that .
+   197  PATIENT  yeah , no problem .
+   198  DOCTOR   i want you to quit smoking , but we've had this battle before .
+   199  PATIENT  yeah .
+   200  DOCTOR   hmm .
+   201  DOCTOR   and then , we will leave everything else the same .
+>  202  DOCTOR   we'll get the labs today and we'll see you back here in four months .
+   203  DOCTOR   sound good ?
+   204  PATIENT  okay .
+   205  DOCTOR   great .
+   206  DOCTOR   have a good day , ma'am .
+   207  DOCTOR   take care of yourself .
+   208  PATIENT  thank you .
+   209  PATIENT  you too .
+   210  DOCTOR   bye .
+
+Reference orders: 4
+
+1. glimepiride four milligrams twice a day pill
+   type:   medication
+   reason: a1c was 9.9
+   lines:  12, 17, 191
+
+2. blood today kidney function
+   type:   lab
+   reason: a1c was 9.9
+   lines:  17, 182, 195
+
+3. see you back in four months
+   type:   followup
+   reason: (not stated)
+   lines:  202
+
+4. blood today a1c
+   type:   lab
+   reason: a1c was 9.9
+   lines:  17, 182

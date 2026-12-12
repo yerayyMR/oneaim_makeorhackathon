@@ -1,0 +1,178 @@
+Conversation 62 of 100 in dev (primock57_4_5)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hello?
+     3  PATIENT  Hi, hi.
+     4  DOCTOR   Hi, can you hear me?
+     5  PATIENT  , I can hear you well.
+     6  DOCTOR   Hi, my name is Doctor Gohil.
+     7  DOCTOR   I'm one of the doctors that works at Babylon.
+     8  DOCTOR   Can I, can I check your name and date of birth, please?
+     9  PATIENT  Uh, hi doctor.
+    10  PATIENT  My name is.
+    11  PATIENT  Yes my, my name is uh, Roberto Mendoza.
+    12  PATIENT  And, uh, I'm, I was born on the first of January, of um, uh, nineteen ninety two.
+    13  DOCTOR   OK.
+    14  DOCTOR   OK, and are you in a space that's quiet and you're able to talk?
+    15  PATIENT  Ohh sorry, I um, of nineteen ninety, sorry I'm forty eight.
+    16  PATIENT  Sorry, I forgot that .
+    17  DOCTOR   So, you're forty eight, and are you able to talk at the moment?
+    18  PATIENT  Yeah, yeah.
+    19  DOCTOR   OK. Tell me, uh, it says here you have a , uh, you're having problems going to the toilet?
+    20  PATIENT  Yes, so I have uh, I have um.
+    21  PATIENT  I don't know how do you say it properly, in English.
+    22  PATIENT  Uh, I mean without sounding good, like diarrhoea, for, for, yeah.
+    23  PATIENT  So, it's lasting for like three days.
+    24  PATIENT  And, uh, yeah, I, I don't know, uh, I don't know, what could cause it.
+    25  PATIENT  I, uh, um.
+    26  DOCTOR   OK.
+    27  PATIENT  Uh, I have a bit of uh, pain, abdominal pain.
+    28  PATIENT  And I, had a bit of vomiting.
+    29  PATIENT  And uh, uh, yeah.
+    30  PATIENT  So this uh, kind of like uh, what is happening to me.
+    31  DOCTOR   OK. Tell me how you were three days ago, before this started.
+    32  DOCTOR   Did you have any medical problems?
+    33  PATIENT  Uh, so I have, I have, I have a, asthma, and I take some uh, some uh, um, inhaler.
+    34  DOCTOR   OK.
+    35  PATIENT  I don't know, uh, I take an inhaler, um.
+    36  PATIENT  and um.
+    37  PATIENT  uh, I have an allergy.
+    38  PATIENT  I have N, N, NK, NKDA allergy.
+    39  PATIENT  So, I don't know if it's because, uh, I don't know.
+    40  PATIENT  Could be the inhaler, or, yeah.
+    41  DOCTOR   OK.
+    42  DOCTOR   That's .
+    43  DOCTOR   And apart from asthma, do you have anything else?
+    44  PATIENT  Uh, I don't maybe it's work, because you know it's, this thing here in the stomach stuff.
+    45  PATIENT  I, I always have in the back of my head and my father.
+    46  PATIENT  Because he died about um, ten years ago of bowel cancer.
+    47  DOCTOR   Yep.
+    48  DOCTOR   OK?
+    49  PATIENT  So, yeah, this is kind of uh.
+    50  PATIENT  Uh, my, my worries.
+    51  PATIENT  I, I don't know .
+    52  DOCTOR   OK.
+    53  DOCTOR   So, you've, you've had the diarrhoea for three days, and now you're having pain and vomiting.
+    54  PATIENT  Yeah.
+    55  PATIENT  Yes, yes, .
+    56  DOCTOR   Was the diarrhoea been getting better or worse?
+    57  PATIENT  Uh, uh, I , I think it, it's not getting better or worse.
+    58  PATIENT  It's kind of like uh, uh, like, middle, like normal, like uh, it, it, it hasn't gone away, it hasn't worsened.
+    59  DOCTOR   OK.
+    60  DOCTOR   OK. And how often do you go to the toilet?
+    61  PATIENT  I go, I need to go, I, I can't go to work because I need to go like every.
+    62  PATIENT  I don't is this feeling like I go to the toilet, and then when I finish, I need to, I feel I need to go again.
+    63  DOCTOR   OK.
+    64  PATIENT  And, and uh, and, yeah.
+    65  PATIENT  So, I need to be like close to the toilet uh, all the time.
+    66  DOCTOR   That must be, that must be hard.
+    67  PATIENT  Yeah, yeah, it's.
+    68  DOCTOR   Have you had to drink more water than normal?
+    69  PATIENT  I don't know, maybe I'm not drinking enough water, yeah.
+    70  PATIENT  I drink uh, I think I, yeah I don't know.
+    71  PATIENT  I, I think I don't drink enough water.
+    72  DOCTOR   An important question, have you noticed any blood?
+    73  PATIENT  Uh, no, I haven't noticed any, any blood.
+    74  DOCTOR   And you mentioned tummy pain, can you tell me more about your tummy pain, like where it is, and if it goes anywhere?
+    75  PATIENT  So, , the pain is mainly uh, focus in, in the centre area of the abdomen, like under the belly, under the belly button.
+    76  PATIENT  And, uh, yeah, and sometimes I can hear my stomach, uh, like, it comes, uh, yeah.
+    77  DOCTOR   Yep.
+    78  DOCTOR   OK. You've been able to eat and drink?
+    79  PATIENT  Uh, yes, but, yes but I, I go to the toilet also often.
+    80  PATIENT  So I, I, I, yeah I try not to eat a lot because I, yeah I just, going to the toilet every, ten minute.
+    81  DOCTOR   Hmm.
+    82  DOCTOR   And you said the tummy pain's in the middle of your tummy.
+    83  DOCTOR   Does it go anywhere else?
+    84  PATIENT  No, no, just there, and it, it seems to be alleviate a bit, toilet, and maybe it's like trapped gas.
+    85  PATIENT  So, I don't know what it is, but.
+    86  DOCTOR   OK. And when was the last time you vomited?
+    87  PATIENT  I think it was this morning.
+    88  PATIENT  This morning, I, but the, the thing is like, because I'm not eating anything now.
+    89  PATIENT  So, I, I haven't vomited again.
+    90  DOCTOR   Did you have any breakfast?
+    91  PATIENT  Right, I don't know.
+    92  PATIENT  I didn't.
+    93  PATIENT  Uh, no sorry, yes I did actually, I did.
+    94  PATIENT  Pardon, I had some fruit, I had some fruit.
+    95  DOCTOR   OK. And , and you vomited that up, afterwards?
+    96  PATIENT  And afterwards, I didn't have anything, then I got a bit of nausea, and I vomited, and then, uh, yeah and that was it, and that was it.
+    97  PATIENT  And I have any today, and so now I'm, uh, I think I'm OK, but uh, yeah, and I don't, yeah.
+    98  DOCTOR   Did you notice any blood when you vomit?
+    99  PATIENT  Hmm.
+   100  PATIENT  I think I do, I think I do, but is uh, uh, no, no actually I can't say sorry, I'm sorry.
+   101  PATIENT  I, I, I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast.
+   102  PATIENT  So, so, yeah, it wasn't blood.
+   103  DOCTOR   OK. And, um, did you eat anything that you think might of been bad, or anything that could have caused the tummy pain?
+   104  PATIENT  Yeah, .
+   105  PATIENT  Uh, I, I don't know.
+   106  PATIENT  To be honest, sometimes I have, when I get a bit of anxiety, I, I use my inhaler.
+   107  PATIENT  And, but my inhaler kind of um, run out the one.
+   108  PATIENT  Because you know, I'm a foreigner, so I have uh, this brand, but I bought a new one here.
+   109  DOCTOR   Yeah.
+   110  DOCTOR   .
+   111  DOCTOR   OK.
+   112  PATIENT  And, uh, I don't know maybe this new one has cause it, this, this problem.
+   113  PATIENT  I don't know.
+   114  DOCTOR   OK.
+   115  DOCTOR   OK.
+   116  DOCTOR   It's very unlikely for an inhaler to cause tummy pain, like this.
+   117  DOCTOR   Normally, it's when you eat, um, bad food or food that has gone off, and you normally get symptoms like you have suggested.
+   118  DOCTOR   But just to double-check, have you noticed any problems with your breathing?
+   119  PATIENT  Mmm.
+   120  PATIENT  Uh-huh.
+   121  PATIENT  Um, uh, I, I always have problems with my breathing, because of the asthma like, .
+   122  PATIENT  When I, , I need to use my inhaler a little bit, but apart of the normal, I haven't, I haven't.
+   123  DOCTOR   OK.
+   124  DOCTOR   OK. And how about chest, have you noticed any chest pain?
+   125  PATIENT  , no, I haven't , I haven't noticed any chest pain.
+   126  DOCTOR   OK. And how about, um, walking and talking, are those all both OK?
+   127  PATIENT  Uh, walking and talking, uh, yes, yes.
+   128  PATIENT  Uh, I, I, but uh, but yeah I don't walk very far because uh, I, yeah I need to, I need to go to the toilet now and then.
+   129  PATIENT  So, I'm spending some time at home.
+   130  DOCTOR   Yep.
+   131  DOCTOR   And when you press on your tummy, does it cause any pain?
+   132  PATIENT  Ohh, it does a little bit.
+   133  DOCTOR   OK.
+   134  DOCTOR   Sorry, I was just writing some things down.
+   135  PATIENT  Sure.
+   136  DOCTOR   So, what it sounds like to me is that you might have eaten something bad, and it's causing your tummy pain.
+   137  DOCTOR   And it's , this is normally called gastroenteritis, so, an infection of the tummy.
+   138  PATIENT  OK.
+   139  PATIENT  Ohh, OK.
+   140  DOCTOR   Normally, when patients have this do some things.
+   141  DOCTOR   Number one is to drink lots of water and fluids, because you're losing lots at the moment.
+   142  DOCTOR   Number two is to make sure and look out for any fevers, so, if you start getting a temperature then you need .
+   143  PATIENT  Mmm, OK.
+   144  PATIENT  Uh-huh.
+   145  DOCTOR   And please stay home for the time being until you get slightly better.
+   146  PATIENT  OK. OK, I, yeah.
+   147  DOCTOR   And normally,
+   148  DOCTOR   Normally, things like antibiotics don't help, they make the situation worse.
+   149  PATIENT  OK.
+   150  PATIENT  I didn't, yeah, sorry I didn't.
+   151  PATIENT  No, I was saying I didn't have any, fever recently.
+   152  PATIENT  I, I was sweating a little bit the last four days, but I, I.
+   153  PATIENT  Not sure if, if I had bit of fever, but very, little or, or, I'm, I'm but I don't think so, I don't think.
+   154  PATIENT  I don't know maybe.
+   155  DOCTOR   So, that's.
+   156  DOCTOR   Go ahead.
+   157  DOCTOR   So, I think that's what we should do for the time being, if you feel you're getting much worse, than I would suggest you go and see your GP in real, in real life, in person, so they can loot at your belly.
+   158  PATIENT  OK.
+   159  PATIENT  OK, I will, yeah I will book then, book , I will wait a couple of days to see, or one more day, and then I will book, and then, yeah.
+   160  DOCTOR   Great!
+   161  DOCTOR   Cool!
+   162  DOCTOR   Do you have any more questions for me?
+   163  PATIENT  Uh, , no, that's uh, that's it.
+   164  PATIENT  I was maybe just concerned about my father's uh, medical history, that would uh, I could be at some kind of risk.
+   165  DOCTOR   Yes.
+   166  DOCTOR   So, the, the things that you've told me are most suggestive of an infection of your tummy and less likely to be something your father had, but if your things don't get worse, then that's something that we can look up from the GP.
+   167  PATIENT  OK.
+   168  PATIENT  OK, OK. Yeah, that sounds good, that sounds good.
+   169  PATIENT  OK.
+   170  PATIENT  Thank you very much doctor, for your time.
+   171  PATIENT  Bye bye.
+   172  DOCTOR   Does that sound OK?
+   173  DOCTOR   Thank you .
+   174  DOCTOR   Bye bye.
+
+Reference orders: 0

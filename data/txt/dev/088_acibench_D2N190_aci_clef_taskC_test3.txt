@@ -1,0 +1,150 @@
+Conversation 88 of 100 in dev (acibench_D2N190_aci_clef_taskC_test3)
+
+     1  PATIENT  and good morning hi beverly
+     2  DOCTOR   good morning
+     3  PATIENT  how do you see your last name
+     4  DOCTOR   howard
+     5  PATIENT  howard nice to meet you
+     6  DOCTOR   you too
+     7  PATIENT  what can i do for you today
+     8  DOCTOR   well i think i like fell off of my tandem bike with my partner and my knee has been hurting ever since and when did that happen
+     9  PATIENT  maybe like two weeks ago
+    10  DOCTOR   okay and which knee are we talking about
+    11  PATIENT  my right knee
+    12  DOCTOR   alright and tell me exactly what happened so we were like riding together and i think he said he saw a squirrel or something like that he's a little distractible and you know like he went down so i went down i hit it on the curb like it's really kinda it was sore i gave i i took some ibuprofen and i i like washed it out and put a band-aid on it but it's it's just been like kind of hurting everyday since then so i scheduled an appointment
+    13  PATIENT  okay is it getting better getting worse or just kinda lingering on
+    14  DOCTOR   it's it's just holding on and i tried taking like medication right i took some ibuprofen and it was fine it just like it keeps coming back and i i read on the label i'm not supposed to take that stuff for more than two weeks right
+    15  PATIENT  well it all it all depends everyone's different we'll get to that
+    16  DOCTOR   okay
+    17  PATIENT  and your knee was not bothering you at all before this normal knee
+    18  DOCTOR   yep
+    19  PATIENT  never okay alright what do you do for living
+    20  DOCTOR   well i work in a children's hospital so i like play around i i'm a i'm a a baby rocker professionally i go into like the nicu's and i i rock some of the babies
+    21  PATIENT  gotcha what do you do outside of outside of work is biking kinda your thing
+    22  DOCTOR   no that was his thing and i think that's why we fell i i should n't trust him but most of the time i go on walks with my dog
+    23  PATIENT  okay have you broke up with him already or
+    24  DOCTOR   no i did n't know that knee injury was a reason to but now that you've told me maybe we should talk about that
+    25  PATIENT  we'll talk about that later too
+    26  DOCTOR   okay
+    27  PATIENT  alright so let's take a let's take a peek at your knee here
+    28  DOCTOR   okay
+    29  PATIENT  you gon na stick it through the screen or how you're gon na do this alright
+    30  DOCTOR   okay
+    31  PATIENT  alright then
+    32  DOCTOR   i'm just i'm gon na i'm gon na grab your leg we're just gon na take it through just let it relax i'm just gon na take it through a little range of motion i'm gon na kinda poke around all different places you tell me where it hurts okay
+    33  PATIENT  okay okay
+    34  DOCTOR   alright now i'm poking i'm poking i'm poking so on the inside part here
+    35  PATIENT  is this where it hurts
+    36  DOCTOR   yeah like when you touch it it really hurts
+    37  PATIENT  right there okay tell me what's worse here or here
+    38  DOCTOR   on the inside
+    39  PATIENT  okay so medial joint line tenderness
+    40  DOCTOR   mm-hmm
+    41  PATIENT  pes bursa nontender epicondyle nontender back of her knee nice and soft any pain back here
+    42  DOCTOR   no i do n't think so
+    43  PATIENT  okay popliteal space is nontender how about over on this side
+    44  DOCTOR   no okay lateral side nontender skin she has got about a dime size little abrasions dry looks about a week week old right over the medial patella everything else looks good no scars okay how about can you straighten it out all the way i can but sometimes it like hurts a little bit like it almost like it clicks
+    45  PATIENT  yep that's good though full full extension how far can you bend it
+    46  DOCTOR   all the way back
+    47  PATIENT  okay let's see
+    48  DOCTOR   okay
+    49  PATIENT  good good and how about the other side let me see the left knee can you bend that one all the way back too
+    50  DOCTOR   yeah that's fine
+    51  PATIENT  okay full full symmetric flexion no no deformities go ahead and just let it relax
+    52  DOCTOR   mm-hmm valgus stress medial collateral ligament intact lateral collateral ligament intact okay so little kind of little laxity posterior drawer let me see the other let me see the other knee
+    53  PATIENT  mm-hmm yeah so that that feels pretty much normal so she's got a about a one plus posterior drawer anterior drawer negative lachman negative good let's go ahead and just kinda bend and straighten for me
+    54  DOCTOR   okay
+    55  PATIENT  good patellar patella tracks fine no crepitus alright let's go back to this medial side you're tender right there is that right
+    56  DOCTOR   yeah
+    57  PATIENT  it's tender on the medial joint line but actually negative mcmurray negative lateral side negative mcmurray good so pretty stable you you feel like you you're kinda shifting back a little bit on this side compared to the other side does it feel unstable when you walk does it feel like it shifts
+    58  DOCTOR   yeah sometimes
+    59  PATIENT  what's what's the worst thing that that you can do that you do n't like about that knee is it walking standing sitting still getting up from a chair in and out of the car what what do n't you like
+    60  DOCTOR   walking up a hill like any kind of incline really hurts
+    61  PATIENT  yeah and you're it's just you're weak are is it
+    62  DOCTOR   hmmm
+    63  PATIENT  you actually no
+    64  DOCTOR   yeah it hurts no
+    65  PATIENT  what about you i mean are you real weak
+    66  DOCTOR   no i would say i'm pretty strong
+    67  PATIENT  did you go to the gym
+    68  DOCTOR   i go to the gym but i swim so the
+    69  PATIENT  okay i ca n't treat people like you you you you need to work harder i quit complaining okay
+    70  DOCTOR   yes sir work harder okay
+    71  PATIENT  do you do you play sports in in college or high school
+    72  DOCTOR   i did in high school
+    73  PATIENT  yeah so and you and you still doing anything athletic now other than just rocking kids
+    74  DOCTOR   no
+    75  PATIENT  just kinda you're thinking walking the dog
+    76  DOCTOR   yeah rocking kids and walking dogs and going on the occasional swim
+    77  PATIENT  on the occasional swim alright how have you been swimming since you hurt your knee
+    78  DOCTOR   no no i have n't would you recommend that
+    79  PATIENT  well i'm not sure yet it's because we might have to do surgery on your knee here and take that leg off
+    80  DOCTOR   okay
+    81  PATIENT  it's pretty bad
+    82  DOCTOR   okay
+    83  PATIENT  we'll get we'll get to that too
+    84  DOCTOR   okay
+    85  PATIENT  so did you already have x-rays of this knee today
+    86  DOCTOR   yes
+    87  PATIENT  okay do i go into that to
+    88  DOCTOR   yeah
+    89  PATIENT  look at the x-rays do you or just stop here you can okay okay and so what would what would happen now you would you could pause it
+    90  PATIENT  you're only cup of this
+>   91  DOCTOR   let's take a look at your pictures here and alright so this looks pretty just looking at it looks pretty normal looks pretty healthy you can see how i all the edges of the bones here look pretty good i do n't see any bone spurs of that i do n't see anything broken everything looked looks pretty good kneecap's tracking good you can see the space here there's no real space there that's actually cartilage so that looks pretty healthy and you can see the other side looks both both look the same so x-rays look i do n't see anything obvious on that but looking at your knee here you may have hit that tibia bone and kinda pushed that bone back it feels to me like you may very well have sprained your or injured your posterior cruciate ligament that's what it's feeling like
+    92  PATIENT  hmmm
+    93  DOCTOR   i'm not gon na know that for sure or if there is other things going on in there but i think getting an mri scan to look at what you may have done inside there i'm pretty suspicious though that you may have injured that ligament if that's the only thing you did very rarely is this gon na need surgery okay so this may be something we wan na get you into a brace here get you into some therapy and get all your motion back and get your strength back and then maybe check it back in a in a few weeks and see because a lot of times those ligaments can tighten back up
+    94  PATIENT  it's it's odd for just an isolated posterior ligament to need surgery
+    95  DOCTOR   mm-hmm
+>   96  PATIENT  but if there's other things going on i ca n't tell you for sure that you did n't injure a meniscus too or maybe chipped some cartilage when that bone shifted so let's let's get an mri scan to look at that if that comes back with just a ligament like i'm suspecting hopefully this is something we can treat with some therapy and some bracing for a while and get this thing back to normal if after that couple months later or so you still have instability and still bothering you then it's possible we may have to do some surgery to fix that ligament
+    97  DOCTOR   okay
+    98  PATIENT  does that make sense
+    99  DOCTOR   yeah yeah so in the meantime though do you want me to still keep taking the ibuprofen yeah i think that's fine for a short if it's helping the big thing right now is we want to get your strength back and your motion back get rid of the swelling that we still see here
+   100  PATIENT  okay
+   101  DOCTOR   so that will help with that ice ice packs a few times a day you can take the ibuprofen up to three times a day and i'll look i'll we'll look at the dose here there are some other medicines we can try that maybe do n't have to take so often that may be easier
+   102  PATIENT  mm-hmm
+   103  DOCTOR   so i can even send in a prescription for you for something that maybe just twice a day a little easier for you to take without skipping doses
+   104  PATIENT  okay
+   105  DOCTOR   okay you can just take it with breakfast and dinner
+   106  PATIENT  mm-hmm
+   107  DOCTOR   we'll try and see if it works better if your ibuprofen works better though go ahead and just go back to that but we can try this other prescription first
+   108  PATIENT  okay
+   109  DOCTOR   it's not very expensive and i can just call it into your pharmacy
+   110  PATIENT  okay
+   111  DOCTOR   and then we can we can get the brace fitted to you today we are not gon na look at a big big custom kind of expensive brace we will just put because it may just be temporary
+   112  PATIENT  mm-hmm mm-hmm
+   113  DOCTOR   and then i will get you a referral to physical therapy something that you can do close to home or close to work
+>  114  PATIENT  and then maybe i could see you back here in maybe four to six weeks and recheck this
+   115  DOCTOR   okay how often am i gon na have to go to physical therapy
+   116  PATIENT  i'm gon na kinda leave that up to you and the and the therapist i would start with a couple visits and then we'll just really see how you progress and what you can do at home if what if you have access to some equipment or things that we need to do but i want you to go you know at least a few times so somebody can kinda keep an eye on you make sure you're doing the exercises right
+   117  DOCTOR   okay alright i think that sounds good
+   118  PATIENT  did you get did you select you last night
+   119  DOCTOR   i did
+   120  PATIENT  you yeah what do you think what do you roof for
+   121  DOCTOR   i so i i'm a little heart broken right now i was for the rockets and the way that these nets are crushing them it's just it's just painful
+   122  PATIENT  are you serious
+   123  DOCTOR   yeah
+   124  PATIENT  rockets
+   125  DOCTOR   i live in dallas yes
+   126  PATIENT  yeah yeah that's not that's not my problem though you have not do you not watch the bulls
+   127  DOCTOR   no no
+   128  PATIENT  my gosh alright we're gon na have to work on you
+   129  DOCTOR   okay thanks
+   130  PATIENT  okay
+   131  DOCTOR   bye
+   132  PATIENT  you got four to six weeks to get your attitude straight we'll talk about this later okay
+   133  DOCTOR   yes sir
+   134  PATIENT  alright very good any questions at all
+   135  DOCTOR   no
+   136  PATIENT  okay so
+
+Reference orders: 2
+
+1. see you back four to six weeks
+   type:   followup
+   reason: (not stated)
+   lines:  114
+
+2. knee mri scan
+   type:   imaging
+   reason: sprained your or injured your posterior cruciate ligament
+   lines:  91, 96

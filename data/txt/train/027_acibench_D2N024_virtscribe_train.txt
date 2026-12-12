@@ -1,0 +1,97 @@
+Conversation 27 of 63 in train (acibench_D2N024_virtscribe_train)
+
+     1  DOCTOR   patient is pamela cook .
+     2  DOCTOR   medical record number is 123546 .
+     3  DOCTOR   she's a 36-year-old female post bilateral reduction mammoplasty on 10-10 20-20 .
+     4  DOCTOR   hey , how are you ?
+     5  PATIENT  good .
+     6  PATIENT  how are you ?
+     7  DOCTOR   i'm doing well .
+     8  DOCTOR   it's good to see you .
+     9  DOCTOR   how have you been ?
+    10  PATIENT  i've been doing good .
+    11  DOCTOR   great .
+    12  DOCTOR   how about your breasts , are they doing all right ?
+    13  PATIENT  great .
+    14  DOCTOR   are you having any chills , fever , nausea , or vomiting ?
+    15  PATIENT  no .
+    16  DOCTOR   good .
+    17  DOCTOR   all right .
+    18  DOCTOR   let's take a peek real quick .
+    19  PATIENT  sure .
+    20  DOCTOR   how's life otherwise ?
+    21  DOCTOR   pretty good ?
+    22  DOCTOR   nothing new ?
+    23  PATIENT  no , just enjoying summertime .
+    24  DOCTOR   okay .
+    25  DOCTOR   how's your family ?
+    26  PATIENT  they're good .
+    27  DOCTOR   good .
+    28  DOCTOR   all right .
+    29  DOCTOR   i'm going to take a look at your breast now .
+    30  DOCTOR   if you would just open up your gown for me .
+    31  DOCTOR   everything looks good .
+    32  PATIENT  yeah .
+    33  DOCTOR   how's your back pain ?
+    34  PATIENT  i'm not really having any more .
+    35  DOCTOR   any hard spots , lumps , or bumps that you've noticed ?
+    36  PATIENT  i did when i came in last time when i saw your pa , ruth sanchez in march .
+    37  PATIENT  she said i , she said she found a lump right here under my left breast , but i have n't felt it since then .
+    38  PATIENT  but i did the massages .
+    39  DOCTOR   okay , well .
+    40  DOCTOR   that that's good .
+    41  DOCTOR   uh , it's probably just the scar tissue , but everything looks good and you're healing wonderful , so .
+    42  PATIENT  i told her that the scars here was kind of bothering me and i got scar gel .
+    43  PATIENT  i was using it everyday , but i do n't think i need it now .
+>   44  DOCTOR   yeah , that scar did widen a little bit .
+    45  DOCTOR   let me take a closer look , hang on .
+    46  DOCTOR   this one widened a little too , ?
+    47  DOCTOR   the incisions are well healed though with no signs of infection or any redness on either breast , so i'm not concerned .
+    48  PATIENT  yeah , but this one just bothered me a little bit more .
+    49  DOCTOR   i understand .
+    50  DOCTOR   um , you can close your gown now .
+    51  DOCTOR   the only thing that is really going to help out that is to uh , to cut it out and re-close it .
+    52  DOCTOR   and you do n't want that , ?
+    53  PATIENT  i mean , not right now .
+>   54  DOCTOR   um , you want to come back and revisit um , maybe six months ?
+    55  PATIENT  yeah , i will do that .
+    56  PATIENT  i still have n't , i still have some more of the gel and i can try using that again .
+    57  DOCTOR   okay .
+    58  DOCTOR   keep doing that twice a day .
+    59  DOCTOR   the gel is going to lighten the color a little bit , which is already pretty light .
+    60  DOCTOR   um , but , just in that area , and it's high tension , so it's going to rub a little bit .
+    61  PATIENT  yeah , but it kind of bothers me a little bit .
+    62  DOCTOR   uh , i do see that .
+    63  DOCTOR   like i said , the only way to really fix that is to cut it out .
+    64  PATIENT  uh- .
+    65  DOCTOR   um , let's take a look in six months and then we'll go from there .
+    66  DOCTOR   sound like a plan ?
+    67  PATIENT  but we have n't hit a full year yet .
+    68  DOCTOR   i know .
+    69  DOCTOR   um , i would n't do any revisions anyway for scar tissue until we're at least a year out anyway .
+    70  PATIENT  okay .
+    71  DOCTOR   so let's wait those six months .
+    72  DOCTOR   you can keep using uh , the mederma scar gel twice a day .
+    73  DOCTOR   massage and scar gel will help for the scars .
+    74  DOCTOR   um , you can put it on other scars too , if you need .
+    75  PATIENT  okay .
+    76  DOCTOR   um , so that's what i would do .
+    77  DOCTOR   let's just get some pictures today so we can keep up um , with them .
+    78  DOCTOR   and keep an eye on these scars and then we'll go from there .
+    79  PATIENT  sounds good .
+    80  DOCTOR   all right , well it's good to see you .
+    81  DOCTOR   i'm glad you're doing well .
+    82  PATIENT  yeah , same here .
+    83  DOCTOR   all right .
+    84  DOCTOR   well , i'm going to tell the front desk six months and we'll revisit those scars .
+    85  PATIENT  all right .
+    86  DOCTOR   thank you .
+    87  DOCTOR   they're gon na come get your photos now , okay ?
+    88  PATIENT  okay .
+
+Reference orders: 1
+
+1. come back six months
+   type:   followup
+   reason: scar
+   lines:  44, 54

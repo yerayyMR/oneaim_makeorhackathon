@@ -1,0 +1,125 @@
+Conversation 51 of 100 in dev (acibench_D2N173_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi logan , how are you ?
+     2  PATIENT  hi .
+     3  PATIENT  good to see you .
+     4  DOCTOR   it's good to see you as well .
+     5  DOCTOR   so i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  DOCTOR   okay ?
+     8  PATIENT  sure .
+>    9  DOCTOR   so logan is a 57-year-old male , with a past medical history significant for coronary artery bypass grafting , hyperlipidemia , and ocd , who presents with an upper respiratory infection .
+    10  DOCTOR   so , logan , what's going on ?
+    11  PATIENT  so , uh , about a week ago i started to get a cold .
+    12  PATIENT  and , in the last two or three days , it seemed to move into my chest .
+    13  DOCTOR   okay .
+    14  DOCTOR   um , and , and are you having any pain in your sinuses ?
+    15  DOCTOR   or , any post nasal drip ?
+    16  PATIENT  um , i had some post nasal drip for , again , for the beginning of the week .
+    17  PATIENT  and then , uh , it , it left my , uh , my head .
+    18  PATIENT  it went right down to my upper , uh , chest .
+    19  DOCTOR   okay .
+    20  DOCTOR   and have you gotten vaccinated against covid ?
+    21  PATIENT  i actually have .
+    22  PATIENT  i've , uh , gotten both vaccines .
+    23  DOCTOR   okay .
+    24  DOCTOR   all right .
+    25  PATIENT  on both , both stages .
+    26  DOCTOR   okay .
+    27  DOCTOR   and anyone else sick as far as you know ?
+    28  PATIENT  no , not in my house .
+    29  PATIENT  no .
+    30  DOCTOR   okay .
+    31  DOCTOR   and have you had any fevers ?
+    32  PATIENT  uh , i thought i had a slight fever , but no .
+    33  DOCTOR   okay .
+    34  DOCTOR   and , um , any shortness of breath ?
+    35  PATIENT  no .
+    36  DOCTOR   okay .
+    37  DOCTOR   all right .
+    38  DOCTOR   um , so let's just talk a little bit about your high cholesterol .
+    39  DOCTOR   how are you doing with the diet ?
+    40  PATIENT  i've been pretty good for the most part .
+    41  PATIENT  uh , we did a little bit of travel over the last week or so , so the diet was n't great .
+    42  PATIENT  but , for the most part it's been good .
+    43  DOCTOR   okay , i , i know we have you on the , on the crestor 20 milligrams a day .
+    44  DOCTOR   you're doing okay with that , so tolerating it ?
+    45  DOCTOR   no muscle aches , anything like that ?
+    46  PATIENT  no muscle aches .
+    47  DOCTOR   okay .
+    48  DOCTOR   and i know you had the , uh , bypass grafting last year .
+    49  DOCTOR   you're doing okay ?
+    50  PATIENT  it's been great .
+    51  DOCTOR   no chest pain ?
+    52  PATIENT  other than the congestion , no chest pain .
+    53  DOCTOR   okay .
+    54  DOCTOR   all right .
+    55  DOCTOR   and you're able to exercise ?
+    56  PATIENT  yes .
+    57  DOCTOR   okay .
+    58  DOCTOR   before you got sick .
+    59  PATIENT  that's correct .
+    60  PATIENT  that's correct .
+    61  DOCTOR   okay .
+    62  DOCTOR   all right .
+    63  DOCTOR   well , let's go ahead , i want to do a quick physical exam .
+    64  DOCTOR   okay ?
+    65  PATIENT  you got it .
+    66  DOCTOR   hey dragon , show me the vital signs .
+    67  DOCTOR   so , here it ... your vital signs look great .
+    68  DOCTOR   your oxygenation is 96 % .
+    69  DOCTOR   so that's very good .
+    70  DOCTOR   okay ?
+    71  DOCTOR   uh , i'm just going to check out your heart and lungs , and i'll let you know what i find .
+    72  DOCTOR   okay ?
+    73  PATIENT  sure .
+    74  DOCTOR   okay .
+    75  DOCTOR   so on exam , you do have some cervical lymphadenopathy .
+    76  DOCTOR   and your lungs have bilateral ronchi in them , um , and some wheezing .
+    77  DOCTOR   so , what that means is , you know , you have a little infection .
+    78  DOCTOR   you probably have a little bit of a cold , and you have some lymph nodes that are swollen , and some congestion in your lungs , like you said .
+    79  DOCTOR   let's go ahead and take a look at some of your results .
+    80  DOCTOR   okay ?
+    81  PATIENT  mm-hmm .
+    82  DOCTOR   hey dragon , show me the lipid panel .
+    83  DOCTOR   so your cholesterol , for the most part , is really good .
+    84  DOCTOR   i think you're doing a good job .
+    85  DOCTOR   uh , i do n't think you have to make any changes right now .
+    86  DOCTOR   um , hey dragon , show me the covid test .
+    87  DOCTOR   turns out you're positive for ... for covid .
+    88  DOCTOR   so the results of your po- your covid test are positive .
+    89  PATIENT  okay .
+    90  DOCTOR   so , i know you were vaccinated .
+    91  DOCTOR   you probably have a , a , a very , um , low-level positivity .
+    92  DOCTOR   so let's talk about that .
+    93  DOCTOR   so for your first problem , uh , is your covid infection .
+    94  DOCTOR   and i think the vaccine has helped you .
+    95  DOCTOR   it seems to be very mild at this time .
+    96  DOCTOR   your oxygenation is really good .
+    97  DOCTOR   i want you to quarantine for t- for 10 days , so , uh , try to avoid your other household family members .
+    98  DOCTOR   okay ?
+    99  PATIENT  okay .
+   100  DOCTOR   and you're going to have to take off work .
+   101  DOCTOR   um , if your symptoms worsen , i want you to call me .
+   102  PATIENT  okay .
+   103  DOCTOR   it's just supportive management .
+>  104  DOCTOR   uh , for your next problem , your high cholesterol , let's continue you on the crestor 20 milligrams a day , and continue to watch your ja- your , your diet and i- then i'll go ahead and order another lipid panel for six months .
+   105  DOCTOR   and , from a coronary artery bypass grafting standpoint , your coronary artery disease seems under control .
+   106  DOCTOR   you're exercising .
+   107  DOCTOR   you do n't have any chest pain .
+   108  DOCTOR   we'll do a stress test in six months as well .
+   109  PATIENT  okay .
+   110  DOCTOR   okay ?
+   111  DOCTOR   any questions ?
+   112  PATIENT  no questions .
+   113  DOCTOR   okay .
+   114  DOCTOR   it was good to see you .
+   115  PATIENT  same here .
+   116  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 1
+
+1. lipid panel six months
+   type:   lab
+   reason: hyperlipidemia
+   lines:  9, 104

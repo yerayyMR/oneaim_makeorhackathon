@@ -1,0 +1,74 @@
+Conversation 48 of 63 in train (acibench_D2N115_aci_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   alright so hey it's nice to see you jack i know you've been experiencing some neck pain could you tell me what happened
+     2  PATIENT  yeah so i was in a a car accident
+     3  DOCTOR   mm-hmm
+     4  PATIENT  and i hit in the back and like my my neck went forward and my head went forward really quick and so i've been having some pain ever since
+     5  DOCTOR   okay and so with this pain how long ago was the car accident
+     6  PATIENT  that was about a week ago
+     7  DOCTOR   okay with this pain like on a scale of one to ten how severe is it
+     8  PATIENT  i would say it's about a seven
+     9  DOCTOR   okay
+    10  PATIENT  it's not a constant pain but like whenever i move my head which is like a lot i i feel it
+    11  DOCTOR   alright so where exactly is it on the side on the back
+    12  PATIENT  it's in the back of my neck
+    13  DOCTOR   okay has anything made it better
+    14  PATIENT  i mean i've tried some ibuprofen that helped a little bit but not too much
+    15  DOCTOR   mm-hmm
+    16  PATIENT  just about five out of ten
+    17  DOCTOR   mm-hmm alright and did you say whether the pain was getting worse
+    18  PATIENT  i mean it's been staying the same it just gets worse when i'm moving my neck
+    19  DOCTOR   okay are you able to turn your neck from side to side
+    20  PATIENT  mostly but there is there is pain with it
+    21  DOCTOR   okay and then do you have headaches
+    22  PATIENT  yeah i had i had a couple early on
+    23  DOCTOR   uh uh
+    24  PATIENT  i have had it lately
+    25  DOCTOR   okay and so does the pain move anywhere like your upper back your shoulder
+    26  PATIENT  no it just stays on monday
+    27  DOCTOR   okay and then any kind of hearing any kind of hearing problems visual disturbances
+    28  PATIENT  no
+    29  DOCTOR   okay have you do have you ever like played sports before or had like a sports accident before
+    30  PATIENT  yeah i played football
+    31  DOCTOR   okay
+    32  PATIENT  years ago but i i did n't have any issues with my neck though
+    33  DOCTOR   okay and then when you got in the car accident did you end up going to the emergency room
+    34  PATIENT  no i mean i i know that going to the emergency room that like the english rides like five hundred bucks so i did n't want to do that
+    35  DOCTOR   i understand i understand okay was there any like swelling or bruising on your neck
+    36  PATIENT  not that i know about no other mag of my neck i really ca n't see that
+    37  DOCTOR   yeah okay no just checking okay so if you do n't mind i'm gon na go ahead and do my physical exam so when i press on here on the side of your neck does it hurt
+    38  PATIENT  yeah a little bit
+    39  DOCTOR   okay positive pain to palpation of the soft tissues of the neck what about when i press on your back or your shoulders
+    40  PATIENT  no that's fine
+    41  DOCTOR   okay so when you flex your neck when you're touching your chin to your chest does that hurt
+    42  PATIENT  mm-hmm
+    43  DOCTOR   alright positive pain with flexion what about when you move it back
+    44  PATIENT  yeah that hurts worse
+    45  DOCTOR   okay okay severe positive pain to extension okay so can you turn your head from side to side does that hurt
+    46  PATIENT  yeah a little bit
+    47  DOCTOR   okay positive pain with rotation and then can you touch your ear to your shoulders
+    48  PATIENT  no
+>   49  DOCTOR   okay alright so positive pain on lateral bending wow this is pretty this is pretty serious not serious necessarily sorry about that so i reviewed the results of your x-ray but the results show no signs of fracture or bony abnormalities but let's go ahead and talk about my assessment and plan for you i believe what you have is something called neck strain for your neck pain i sorry treatments we are gon na go ahead and treat this a bit conservatively your i'm gon na put you on anti-inflammatories motrin six hundred milligrams and you're gon na take that every six to eight hours i also wan na give you a muscle relaxant called flexeril and it's gon na be ten milligrams and you'll take that every twelve hours as needed i'm gon na want you to try your best to to like relax your neck i'm sorry not to strain your neck anymore like to be conservative with how you move about and everything like that i also wan na order an mri just because you said you did n't go to the hospital or anything like that i just wan na make sure that you you're not suffering from like a concussion but this is something that's commonly referred to as like whiplash right your head just like it it just wiped essentially like back and forth to so severely and and that's probably what's causing your pain i think i wan na refer you to either physical rehab or a chiropractor once we get the results of the mri just to make sure that there is n't any impingement of like the nerves or anything like that do you have any questions
+    50  PATIENT  i heard the chiropractors will shake they work
+    51  DOCTOR   i do understand that some people have like reservations about going to the chiropractor but you know we do have some good ones that have like longstanding histories and patients that have had positive results from the experience but if you if you do n't like the idea of that we can consider other options like that rehab and physical therapy
+    52  PATIENT  okay
+    53  DOCTOR   alright any other questions
+    54  PATIENT  no
+    55  DOCTOR   alright thank you
+
+Reference orders: 3
+
+1. mri
+   type:   imaging
+   reason: make sure that you you're not suffering from like a concussion
+   lines:  49
+
+2. motrin six hundred milligrams every six to eight hours
+   type:   medication
+   reason: neck strain
+   lines:  49
+
+3. milligrams flexeril ten every twelve hours as needed
+   type:   medication
+   reason: neck strain
+   lines:  49

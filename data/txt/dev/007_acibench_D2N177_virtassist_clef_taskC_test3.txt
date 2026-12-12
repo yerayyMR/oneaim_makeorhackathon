@@ -1,0 +1,150 @@
+Conversation 7 of 100 in dev (acibench_D2N177_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi bruce , how are you ?
+     2  PATIENT  hey , good to see you .
+     3  DOCTOR   good to see you as well .
+     4  DOCTOR   uh , so i know the nurse told you a little bit about dax .
+     5  PATIENT  mm-hmm .
+     6  DOCTOR   i'd like to tell dax about you-
+     7  PATIENT  sure .
+     8  DOCTOR   okay ?
+     9  DOCTOR   so bruce is a 60 year old male , with a past medical history , significant for depression , type two diabetes and hypertension , who presents for followup of his chronic problems .
+    10  DOCTOR   so , bruce , i saw you a couple months ago-
+    11  PATIENT  mm-hmm .
+    12  DOCTOR   how are- how are you doing ?
+    13  PATIENT  it's been a crazy year and a half and i think the uh the anxiety , the pressure of getting ready for thanksgiving was really starting to wear on me .
+    14  DOCTOR   okay .
+    15  DOCTOR   did you have a nice holiday ?
+    16  PATIENT  i , i did but it was uh , it was great to see everybody after about two years but it was just a lot of work .
+    17  PATIENT  a lot of stress .
+    18  DOCTOR   yeah .
+    19  DOCTOR   yeah .
+    20  DOCTOR   and what do you have to look forward for like , the new year and that type of thing .
+    21  DOCTOR   are you- more gatherings like that ?
+    22  PATIENT  um planning to take a vacation .
+    23  PATIENT  so hopefully somewhere nice and warm .
+    24  DOCTOR   okay .
+    25  DOCTOR   all right .
+    26  DOCTOR   um , well how are you doing in terms of your depression .
+    27  DOCTOR   i know that we've kind of talked about this in the past .
+    28  PATIENT  mm-hmm .
+    29  DOCTOR   and we have n't put you on medication because you're on other meds and you- you have n't really wanted to do that , so what strategies are you using ?
+    30  PATIENT  yeah .
+    31  PATIENT  over the summer we tried something new .
+    32  PATIENT  i started going for long walks outside every morning.
+    33  PATIENT  the weather was so nice and all the plants were in full bloom that i loved to start my day that way.
+    34  PATIENT  on the weekends, it even encouraged me to do a little in the yard myself which was a nice way to be active and get some sun.
+    35  PATIENT  but with the seasons changing and it getting so cold out, i have not been able to keep doing it and need to find something new to do.
+    36  PATIENT  .
+    37  PATIENT  i'm not ready yet to try any meds , so i think i'd like to look into some alternative options .
+    38  DOCTOR   okay .
+    39  DOCTOR   so yeah .
+    40  DOCTOR   so we can talk about some therapy and-
+    41  PATIENT  sure .
+    42  DOCTOR   that type of thing .
+    43  PATIENT  sure .
+    44  DOCTOR   all right .
+    45  DOCTOR   and no ... you do n't wan na harm yourself or others ?
+    46  PATIENT  no .
+    47  DOCTOR   any thoughts like that .
+    48  PATIENT  no .
+    49  DOCTOR   no , okay .
+    50  DOCTOR   and then in terms of your diabetes , how are you doing , you know especially with the holidays managing your- your sugar intake and that type of thing ?
+    51  PATIENT  uh , got through halloween okay .
+    52  PATIENT  did n't stick to the diet too much through the thanksgiving week but it's a little bit better .
+    53  PATIENT  so i've been trying to really monitor it .
+    54  DOCTOR   okay .
+    55  DOCTOR   and are you ... you're still taking the metformin , correct ?
+    56  PATIENT  yes .
+    57  DOCTOR   okay .
+    58  DOCTOR   all right .
+    59  DOCTOR   and then in terms of your high blood pressure , did you buy the blood pressure cuff that i recommended ?
+    60  PATIENT  yes .
+    61  DOCTOR   okay .
+    62  DOCTOR   and how have they been running .
+    63  DOCTOR   i have n't received any you know notes from you in the portal .
+    64  PATIENT  nothing out of the ordinary .
+    65  PATIENT  it's been pretty moderate .
+    66  DOCTOR   it's been pretty good .
+    67  DOCTOR   and you're still taking the lisinopril , no problems with that ?
+    68  PATIENT  mm-hmm .
+    69  PATIENT  correct .
+    70  DOCTOR   okay .
+    71  DOCTOR   all right .
+    72  DOCTOR   i know you did a review of system sheet when you checked in .
+    73  PATIENT  mm-hmm .
+    74  DOCTOR   um , do you have any symptoms .
+    75  DOCTOR   chest pain , shortness of breath , belly pain-
+    76  PATIENT  no .
+    77  DOCTOR   blood in your stool .
+    78  PATIENT  no .
+    79  DOCTOR   weight loss .
+    80  DOCTOR   anything like that ?
+    81  PATIENT  no .
+    82  DOCTOR   okay .
+    83  DOCTOR   all right .
+    84  DOCTOR   i wan na go ahead and do a quick physical exam .
+    85  PATIENT  mm-hmm .
+    86  DOCTOR   hey dragon .
+    87  DOCTOR   show me the vital signs .
+    88  DOCTOR   so here in the office .
+    89  DOCTOR   i agree .
+    90  DOCTOR   your blood pressure looks good .
+    91  DOCTOR   uh , i think you're doing a good job with that so keep up the good work .
+    92  DOCTOR   i'm gon na go ahead and take a listen to your heart and lungs , i'll let you know what i find .
+    93  PATIENT  sure .
+    94  DOCTOR   all right .
+    95  DOCTOR   so on physical examination , everything looks pretty good , so on your neck exam , i do n't appreciate any carotid bruits .
+    96  DOCTOR   on your heart exam i do appreciate a slight two out of six systolic ejection murmur heard at the left base , which we've heard in the past .
+    97  PATIENT  mm-hmm .
+    98  DOCTOR   your lungs are nice and clear and you do have uh one plus non-pitting edema bilaterally in your lower extremities .
+    99  DOCTOR   so what does all that mean ?
+   100  DOCTOR   it just means i heard a little sound in your heart , which you know is n't anything clinically significant .
+   101  DOCTOR   we had looked into that last year .
+   102  PATIENT  mm-hmm .
+   103  DOCTOR   you do have a little swelling in your legs but that might just be from your your diet recently , okay .
+   104  PATIENT  sure .
+   105  DOCTOR   i wan na just take a look at some of your results .
+   106  DOCTOR   hey dragon , show me the ekg .
+   107  DOCTOR   so i just had the nurse do an ekg on you before you came in just to make sure we were n't missing anything .
+   108  DOCTOR   you're in your 60's we have some risk factors .
+   109  DOCTOR   everything looks good .
+   110  PATIENT  mm-hmm .
+   111  DOCTOR   there's no evidence that i'm concerned about anything at this time .
+   112  DOCTOR   hey dragon , show me the diabetes logs .
+   113  DOCTOR   so on your diabetic labs , your hemoglobin a1c is elevated .
+   114  DOCTOR   it's at eight .
+   115  DOCTOR   i'd like to see it closer to six .
+   116  DOCTOR   now some of them might be having to do with the holidays that type of thing but i still think that we need to get that under better control .
+   117  PATIENT  sure .
+   118  DOCTOR   so lets talk a little bit about my assessment and plan for you so for your first problem of your depression i'd like to just go ahead and refer you to uh psychiatry not for medications , but just for some talk therapy that type of thing , okay ?
+   119  PATIENT  that's fine .
+>  120  DOCTOR   um , for your second problem of your type two diabetes i'd like to go ahead and order a hemoglobin a1c in the next couple months .
+>  121  DOCTOR   i want to increase the metformin to 1000 milligrams twice a day .
+>  122  DOCTOR   and we're gon na go ahead and order a lipid panel , okay .
+   123  PATIENT  mm-hmm .
+   124  DOCTOR   uh , lastly for your third problem for your hypertension i'm gon na go ahead and order an echocardiogram just to recheck it .
+   125  DOCTOR   just that heart murmur .
+   126  DOCTOR   and i'm going to go ahead and keep the lisinopril at 20 milligrams a day .
+   127  DOCTOR   do you have any questions ?
+   128  PATIENT  no questions .
+   129  DOCTOR   okay the nurse will be in soon , she'll get you checked out , okay ?
+   130  PATIENT  you got it .
+   131  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 3
+
+1. lipid panel
+   type:   lab
+   reason: (not stated)
+   lines:  122
+
+2. hemoglobin a1c next couple months
+   type:   lab
+   reason: type two diabetes
+   lines:  120
+
+3. increase the metformin 1000 milligrams twice a day
+   type:   medication
+   reason: type two diabetes
+   lines:  120, 121

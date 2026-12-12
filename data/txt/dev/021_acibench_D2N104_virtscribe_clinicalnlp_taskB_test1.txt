@@ -1,0 +1,97 @@
+Conversation 21 of 100 in dev (acibench_D2N104_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   judy gomez , mrn 869723 .
+     2  DOCTOR   date of birth , 5 , 7 , 1961 .
+     3  DOCTOR   she's in office today for ongoing management of psoriatic arthritis .
+     4  DOCTOR   hello , judy , how are you doing today ?
+     5  PATIENT  i'm doing good , thank you .
+     6  PATIENT  how are you ?
+     7  DOCTOR   i'm great , thanks .
+     8  DOCTOR   so how have you been since the last time ?
+     9  DOCTOR   i know the last time we were talking about decreasing your prednisone dose , correct ?
+    10  PATIENT  yes .
+    11  PATIENT  i'm just on one now and that seems to be enough .
+    12  DOCTOR   aw , that's great to hear .
+    13  PATIENT  yeah , there were a couple days there i took an extra one , just because there was a little extra pain in my feet .
+    14  PATIENT  and i do have a desk job , so when i have a day off where i'm moving around a lot they do tend to hurt a bit more .
+    15  DOCTOR   okay .
+    16  DOCTOR   how many times did you do that ?
+    17  PATIENT  um , it was n't often , maybe once a week .
+    18  DOCTOR   okay .
+    19  DOCTOR   so it sounds like we're still on track for discontinuing the prednisone .
+    20  DOCTOR   we'll do that today and you can let me know how it goes on your next visit .
+    21  DOCTOR   and how about the methotrexate , do you think that helped with your joint pain ?
+    22  PATIENT  yeah , definitely .
+    23  PATIENT  because i went to get my covid shots , um , but from the letter i got about it , it said that it could interfere with the vaccine , you know , reduce the efficacy .
+    24  PATIENT  so i did n't take it on the week that i got the first shot .
+    25  DOCTOR   okay .
+    26  DOCTOR   and what happened ?
+    27  PATIENT  i felt absolutely horrible until i took it again a week later .
+    28  DOCTOR   i'm sorry to hear that .
+    29  DOCTOR   and- and what did you do about the second dose ?
+    30  PATIENT  well , i called into the hotline because i was in so much pain with the first one .
+    31  PATIENT  and they said , " no , just go ahead and take it , " so i did .
+    32  DOCTOR   okay .
+    33  DOCTOR   that's good then .
+    34  DOCTOR   we do have to keep an eye out on it since it's a high-risk medication .
+>   35  DOCTOR   do you have an appointment to get your blood drawn for the next time ?
+    36  PATIENT  no , they did n't give me one .
+    37  DOCTOR   okay .
+    38  DOCTOR   so we can do that for you too .
+    39  DOCTOR   uhm , so what questions do you have for me , judy ?
+    40  PATIENT  well , i just wanted to know why i was getting all these bruises here , so like when i bump myself .
+    41  PATIENT  i do n't know where they're coming from .
+    42  DOCTOR   okay .
+    43  DOCTOR   that's probably from the prednisone , it can increase bruising .
+    44  PATIENT  okay .
+    45  PATIENT  i did n't know that .
+    46  PATIENT  um , i do n't even feel it when it happens , they just show up .
+    47  DOCTOR   yeah .
+    48  DOCTOR   unfortunately that can happen , but we're working on discontinuing that so let's see if the bruises do go away .
+    49  PATIENT  okay .
+    50  PATIENT  that sounds good , thanks .
+    51  DOCTOR   okay , judy , please , um , sit up here and i'll take a look .
+    52  DOCTOR   shoes and socks off please .
+    53  PATIENT  all right .
+    54  DOCTOR   all right .
+    55  DOCTOR   let me see here .
+    56  DOCTOR   okay .
+    57  DOCTOR   so where is it hurting ?
+    58  DOCTOR   in your joints right here ?
+    59  PATIENT  yeah , a little .
+    60  PATIENT  also in my feet joints as well .
+    61  DOCTOR   okay .
+    62  DOCTOR   and how about when you bend the knee like this ?
+    63  PATIENT  well , it hurt before we increased the methotrexate , but it's doing pretty good now .
+    64  DOCTOR   okay , good .
+    65  DOCTOR   can you flex your toes please ?
+    66  DOCTOR   good range of motion .
+    67  DOCTOR   also ridges in nails , that's from the psoriasis .
+    68  PATIENT  yeah .
+    69  PATIENT  they've been like that for a long time now .
+    70  DOCTOR   okay .
+    71  DOCTOR   all right , uhm , ms gomez , it looks like we're moving along with your treatment nicely .
+>   72  DOCTOR   we'll stop your prednisone and continue with the methotrexate .
+>   73  DOCTOR   make sure to stop by the front desk and make an appointment for the blood work , and i'll see you in three months .
+    74  PATIENT  all right .
+    75  PATIENT  it sounds good .
+    76  PATIENT  thank you so much , it was great to see you .
+    77  DOCTOR   it was great seeing you too .
+    78  DOCTOR   thank you .
+
+Reference orders: 3
+
+1. stop prednisone
+   type:   medication
+   reason: (not stated)
+   lines:  72
+
+2. blood blood work
+   type:   lab
+   reason: (not stated)
+   lines:  35, 73
+
+3. see you three months
+   type:   followup
+   reason: (not stated)
+   lines:  73

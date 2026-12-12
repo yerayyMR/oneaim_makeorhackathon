@@ -1,0 +1,107 @@
+Conversation 4 of 63 in train (acibench_D2N037_aci_train)
+
+     1  DOCTOR   hey dylan what's going on so i lift quite a bit of weights i try to stay in shape as much as i can i'm not like normal people i lift heavy weights and my elbow is extremely sore which elbow is it
+     2  PATIENT  actually it's both my elbows but my right elbow is hurting me the most
+     3  DOCTOR   okay and you said you lift a lot of weights
+     4  PATIENT  mm-hmm
+     5  DOCTOR   did you play any sports when you were younger
+     6  PATIENT  no anything you can think of primarily it was basketball baseball and football
+     7  DOCTOR   okay and did your elbows hurt at that time or is this a a new injury
+     8  PATIENT  it's new
+     9  DOCTOR   when did it start
+    10  PATIENT  probably year and a half ago
+    11  DOCTOR   okay on both elbows about a year and a half ago
+    12  PATIENT  yeah
+    13  DOCTOR   okay have you taken anything for the pain
+    14  PATIENT  ibuprofen eight hundred milligrams three times a day
+    15  DOCTOR   okay and does anything make it better or worse
+    16  PATIENT  the more i use my hands or my arms the more it hurts
+    17  DOCTOR   okay have you tried icing
+    18  PATIENT  yes
+    19  DOCTOR   does that give you any relief
+    20  PATIENT  no
+    21  DOCTOR   alright is it the inside or outside of your elbows
+    22  PATIENT  inside
+    23  DOCTOR   inside okay let's just do a quick physical exam here i'll take a look at your right elbow first
+    24  PATIENT  mm-hmm
+    25  DOCTOR   if i bend it this way up does it hurt it's your left does that hurt
+    26  PATIENT  yes
+    27  DOCTOR   how about this
+    28  PATIENT  yes
+    29  DOCTOR   okay so pain with both flexion and extension
+    30  PATIENT  mm-hmm
+    31  DOCTOR   looks like you have little bit of limited range of motion on extension not on flexion though you said it hurts right here on the inside of your elbow
+    32  PATIENT  yes
+    33  DOCTOR   okay so pain on the medial side with palpation
+    34  PATIENT  yes
+    35  DOCTOR   alright how about the outside
+    36  PATIENT  no
+    37  DOCTOR   no pain with palpation outside of the elbow you have do you have normal sensation in your fingers
+    38  PATIENT  i think so
+    39  DOCTOR   yeah
+    40  PATIENT  yeah
+    41  DOCTOR   okay great
+    42  PATIENT  good to go
+    43  DOCTOR   sensation is normal to the touch
+    44  PATIENT  yes
+    45  DOCTOR   pulses equal in all extremities how about the left elbow same thing if i bend it this way does that hurt
+    46  PATIENT  not as much
+    47  DOCTOR   how about this way
+    48  PATIENT  not as much
+    49  DOCTOR   alright so little bit of pain on flexion and extension little bit of limited range of motion on extension of the arm how about if you twist like you're opening a door
+    50  PATIENT  yes
+    51  DOCTOR   okay so some pain with torsion and twisting supination what about pronation
+    52  PATIENT  no
+    53  DOCTOR   no pain with pronation on the right side
+    54  PATIENT  mm-hmm
+    55  DOCTOR   same thing on the left
+    56  PATIENT  yes
+    57  DOCTOR   pain with supination no pain with pronation
+    58  PATIENT  correct
+>   59  DOCTOR   alright so dylan it took some x-rays coming in looks like you do n't have any any fractures or any bony misalignment which i expect with this kind of injury i do think that what you have is medial epicondylitis which is
+    60  PATIENT  is that golfer's elbow
+    61  DOCTOR   yes same thing have you been golfing a lot
+    62  PATIENT  well not in the past year and a half i've had this for a long time
+    63  DOCTOR   okay also known as pictures elbow
+    64  PATIENT  well i have n't been pitching either
+>   65  DOCTOR   hmmm well in any case what i'm gon na have to do is i'm gon na send you up for mri to take another look at this
+    66  PATIENT  mm-hmm
+    67  DOCTOR   that will be our next step so we'll get you scheduled for the mri probably get you in pretty quick here since we're a private practice
+    68  PATIENT  thank god
+    69  DOCTOR   yeah and once you get the mri i'll know a little bit more what i'd like to do is something called a whole blood transfusion have you heard of that before
+    70  PATIENT  no please tell me remind me
+    71  DOCTOR   yeah it should help with the healing of your elbow it's just a procedure we'll stick a needle in your elbow
+    72  PATIENT  you do a stick needle in my elbow
+    73  DOCTOR   mm-hmm and help with some of the healing of your elbow
+    74  PATIENT  so it's kinda like dry needling then
+    75  DOCTOR   no
+    76  PATIENT  not at all
+    77  DOCTOR   what is it
+    78  PATIENT  is it is that that thing where like you take the blood out of like say my my thigh
+    79  DOCTOR   mm-hmm
+    80  PATIENT  and then you literally inject it into my tendon
+    81  DOCTOR   yes
+    82  PATIENT  that it activates the healing
+    83  DOCTOR   yeah that's exactly what it is
+    84  PATIENT  interesting cool
+    85  DOCTOR   yeah
+    86  PATIENT  maybe i have heard about that
+    87  DOCTOR   we've we've had some really good responses from other patients on it so hopefully i mean that should be a good solution for you since you've been having issues with this
+    88  PATIENT  i'm excited
+    89  DOCTOR   yeah and we can hopefully get you scheduled for that in the next couple of weeks it's not not a major procedure and you should heal in the next two weeks so that wo n't be a problem especially considering that you're expecting a newborn soon we want to make sure you're all healed for that
+    90  PATIENT  wow i did n't even say that
+    91  DOCTOR   i read it in your chart
+    92  PATIENT  man you doctors are good
+    93  DOCTOR   yeah anything else going on today
+    94  PATIENT  just trying to figure out how you're doing
+    95  DOCTOR   very good thank you
+    96  PATIENT  you're welcome
+    97  DOCTOR   nice to see you
+    98  PATIENT  you have a good day
+
+Reference orders: 1
+
+1. mri
+   type:   imaging
+   reason: medial epicondylitis
+   lines:  59, 65

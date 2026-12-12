@@ -1,0 +1,157 @@
+Conversation 4 of 100 in dev (acibench_D2N140_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   brittany edwards , 07 , 1898 .
+     2  DOCTOR   she is a return visit for ibs with functional abdominal pain , nausea , vomiting .
+     3  DOCTOR   ms. edwards is a pleasant , 32-year-old female who was last seen in august of 2019 with flares of abdominal pain , who was diagnosed with irritable bowl that was treated with bentyl .
+     4  DOCTOR   she had a previous prescription for reglan that she received from the emergency room that she used as needed for nausea .
+>    5  DOCTOR   she was instructed to start a low dose fiber supplement , such as citrucel , daily , probiotics to help with gas and bloating , bentyl up to four times daily for intestinal cramping , and stop reglan and use zofran as needed .
+     6  DOCTOR   neuromodulators such as elavil and buspar were discussed but not started .
+     7  DOCTOR   hello , how are you ?
+     8  PATIENT  i'm okay .
+     9  DOCTOR   good .
+    10  DOCTOR   how have you been feeling ?
+    11  PATIENT  not so good .
+    12  DOCTOR   yeah , so my nurse told me you have been going out to eat some on friday nights and saturday nights and that you have had some spicy foods or spicy shrimp .
+    13  PATIENT  yeah , i have .
+    14  DOCTOR   okay .
+    15  DOCTOR   well , your gut probably does not always appreciate that .
+    16  PATIENT  no , it does n't like it at all .
+    17  DOCTOR   yeah , so ibs is one of those things where you are very sensitive to certain things such as spicy foods or fatty foods and alcohol .
+    18  DOCTOR   and this can cause lower belly stuff like cramps , or you can get upper belly stuff such as nausea .
+    19  PATIENT  i've been getting both .
+    20  DOCTOR   okay .
+    21  DOCTOR   um , so how frequently have you been getting or having a bowel movement on normal days ?
+    22  PATIENT  i'm starting to notice it's between two and three times a day .
+    23  DOCTOR   okay .
+    24  DOCTOR   and are they soft stools or formed stools ?
+    25  PATIENT  um , they're formed .
+    26  DOCTOR   okay .
+    27  DOCTOR   and after you have gone out either drinking with your friends , do you tend to have more diarrhea ?
+    28  PATIENT  yeah , i do .
+    29  DOCTOR   okay .
+    30  DOCTOR   do you feel it's the food or the alcohol or both ?
+    31  PATIENT  uh , well usually we go to friday's restaurant .
+    32  PATIENT  i always eat pasta , the chicken alfredo .
+    33  DOCTOR   okay .
+    34  DOCTOR   i can s- i can bet it's the alfredo sauce .
+    35  PATIENT  but it normally does n't bother me .
+    36  DOCTOR   okay .
+    37  DOCTOR   well , pasta can make you bloated , uh , but it does n't usually cause diarrhea .
+    38  DOCTOR   grilled chi- uh , grilled chicken is usually all right .
+    39  DOCTOR   alfredo , though , is higher in fat , and it does contain dairy .
+    40  DOCTOR   but you're saying it usually does n't bother you ?
+    41  PATIENT  no .
+    42  DOCTOR   okay .
+    43  DOCTOR   what type of alcohol drink do you drink when you are there ?
+    44  DOCTOR   is it a sweet drink ?
+    45  PATIENT  most of the time it's either tequila or dark liquor .
+    46  PATIENT  i prefer patron , but if i get brown liquor , i only get two .
+    47  PATIENT  um , every now and again , i'll drink a martini .
+    48  DOCTOR   sometimes it's the mixer they tend to put in the drinks , but it can be a variety of things .
+    49  DOCTOR   um , so when you're not eating out or drinking , what we do on a daily basis does help keep us regular , so when it does flare up , it c- it might not be as bad .
+    50  DOCTOR   um , have you had any luck using the fiber like citrucel regularly ?
+    51  PATIENT  um , no .
+    52  PATIENT  i guess i need to find a new drink .
+    53  DOCTOR   okay .
+    54  DOCTOR   and how is it during the week ?
+    55  PATIENT  like what i eat ?
+    56  DOCTOR   yeah , and with the diarrhea and abdomal- um , abdominal pain .
+    57  PATIENT  right now , i'm still having the cramping and sharp pains , so i've been avoiding heavy foods .
+    58  PATIENT  i did have some fried chicken today , though .
+    59  DOCTOR   and was everything all right after that ?
+    60  PATIENT  yeah , for the most part .
+    61  DOCTOR   okay .
+    62  DOCTOR   remember , it's also the portion sizes .
+    63  DOCTOR   so i mean , if you eat a little and you feel fine , then that's okay .
+    64  DOCTOR   you have to just really watch the portions .
+    65  PATIENT  okay , good .
+    66  PATIENT  i ca n't go out- go without some fried chicken at least once in a while .
+    67  DOCTOR   sounds good .
+    68  DOCTOR   all right , well let's take a look at you today , and we'll do a brief physical exam .
+    69  DOCTOR   you will hear me call out some findings .
+    70  DOCTOR   i will answer any questions , and we will discuss once we have finished the exam .
+    71  PATIENT  sounds good .
+    72  DOCTOR   all right .
+    73  DOCTOR   so the patient is alert and cooperative , appears stated age .
+    74  DOCTOR   all right .
+    75  DOCTOR   i'm going to listen to your heart and lungs .
+    76  DOCTOR   and lungs are clear to auscultation bilaterally .
+    77  DOCTOR   heart regular rate and rhythm .
+    78  DOCTOR   all right , so if you could just lay back for me , and i'll examine your abdomen .
+    79  PATIENT  okay .
+    80  DOCTOR   all right .
+    81  DOCTOR   do you have any tenderness ?
+    82  PATIENT  no , not really .
+    83  DOCTOR   okay .
+    84  DOCTOR   so the abdomen is soft , non-tender .
+    85  DOCTOR   no masses or organomegaly .
+    86  DOCTOR   and let me take a listen .
+    87  DOCTOR   normal active bowel sounds .
+    88  DOCTOR   all right .
+    89  DOCTOR   you can go ahead and sit up now .
+    90  DOCTOR   thank you .
+    91  DOCTOR   all right , so first i want you to try citrucel .
+    92  DOCTOR   it does come in a tablet .
+    93  DOCTOR   you should use it twice daily for regularity .
+    94  DOCTOR   then i would say , if you know you're going out and will possibly have diarrhea as a result , you can go ahead and use your bentyl 20 milligrams .
+>   95  DOCTOR   you can do one tablet before you eat , and then repeat up to four times daily .
+    96  DOCTOR   and then on days when you feel good , you do n't have to use anything .
+    97  DOCTOR   um , and then on friday before you leave the house , you can take a bentyl and put one in your pocket for later , and then you can repeat the same thing on saturday if you want , and that will be totally fine .
+    98  PATIENT  okay , that sounds good .
+    99  DOCTOR   okay .
+>  100  DOCTOR   and so your bentyl , that's the anti-spasm medication , and i would take the higher dose .
+   101  PATIENT  can i get a refill of that ?
+   102  DOCTOR   yes , absolutely .
+   103  DOCTOR   uh , so take one tablet about 30 to 45 minutes before leaving the house and then the second tablet at the restaurant .
+   104  DOCTOR   then with the nausea , um , i think we should try and see if you can recognize a pattern with what you are eating and drinking , um , um , about , like , what makes it worse .
+   105  PATIENT  yeah , i noticed i've been doing better with drinking water instead of sodas .
+   106  DOCTOR   okay , good .
+   107  DOCTOR   and then for your zofran , i would n't take that ahead of time .
+   108  DOCTOR   just plan on drinking plenty of water .
+   109  PATIENT  okay .
+   110  DOCTOR   okay , and you can take it , but before you do , we want to try to reduce the triggers .
+   111  DOCTOR   uh , so watch out for greasy or fatty foods and sugary drinks .
+   112  PATIENT  okay , i can do that .
+   113  DOCTOR   okay .
+   114  DOCTOR   and so , however , if it is not just these isolated inci- incidents and the symptoms are happening all the time , we could put you on a long term medication that would take ... that you would take every night .
+   115  DOCTOR   and so then you do n't have to use so much bentyl or the zofran .
+   116  DOCTOR   how do you feel about that ?
+   117  PATIENT  i was actually going to ask you about something like that to help avoid flares altogether .
+   118  DOCTOR   yeah , there is .
+   119  DOCTOR   and it actually works on the chemicals in your brain that are causing your gut to be overly sensitive .
+   120  DOCTOR   one is called elavil , but the only drawback is that it can make you a little sleepy .
+   121  DOCTOR   how does that sound ?
+   122  PATIENT  that sounds like a much better plan .
+   123  DOCTOR   okay , great .
+   124  DOCTOR   we can definitely do that .
+   125  DOCTOR   uh , just take it every night before bedtime .
+   126  PATIENT  okay , that sounds good .
+   127  PATIENT  thank you so much .
+   128  DOCTOR   you're welcome .
+   129  DOCTOR   and so i have gone ahead and sent your prescriptions to your pharmacy .
+   130  DOCTOR   just give us a call if you have any questions or need us for anything else .
+   131  DOCTOR   and then let's plan on touching base through mychart email in about a month to just check in to see how you're doing with symptoms .
+   132  DOCTOR   okay ?
+   133  PATIENT  okay , that sounds good .
+   134  PATIENT  thank you .
+   135  DOCTOR   you're welcome , and have a good rest of your day .
+   136  DOCTOR   so review of symptoms is positive for diarrhea , nausea , and abdominal pain .
+   137  DOCTOR   assessment and plan .
+   138  DOCTOR   brittany edwards is a pleasant female with ibs and functional abdominal pain , aggravated by high stress , poor eating habits , and poor sleeping habits .
+>  139  DOCTOR   i've encouraged dietary and lifestyle modifications , as well as starting a neuromodulator such as elavil 25 milligrams at bedtime for ibs .
+>  140  DOCTOR   she can use bentyl 20 milligrams as needed 30 to 45 minutes prior to eating out at a restaurant .
+   141  DOCTOR   she can also use zofran if needed .
+   142  DOCTOR   however , i have encouraged her to reduce greasy and fatty foods and alcohol consumption .
+   143  DOCTOR   i have asked her to follow up in one month by emailing over mychart regarding any side effects and issues , or issues with elavil or if adjustments are needed .
+
+Reference orders: 2
+
+1. up to four times daily one tablet milligrams bentyl 20 as needed 30 to 45 minutes prior to eating out at a restaurant .
+   type:   medication
+   reason: anti-spasm
+   lines:  5, 95, 100, 139, 140
+
+2. elavil 25 milligrams bedtime
+   type:   medication
+   reason: ibs
+   lines:  139

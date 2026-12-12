@@ -1,0 +1,123 @@
+Conversation 83 of 100 in dev (acibench_D2N020_virtassist_train)
+
+     1  DOCTOR   hi , vincent .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm good .
+     4  PATIENT  how about you ?
+     5  DOCTOR   i'm good .
+     6  DOCTOR   so le- are you ready to get started ?
+     7  PATIENT  i am .
+     8  DOCTOR   okay .
+     9  DOCTOR   vincent is a 56-year-old male here with abnormal lab findings .
+    10  DOCTOR   so , i've heard you were in the er , vincent , and they found that you had a low hemoglobin .
+    11  PATIENT  yup .
+    12  DOCTOR   were you having some dizziness and some lightheadedness ?
+    13  PATIENT  i was very lightheaded .
+    14  PATIENT  i- i do n't know .
+    15  PATIENT  very lightheaded .
+    16  DOCTOR   okay .
+    17  DOCTOR   and have you noticed bleeding from anywhere ?
+    18  PATIENT  i have not .
+    19  PATIENT  i have n't hurt myself in quite a while .
+    20  PATIENT  maybe a slight nick from a knife while chopping some onions , but nothing more than that .
+    21  DOCTOR   but no blood in your stools or-
+    22  PATIENT  no .
+    23  DOCTOR   .
+    24  DOCTOR   anything like that ?
+    25  PATIENT  no .
+    26  DOCTOR   okay .
+    27  DOCTOR   and any type of weight loss or decreased appetite or night sweats ?
+    28  DOCTOR   coughs ?
+    29  PATIENT  uh , s- slightly decreased appetite , but i wish i had some weight loss .
+    30  DOCTOR   um , okay .
+    31  DOCTOR   and how about any abdominal pain ?
+    32  DOCTOR   fever , chills ?
+    33  PATIENT  uh , none of that .
+    34  DOCTOR   okay .
+    35  DOCTOR   all right .
+    36  DOCTOR   um , any nausea or vomiting ?
+    37  PATIENT  not really .
+    38  PATIENT  yeah .
+    39  PATIENT  maybe a bit of nausea .
+    40  DOCTOR   okay .
+    41  PATIENT  i- sitting at the back of a car , that makes me nauseous at times .
+    42  DOCTOR   okay .
+    43  DOCTOR   all right .
+    44  DOCTOR   um , well , how are you doing in terms of your knee replacement .
+    45  DOCTOR   i know you had that done last year .
+    46  DOCTOR   that's going okay ?
+    47  PATIENT  mm , it seems okay .
+    48  PATIENT  yeah .
+    49  DOCTOR   okay .
+    50  DOCTOR   you're walking around without a problem ?
+    51  PATIENT  yup , yup .
+    52  PATIENT  just not good enough to run yet , but everything else works just fine .
+    53  DOCTOR   all right .
+    54  DOCTOR   um , and i know a few years ago , you had , had that scare with the possible lung cancer , but then they did the biopsy and , and you've been fine .
+    55  PATIENT  yup , yup .
+    56  PATIENT  all good .
+    57  DOCTOR   turned out to be benign .
+    58  PATIENT  yup .
+    59  DOCTOR   okay .
+    60  DOCTOR   great .
+    61  DOCTOR   all right .
+    62  DOCTOR   well , let's go ahead and do a quick physical exam .
+    63  DOCTOR   so looking at you , you do n't appear in any distress .
+    64  DOCTOR   your heart is regular .
+    65  DOCTOR   your lungs sound nice and clear .
+    66  DOCTOR   you have some tenderness to the right lower quadrant to palpation of your abdomen .
+    67  DOCTOR   your lower extremities have no edema .
+    68  DOCTOR   um , all right .
+    69  DOCTOR   well , let's go ahead and look at your labs , okay ?
+    70  PATIENT  yup .
+    71  DOCTOR   hey , dragon , show me the hemoglobin .
+    72  DOCTOR   yeah , so your hemoglobin is 8.2 , which is quite low for somebody of your height and weight , so we'll have to look into that a , a little bit further .
+    73  DOCTOR   i know that they did the endoscopy in the emergency room .
+    74  DOCTOR   hey , dragon , show me the endoscope results .
+    75  DOCTOR   good .
+    76  DOCTOR   so it looks like you had some gastritis , which is just inflammation of your stomach and they also found a slight polyp , which i know that they biopsied and the results are pending at this time .
+    77  DOCTOR   um , so , you may have had some bleeding from the gastritis .
+    78  DOCTOR   it's not usual for people to have bleeding from that .
+    79  DOCTOR   um , okay , well , hey , dragon , show me the anemia panel .
+    80  DOCTOR   okay .
+    81  DOCTOR   anyway , okay .
+>   82  DOCTOR   well , vincent , i think , you know , in terms of , my impression of you is that you've had this newfound anemia and for that , i think that we should go ahead and put you on protonix , 40 milligrams , once a day to help with the gastritis .
+    83  DOCTOR   does that sound okay to you ?
+    84  PATIENT  it does .
+    85  PATIENT  you're the doctor .
+    86  PATIENT  i do n't know what it is .
+    87  DOCTOR   so that's just , uh , what we call a proton pump inhibitor which , uh , helps decrease the amount of acid secreted within your stomach .
+    88  PATIENT  got it .
+    89  PATIENT  makes sense .
+    90  DOCTOR   hey , hey , dragon , order protonix , 40 milligrams , once a day .
+    91  DOCTOR   and i'd like you to try to cut down on your caffeine 'cause that can also irritate your stomach .
+    92  DOCTOR   try not to take any ibuprofen and try to cut down on any alcohol intake , okay ?
+    93  PATIENT  yup , yup .
+    94  PATIENT  the coffee's the hard part .
+    95  DOCTOR   yeah .
+    96  DOCTOR   it always is .
+    97  DOCTOR   how about one , one , one eight-ounce cup a day ?
+    98  DOCTOR   okay ?
+    99  PATIENT  sure .
+   100  DOCTOR   um , and we'll go ahead and we'll see you in a couple weeks , okay ?
+   101  PATIENT  sure thing .
+   102  DOCTOR   i'm going through , uh , i'll also order another , uh , cbc on you .
+>  103  DOCTOR   hey , dragon , order a complete blood count .
+   104  DOCTOR   all right .
+   105  DOCTOR   the nurse will be in soon .
+   106  DOCTOR   it's , you know , settle all that .
+   107  DOCTOR   i'll see you soon .
+   108  PATIENT  see you .
+   109  DOCTOR   hey , dragon , finalize the note .
+
+Reference orders: 2
+
+1. protonix 40 milligrams once a day
+   type:   medication
+   reason: gastritis
+   lines:  82
+
+2. complete blood count blood
+   type:   lab
+   reason: anemia
+   lines:  82, 103

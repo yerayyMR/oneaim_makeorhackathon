@@ -1,0 +1,230 @@
+Conversation 89 of 100 in dev (acibench_D2N105_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   patient's name is diana scott .
+     2  DOCTOR   date of birth , 12/8/1920 .
+     3  DOCTOR   the date of service is 7/9/2021 .
+     4  DOCTOR   this is a new patient note .
+     5  DOCTOR   good afternoon .
+     6  DOCTOR   how are you today ?
+     7  PATIENT  i'm good , thank you .
+     8  DOCTOR   good .
+     9  DOCTOR   well , what brings you in to see me today ?
+    10  PATIENT  well , my doctor says that i have a heart murmur .
+    11  DOCTOR   okay .
+    12  PATIENT  so i do n't know how big a heart murmur i have , or really even what it is .
+    13  DOCTOR   okay .
+    14  DOCTOR   so how long have you had that for ?
+    15  DOCTOR   do you have any idea , or is that completely new as far as you know ?
+    16  PATIENT  yeah , she said it's a new worrisome heart murmur .
+    17  PATIENT  so of course , i'm worried as well .
+    18  DOCTOR   got it .
+    19  DOCTOR   okay .
+    20  DOCTOR   and are you having any symptoms at all ?
+    21  PATIENT  i do n't think so .
+    22  PATIENT  i do n't know what symptoms i should be having .
+    23  DOCTOR   okay .
+    24  DOCTOR   well , so you are 100 , so we ca n't really get around that one .
+    25  DOCTOR   so i expect that you probably do n't move quite as fast as maybe you used to ?
+    26  PATIENT  no , i definitely do n't .
+    27  DOCTOR   okay .
+    28  DOCTOR   and do you notice that you have any chest pain or f- feel shortness of breath ?
+    29  PATIENT  no , i do n't have any chest pain .
+    30  PATIENT  um , my problem is i have severe pains in my legs , and so she had me going for a chest x-ray , and that was just last week .
+    31  DOCTOR   okay .
+    32  PATIENT  and so i started taking pain pills for my legs .
+    33  DOCTOR   okay , got it , for the legs .
+    34  DOCTOR   and do you feel short of breath at all ?
+    35  PATIENT  if i walk too fast or too long , or if i tried to drink a whole glass of water without stopping , then yeah , i do get short of breath that way .
+    36  DOCTOR   okay .
+    37  DOCTOR   and how far can you walk before you feel short of breath or sort of overly fatigued ?
+    38  PATIENT  well , i do have a walker now , so i do n't know .
+    39  PATIENT  maybe when i walk to the end of the driveway or i walk around the culdesac .
+    40  DOCTOR   got it .
+    41  DOCTOR   all right .
+    42  PATIENT  so it is n't that bothersome to me at all .
+    43  PATIENT  um , maybe more if i try to overdo it .
+    44  DOCTOR   okay .
+    45  PATIENT  then i , um , i get short of breath if i do overdo it though .
+    46  DOCTOR   okay , got it .
+    47  DOCTOR   and so how different would you say , um , that the symptoms are now compared to like six months ago or a year ago ?
+    48  PATIENT  i would say probably 70 to 80 % from about six months ago .
+    49  PATIENT  before that i did n't notice anything at all .
+    50  DOCTOR   okay .
+    51  DOCTOR   so do you feel like it's mainly the leg pain that seems to limit you ?
+    52  PATIENT  my legs have been severe for about a month now .
+    53  DOCTOR   okay .
+    54  DOCTOR   and how about , do you feel lightheaded or dizzy at all ?
+    55  PATIENT  yeah .
+    56  PATIENT  so i do take a pill for that when it does get bad .
+    57  DOCTOR   okay .
+    58  PATIENT  yeah , and i do n't take it every day , only when i do feel dizzy .
+    59  DOCTOR   okay .
+    60  DOCTOR   and so how about any passing out at all ?
+    61  PATIENT  no .
+    62  DOCTOR   okay , good .
+    63  DOCTOR   and how about irregular heartbeats ?
+    64  DOCTOR   do you ever feel like your heart is going too fast or like it skips a beat ?
+    65  PATIENT  i do n't notice it at all .
+    66  DOCTOR   okay , great .
+    67  DOCTOR   and how about any swelling in the legs at all ?
+    68  PATIENT  yeah , my ankles swell .
+    69  DOCTOR   okay .
+    70  DOCTOR   and how long has this been going on ?
+    71  PATIENT  um , i would say for probably six months .
+    72  PATIENT  but it goes up and down , and sometimes it's worse than other times .
+    73  DOCTOR   okay .
+    74  DOCTOR   and how about any recent weight gain or anything else like that ?
+    75  PATIENT  um , i lost a little bit of weight , but i still weigh a 120 pounds , but i normally weigh about 130 pounds .
+    76  DOCTOR   mm-hmm .
+    77  DOCTOR   okay .
+    78  PATIENT  um , but that's been going down gradually for about a year .
+    79  DOCTOR   okay .
+    80  DOCTOR   and then how about any fevers , chills or anything else that's , that's going on that you can think of ?
+    81  PATIENT  no .
+    82  DOCTOR   good .
+    83  DOCTOR   so mainly it sounds like you came in , um , mostly because of the murmur .
+    84  DOCTOR   is that right ?
+    85  DOCTOR   and sort of just kind of seeing what things look like ?
+    86  PATIENT  yeah , that and i feel overly tired because i take all that medication .
+    87  DOCTOR   okay .
+    88  DOCTOR   and so fatigue as well .
+    89  DOCTOR   and have you ever had any testing of your heart done ?
+    90  PATIENT  i'm not really sure .
+    91  DOCTOR   okay .
+    92  DOCTOR   it does look like you've had a decent number of sh- , uh , surgeries here , ?
+    93  PATIENT  yeah , you name it .
+    94  DOCTOR   all right .
+    95  DOCTOR   well , i wo n't make you repeat them since i do have a good record .
+    96  DOCTOR   um , but just give me just a second and i'm going to enter the ones we need , okay ?
+    97  DOCTOR   all right .
+    98  DOCTOR   got them .
+    99  DOCTOR   and then , are you taking all the medicines that you went through with madison ?
+   100  PATIENT  yes .
+   101  DOCTOR   okay , good .
+   102  DOCTOR   and looking at your family history , it looks like maybe your brother had a heart attack .
+   103  DOCTOR   is that correct ?
+   104  PATIENT  it was actually my son , not my brother .
+   105  DOCTOR   okay , i'll make that adjustment .
+   106  PATIENT  um , but my brother did have a stroke .
+   107  PATIENT  but that was because he had gotten sugar diabetes , and my eldest sister did have a heart problem as well .
+   108  DOCTOR   okay , i see .
+   109  PATIENT  yeah , so heart problems kinda run in the family .
+   110  DOCTOR   okay .
+   111  DOCTOR   all right .
+   112  DOCTOR   well , it looks like also that you never smoked .
+   113  DOCTOR   that's excellent .
+   114  DOCTOR   and then no allergies to medicines that you know of , is that correct ?
+   115  PATIENT  correct .
+   116  DOCTOR   all right .
+   117  DOCTOR   well , let's do a quick exam .
+   118  PATIENT  all right .
+   119  PATIENT  sounds good .
+   120  DOCTOR   all right .
+   121  DOCTOR   well , for physical exam , please use the regular template .
+   122  DOCTOR   all right , please just breathe normally .
+   123  DOCTOR   great .
+   124  DOCTOR   and now take a few deep breaths for me .
+   125  DOCTOR   all right .
+   126  DOCTOR   do you feel okay ?
+   127  DOCTOR   are you feeling any dizziness or anything ?
+   128  PATIENT  no , i feel fine .
+   129  DOCTOR   okay , great .
+   130  DOCTOR   all right .
+   131  DOCTOR   well , that is it for the exam .
+   132  PATIENT  okay .
+   133  DOCTOR   all right .
+   134  DOCTOR   so what i'm thinking is , let's go ahead and schedule you for an echocardiogram .
+   135  DOCTOR   it's a very common test and it just takes a picture of your heart .
+   136  DOCTOR   and it'll let me see how well your heart is actually working .
+   137  PATIENT  okay .
+>  138  DOCTOR   and i can order that for today .
+   139  DOCTOR   um , do you have time to complete that ?
+   140  DOCTOR   it should n't take too long .
+   141  PATIENT  yes , that's fine .
+   142  PATIENT  i have time .
+   143  DOCTOR   okay , great .
+   144  DOCTOR   so we will complete that today , um , to assess your overall cardiac structure and function , as well as , uh , the valve view of where diseased .
+   145  PATIENT  okay .
+   146  DOCTOR   and some hospital outcomes and what we might suggest to fix that out , i'll go over that .
+   147  DOCTOR   so one possible suspicion i'm having is it's called , um , aortic stenosis , and that just means that one of your main valves of your heart has narrowed a bit and the valve does n't really open , um , quite fully .
+   148  DOCTOR   and this could just reduce or block the blood flow from your heart into the main artery of your body , and that's called the aorta , into the rest of your body .
+   149  PATIENT  okay .
+   150  DOCTOR   and if this is severe , then we might wan na perform a procedure called the transcatheter aortic valve replacement , or we just call it tavr .
+   151  DOCTOR   and it is a minimally invasive procedure to replace the valve .
+   152  PATIENT  well , i would have to think about that .
+   153  PATIENT  i'm not too sure i'd wan na do that , given my age of all .
+   154  DOCTOR   yeah , sure , no problem .
+   155  DOCTOR   and we do n't have to make any decisions today , just , you know , wanted to go over a couple of these things .
+   156  DOCTOR   um , but sometimes we can also perform a surgical aortic valve replacement , or it's called an savr .
+   157  DOCTOR   but really , because of your age and medical history , um , unfortunately , that would n't be a good option for you .
+   158  PATIENT  i see .
+   159  PATIENT  okay .
+   160  PATIENT  well , i guess we'll see , um , what you see from , from the , um , test .
+   161  DOCTOR   yeah , agreed .
+   162  DOCTOR   okay .
+   163  DOCTOR   and , um , so couple other things real quick .
+   164  DOCTOR   so it looked like your blood pressure looked really good today .
+   165  DOCTOR   so we're not going to change your amlodipine or lisinopril .
+   166  DOCTOR   so just continue taking those as you are currently .
+   167  PATIENT  okay , good .
+   168  DOCTOR   and then , it also looks like you're taking about 20 milligrams of simvastatin for your lipids .
+   169  DOCTOR   and i will pr- , um , defer to your pcp .
+   170  DOCTOR   however , given you are having leg pain in both your legs , and given your age and no history of coronary artery d- , artery disease , it is possible that you might be able to stop your statin .
+   171  PATIENT  really ?
+   172  DOCTOR   yeah , um , possibly .
+   173  DOCTOR   he would have to evaluate you , but it is certainly something to discuss with him .
+   174  DOCTOR   so i will send over the results of the echocardiogram and also my recommendations and then you guys can talk about the statin .
+   175  PATIENT  okay , that sounds great .
+   176  PATIENT  thank you .
+   177  DOCTOR   you're welcome .
+   178  DOCTOR   and then , um , lastly , your hyperthyroidism , uh , i see you're taking levothyroxine .
+   179  DOCTOR   and again , no change here and you can just keep taking that as you have them .
+   180  PATIENT  okay , i will .
+   181  DOCTOR   all right .
+   182  DOCTOR   so we will see you back here in about three or four weeks to discuss the results and your next steps .
+   183  DOCTOR   um , and we'll , uh , take care of your echocardiogram today .
+   184  DOCTOR   um , any questions ?
+   185  PATIENT  not that i can think of .
+   186  PATIENT  thank you so much .
+   187  PATIENT  and i think it looks good .
+   188  DOCTOR   okay , awesome .
+   189  DOCTOR   all right .
+   190  DOCTOR   well , have a good rest of your day , and we'll see you soon .
+   191  DOCTOR   for physical exam , constitutional elderly otherwise no acute distress .
+   192  DOCTOR   cardiovascular normal s1 and s2 is preserved with a normal rate and regular rhythm .
+   193  DOCTOR   there is a 4/6 systolic murmur at the right upper sternal border with , uhm , mild radiation to the carotids .
+   194  DOCTOR   neurologic gait is normal for age .
+   195  DOCTOR   for assessment and plan , probably one cardiac murmur .
+   196  DOCTOR   diana has a 4/6 systolic murmur at the upper right sternal border with mild radiation to the carotids .
+>  197  DOCTOR   this is most likely representative of aortic stenosis , for symptoms could be due to severe aortic , aortic stenosis .
+   198  DOCTOR   however , her s2 is relatively preserved , which would be more consistent with , consistent with moderate .
+   199  DOCTOR   some of her outside records do note diastolic dysfunction , so it is possible she , she did have an echocardiogram at some point in the past .
+   200  DOCTOR   she does not appear significantly volume overloaded today .
+   201  DOCTOR   her next problem is pvcs .
+   202  DOCTOR   her referral mentioned tachycardia .
+   203  DOCTOR   uh , her ekg today shows sinus rhythm with frequent pvcs , as well as an anterior septum infarct pattern .
+>  204  DOCTOR   she does not have any significant palpitations and we will check an echocardiogram to assess overa- overall cardiac structure and function .
+   205  DOCTOR   depending on results as well as the severity of her aortic stenosis , we will need to consider an ischemic evaluation , or further , possibly a heart mon- monitor to assess overall burden of the pvcs .
+   206  DOCTOR   at this point , she's asymptomatic , so we will start with the echocardiogram only .
+   207  DOCTOR   her next problem , hypolipidemia , is managed by her pcp .
+   208  DOCTOR   due to bilateral leg pain over the last month , considered tavr evaluation following echocardiogram .
+   209  DOCTOR   statin could be indicated .
+   210  DOCTOR   and next problem , lightheadedness , dizziness .
+   211  DOCTOR   she is on meclizine for this .
+   212  DOCTOR   it is possible that some of her lightheadedness and dizziness is related to the aorta stenosis , and we will do an echocardiogram as noted above .
+   213  DOCTOR   pvcs on her ekg could be contributing , but she does not feel palpitations .
+   214  DOCTOR   we will consider a monitor , but start with the echocardiogram first as noted above .
+>  215  DOCTOR   follow up three to four weeks after her echocardiogram is done to discuss results and next steps .
+   216  DOCTOR   end of dictation .
+
+Reference orders: 2
+
+1. follow up three to four weeks
+   type:   followup
+   reason: (not stated)
+   lines:  215
+
+2. today echocardiogram cardiac structure
+   type:   imaging
+   reason: most likely representative of aortic stenosis
+   lines:  138, 197, 204

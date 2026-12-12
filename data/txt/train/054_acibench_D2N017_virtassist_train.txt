@@ -1,0 +1,76 @@
+Conversation 54 of 63 in train (acibench_D2N017_virtassist_train)
+
+     1  DOCTOR   hello , mrs .
+     2  DOCTOR   peterson .
+     3  PATIENT  hi , doctor taylor .
+     4  PATIENT  good to see you .
+     5  DOCTOR   you're here for your hip today , or your- your leg today ?
+     6  PATIENT  yes .
+     7  PATIENT  i hurt my- the- my- top part of my right leg here .
+     8  DOCTOR   hey , dragon .
+     9  DOCTOR   i'm seeing mrs .
+    10  DOCTOR   peterson , here , she's a 43-year-old patient .
+    11  DOCTOR   she's here for left leg pain .
+>   12  DOCTOR   right leg pain , right leg pain ?
+    13  PATIENT  yes .
+    14  DOCTOR   um so , what happened to you ?
+    15  PATIENT  i was bowling and as i was running up to the lane , i had my bowling ball all the way back , and when i slung it forward , i hit it right into my leg instead of the lane and so then i fell but- yeah-
+    16  DOCTOR   did you get a strike ?
+    17  PATIENT  no .
+    18  PATIENT  in fact , i actually dropped the ball and it jumped two lanes over and landed in the other people's gutter .
+    19  DOCTOR   terrific , terrific .
+    20  DOCTOR   so , did it swell up on you ?
+    21  PATIENT  it- not- did n't seem like it swelled that much .
+    22  DOCTOR   what about bruising ?
+    23  PATIENT  um , a little bit on the back- back end , that side .
+    24  DOCTOR   have- have you been able to walk on it ?
+    25  PATIENT  just a little bit .
+    26  PATIENT  very carefully .
+    27  DOCTOR   sore to walk on ?
+    28  PATIENT  yes .
+    29  PATIENT  it's very sore .
+    30  DOCTOR   um , and going upstairs or downstairs , does that bother you at all ?
+    31  PATIENT  yeah , well , i do n't have stairs , but um , i would avoid that at all costs .
+    32  DOCTOR   okay .
+    33  DOCTOR   um , it looks like you had a history of atopic eczema in your past ?
+    34  PATIENT  yes .
+    35  PATIENT  yes , i have eczema .
+    36  DOCTOR   okay .
+    37  DOCTOR   and you take uh- uh , fluocinonide for that ?
+    38  PATIENT  yes , when it gets really itchy , i'll- i'll use that and it usually takes care of it .
+    39  DOCTOR   okay .
+    40  DOCTOR   and , it looks like you have a pre- previous surgical history of a colectomy ?
+    41  DOCTOR   what happened there ?
+    42  PATIENT  yes , i had a- um , some diverticulosis and then um , i actually went into diverticulitis and they ended up going in and having to remove a little bit of my colon .
+    43  DOCTOR   okay , let me examine you .
+    44  DOCTOR   does it hurt when i push on your leg like that ?
+    45  PATIENT  yes , it does .
+    46  DOCTOR   okay .
+    47  DOCTOR   if i lift your leg up like this , does that hurt ?
+    48  PATIENT  no .
+    49  DOCTOR   so , on my exam , you have some significant tenderness to the lateral aspect of your um right upper leg .
+    50  DOCTOR   you do n't seem to have any pain or tenderness with flexion or extension of your um your lower leg .
+    51  DOCTOR   um , are you taking anything for it right now ?
+    52  PATIENT  i've been going back and forth between taking ibuprofen and tylenol .
+    53  DOCTOR   okay .
+>   54  DOCTOR   well , my impression is that you- you probably have a contusion , but let's take a look at your x-ray first .
+    55  DOCTOR   hey , dragon .
+    56  DOCTOR   show me the x-ray .
+    57  DOCTOR   yeah , so if you look at this , this is a normal femur .
+    58  DOCTOR   um , really do n't see any evidence of a fracture or any swelling , so it's essentially , a normal x-ray .
+    59  DOCTOR   so , what we're going to do is , i'm going to start you on um an anti-inflammatory .
+>   60  DOCTOR   it's going to be mobic 15 milligrams uh , once a day .
+    61  DOCTOR   i want you to use some ice for the pain , um , and it should , honestly , just being a contusion , get better in the next week or so .
+    62  DOCTOR   if it's not getting better , of course , come on back and- and see me .
+    63  PATIENT  okay , sounds good .
+    64  DOCTOR   hey , dragon .
+    65  DOCTOR   go ahead and um , pres- do the orders and um , procedures uh , as described .
+    66  DOCTOR   come with me , and uh , i'll get you checked out .
+    67  DOCTOR   dragon , go ahead and finish off the note .
+
+Reference orders: 1
+
+1. mobic 15 milligrams once a day
+   type:   medication
+   reason: right leg probably have a contusion
+   lines:  12, 54, 60

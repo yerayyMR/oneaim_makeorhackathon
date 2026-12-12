@@ -1,0 +1,269 @@
+Conversation 27 of 100 in dev (primock57_1_14)
+
+     1  PATIENT  Hello?
+     2  DOCTOR   Hello?
+     3  DOCTOR   Hello.
+     4  DOCTOR   Um, before I go any further, can I confirm your name and your date of birth?
+     5  PATIENT  Uh, yeah.
+     6  PATIENT  Uh my name is April, and I'm fifty.
+     7  DOCTOR   You're fifty, OK. April, how can I help you this afternoon?
+     8  PATIENT  Well I've just been having this like, cough, for quite a few days.
+     9  PATIENT  And my nose is running.
+    10  PATIENT  Um and it's just been super annoying, and it's not going away.
+    11  DOCTOR   , OK.
+    12  DOCTOR   When did it all start?
+    13  PATIENT  Uh I think it started like maybe, a bit less than a week ago.
+    14  PATIENT  Like maybe, maybe five or six days ago.
+    15  DOCTOR   OK. And you mentioned a couple of things there.
+    16  DOCTOR   You mentioned a cough.
+    17  DOCTOR   You mentioned a bit of a runny nose.
+    18  DOCTOR   Is that right?
+    19  DOCTOR   OK. Let's focus on your cough first.
+    20  DOCTOR   Can you tell me a bit more about your cough?
+    21  PATIENT  Uh, it's just so continuous.
+    22  PATIENT  It's really, really frustrating.
+    23  PATIENT  It's quite dry.
+    24  PATIENT  And it's just all day, it like keeps me up at night as well, which is really annoying.
+    25  DOCTOR   OK.
+    26  DOCTOR   So it's a dry cough.
+    27  DOCTOR   So you're not bringing up any , you're not bringing up any mucky, ohh I can hear that, yeah.
+    28  DOCTOR   Um you're not bringing up any uh, mucky phlegm or anything like that.
+    29  DOCTOR   No, OK.
+    30  DOCTOR   So it keeps you up at night.
+    31  DOCTOR   Um you mentioned uh the cold symptoms as well, the runny nose.
+    32  DOCTOR   Do you have a do you have a sore throat at all?
+    33  PATIENT  I mean, apart from, I mean the coughing is giving me a sore throat.
+    34  PATIENT  But it's not like, you know not more than, than that.
+    35  PATIENT  You know just, just my throat is irritated from coughing.
+    36  PATIENT  But it's not like, it's not that bad when I swallow or anything.
+    37  DOCTOR   Right.
+    38  DOCTOR   Do you have any uh, how are your ears?
+    39  DOCTOR   Do you ears feel blocked or?
+    40  PATIENT  No.They feel OK, actually.
+    41  PATIENT  Yeah.
+    42  PATIENT  .
+    43  PATIENT  Nothing, nothing on the ears.
+    44  DOCTOR   No pain, no discharge coming from your ears.
+    45  DOCTOR   OK, alright.
+    46  DOCTOR   Um fine.
+    47  DOCTOR   In terms of your breathing, how is your , how's your chest?
+    48  DOCTOR   Is your breathing more labored?
+    49  PATIENT  Um, I don't think so.
+    50  PATIENT  Like, I guess I get laboured when I'm coughing and I can't breathe.
+    51  PATIENT  But I, not, yeah, not, I, I don't think so.
+    52  PATIENT  Not really.
+    53  DOCTOR   Day to day when you walk around, uh you don't feel breathless do you?
+    54  PATIENT  I don't feel restless.
+    55  PATIENT  No, I feel you know, generally tired.
+    56  DOCTOR   OK. OK.
+    57  PATIENT  So like, yeah, but not, not anything special with my chest.
+    58  DOCTOR   Any pain in your chest?
+    59  PATIENT  No not, not that either.
+    60  DOCTOR   OK. You mentioned feeling tired.
+>   61  DOCTOR   Um have you felt feverish at all?
+    62  DOCTOR   Have you had a temperature?
+    63  PATIENT  Um I've been having like, like shivers, even when I'm in, when I'm in bed.
+    64  PATIENT  You know like, when you, when you go to sleep and, and you feel like I I should be warm.
+    65  PATIENT  But I'm still, still you know, shivering a little bit.
+    66  DOCTOR   OK.
+    67  PATIENT  But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever.
+    68  PATIENT  But it feels like I probably did.
+    69  PATIENT  'Cause I was just, I was next to my boyfriend.
+    70  PATIENT  And he was completely warm and totally fine.
+    71  PATIENT  And I just like couldn't stop shivering.
+    72  PATIENT  And kept adding more sweaters on, and I was still cold.
+    73  DOCTOR   OK. OK. OK. Alright.
+    74  DOCTOR   Um, fine.
+    75  DOCTOR   And in terms of any other symptoms, so have you had any nausea?
+    76  DOCTOR   Have you had any vomiting?
+    77  PATIENT  No.
+    78  PATIENT  No, no nausea.
+    79  PATIENT  No vomiting.
+    80  PATIENT  Like, um yeah, nothing like that.
+    81  DOCTOR   OK.
+    82  DOCTOR   How's your appetite?
+    83  PATIENT  Um, I mean it's OK.
+    84  PATIENT  I, at the beginning, like when I was starting to have the , the , the coughing and stuff.
+    85  PATIENT  Um, I had a little bit of diarrhea.
+    86  PATIENT  Um but, but it didn't, it didn't cut my appetite or anything.
+    87  PATIENT  I just like, my stomach wasn't feeling great.
+    88  DOCTOR   OK. Has that got better now, the diarrhea?
+    89  PATIENT  Yeah, yeah.
+    90  PATIENT  It got better.
+    91  PATIENT  It was only like the first, like it started at the same time as the cough started.
+    92  PATIENT  And then it stopped.
+    93  PATIENT  So I thought everything would be fine.
+    94  PATIENT  But then the cough just kept going.
+    95  DOCTOR   OK fine.
+    96  DOCTOR   Um, any problems with your waterworks at all?
+    97  PATIENT  With my what?
+    98  DOCTOR   Uh your your waterworks, your urine.
+    99  PATIENT  Ohh.
+   100  PATIENT  Uh, no.
+   101  PATIENT  No no, it's fine.
+   102  DOCTOR   you're passing urine OK. You're drinking plenty of fluids, and passing urine OK.
+   103  PATIENT  No.
+   104  PATIENT  I, I drank loads of water, when I started having the diarrhea.
+   105  PATIENT  Now that it stopped, I just went back to normal.
+   106  DOCTOR   OK, alright.
+   107  DOCTOR   Um in terms of any other thing, do you notice any, any find any skin rashes, or um problems with your muscles or joints?
+   108  PATIENT  Uh like my, you know when I had the, when I was telling you I had like the, I had chills, and I was really cold.
+>  109  PATIENT  My muscle was really hurting.
+   110  DOCTOR   Yeah.
+   111  DOCTOR   OK.
+   112  PATIENT  Sometimes I do pilates.
+   113  PATIENT  But like, it's hurting me so much at the moment.
+   114  PATIENT  Um so, to be honest, all I feel like doing is just lying in bed.
+   115  DOCTOR   Right.
+   116  DOCTOR   Right, OK. OK.
+   117  DOCTOR   I'm sorry.
+   118  DOCTOR   That must be very difficult for you.
+   119  PATIENT  Yeah, right.
+   120  PATIENT  Especially like in my arms, my legs, like just everywhere basically.
+   121  DOCTOR   quite lethargic and weak, you mentioned.
+   122  DOCTOR   Um, OK. And um, April are you normally otherwise fit and well?
+   123  PATIENT  Yeah, pretty much.
+   124  PATIENT  Am I normally what?
+   125  DOCTOR   Uh fit and well.
+   126  DOCTOR   So do you have any other medical history?
+   127  PATIENT  Uh, well I have type two diabetes.
+   128  PATIENT  And I have quite high blood pressure.
+   129  DOCTOR   OK.
+   130  DOCTOR   OK. And what do you take for your blood pressure?
+   131  DOCTOR   Any, or what what medications do you take on a regular basis, if you don't mind saying?
+   132  PATIENT  Um I take Metformin for the diabetes.
+   133  PATIENT  And I take Lisinopril for the high blood pressure.
+   134  DOCTOR   Yep.
+   135  DOCTOR   Zinopril.
+   136  DOCTOR   OK, fine.
+   137  DOCTOR   Any allergies at all, to medications?
+   138  PATIENT  No.
+   139  PATIENT  No allergies.
+   140  DOCTOR   No, OK.
+   141  DOCTOR   Regarding any family history, is there anything I should be aware of?
+   142  PATIENT  Uh my dad also has type two diabetes.
+   143  PATIENT  But I think that's it.
+   144  DOCTOR   OK, alright.
+   145  DOCTOR   Who's looking after your diabetes?
+   146  DOCTOR   Is there anyone, is there a doctor in a hospital, who looks after your diabetes?
+   147  PATIENT  I just regularly go see a doctor.
+   148  PATIENT  Um, that just checks up on it.
+   149  PATIENT  Same with the high blood pressure.
+   150  PATIENT  Like I, I have it under control.
+   151  PATIENT  And since I've started taking this medication, I've just been like regularly checking that it, it's under control.
+   152  DOCTOR   Right, excellent.
+   153  DOCTOR   And in terms of your social situation, who lives at home with you?
+   154  PATIENT  Uh just, it's just me and my partner.
+   155  DOCTOR   lives OK, um fine.
+   156  DOCTOR   Is your partner well at the moment?
+   157  PATIENT  Yeah he has none of this.
+   158  PATIENT  Like he's just going ahead like, like nothing.
+   159  PATIENT  Like I was a bit worried that I would pass it to him but, not uh, diarrhea, nothing, fine.
+   160  DOCTOR   Right, OK.
+   161  DOCTOR   So he
+   162  DOCTOR   Go away, he's got away with it, at the moment.
+   163  DOCTOR   OK. And uh, are you working at the moment, April?
+   164  PATIENT  Uh, yeah I am working.
+   165  PATIENT  But the, the first day I skipped.
+   166  PATIENT  because I was feeling just too shit.
+   167  PATIENT  Um, but then, I just felt like had to go back, 'cause I had so much to do.
+   168  PATIENT  So I've been going in.
+   169  PATIENT  But it's not been fun.
+   170  DOCTOR   Yeah.
+   171  DOCTOR   No, I can imagine.
+   172  DOCTOR   What is it that you do for work?
+   173  PATIENT  Uh, I am a developer.
+   174  DOCTOR   Ohh, so you work in the IT field.
+   175  DOCTOR   OK.
+   176  DOCTOR   IT field.
+   177  DOCTOR   Right, OK.
+   178  DOCTOR   Uh
+   179  PATIENT  yeah.
+   180  PATIENT  Work in IT.
+   181  PATIENT  not too active a job.
+   182  PATIENT  Uh, yeah.
+   183  DOCTOR   No.
+   184  DOCTOR   Has it been quite stressful recently?
+   185  PATIENT  Not more than usual.
+   186  PATIENT  I don't think it's related to stress.
+   187  PATIENT  Like I, I don't feel like I've had a particularly hard time at work that way.
+   188  PATIENT  Um
+   189  DOCTOR   OK.
+   190  DOCTOR   The reason I ask is sometimes
+   191  PATIENT  I've been able to take a day off to try and recover.
+   192  PATIENT  So yeah, I don't think it's related.
+   193  DOCTOR   Sure.
+   194  DOCTOR   reason I ask is because sometimes stress can really affect your immune system.
+   195  DOCTOR   Um but uh it's good to know you're you're you're not feeling stressed.
+   196  DOCTOR   Um, do you smoke at all, April?
+   197  PATIENT  I used to, but I've stopped for about six months now.
+   198  DOCTOR   OK. Um and what about alcohol?
+   199  PATIENT  I mean, yeah I, I don't think I drank that much.
+   200  PATIENT  Like, I I don't really know how you count the units.
+   201  PATIENT  So I guess like I don't drink more than like, like, let's say three evenings a week?
+   202  PATIENT  And I rarely get like properly drunk, or anything.
+   203  DOCTOR   And what is it that you drink?
+   204  PATIENT  Wine, mostly.
+   205  DOCTOR   The wine.
+   206  DOCTOR   How much do you drink on those nights?
+   207  PATIENT  Uh, I'd say like maybe two or three glasses.
+   208  DOCTOR   OK.
+   209  DOCTOR   So um, yeah so you're probably just about under the limit of um, the recommended limit.
+   210  DOCTOR   Something think about, just in terms of your blood pressure and diabetes, maybe something that you can maybe cut down on if you can.
+   211  PATIENT  Yeah?
+   212  PATIENT  I should cut down on it.
+   213  DOCTOR   really ideally, the the the right answer is to cut down completely.
+   214  DOCTOR   But so in practice I know that's not realistic.
+   215  DOCTOR   So maybe for the first few weeks, why don't you cut down to two glasses a week.
+   216  DOCTOR   And then, one week thereafter
+   217  DOCTOR   Um and if you are coping OK, then you can maybe try and cut down altogether.
+   218  PATIENT  OK.
+   219  DOCTOR   OK?
+   220  DOCTOR   Just something for you to think about.
+   221  DOCTOR   Um, right so uh just as we wrap up really, um April I think based on your story, I think uh essentially I think you're, you're going through a bit of a bit of a viral illness.
+   222  DOCTOR   Um, I don't think there's anything to worry about.
+   223  PATIENT  Yeah.
+   224  DOCTOR   You know you've had a bit of a cough, bit of a runny nose, feeling quite weak and lethargic.
+   225  DOCTOR   I'm hoping that, you know, you're probably over the worst of it now.
+   226  DOCTOR   It's been five days.
+   227  DOCTOR   I'm hoping you're maybe going to get better in the next couple of days.
+   228  DOCTOR   It normally lasts for about a week to ten days.
+   229  PATIENT  What, what should I do if it just keeps going on and on?
+   230  PATIENT  Like if it's still going on in, in say four days?
+   231  DOCTOR   Yeah, absolutely.
+   232  DOCTOR   So, you know things you can do to help yourself in the meantime is to, you know get some nice, good rest.
+   233  DOCTOR   Drink plenty of fluids.
+   234  DOCTOR   Keep yourself well-hydrated.
+>  235  DOCTOR   You can take regular Paracetamol.
+   236  DOCTOR   If you feel like you're still not getting any better in two to three days, it's probably worth coming back to see me again.
+   237  DOCTOR   We can check you over.
+   238  DOCTOR   And if you are still feeling feverish, um and your cough isn't getting any better, then we may look to give you some antibiotics for your chest.
+   239  DOCTOR   some of the uh uh common source of infection.
+   240  DOCTOR   Um
+   241  PATIENT  Do you think I should keep going to work?
+   242  PATIENT  Or do you think I should just
+   243  DOCTOR   Yeah so I think you know , really I think it depends on you.
+   244  DOCTOR   it's um if you are coughing, then there is a theoretical, you know risk that you're maybe slightly infectious still.
+   245  DOCTOR   So I would say maybe take a day or two off work, if you can.
+   246  DOCTOR   Uh and get some good bed rest.
+   247  DOCTOR   Um and maybe think about work early next week.
+   248  PATIENT  OK. OK.
+   249  PATIENT  Thank you.
+   250  DOCTOR   But um, if your cough isn't getting any better, or your breathing is getting worse, I want you to come back and see me sooner.
+   251  DOCTOR   OK?
+   252  PATIENT  OK.
+   253  PATIENT  But otherwise, I don't need to worry.
+   254  DOCTOR   No no no , nothing to worry about otherwise.
+   255  PATIENT  OK. Alright.
+   256  PATIENT  Thank you very much.
+   257  DOCTOR   OK. Well, have a good day.
+   258  DOCTOR   Appreciate it.
+   259  PATIENT  Thank you.
+   260  PATIENT  Bye!
+
+Reference orders: 1
+
+1. Paracetamol
+   type:   medication
+   reason: feverish muscle  was really hurting
+   lines:  61, 109, 235

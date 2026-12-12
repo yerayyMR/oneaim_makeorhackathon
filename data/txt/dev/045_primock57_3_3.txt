@@ -1,0 +1,273 @@
+Conversation 45 of 100 in dev (primock57_3_3)
+
+     1  DOCTOR   Hello?
+     2  DOCTOR   Hello, can you hear me?
+     3  PATIENT  Hi, I can hear you.
+     4  PATIENT  Can you hear me?
+     5  DOCTOR   Yes, I can.
+     6  DOCTOR   Hi, I'm Dr. Jacob and welcome to Babylon.
+     7  DOCTOR   How are you doing?
+     8  PATIENT  Hello, I'm Peter.
+     9  PATIENT  I'm, I'm doing OK, I guess.
+    10  DOCTOR   OK Peter, so just before we , is it alright if you could confirm your full name for me please?
+    11  PATIENT  That's Peter Peterson.
+    12  DOCTOR   OK, and your date of birth?
+    13  PATIENT  Um, I'm, I'm thirty five years old.
+    14  PATIENT  That's gonna be difficult now.
+    15  DOCTOR   .
+    16  DOCTOR   And uh, and um, what's your email address?
+    17  PATIENT  My email address is Peter dot Peterson at dot co dot UK
+    18  DOCTOR   That's correct.
+    19  DOCTOR   And just to confirm that you're in a secure location, and we can have a confidential conversation.
+    20  PATIENT  I am.
+    21  PATIENT  That's right, thank you very much.
+    22  DOCTOR   Alright.
+>   23  DOCTOR   So, you've mentioned that you're not having much of an appetite and energy lately.
+    24  DOCTOR   I'm sorry to hear that.
+    25  DOCTOR   Could you tell me a bit more about it please?
+    26  PATIENT  Ohh, that's right .
+    27  PATIENT  Started long, long ago now.
+    28  PATIENT  Uh, that have been feeling down and, and didn't really have yeah, energy.
+    29  PATIENT  Um, my, my, my wife was starting to complain as well, uh in, in nightly activities.
+    30  PATIENT  And um, I just felt like I, I needed to call you guys and needed to get some, some more information about what could be going on.
+    31  PATIENT  Um, it's just that, yeah, nothing is like, feeling right and I feel out of place.
+    32  PATIENT  And, and, it's, it's, yeah, just down .
+    33  DOCTOR   So, so you, are you telling me that your, your mood's low?
+    34  DOCTOR   Is that what you're trying to tell me?
+    35  PATIENT  Um.
+    36  PATIENT  Yes, and like I'm feeling short of breath, breath it's like always yeah, out of energy I would say, yes, definitely .
+    37  DOCTOR   your mood, would you say you're depressed?
+    38  PATIENT  Um.
+    39  PATIENT  Are you, you never want to say that do you?
+    40  DOCTOR   it's a tough one isn't it?
+    41  DOCTOR   Because we don't want to actually say
+    42  PATIENT  I mean, I mean, work is OK. Um, I have trouble at work sometimes, having headaches, feeling nauseous.
+    43  PATIENT  Um, uh I can do my work that's.
+    44  PATIENT  that's OK .
+    45  DOCTOR   Uh do you like your work?
+    46  DOCTOR   Do you like your work?
+    47  PATIENT  Again?
+    48  PATIENT  Um, who likes to be a lawyer?
+    49  PATIENT  Sorry, that was mean.
+    50  PATIENT  Um
+    51  PATIENT  Yes, of course I like, I like.
+    52  DOCTOR   You like your work.
+    53  DOCTOR   OK. And um you, and how are things at home?
+    54  DOCTOR   Alright?
+    55  DOCTOR   Are you having any kind of stress at home?
+    56  PATIENT  Um, it is OK.
+    57  PATIENT  Uh, sometimes, because I'm having a loss of appetite, I'm, uh, yeah I'm not eating very much, and .
+    58  PATIENT  Um, other than that, it's, it's OK, yeah.
+    59  DOCTOR   And have you lost any weight?
+    60  PATIENT  I have, a little bit, yes.
+    61  PATIENT  Uh, but, uh, but that's, that's
+    62  PATIENT  Over, over long period now.
+    63  DOCTOR   OK, right.
+    64  DOCTOR   So you mentioned that you've lost your appetite for a while now.
+    65  DOCTOR   So how long are we talking about?
+    66  PATIENT  It must have started when I
+    67  PATIENT  When I changed over to the new law firm.
+    68  PATIENT  Uh, I would say months ago.
+    69  DOCTOR   We talking about two months, three months, or six months ?
+    70  PATIENT  Uh, uh.
+    71  PATIENT  Three months ago, three and a half months ago, that was.
+    72  DOCTOR   and a half months ago.
+    73  DOCTOR   But you said your weight loss is much longer than that?
+    74  PATIENT  Yeah it stopped doing that, uh, yeah.
+    75  DOCTOR   Sorry, could you , I couldn't hear you.
+    76  DOCTOR   What did you say, your weight loss, how long?
+    77  PATIENT  It started a little bit earlier than that.
+    78  PATIENT  I, I, I'm not sure, though, how it's gonna
+    79  DOCTOR   at least six months, would you say?
+    80  PATIENT  Uh.
+    81  PATIENT  Something like that, yeah.
+    82  DOCTOR   six months.
+    83  DOCTOR   And roughly how much have you lost?
+    84  DOCTOR   Just approximately.
+    85  PATIENT  Ohh gosh.
+    86  PATIENT  I would say, less than a storm, something like that.
+    87  DOCTOR   So about a stone, yeah?
+    88  DOCTOR   Six months, OK. OK. , OK.
+    89  DOCTOR   Right, OK.
+    90  DOCTOR   So, just a few more questions.
+    91  DOCTOR   It might seem a bit awkward, but it's quite relevant.
+    92  DOCTOR   OK?
+    93  DOCTOR   So, how are your bowels?
+    94  DOCTOR   Are they OK?
+    95  PATIENT  Um, I feel nauseous every now and again.
+    96  PATIENT  Uh, it, it's, it's coming up, uh, yeah, it's just every now and again not feeling very good.
+    97  PATIENT  Uh, trying to eat something, but don't really want to.
+    98  DOCTOR   Yeah, um, your bowels.
+    99  DOCTOR   How's your toilet?
+   100  PATIENT  Uh.
+   101  PATIENT  That's OK, I would say.
+   102  PATIENT  Uh, I don't really have problems when going to the toilet, it's just painless.
+   103  DOCTOR   OK.
+   104  DOCTOR   So, you're not going to the toilet?
+   105  PATIENT  Yes.
+   106  PATIENT  Yes.
+   107  DOCTOR   you are going.
+   108  DOCTOR   Like, to be very more specific, you don't have any diarrhoea?
+   109  PATIENT  Uh, no.
+   110  PATIENT  No diarrhoea.
+   111  PATIENT  No,no .
+   112  DOCTOR   OK, so there's blood in the poo no mucus nothing of that sort?
+   113  PATIENT  Uh.
+   114  PATIENT  Uh, no, no, nothing.
+   115  DOCTOR   Just now, you mentioned nausea.
+   116  DOCTOR   Have you been ever sick with it?
+   117  PATIENT  No, actually not.
+   118  PATIENT  Uh, .
+   119  PATIENT  Yeah I'm feeling not well, uh, in the, in the, in the bowel region, yeah.
+   120  DOCTOR   OK, well just the nausea, OK. Is there any particular foods that make you nauseous?
+   121  PATIENT  Nauseous.
+   122  PATIENT  No, nothing.
+   123  DOCTOR   OK.
+   124  DOCTOR   So you can't think of any real.... Do you suffer from acid reflux?
+   125  PATIENT  I do not, no.
+   126  DOCTOR   OK, OK. You also mentioned that you're feeling short of breath so yeah is there any cough?
+   127  PATIENT  Um, no, not really just, just
+   128  DOCTOR   OK.
+   129  PATIENT  It's like when, when when I go into the lift, uh, it, it happens to be that, uh, I like, you know, my heart starts beating and I can't really breath, uh
+   130  DOCTOR   Yeah.
+   131  DOCTOR   Is it like in closed spaces?
+   132  PATIENT  No, it happens every time.
+   133  PATIENT  It happens very significantly in, in the lift or when I'm, when I'm
+   134  DOCTOR   So, how far can you walk and when you start feeling short of breath?
+   135  DOCTOR   So how far can you walk with no shortness of breath?
+   136  PATIENT  Um.
+   137  PATIENT  Walk or run.
+   138  DOCTOR   Walk, you start with walk.
+   139  DOCTOR   Do you feel short of breathlet's start this way, do you feel short of uh breath when you walk at all?
+   140  PATIENT  No, actually not.
+   141  DOCTOR   Right.
+   142  DOCTOR   You so you can walk about a mile and you don't feel short of breath at all.
+   143  PATIENT  That's right, yes.
+   144  DOCTOR   OK, so just explain a bit more just make myself clear about the lift thing.
+   145  DOCTOR   So you said you're short of breath when you're in the lift?
+   146  PATIENT  Yeah, my heart starts beating.
+   147  PATIENT  I, I feel like I can't breathe and, and, uh, it's, it's very difficult too.
+   148  PATIENT  Uh yeah, two twenty nine.
+   149  PATIENT  Uh, it's going, yeah just, just that you, you know, when, when you just feel unwell, and yeah, your heart starts beating.
+   150  DOCTOR   described them like palpitations to me, yeah?
+   151  DOCTOR   So that's what you're, you're feeling your own heartbeat.
+   152  PATIENT  Yep
+   153  DOCTOR   Yeah, OK. You get any chest pains with it?
+   154  PATIENT  Not really, no.
+   155  PATIENT  It's just that
+   156  DOCTOR   OK.
+   157  DOCTOR   OK, no chest pains.
+   158  PATIENT  I'm up.
+   159  PATIENT  No chest pain.
+   160  DOCTOR   OK. Alright.
+   161  DOCTOR   Fine.
+   162  DOCTOR   So, what we need to do, um, just before that, um, just a few more things.
+   163  DOCTOR   Uh, any any past medical history you'd like to share with me today?
+   164  PATIENT  Uh, yes.
+   165  PATIENT  I had too little activity of my thyroid, uh.
+   166  DOCTOR   Sorry you had thyroid problems.
+   167  PATIENT  Thyroid.
+   168  PATIENT  Too little activity, yes.
+   169  DOCTOR   Ohh yeah, underactive thyroid, yes.
+   170  DOCTOR   Yep.
+   171  PATIENT  Um, yeah, yeah, yeah.
+   172  PATIENT  Um, and in, in
+   173  PATIENT  In view of that, I took thyroxine.
+   174  DOCTOR   Yeah, you're taking thyroxine?
+   175  DOCTOR   Are you using it every day?
+   176  PATIENT  Uh, not anymore.
+   177  DOCTOR   Why is that?
+   178  PATIENT  Uh, I have, I have not been taking it in the last, actually since I changed doctor, I would say.
+   179  DOCTOR   OK, so is that, so all these things are since you've stopped taking the thyroxine?
+   180  PATIENT  Ohh.
+   181  PATIENT  That might be coinciding, I'm not sure about that.
+   182  DOCTOR   When was your last blood test?
+   183  PATIENT  Uh, haven't taken one in a long time.
+>  184  DOCTOR   OK, so you've not had a blood test.
+   185  PATIENT  Mm hmm
+   186  DOCTOR   Right, OK.
+   187  DOCTOR   It could, you know, generally for you know for underactive thyroids what symptoms you've said um it's the opposite that usually happens, yeah.
+   188  DOCTOR   It's for overactive thyroid like you can feel a bit like the racing of your heart beat and all so I'm not quite clear on what picture we are having here.
+   189  DOCTOR   Yeah?
+   190  PATIENT  OK.
+   191  DOCTOR   I think a general set of bloods is a good , good start.
+   192  DOCTOR   So what we look at, because you're not, you're not having the umph, aren't you?
+   193  DOCTOR   You're like, you're just feeling a bit, you know low and things like that, right?
+>  194  DOCTOR   Well, um, and weak and things like that.
+   195  DOCTOR   So we'll just do a general set of bloods.
+>  196  DOCTOR   we look at things like anaemia, how your kidney functions are, your livers, all that, with vitamin levels, and your .
+   197  PATIENT  OK.
+   198  PATIENT  yes.
+   199  PATIENT  No problem.
+   200  DOCTOR   OK. And uh, now after we get those set of bloods, we will find out if we can find anything in them.
+   201  DOCTOR   If that's all clear, then we would need to do a physical examination.
+   202  DOCTOR   OK?
+   203  PATIENT  Uh huh
+   204  PATIENT  Okay.
+   205  DOCTOR   We would need to then go in and do .
+   206  DOCTOR   But there's nothing from what your history you've said that, that we urgently warrant a physical examination at this point in time.
+   207  DOCTOR   I think it's a good idea to start off with a blood test, and then take it from there.
+   208  PATIENT  OK.
+   209  DOCTOR   Obviously with palpitations or chest pain, if you get that's more of a medical emergency.
+   210  DOCTOR   You need to go to A and E for that.
+   211  DOCTOR   OK?
+   212  DOCTOR   If things change, you've mentioned now your bowels are fine, and you're not being sick.
+   213  DOCTOR   So if that's the case it's OK, but if your, you know, bowels change or you're being sick again, you need to get in touch with us.
+   214  DOCTOR   OK?
+   215  PATIENT  OK, I have, I haven't been walking lately at all.
+   216  PATIENT  I haven't, yes.
+   217  PATIENT  I haven't been walking lately at all so like, it's really hard for me to identify when I feel the shortness of breath.
+   218  DOCTOR   Sorry?
+   219  DOCTOR   Could you repeat that?
+   220  DOCTOR   Mm-hmm.
+   221  PATIENT  Uh, just wanted to add that into , because, um, I haven't been walking.
+   222  PATIENT  I haven't been feeling good enough for a good at all.
+   223  PATIENT  So, yep.
+   224  DOCTOR   OK.
+   225  DOCTOR   So let's do all the blood tests first and we'll take it from there.
+   226  DOCTOR   OK?
+   227  DOCTOR   But you know, if you have any chest pains, or change in bowel habits, do get in touch with us.
+   228  PATIENT  Thank you.
+   229  PATIENT  I will, yes.
+   230  DOCTOR   OK. Now what we need to do is now you need to ring up support.
+   231  DOCTOR   And I'll the form for you, but in the interim you need to call support so that we can organise that blood test for you.
+>  232  DOCTOR   And when you get the result, you will receive a text message through your phone to tell you to book an appointment.
+   233  DOCTOR   If you're feeling poorly, don't wait for that.
+   234  DOCTOR   Just get in touch with us again, yeah?
+   235  PATIENT  Uh huh.
+   236  PATIENT  OK. Can I
+   237  PATIENT  I will.
+   238  PATIENT  How do I call to report?
+   239  DOCTOR   Ohh, there's a number on your app, yeah?
+   240  DOCTOR   If you open up your app there's the number on there.
+   241  DOCTOR   It's an oh three hundred number, yeah?
+   242  DOCTOR   So just call that number.
+   243  PATIENT  OK.
+   244  PATIENT  I will find it, thank you.
+   245  DOCTOR   Alright then.
+   246  DOCTOR   You take care.
+   247  DOCTOR   Bye now.
+   248  PATIENT  Thank you, ciao.
+   249  DOCTOR   Ciao, bye.
+
+Reference orders: 4
+
+1. blood kidney functions
+   type:   lab
+   reason: not having much of an appetite and energy weak
+   lines:  23, 184, 194, 196
+
+2. blood livers
+   type:   lab
+   reason: not having much of an appetite and energy weak
+   lines:  23, 184, 194, 196
+
+3. blood vitamin levels
+   type:   lab
+   reason: not having much of an appetite and energy weak
+   lines:  23, 184, 194, 196
+
+4. book an appointment
+   type:   followup
+   reason: (not stated)
+   lines:  232

@@ -1,0 +1,86 @@
+Conversation 36 of 63 in train (acibench_D2N091_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hi jerry , how are you doing ?
+     2  PATIENT  hi , good to see you .
+     3  DOCTOR   good to see you as well .
+     4  DOCTOR   um , so i know that the nurse told you about dax .
+     5  DOCTOR   i'd like to tell dax about you .
+     6  PATIENT  sure .
+     7  DOCTOR   jerry is a 54 year old male with a past medical history , significant for osteoporosis and multiple sclerosis who presents for an annual exam .
+     8  DOCTOR   so jerry , what's been going on since the last time i saw you ?
+     9  PATIENT  uh , we have been traveling all over the country .
+    10  PATIENT  it's been kind of a stressful summer .
+    11  PATIENT  kinda adjusting to everything in the fall and so far it's been good , but ah , lack of sleep , it's been really getting to me .
+    12  DOCTOR   okay .
+    13  DOCTOR   all right .
+    14  DOCTOR   and have you taken anything for the insomnia .
+    15  DOCTOR   have you tried any strategies for it .
+    16  PATIENT  i've tried everything from melatonin to meditation to , uh , t- stretching out every morning when i get up .
+    17  PATIENT  nothing really seems to help though .
+    18  DOCTOR   okay .
+    19  DOCTOR   all right .
+    20  DOCTOR   in terms of your osteoporosis , i know we have you on fosamax , any issues with your joints , any issues like-
+    21  PATIENT  no .
+    22  DOCTOR   no broken bones recently ?
+    23  PATIENT  no .
+    24  DOCTOR   no , nothing like that ?
+    25  PATIENT  no .
+    26  DOCTOR   okay .
+    27  DOCTOR   and then in terms of your multiple sclerosis , when was the last time you saw the neurologist ?
+    28  PATIENT  uh , about six months ago .
+    29  DOCTOR   okay and you're taking the medication ?
+    30  PATIENT  yes .
+    31  DOCTOR   okay .
+    32  DOCTOR   and any issues with that ?
+    33  PATIENT  none whatsoever .
+    34  DOCTOR   and any additional weakness ?
+    35  DOCTOR   i know you were having some issues with your right leg , but that seems to have improved or ?
+    36  PATIENT  yes a lingering issue with my knee surgery .
+    37  PATIENT  but other than that it's been fine .
+    38  DOCTOR   okay .
+    39  PATIENT  pretty , pretty strong , n- nothing , nothing out of the ordinary .
+    40  DOCTOR   okay .
+    41  DOCTOR   all right , well i know you did a review of systems sheet when you checked in .
+    42  PATIENT  mm-hmm .
+    43  DOCTOR   and you were endorsing that insomnia .
+    44  DOCTOR   any other issues , chest pain , shortness of breath , anything ?
+    45  PATIENT  no .
+    46  DOCTOR   all right .
+    47  DOCTOR   well lets go ahead and do a quick physical exam .
+    48  PATIENT  mm-hmm .
+    49  DOCTOR   hey dragon , show me the vital signs .
+    50  DOCTOR   so your vital signs here in the office they look really good .
+    51  DOCTOR   i'm just going to listen to your heart and lungs and let you know what i find .
+    52  PATIENT  sure .
+    53  DOCTOR   okay .
+    54  DOCTOR   on physical examination everything looks good .
+    55  DOCTOR   you know your lungs are nice and clear .
+    56  DOCTOR   your heart sounds good .
+    57  DOCTOR   you know you do have some weakness of your lower extremities .
+    58  DOCTOR   the right is about 4 out of 5 , the left is about 3 out of 5 .
+    59  DOCTOR   but you reflexes are really good so i'm , i'm encouraged by that .
+    60  DOCTOR   and you do have some , you know , arthritic changes of the right knee .
+    61  PATIENT  mm-hmm .
+    62  DOCTOR   um , so let's go over some of your results , okay ?
+    63  PATIENT  sure .
+    64  DOCTOR   hey dragon , show me the right knee x-ray .
+    65  DOCTOR   and here's the x-ray of your right knee , which shows some changes from arthritis , but otherwise that looks good .
+    66  DOCTOR   so let's talk a little bit about my assessment and plan .
+>   67  DOCTOR   from an osteoporosis standpoint , we'll go ahead and order , you know , re- continue on the fosamax .
+    68  DOCTOR   do you need a refill on that ?
+    69  PATIENT  actually i do .
+>   70  DOCTOR   hey dragon , order a refill of fosamax 1 tab per week , 11 refills .
+    71  DOCTOR   and then in t- , for your second problem , your multiple sclerosis i want you to go ahead and continue to see the neurologist and continue on those medications .
+    72  DOCTOR   and let me know if you need anything from that standpoint , okay ?
+    73  PATIENT  you got it .
+    74  DOCTOR   any questions ?
+    75  PATIENT  not at this point , no .
+    76  DOCTOR   okay , great .
+    77  DOCTOR   hey dragon , finalize the note .
+
+Reference orders: 1
+
+1. fosamax 1 tab per week 11 refills
+   type:   medication
+   reason: osteoporosis
+   lines:  67, 70

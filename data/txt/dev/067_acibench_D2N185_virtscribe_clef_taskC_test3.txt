@@ -1,0 +1,283 @@
+Conversation 67 of 100 in dev (acibench_D2N185_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   okay .
+     2  DOCTOR   next patient is ashley james , date of birth 12/27/2006 .
+>    3  DOCTOR   ashley is a 14-year-old female , uh , who was previously healthy , now here for evaluation of abnormal renal ultrasound with an atrophic right kidney .
+     4  DOCTOR   hi .
+     5  DOCTOR   good afternoon , ashley .
+     6  DOCTOR   how are you doing ?
+     7  PATIENT  i'm doing okay .
+     8  PATIENT  how are you .
+     9  DOCTOR   i'm doing well .
+    10  DOCTOR   thanks so much for asking .
+    11  DOCTOR   i'm dr. rogers .
+    12  DOCTOR   i'm one of your kidney doctors .
+    13  DOCTOR   and you guys must be mom and dad .
+    14  PATIENT  yes , that's correct .
+    15  DOCTOR   great .
+    16  DOCTOR   well ... all right .
+    17  DOCTOR   it's so nice to meet all of you .
+    18  DOCTOR   i wish it was under better circumstances , but we're gon na figure it all out , uh , here today .
+    19  DOCTOR   um , speaking of that , let's go ahead and review some of your past medical history , and then i'll complete an exam of her heart and lungs and kind of move from there .
+    20  DOCTOR   would that be all right with you , ashley ?
+    21  PATIENT  yeah , that sounds good .
+    22  DOCTOR   okay .
+    23  DOCTOR   so as i understand it , ashley was found to have a small ... kind of a small kidney on one side .
+    24  DOCTOR   tell me about when that was .
+    25  DOCTOR   um , i do also have records of everything , but i'd just like to hear the story of how it was found out and what you're doing that got us here , uh , today .
+    26  PATIENT  sure .
+    27  PATIENT  so ashley came home one day sick out of nowhere , rubbing her stomach , and she said it was hurting on her right side .
+    28  PATIENT  and it was so bad that she was bent over in pain .
+    29  DOCTOR   okay .
+    30  PATIENT  we automatically thought appendix .
+    31  DOCTOR   sure .
+    32  DOCTOR   that makes a lot of sense .
+    33  PATIENT  we took her to her doctor .
+    34  PATIENT  they treated her for a stomach virus .
+    35  PATIENT  they get her fluids and sent her back home , and the next day she was twice as bad as the first day .
+    36  DOCTOR   goodness .
+    37  DOCTOR   okay .
+    38  DOCTOR   then what happened ?
+    39  PATIENT  yeah .
+    40  PATIENT  so i took her back again and they did more testing .
+    41  PATIENT  i think they did an ultrasound or something , and that's where they found that one kidney was bigger .
+    42  DOCTOR   okay .
+    43  PATIENT  um , then at that time they told us to followup with our primary the next day , which we did .
+    44  PATIENT  um , but he was heading out on vacation , so he only saw her for a brief 10 minutes and then we were out the door .
+    45  PATIENT  so she was still throwing up , in a lot of pain , so i took work off to help her .
+    46  DOCTOR   wow .
+    47  DOCTOR   okay .
+    48  PATIENT  uh , we took her down to jacksonville , where they did see her and basically told us the same thing , that they did n't think one of her kidneys was working at all .
+    49  PATIENT  they called it atrophic and that it was a lot smaller than the other one .
+    50  DOCTOR   all right-y .
+    51  DOCTOR   then- then what happened ?
+    52  PATIENT  yeah .
+    53  PATIENT  then , um , they found cysts or something on her kidney and ovaries and maybe some other places .
+    54  PATIENT  her lymph nodes were swollen and they found some infection .
+    55  PATIENT  um , they told us to followup with her doctor , which we figured since she was still sick .
+    56  DOCTOR   okay .
+    57  DOCTOR   and then when you followed up with your doctor , what happened then ?
+    58  PATIENT  yeah .
+    59  PATIENT  it did n't seem to be getting any better within a day or two , so we followed back up with her doctor , who was , of course , still out of town with no one to see her in his place .
+    60  PATIENT  so we ended up coming to atlanta .
+    61  PATIENT  we stayed here for about four days .
+    62  PATIENT  um , they did see her and treated her .
+    63  DOCTOR   okay .
+    64  DOCTOR   i am so sorry for all of that back and forth , but glad to know that there was some light at the end of that tunnel .
+    65  PATIENT  thank you .
+    66  PATIENT  and then after they saw her , she did seem to get a little better .
+    67  PATIENT  she has n't had any more throwing up or anything since , but she still complains about a lot of pain in her stomach .
+    68  DOCTOR   mhm .
+    69  DOCTOR   okay .
+    70  PATIENT  yeah .
+    71  PATIENT  and she mentions burning too , especially when she eats and stuff like that .
+    72  DOCTOR   all right-y .
+    73  DOCTOR   okay .
+    74  DOCTOR   well , that was a really good review .
+    75  DOCTOR   so , ashley , before all of this , would you say that , all in all , you were a pretty healthy child ?
+    76  PATIENT  she is , yeah .
+    77  PATIENT  before that , she was completely fine .
+    78  PATIENT  uh , they said they think at some point she had a severe infection that might've affected her kidney .
+    79  DOCTOR   got you .
+    80  DOCTOR   okay .
+    81  PATIENT  so one other thing , too , um , when she was four years old she was in the hospital three or four times , sometimes for three days at a time .
+    82  PATIENT  i do n't think they did any tests to see what the infection was or even where it was coming from .
+    83  PATIENT  um , they just gave her fluids and antibiotic and they would send us home .
+    84  DOCTOR   hmm .
+    85  DOCTOR   okay .
+    86  PATIENT  yeah .
+    87  PATIENT  and so a week or two later , she would have a fever and symptoms and basically the same thing .
+    88  PATIENT  we went through that for a couple of months , and then it just stopped .
+    89  PATIENT  so she had no problem since , but the doctor suspects that she's had kidney problems since then .
+    90  PATIENT  so we just wan na see if she's all right or if she ... if it needs to be taken out maybe .
+    91  PATIENT  we wan na do whatever needs to be done .
+    92  DOCTOR   yes .
+    93  DOCTOR   absolutely .
+    94  DOCTOR   it sounds like this road has been very much so rough to navigate too , so we'll- we'll get you through for that .
+    95  DOCTOR   um , is ashley taking any medications daily right now ?
+    96  PATIENT  only pepcid .
+    97  DOCTOR   okay .
+    98  PATIENT  yeah .
+    99  PATIENT  so she takes 40 milligrams of pepcid a day and then also takes claritin for allergies .
+   100  DOCTOR   all right-y .
+>  101  DOCTOR   and any difficulties with your pregnancy with her or during delivery ?
+   102  PATIENT  no .
+   103  PATIENT  um , renal disease does run in my family , though .
+   104  PATIENT  my dad , aunt , and my cousins all have issues with their kidneys .
+   105  PATIENT  i have their paperwork right here for you with their diagnoses .
+   106  DOCTOR   great .
+   107  DOCTOR   i will definitely review that over .
+   108  DOCTOR   any other , uh , family history to be aware of ?
+   109  PATIENT  yes .
+   110  PATIENT  my mom had breast cancer too .
+   111  DOCTOR   okay .
+   112  DOCTOR   great .
+   113  DOCTOR   all right-y .
+   114  DOCTOR   so just a ... over a quick review .
+   115  DOCTOR   it does look like your- your father had a kidney transplant .
+   116  DOCTOR   is that correct ?
+   117  PATIENT  yes , that is correct .
+   118  PATIENT  he did .
+   119  DOCTOR   okay .
+   120  DOCTOR   so obstructive neuropathy .
+   121  DOCTOR   uh , it sounds like he was born with it and something , uh ... something made it so he could n't urinate correctly .
+   122  DOCTOR   does that sound right ?
+   123  PATIENT  yes , and they did n't catch it in time .
+   124  DOCTOR   i'm so sorry to hear that .
+   125  PATIENT  yeah .
+   126  PATIENT  he actually died at 47 of a massive heart attack .
+   127  DOCTOR   my goodness .
+   128  DOCTOR   wow .
+   129  DOCTOR   i am so sorry to hear that , um , but thank you so much for ... you know , all of these bits and pieces really help knit up a story together for ashley so we can get her the best care .
+>  130  PATIENT  you're welcome .
+>  131  DOCTOR   okay .
+   132  DOCTOR   so you said her aunt also has had kidney disease ?
+   133  PATIENT  yes .
+   134  PATIENT  well , it was my dad's sister , so her great aunt .
+   135  DOCTOR   okay .
+   136  DOCTOR   and ... okay .
+   137  DOCTOR   i'm looking here .
+   138  DOCTOR   it looks like ... do you know what the name of diagnosis ?
+   139  DOCTOR   it does n't seem to be mentioned .
+   140  PATIENT  um , this is what she sent me , " end-stage renal disease .
+   141  PATIENT  chronic kidney disease stage five , diabetes , hypertension . "
+   142  PATIENT  that's all i have , uh , to work on for her .
+   143  DOCTOR   okay .
+   144  DOCTOR   uh , and that's ... okay .
+   145  DOCTOR   let me see .
+   146  DOCTOR   that is all when ... she was an adult when all of that happened ?
+   147  PATIENT  correct .
+   148  PATIENT  yep .
+   149  DOCTOR   all right-y .
+   150  DOCTOR   okay .
+   151  DOCTOR   and it also looks like ashley has seen a gi and a geneticist , where they did n't find anything sig ... clinically significant mutations on the panel that they did .
+   152  PATIENT  yes .
+   153  DOCTOR   okay .
+   154  DOCTOR   so that's all good .
+   155  DOCTOR   so , ashley , um , a few questions for you if that's all right .
+   156  DOCTOR   how are you feeling right now ?
+   157  PATIENT  i'm not feeling too bad .
+   158  PATIENT  my stomach just hurts just a little bit .
+   159  PATIENT  it's burning a little bit .
+   160  DOCTOR   okay .
+   161  DOCTOR   and any pain when you go pee ?
+   162  PATIENT  sometimes it's just hard to start , sometimes .
+   163  DOCTOR   okay .
+   164  DOCTOR   and any blood in your pee ?
+   165  PATIENT  no , not that i've noticed .
+   166  DOCTOR   okay .
+   167  PATIENT  she does complain that it burns when she pees when she drinks certain drinks , um , like , soda .
+   168  PATIENT  so she'll only drink gatorade or water .
+   169  DOCTOR   okay .
+   170  DOCTOR   yeah .
+   171  DOCTOR   so we do see that some people are very sensitive when the drink certain items , especially the carbonation .
+   172  DOCTOR   um , it can make it burn a little bit when they urinate .
+   173  DOCTOR   um ... okay .
+   174  DOCTOR   so a lot of different pictures of her kidneys here , and we'll review all of that here in a moment .
+   175  DOCTOR   um-
+   176  PATIENT  okay .
+   177  DOCTOR   all right-y .
+   178  DOCTOR   but before we review that , i wan na look through a quick exam , uh , and just see how things are doing .
+   179  DOCTOR   you'll hear me speak aloud the exam just to make sure i'm getting everything documented .
+   180  PATIENT  okay .
+   181  DOCTOR   all right-y .
+   182  DOCTOR   please use my physical exam template .
+   183  DOCTOR   so , ashley , i'm gon na listen to your lungs and heart , if you'll just breathe normally for me .
+   184  DOCTOR   okay ?
+   185  PATIENT  okay .
+   186  DOCTOR   good .
+   187  DOCTOR   lungs and heart sound great .
+   188  DOCTOR   all right-y .
+   189  DOCTOR   so your physical exam , you know , everything we see up here is ... you know , you're a well-appearing female , alert and oriented , sitting comfortably on my chair today , i hope , uh , with not acute distress .
+   190  DOCTOR   exam , um , otherwise with norm ... within normal limits .
+   191  DOCTOR   okay .
+   192  DOCTOR   so where does that all leave us ?
+   193  DOCTOR   the good news is that her kidney functions do look good as- as does her blood pressure .
+   194  DOCTOR   we'll wan na keep on eye on both of those things , as she is at a higher risk for developing high blood pressure and something that we call proteinuria , which is where your kidneys do n't work as well as they should and we end of seeing protein in your pee .
+   195  PATIENT  okay .
+   196  DOCTOR   or , excuse me , her pee .
+   197  DOCTOR   uh , her right kidney is a little bit smaller which is making her left kidney work harder , possibly causing the left to appear bigger , um , and it's something that we wan na keep an eye on but nothing for us to do with anything today .
+   198  PATIENT  okay .
+   199  PATIENT  thank you .
+   200  DOCTOR   i also recommend that , on an annual basis , we do kind of the following things .
+   201  DOCTOR   so i wan na have an ultrasound to monitor the size of her kidneys and their overall function , complete a urinalysis to continue to make sure that protein and blood are not in her ... in her pee , and do a blood pressure check .
+   202  DOCTOR   additionally , let's avoid non-steroidal anti-inflammatory medicines like ibuprofen and opt to use tylenol instead .
+   203  PATIENT  okay .
+   204  PATIENT  that sounds good .
+   205  DOCTOR   okay .
+   206  DOCTOR   and does ashley play any sports ?
+   207  PATIENT  yes .
+   208  PATIENT  she is active in softball and she wants to join the drill team over the summer .
+   209  DOCTOR   how fun .
+   210  DOCTOR   i used to play softball back in the day .
+   211  DOCTOR   um , so it'll be very important that during those activities she stays well-hydrated .
+   212  DOCTOR   i really wan na avoid dehydration , as it puts tremendous strain on her kidneys .
+   213  DOCTOR   so i'm gon na recommend at least two liters per day of water .
+   214  PATIENT  okay .
+   215  PATIENT  great .
+   216  PATIENT  we will work on that .
+   217  DOCTOR   okay .
+   218  DOCTOR   i also recommended a healthy diet and continue her active lifestyle .
+   219  DOCTOR   this will help keep her and her kidneys healthier as an adult .
+   220  DOCTOR   so if we can start those behaviors early , we'll be in a good space as she progresses .
+   221  PATIENT  we can do that .
+   222  PATIENT  we already do try to eat , uh , very well .
+   223  DOCTOR   good .
+   224  DOCTOR   good .
+   225  DOCTOR   so for her next appointment , she can either meet with her primary care physician or an adult nephrologist closer to you guys at home .
+   226  DOCTOR   you do n't have come all the way out here .
+   227  PATIENT  okay .
+   228  PATIENT  that sounds great .
+   229  DOCTOR   okay .
+   230  DOCTOR   that was a lot .
+   231  DOCTOR   do we need any additional questions clarified or anything ?
+   232  DOCTOR   um , you can always give us or your primary a call if you think of anything or if ... certainly , if symptoms worse .
+   233  PATIENT  no .
+   234  PATIENT  i do n't have any additional questions , and i'll- i'll definitely give you a- a phone call if we do .
+   235  PATIENT  and thank you so much .
+   236  PATIENT  this was so helpful .
+   237  DOCTOR   awesome .
+   238  DOCTOR   well , thank you guys for making the trip .
+   239  DOCTOR   and , ashley , it was really nice to meet you .
+   240  DOCTOR   mom dad , you as well .
+   241  DOCTOR   and i hope you guys take care .
+   242  PATIENT  you too .
+   243  DOCTOR   all right-y .
+   244  DOCTOR   past medical history , review of patient's grandfather's record , we see he had posterior urethral bowels valves and obstructive neur- neuropathy .
+   245  DOCTOR   uh , he developed chronic kidney disease and was on dial ... was dialysis-dependent .
+   246  DOCTOR   he had a renal transplant which subsequently failed , died of dialysis in his 40s .
+   247  DOCTOR   , wait .
+   248  DOCTOR   is that right ?
+   249  PATIENT  now that you've started , it does ... i do n't understand the he unless they were giving ... , the grandfather's record .
+   250  PATIENT  but did you wan na do this on your own this recording ?
+   251  DOCTOR   yeah .
+   252  DOCTOR   that's ... yeah .
+   253  DOCTOR   that'll work 'cause i'm gon na have to drop for this .
+   254  DOCTOR   but i think we're good for everything else .
+   255  PATIENT  and he did die in his 40s .
+   256  PATIENT  that's what it said in the note earlier .
+   257  DOCTOR   okay .
+   258  DOCTOR   yeah .
+   259  DOCTOR   he died in his 40s , but i thought it was from a massive heart attack .
+   260  DOCTOR   died at 47 of a massive heart-
+   261  PATIENT  he died ... it- it's saying that it meant ... it means he died on dia ... like , he was ... he was , um , utilizing dialysis .
+   262  DOCTOR   not because of it .
+   263  DOCTOR   okay .
+   264  PATIENT  yeah .
+   265  DOCTOR   i see what you're saying .
+   266  PATIENT  yeah .
+   267  DOCTOR   got it .
+   268  DOCTOR   cool .
+   269  DOCTOR   i'm gon na stop-
+
+Reference orders: 2
+
+1. annual basis ultrasound
+   type:   imaging
+   reason: atrophic right kidney to monitor the size of her kidneys and their overall function
+   lines:  3, 130, 131
+
+2. pee annual basis urinalysis
+   type:   lab
+   reason: atrophic right kidney to continue to make sure that protein and blood are not in her ... in her pee
+   lines:  3, 101, 130, 131

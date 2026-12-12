@@ -1,0 +1,137 @@
+Conversation 43 of 63 in train (acibench_D2N142_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   amanda taylor , birth date october 31st 1949 .
+     2  DOCTOR   patient is a 72 year old woman who comes for followup for hypertension .
+     3  DOCTOR   her history includes significant alcohol use disorder and mi- mild hypercholesterolemia .
+     4  DOCTOR   at last visit on april 16th her blood pressure was 130 over 90 .
+     5  DOCTOR   after presenting at 150 over 100 she was prescribed hydrochlorothiazide 12.5 milligrams by mouth once daily , and lisinopril 20 milligrams by mouth once daily .
+     6  DOCTOR   cmp and cbc were essentially unremarkable .
+     7  DOCTOR   hi miss taylor , how are you today ?
+     8  PATIENT  hi , i'm- i'm good , thank you .
+     9  DOCTOR   thanks for coming in today .
+    10  PATIENT  yeah , no problem .
+    11  DOCTOR   so how have things been going for you ?
+    12  PATIENT  uh , they've been all right .
+    13  PATIENT  i'm struggling with not drinking .
+    14  PATIENT  i wanted to discuss that , uh , shot that you had mentioned last time , but we did n't get to discuss it too much .
+    15  DOCTOR   okay , well i'll be happy to provide you with more information .
+    16  DOCTOR   so tell me when did you last have a drink ?
+    17  PATIENT  on monday .
+    18  DOCTOR   okay , so you've gone a couple days without it ?
+    19  PATIENT  yeah , yeah i have .
+    20  DOCTOR   yeah , and had you been drinking for a while ?
+    21  PATIENT  yep .
+    22  DOCTOR   how much had- how much had you been drinking ?
+    23  PATIENT  um , four or five times a week hard alcohol , so , you know .
+    24  DOCTOR   okay .
+    25  DOCTOR   well it will certainly help your blood pressure if you're able to stop drinking .
+    26  PATIENT  yeah , yeah i- i- i agree with you .
+    27  DOCTOR   okay .
+    28  DOCTOR   are you taking your blood pressure medications ?
+    29  PATIENT  yeah , but i'm only taking half of the lisinopril .
+    30  DOCTOR   okay .
+    31  PATIENT  i- b- well , the first time i took it i felt lethargic and tired , so i only took a half dose the next time .
+    32  PATIENT  i felt much better and i did n't have the headaches or the swooshing that started in my left ear .
+    33  PATIENT  so i feel like it's definitely helping but i do n't know ... i know it's not gon na be okay until i stop drinking .
+    34  DOCTOR   and are you also taking the full dose of the hydrochlorothiazide ?
+    35  DOCTOR   do you have any , um , chest tightness or pressure or any shortness of breath ?
+    36  PATIENT  yeah i'm taking the full dose of that medicine too , and no none of those symptoms .
+    37  DOCTOR   okay .
+    38  DOCTOR   anything else i should be aware of or that we should be checking ?
+    39  PATIENT  mm , no .
+    40  DOCTOR   okay , good .
+    41  DOCTOR   are you doing the blood pressure checks at home ?
+    42  PATIENT  yes .
+    43  PATIENT  yes i am .
+    44  DOCTOR   okay good .
+    45  DOCTOR   what kind of numbers are you seeing ?
+    46  PATIENT  well , in the morning i'm seeing lower numbers than in the evening , um , where i run anywhere from like 130 to 145 or 150 over 95 to 100 on the bottom .
+    47  DOCTOR   okay .
+    48  PATIENT  but in the evenings if i sit there for a while and then take it , it goes down .
+    49  PATIENT  kind of like when i come here it's always high but then it goes down .
+    50  PATIENT  in the mornings it's generally more normal where it's supposed to be .
+    51  DOCTOR   uh- .
+    52  PATIENT  mm , also i'm taking my medicine in the morning when i get up instead of in the evening .
+    53  DOCTOR   yeah , so it sounds like we are not too far out of where we wan na be .
+    54  PATIENT  right , mm-hmm .
+    55  DOCTOR   okay .
+    56  DOCTOR   well let me get a listen to your heart , go ahead and hop up here .
+    57  PATIENT  okay .
+    58  DOCTOR   use my general exam template .
+    59  DOCTOR   all right , go ahead and take some deep breaths .
+    60  DOCTOR   okay , good .
+    61  DOCTOR   any fever , cough , shortness of breath or sore throat ?
+    62  PATIENT  no .
+    63  DOCTOR   any recent travel or contact or exposure to the coronavirus ?
+    64  PATIENT  nope .
+    65  DOCTOR   have you received your coronavirus vaccine ?
+    66  PATIENT  yes , on february 9th .
+    67  DOCTOR   okay , great .
+    68  DOCTOR   all right well i'm just going to look at your ankles and feet , i'm looking for any signs of swelling .
+    69  PATIENT  okay .
+    70  DOCTOR   all right , well everything looks good .
+    71  DOCTOR   you can go ahead and sit up miss taylor .
+    72  DOCTOR   all right , so the good news is everything is looking okay .
+    73  DOCTOR   i think we both agree if you were able to stop drinking your blood pressure would cease to be an issue for you .
+    74  PATIENT  yeah i agree with that .
+    75  DOCTOR   so let us discuss the potential medicine to help you with that .
+    76  DOCTOR   what it does is it blocks some of the brain receptors that alcohol stimulates and it tricks the brain into thinking it does not need alcohol , thereby cutting down the urges .
+    77  PATIENT  the urge to drink or the constant thinking about it ?
+    78  DOCTOR   it actually will help with both .
+    79  PATIENT  okay .
+    80  PATIENT  so is it like a one-time thing ?
+>   81  DOCTOR   generally the shot is given about once a month , it can also be given as a daily pill , but the shot does tend to work a bit better .
+    82  PATIENT  yeah i've taken things like this in the past and if it is a pill , i know i wo n't take it .
+    83  PATIENT  with a shot , it's not like you can un-take it .
+    84  DOCTOR   yeah that's true .
+    85  DOCTOR   and the shot has been shown to work , it is more just a matter of getting you in to get your shot a month later with the nurse .
+    86  PATIENT  yeah , sure , sure .
+    87  DOCTOR   okay , so it's called naltrexone .
+    88  DOCTOR   i think the other name might be vivitrol .
+    89  DOCTOR   like i've said , the research on it is pretty good .
+    90  PATIENT  i think i may have taken the naltrexone before .
+    91  DOCTOR   okay , yeah , maybe you have .
+    92  PATIENT  yeah , if it was available in a pill form then i'm almost certain i've tried it b- before .
+    93  DOCTOR   okay .
+    94  DOCTOR   if this sounds good though , we can go ahead get you started with the shot .
+    95  DOCTOR   i am looking and it looks like we have you coming back in on may 17th for your first shot , does that sound good ?
+    96  PATIENT  yeah , yeah , that sounds great .
+    97  PATIENT  are there any possible side effects ?
+    98  DOCTOR   yeah , some people will experience some nausea , headache , dizziness , anxi- anxiety , tiredness and trouble sleeping , but generally the side effects are mild and should go away within a few days .
+    99  PATIENT  okay .
+   100  DOCTOR   then we can schedule you for a follow-up in june to see how you are doing .
+   101  PATIENT  all right that sounds good .
+   102  DOCTOR   all right great .
+   103  DOCTOR   well otherwise stay with your current medicines , keep checking your blood pressure , and let's see if we can stop the alcohol for good .
+   104  DOCTOR   let us know if you have any questions or any issues come up after you receive the first dose .
+   105  PATIENT  all right , sounds good , thank you .
+   106  DOCTOR   you are welcome , have a good rest of your day .
+   107  PATIENT  you too .
+   108  DOCTOR   miss taylor is drinking alcohol four to five days per week to excess .
+   109  DOCTOR   no tobacco , no substance abuse , skin is moist , good trigger .
+   110  DOCTOR   on exam she is alert , pleasant , in no acute distress .
+   111  DOCTOR   she is not diabetic , there is no tremor , no cva tenderness , chest clear to percussion and auscultation , unlabored breathing , cardiac rhythm regular , no murmur , no gallop , jvp flat , with a head at 90 degrees .
+   112  DOCTOR   she does not appear anxious , agitated or depressed .
+>  113  DOCTOR   my impression , alcohol use disorder .
+>  114  DOCTOR   she would like to start naltrexone which we have previously discussed .
+>  115  DOCTOR   she will take the injectable form and start on may 17th .
+   116  DOCTOR   we reviewed side effects and risks .
+   117  DOCTOR   the potential benefit of alcohol cessation would be highly beneficial to her for many reasons .
+   118  DOCTOR   hypertension , she is taking lisinopril 10 milligrams daily and hydrochlorothiazide 12.5 milligrams daily .
+   119  DOCTOR   quite possibly her blood pressure will improve completely with cessation of alcohol .
+   120  DOCTOR   her target bp is 130 to 140 over 70 to 80 .
+>  121  DOCTOR   i will see her back week of june 14th , which is likely around the time of her second naltrexone injection .
+   122  DOCTOR   i recommend upgrading influenza vaccination and shingrix .
+   123  DOCTOR   number two , she did defer this .
+
+Reference orders: 2
+
+1. once a month naltrexone injectable start on may 17th
+   type:   medication
+   reason: alcohol use disorder
+   lines:  81, 113, 114, 115
+
+2. see her back week of june 14th
+   type:   followup
+   reason: (not stated)
+   lines:  121

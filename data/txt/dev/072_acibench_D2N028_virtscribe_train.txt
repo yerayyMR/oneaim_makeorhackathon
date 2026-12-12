@@ -1,0 +1,216 @@
+Conversation 72 of 100 in dev (acibench_D2N028_virtscribe_train)
+
+     1  DOCTOR   patrick allen .
+     2  DOCTOR   date of birth : 7/7/1977 .
+     3  DOCTOR   new patient visit .
+     4  DOCTOR   past medical history includes gerd , anxiety , depression .
+     5  DOCTOR   here for chronic abdominal pain .
+     6  DOCTOR   he had an abdominal ct on 1/23/2020 .
+     7  DOCTOR   impression is a normal ct of the ab- abdomen .
+     8  DOCTOR   hello , are you mr. allen ?
+     9  PATIENT  yes , i am .
+    10  DOCTOR   hi .
+    11  DOCTOR   my name is dr. edwards .
+    12  DOCTOR   nice to meet you .
+    13  PATIENT  nice to meet you .
+    14  DOCTOR   welcome to the gi specialty clinic .
+    15  PATIENT  thank you .
+    16  DOCTOR   did you have any problems finding us ?
+    17  PATIENT  no , i've been here with my sister once before .
+    18  DOCTOR   good .
+    19  DOCTOR   so how can i help you today ?
+    20  DOCTOR   uh , the referral i have is for abdominal pain and diarrhea .
+    21  PATIENT  right .
+    22  PATIENT  so i've had ... i've been having this pain right here in my stomach , like right around here .
+    23  DOCTOR   so in the area of your mid abdomen , just below the belly button ?
+    24  PATIENT  correct .
+    25  PATIENT  i've had the pain on and off for about two years .
+    26  PATIENT  i finally went to the er and a ... a few months ago and they did a ct scan .
+    27  DOCTOR   i saw that .
+    28  PATIENT  yeah .
+    29  PATIENT  they said they did n't really see anything on the scan .
+    30  DOCTOR   yes , i agree .
+    31  DOCTOR   it looked normal .
+    32  PATIENT  the problem is i'm either constipated or have explosive diarrhea .
+    33  DOCTOR   is the pain there all the time ?
+    34  PATIENT  it's a nagging feeling and it just depends .
+    35  PATIENT  sometimes it bothers me , sometimes it does n't .
+    36  DOCTOR   has this been the case over the past two years as well ?
+    37  PATIENT  more recently in the past couple months , at least with the constipation and diarrhea .
+    38  DOCTOR   and before that , how are your bowel movements ?
+    39  PATIENT  they were normal .
+    40  DOCTOR   uh , okay .
+    41  DOCTOR   so any blood in your stool ?
+    42  PATIENT  nope .
+>   43  DOCTOR   do you feel like you have more constipation or diarrhea ?
+    44  PATIENT  probably more constipation .
+    45  DOCTOR   okay , so when you're constipated , do you not have a bowel movement or is the stool hard ?
+    46  PATIENT  i usually do n't go , but when i do , it's hard .
+    47  DOCTOR   and how often do you have a bowel movement when you are constipated ?
+    48  PATIENT  about three to four times a week .
+    49  PATIENT  it's like when i need to go to the bathroom , if i can massage it , it feels like it's moving some and i can eventually go .
+    50  DOCTOR   okay .
+    51  DOCTOR   and when you have a bowel movement , does the pain change ?
+    52  PATIENT  yeah , it gets a little better .
+    53  DOCTOR   and are you eating and drinking okay ?
+    54  DOCTOR   any nausea or vomiting , heartburn or indigestion ?
+    55  PATIENT  none of that .
+    56  DOCTOR   okay .
+    57  DOCTOR   so tell me about the diarrhea , how often do you get it ?
+    58  PATIENT  it kinda just depends on what i eat .
+    59  PATIENT  i think i have a very sensitive stomach .
+    60  PATIENT  if i eat pasta with a creamy sauce , i'm probably gon na have diarrhea .
+    61  DOCTOR   okay .
+    62  DOCTOR   and it does n't happen for multiple days in a row or is it just one time ?
+    63  PATIENT  it's usually just one time and then it's over .
+    64  DOCTOR   and how's your weight been ?
+    65  DOCTOR   any fluctuation ?
+    66  PATIENT  nice and pretty stable , although i could stand to lose about 25 pounds .
+    67  DOCTOR   okay .
+    68  DOCTOR   and is there any family history of gi issues that you know of ?
+    69  PATIENT  not that i can think of .
+    70  PATIENT  well , actually my sister does have problems with her stomach too .
+    71  PATIENT  she has irritable bowel syndrome and that is kind of what i always thought i had even thought i've never been diagnosed with it .
+    72  DOCTOR   okay .
+    73  DOCTOR   and is there any family history of gi cancer or liver disease ?
+    74  PATIENT  nope .
+    75  DOCTOR   have you ever had any surgeries on your abdomen ?
+    76  PATIENT  i've never had any surgery .
+    77  DOCTOR   okay , so your gallbladder , appendix , all those are still intact ?
+    78  PATIENT  yup .
+    79  DOCTOR   and have you ever had a colonoscopy ?
+    80  PATIENT  no .
+    81  PATIENT  i thought that happen when you turn 50 .
+    82  DOCTOR   well , that's for colon cancer screening , but there are other reasons to have a colonoscopy , like unexplained abdominal pain and changes in bowel habits .
+    83  PATIENT  okay .
+    84  DOCTOR   well , come have a seat here and lay back so i can examine you .
+    85  PATIENT  okay .
+    86  DOCTOR   i'm gon na start by listening to your belly with my steth- stethoscope .
+    87  DOCTOR   and i hear bowel sounds in all four quadrants .
+    88  PATIENT  what does that mean ?
+    89  PATIENT  is everything okay ?
+    90  DOCTOR   it just means that i can hear little noises in all areas of your belly , which means your bowels are active and working .
+    91  PATIENT  okay , good .
+    92  DOCTOR   so now , i'm going to push on your upper and lower abdomen .
+    93  DOCTOR   let me know if you have any pain .
+    94  PATIENT  it hurts a little when you push right there on the left side , near my belly button .
+    95  DOCTOR   okay .
+    96  DOCTOR   i do feel stool in your lower colon , which would coincide with constipation , but i also feel a slight enlargement of your liver here on the upper right side .
+    97  DOCTOR   have you had any lab work done recently ?
+    98  PATIENT  yes , i have a physical about four months ago and they ... i had blood drawn then .
+    99  DOCTOR   okay .
+   100  DOCTOR   and did your primary care physician say anything about the lab results ?
+   101  PATIENT  he said i had some very slightly elevated liver enzymes , but we would recheck them in about six months .
+   102  DOCTOR   and you remember what enzymes were elevated , alt , ast , alp ?
+   103  PATIENT  he said the alt and the ast were elevated .
+   104  DOCTOR   and do you take any medications , either prescription or over-the-counter ?
+   105  PATIENT  i take crestor and olmesartan daily and then tylenol for occasion- occasional pain .
+   106  DOCTOR   and how frequently do you take the tylenol ?
+   107  PATIENT  hardly ever .
+   108  PATIENT  maybe once a month .
+   109  DOCTOR   and do you consume alcohol ?
+   110  PATIENT  uh , yes , but only a couple of beers after working in the yard on saturdays .
+   111  DOCTOR   okay .
+   112  DOCTOR   and no previous history of heavy alcohol or drug use ?
+   113  PATIENT  nope .
+   114  DOCTOR   and have you had any recent issues with excessive bruising or bleeding ?
+   115  PATIENT  nope .
+   116  DOCTOR   and how about any issues with your ankles or feet swelling ?
+   117  PATIENT  no .
+   118  DOCTOR   okay .
+   119  DOCTOR   i'm gon na take a look at your eyes and skin .
+   120  DOCTOR   i do n't see any jaundice .
+   121  PATIENT  what would cause that ?
+>  122  DOCTOR   issues with your liver .
+   123  DOCTOR   let me take a quick listen to your heart and lungs .
+   124  PATIENT  okay .
+   125  DOCTOR   lungs are clear , bilateral heart sounds are normal , no murmurs , gallops , or rubs noted .
+   126  PATIENT  that's good .
+   127  DOCTOR   yes .
+>  128  DOCTOR   the rest of your physical exam is normal other than what seems to be an increased stool burden in your colon and a slight hepatomegaly .
+   129  PATIENT  what's that ?
+   130  DOCTOR   increase stool burden means that there's a lot of stool sitting in your colon .
+   131  PATIENT  and that's the constipation , right ?
+   132  PATIENT  but what about the other thing ?
+   133  DOCTOR   the hepatomegaly means the liver is enlarged .
+   134  PATIENT  but you said mine was slightly enlarged ?
+   135  DOCTOR   correct .
+   136  PATIENT  so what does that mean ?
+   137  DOCTOR   well , let's talk about what we found and then some possible next steps if you're in agreement .
+   138  PATIENT  okay .
+   139  DOCTOR   so as i said , the hepatomegaly means your liver is enlarged .
+   140  PATIENT  could that be why my stomach is hurting and i'm having issues with the constipation and diarrhea ?
+   141  DOCTOR   no , i think you're constipated and have occasional bouts of diarrhea because of certain foods you eat .
+>  142  DOCTOR   and we can get you started right away on a fiber supplement that should help with that .
+   143  PATIENT  so what about my liver ?
+   144  PATIENT  why is it enlarged ?
+   145  DOCTOR   well , there are many reasons why people can have an elevated liver enzymes and also enlarged liver .
+   146  DOCTOR   some possible causes are certain medications that can be toxic to liver , alcohol abuse , fatty liver disease , hepatitis , cirrhosis , and other liver diseases like wilson's disease .
+   147  PATIENT  so what do i need to do ?
+>  148  DOCTOR   well , i think since it's been about four months since your blood work was done , we should check your liver enzymes in addition to a few other labs .
+   149  PATIENT  okay .
+   150  PATIENT  and then what ?
+>  151  DOCTOR   we will get those drawn today and then depending upon the results you may need an ultrasound of your liver .
+   152  DOCTOR   i think we need to talk about your medications too .
+   153  PATIENT  which medications ?
+   154  DOCTOR   crestor , how long have you been taking that ?
+   155  PATIENT  about 18 months .
+   156  DOCTOR   okay .
+   157  DOCTOR   well , crestor is one of the medications that can cause liver toxicity so it may be a good idea to discuss other alternatives .
+   158  PATIENT  should i talk to my primary care or can you change it ?
+   159  DOCTOR   i would recommend calling your primary care and discuss that with him since he follows you for your blood pressure and cholesterol .
+   160  PATIENT  okay .
+   161  PATIENT  i'll call him this afternoon .
+   162  DOCTOR   great .
+   163  DOCTOR   i also think we should go ahead and get you scheduled for a liver ultrasound .
+   164  DOCTOR   if your blood work looks good , then we can always cancel that .
+   165  PATIENT  okay .
+   166  PATIENT  when do you think i'll be able to get the ultrasound done ?
+   167  DOCTOR   hopefully , within the next two weeks .
+   168  DOCTOR   you will receive a call from the radiology scheduling this afternoon to get it set up .
+   169  PATIENT  okay .
+   170  PATIENT  and then what happens ?
+   171  DOCTOR   when i get the results from the test , i will contact you .
+   172  DOCTOR   and depending upon what we find , we'll come up with our next steps .
+   173  PATIENT  and when should i see you again ?
+>  174  DOCTOR   uh , let's schedule an appointment when you check out to return in four weeks .
+>  175  DOCTOR   we'll discuss how you're doing with the fiber supplement and your constipation and review test results to determine if we need to do further testing on your liver .
+   176  PATIENT  okay .
+   177  PATIENT  is there anything else i can do to help with these issues ?
+   178  DOCTOR   definitely refrain from drinking any alcohol , increase your water intake to at least 48 ounces a day in addition to taking the fiber supplement to help with your constipation .
+   179  DOCTOR   and be mindful of eating foods that you were sensitive to so you can avoid the bouts of diarrhea .
+   180  PATIENT  okay .
+   181  PATIENT  and i'll talk to my primary care about my crestor .
+   182  DOCTOR   excellent .
+   183  DOCTOR   and do you have any other questions for me ?
+   184  PATIENT  i do n't think so .
+   185  DOCTOR   great .
+   186  DOCTOR   so remember when you check out the front desk , schedule follow-up appointment with me for four weeks and then go to the lab to get your blood work drawn .
+   187  PATIENT  okay .
+   188  PATIENT  sounds good .
+   189  DOCTOR   and expect a call from radiology scheduling about setting up your ultrasound .
+   190  PATIENT  all right .
+   191  PATIENT  thanks , dr. edwards .
+   192  DOCTOR   thank you , mr. allen .
+
+Reference orders: 4
+
+1. liver ultrasound of your liver
+   type:   imaging
+   reason: depending upon the results
+   lines:  122, 151
+
+2. schedule an appointment four weeks
+   type:   followup
+   reason: constipation review test results to determine if we need to do further testing on your liver
+   lines:  43, 174, 175
+
+3. fiber supplement
+   type:   medication
+   reason: constipation
+   lines:  43, 142
+
+4. blood liver enzymes today
+   type:   lab
+   reason: slight hepatomegaly
+   lines:  128, 148, 151

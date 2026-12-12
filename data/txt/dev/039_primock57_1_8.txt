@@ -1,0 +1,198 @@
+Conversation 39 of 100 in dev (primock57_1_8)
+
+     1  PATIENT  OK. Ohh, OK.
+     2  DOCTOR   Hello?
+     3  PATIENT  Hello, can you hear me?
+     4  DOCTOR   Hello.
+     5  DOCTOR   Uh, just before we go any further, can I confirm your name and, age please?
+     6  PATIENT  Uh, my name's Itha, and I'm twenty six.
+     7  DOCTOR   Twenty six, OK. And how can I help you this afternoon?
+     8  PATIENT  Um, so basically, I've been really stressed at work for the past few days.
+     9  PATIENT  And, I've realised that I've got, really dry itchy skin.
+    10  DOCTOR   OK. Um, sorry to hear work's been so stressful.
+    11  DOCTOR   Um.
+    12  DOCTOR   Tell me more about your skin first, Lou.
+    13  DOCTOR   Tell me uh, you mentioned it's been dry and itchy.
+    14  DOCTOR   Um, whereabouts on your skin?
+    15  PATIENT  All over my arms, um, and my hands mainly.
+    16  DOCTOR   OK. Um, and is this something you've had before?
+    17  PATIENT  Uh, no.
+    18  PATIENT  Never had .
+    19  DOCTOR   So, uh, did it, did it come about quite suddenly, or was it more, kind of a gradual thing?
+    20  PATIENT  I think it started a few days ago.
+    21  DOCTOR   OK. And, has this spread anywhere else?
+    22  DOCTOR   Has it spread to your, to your chest, your legs, your face?
+    23  DOCTOR   No, OK.
+    24  DOCTOR   So apart from being dry and itchy, um, any other symptoms?
+    25  DOCTOR   Has it been sore?
+    26  DOCTOR   Has it been, uh, have you noticed any cracked skin?
+    27  PATIENT  Um, so my skin's quite red, um, and I'm using coconut butter for the past few days.
+    28  DOCTOR   OK. Has that.
+    29  PATIENT  I don't have any spots, and no fever , and I'm not sweating either.
+    30  DOCTOR   OK.
+    31  DOCTOR   Thank you, for mentioning all those.
+    32  DOCTOR   Um, OK.
+    33  DOCTOR   Uh, so the coconut butter hasn't helped, with the itch?
+    34  PATIENT  No, .
+    35  DOCTOR   OK. And, uh, you mentioned work's been quite stressful.
+    36  DOCTOR   What do you do for work?
+    37  PATIENT  Um, I work as a teacher.
+    38  DOCTOR   OK. And, uh, in what way has work been stressful?
+    39  PATIENT  I think the kids have been really annoying these days.
+    40  DOCTOR   OK. .
+    41  PATIENT  And, I've been working really long hours.
+    42  DOCTOR   OK, all right.
+    43  DOCTOR   Well I'm sorry to hear that, and I hope it gets better.
+    44  DOCTOR   Um, going back to your skin.
+    45  DOCTOR   I mean is it anything you've done perhaps, uh, which may have triggered your symptoms?
+    46  DOCTOR   Anything you've touched or, you know, for example shower gels, soaps, fabric , fabric cleaners?
+    47  PATIENT  , I went swimming a few days ago.
+    48  DOCTOR   OK. Is that the first time in your life or have you been before?
+    49  PATIENT  Uh, no, I've been before.
+    50  DOCTOR   OK. And did your symptoms start after you went swimming?
+    51  PATIENT  Uh, yes, .
+    52  DOCTOR   OK, all right.
+    53  DOCTOR   Um, you mentioned you've had no other fevers, is that right?
+    54  DOCTOR   No fevers?
+    55  DOCTOR   No vomiting?
+    56  PATIENT  No.
+    57  DOCTOR   No.
+    58  DOCTOR   How's your health otherwise?
+    59  PATIENT  It's pretty good, yeah.
+    60  PATIENT  I'm not on any medication.
+    61  DOCTOR   And all , we'll get to medication in just a second.
+    62  DOCTOR   Um, , do you, do you feel generally run-down?
+    63  DOCTOR   Do you feel tired?
+    64  PATIENT  Uh, yeah, I think I have been, quite tired.
+    65  DOCTOR   OK, OK. Are you eating and drinking OK?
+    66  PATIENT  Yeah, I've been drinking, and eating as normal.
+    67  DOCTOR   Your appetite's fine is it?
+    68  DOCTOR   OK. And your bowels, are your bowels working OK?
+    69  PATIENT  Yeah.
+    70  DOCTOR   Uh, no, no problems with vomiting, or loose stools?
+    71  PATIENT  No.
+    72  DOCTOR   OK. And your waterworks are uh, all OK?
+    73  DOCTOR   You're passing urine OK?
+    74  PATIENT  Yep.
+    75  DOCTOR   OK, all right.
+    76  DOCTOR   Um, so just moving on.
+    77  DOCTOR   In terms of your other medical history, is there anything else I should be aware of?
+    78  PATIENT  I'm currently taking .
+    79  DOCTOR   Microgynon.
+    80  PATIENT  Yeah.
+    81  DOCTOR   OK. Do you know what that is?
+    82  PATIENT  Uh, no.
+    83  DOCTOR   OK. , it's a contraceptive pill
+    84  DOCTOR   Does that make sense?
+    85  DOCTOR   Is that something you're, is that, does that ring a bell now?
+    86  PATIENT  Ohh yeah.
+    87  DOCTOR   OK. Is there, any other medications that you take?
+    88  PATIENT  Uh, no.
+    89  DOCTOR   No.
+    90  DOCTOR   So, in terms of your medical history, there's no, problems of skin problems in the past, things like eczema or, um, dermatitis?
+    91  PATIENT  Uh, no, I think it might just be the weather.
+    92  DOCTOR   Sorry what was that?
+    93  DOCTOR   You think it's.
+    94  DOCTOR   The .
+    95  PATIENT  I think it might just be the weather.
+    96  DOCTOR   The weather?
+    97  PATIENT  Yeah, .
+    98  DOCTOR   Ohh, you think the , OK. You think the weather, OK.
+    99  DOCTOR   OK. No that's OK, no, no problems.
+   100  DOCTOR   Well um, uh, move .
+   101  DOCTOR   Do you, do you suffer from allergies?
+   102  DOCTOR   Are you someone who suffers from allergies?
+   103  PATIENT  Um.
+   104  DOCTOR   Food allergies?
+   105  DOCTOR   Medication allergies?
+   106  PATIENT  I think, um, I might be lactose intolerant.
+   107  DOCTOR   Lactose intolerant, OK, that could be helpful to know.
+   108  DOCTOR   Um, fine.
+   109  DOCTOR   And tell me of family history, is there anything in the family that you're aware of?
+   110  PATIENT  Um, yeah, so um, my dad has asthma, and, my mum has hayfever.
+   111  DOCTOR   Hayfever, OK. Um, fine, but any, again, any skin problems that you're aware of?
+   112  PATIENT  Yep.
+   113  PATIENT  Uh, no.
+   114  DOCTOR   No, OK, all right.
+   115  DOCTOR   Socially, who do you live with at home?
+   116  PATIENT  Ohh, it's just me.
+   117  DOCTOR   Live alone?
+   118  PATIENT  Yep.
+   119  DOCTOR   And, uh, do you smoke at all?
+   120  DOCTOR   Do you, can I ask?
+   121  DOCTOR   Do you smoke?
+   122  DOCTOR   Are you a smoker?
+   123  PATIENT  Uh, no, I don't smoke.
+   124  DOCTOR   Do you drink much in the way of alcohol?
+   125  PATIENT  Uh, no.
+   126  DOCTOR   Recreational drugs?
+   127  PATIENT  No.
+   128  DOCTOR   OK. And you said you , you work as a primary school teacher?
+   129  PATIENT  Yes, that's right.
+   130  DOCTOR   Uh , the reason I ask is sometimes stress can be a , contributing factor.
+   131  DOCTOR   Um, you felt, you noticed yourself, find, uh, , life's been more stressful recently.
+   132  DOCTOR   Is that right?
+   133  DOCTOR   Do you think that might have any correlation to your symptoms?
+   134  PATIENT  I don't.
+   135  PATIENT  I certainly think so.
+   136  DOCTOR   OK, all right.
+   137  DOCTOR   Um, fine.
+   138  DOCTOR   Um.
+   139  DOCTOR   OK, well, normally at this stage I like to proceed to examination, but um, based on your uh, story.
+   140  DOCTOR   Um, it's difficult.
+>  141  DOCTOR   I think that, you know, , you've, essentially the story is you've got a dry itchy rash on your, mainly your hands.
+   142  DOCTOR   you mentioned.
+>  143  DOCTOR   Um and your arms which started, perhaps after swimming a few days ago.
+   144  DOCTOR   Um, but no other symptoms, you're feeling otherwise, well, no fevers, no bleeding or discharge from skin.
+   145  PATIENT  Yep.
+>  146  DOCTOR   I wonder whether you may have something called dermatitis.
+   147  DOCTOR   Um, have you heard of that condition before?
+   148  PATIENT  I have, yeah.
+   149  DOCTOR   OK. Um, great.
+   150  DOCTOR   Well I can give you a patient information leaflet about that, which gives a bit more information about the disease, but, um, it, it's something that we can readily treated.
+   151  DOCTOR   Um.
+>  152  DOCTOR   With couple options, we have steroid creams I can give you, um, which will help with the inflammation.
+>  153  DOCTOR   And, uh, something called emollients, which can help with the dry, dry skin.
+   154  DOCTOR   And that's something you just need to kind of paste on, uh, on to your skin, uh, , throughout the day for the next few days.
+   155  DOCTOR   Um, and hopefully that helps your symptoms.
+   156  PATIENT  OK, it's cool.
+   157  PATIENT  Thank you very much.
+>  158  DOCTOR   Um, , you can also try antihistamines, so you can get things over the counter, Piriton, Loratadine, they can sometimes help with the itchiness.
+   159  PATIENT  Yeah, that sounds good.
+   160  DOCTOR   OK. And um, that's probably what I recommend.
+   161  DOCTOR   Paracetamol on this occasion, wouldn't be helpful.
+   162  DOCTOR   Um, uh, uh, painkillers wouldn't be helpful , on this occasion, but let's, let's, let's see how the next few days go.
+   163  DOCTOR   And if it's still not getting better, come back and see me next week, and we can have another look again, at your symptoms.
+   164  PATIENT  OK, perfect.
+   165  PATIENT  Thank you very much.
+   166  DOCTOR   Right.
+   167  DOCTOR   Do you have any questions for me?
+   168  PATIENT  Uh, no.
+   169  DOCTOR   OK. Well, I wish you all the best.
+   170  DOCTOR   Have a good day.
+   171  PATIENT  Well, thank you very much.
+   172  PATIENT  Bye.
+   173  DOCTOR   Thank you.
+   174  DOCTOR   Bye bye.
+
+Reference orders: 4
+
+1. steroid creams
+   type:   medication
+   reason: hands arms may have something called dermatitis
+   lines:  141, 143, 146, 152
+
+2. emollients
+   type:   medication
+   reason: hands arms may have something called dermatitis
+   lines:  141, 143, 146, 153
+
+3. Piriton
+   type:   medication
+   reason: itchiness
+   lines:  158
+
+4. Loratadine
+   type:   medication
+   reason: itchiness
+   lines:  158

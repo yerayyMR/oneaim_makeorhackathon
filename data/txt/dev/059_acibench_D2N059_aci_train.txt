@@ -1,0 +1,82 @@
+Conversation 59 of 100 in dev (acibench_D2N059_aci_train)
+
+     1  DOCTOR   okay
+     2  PATIENT  good morning
+     3  DOCTOR   good morning thanks doctor doctor cooper i'm i'm you know i'm a little i'm sad to be in here but you know thanks for taking me in i appreciate it
+     4  PATIENT  sure absolutely what can i help you with today
+     5  DOCTOR   so you know i've been dealing with my asthma and like i tried to join sports but it's really kind of it's getting hard you know and i i i just wonder if there's something that can be done because i really do like playing water polo
+     6  PATIENT  but i'm having difficulty breathing sometimes i've had to like you know stop matches and sit on the side just to kind of like catch my breath and use my inhaler so i was wondering if there was something we could do about it
+     7  DOCTOR   and then like i'm kind of a little bit worried i think my mood is getting a little a little worrisome and i i wanted to explore like what my options were
+>    8  PATIENT  okay let's talk about the asthma first so what inhaler are you using now
+     9  DOCTOR   i have an albuterol inhaler
+    10  PATIENT  okay and when when you're having trouble it's usually just around sports that is it keeping you up at night
+    11  DOCTOR   so i do n't really like wake up at night a lot typically like it's sports like you know if i'm doing anything like crazy aerobic or like running or anything i do notice that if any if i'm around smoke i do start coughing a little bit but most of the time it's sports
+    12  PATIENT  okay and can you describe a little bit for me what happens
+    13  DOCTOR   i start to yeah no so i start to feel like there is like some phlegm building up in my in my throat and i start coughing like my chest gets tight i start wheezing and i just have to sit down or else i'm gon na get like lightheaded too
+    14  PATIENT  okay and then when you use your inhaler
+    15  DOCTOR   mm-hmm
+    16  PATIENT  does it does it alleviate the problem
+    17  DOCTOR   so yeah it helps with that like phlegm feeling you know but i still i still have to sit down you know and like breathe and then the thing that i hate about that inhaler is i start getting like shaky is that supposed to be happening
+    18  PATIENT  yes that is unfortunately normal and a side effect with the inhaler
+    19  DOCTOR   okay
+    20  PATIENT  so you use you're using two puffs of the inhaler
+    21  DOCTOR   mm-hmm
+    22  PATIENT  for the symptoms
+    23  DOCTOR   yes
+    24  PATIENT  and then you sit down and does it does it get better within about fifteen minutes or so
+    25  DOCTOR   yeah yeah it does but you know i had to like step out of the the pool to make that happen i'm hoping that there is something else we can do okay have you ever taken any daily medications for your asthma an inhaler or singulair or anything like that no i i just use my inhaler whenever i have an attack
+    26  PATIENT  okay so that's something we might wan na consider but how often is it happening
+    27  DOCTOR   pretty much every time i do any kind of aerobic workout
+    28  PATIENT  okay and outside of physical activity you're not having any problems
+    29  DOCTOR   yeah there's that part where like if i'm around somebody who has been smoking a lot or is currently smoking but i usually just step away i do n't even like to be around them you know that makes sense
+    30  PATIENT  alright well we will look at that tell me about the mood issues you are having
+    31  DOCTOR   yeah so one of the reasons i got into like trying to get into sports is like i feel like you know you you feel a lot more energized and a lot you know happier but like lately i've just been kinda stressed out you know like i have i have like sats that i need to study for i've got like all these ap classes you know there's just it i feel like there's a lot of pressure and you know like i get it but there are times where i'm just like really down and i i do n't really know what else i can do
+    32  PATIENT  okay that makes sense any any difficulty with focusing or you're having difficulty retaining information or is it more feeling sad not having motivation
+    33  DOCTOR   so i think it's like a lot of sadness a lot of like you know i do n't really i kinda feel like you know i do n't really like want to do anything you know my friends will go out and i'll just be like i'd rather be at home i am really tired a lot too
+    34  PATIENT  okay alright well let me let me go ahead and check you out
+    35  DOCTOR   mm-hmm
+    36  PATIENT  and then we can talk a little bit more
+    37  DOCTOR   okay
+    38  PATIENT  i'm gon na take a listen to your heart and lungs
+    39  DOCTOR   mm-hmm
+    40  PATIENT  and everything sounds good
+    41  DOCTOR   let me take a look at your eyes
+    42  PATIENT  mm-hmm and in your ears everything looks okay have you had any problems with allergies you have seasonal allergies or anything like that
+    43  DOCTOR   yeah i think so yeah
+    44  PATIENT  i do see just a little bit of fluid in the ears
+    45  DOCTOR   mm-hmm
+    46  PATIENT  and i'm gon na look in your mouth too
+    47  DOCTOR   okay
+    48  PATIENT  and throat looks fine no tonsils
+    49  DOCTOR   mm-hmm
+    50  PATIENT  lem me go ahead and have you lay back on the table and i'll take a listen to your stomach
+    51  DOCTOR   okay
+    52  PATIENT  everything sounds okay i'm gon na feel around just to make sure everything feels normal
+    53  DOCTOR   mm-hmm
+    54  PATIENT  everything feels fine and i'm gon na check reflexes and they're all normal
+    55  DOCTOR   awesome
+>   56  PATIENT  it's really hard to do with actual patient so in terms of the asthma i think we could try a daily medication since it looks like you might be having a little bit of allergies maybe we can try some singulair
+    57  DOCTOR   mm-hmm
+    58  PATIENT  and start with that once you are on that daily and you can continue to use the albuterol inhaler those side effects unfortunately you're right it's it's just one of the expected side effects with an albuterol inhaler i would recommend just what you're doing just sit down for a little bit after you take it
+>   59  DOCTOR   and we will get you started on the singulair probably within about a month you should see a difference so i will have you come back in about six weeks and follow up and see how you're doing with that
+    60  PATIENT  in terms of the mood is this new for you
+    61  DOCTOR   yeah i think so like when i started this year
+    62  PATIENT  and it sounds like related to school expectations and the stress with saps and all of that
+    63  DOCTOR   yeah
+    64  PATIENT  okay let's consider having you start seeing a therapist i think that would be a good place to start
+    65  DOCTOR   mm-hmm
+    66  PATIENT  and we will do some screening questionnaires and and then follow up in a couple weeks on that too
+    67  DOCTOR   okay alright sounds like a plan okay
+    68  PATIENT  thank you
+
+Reference orders: 2
+
+1. singulair
+   type:   medication
+   reason: asthma allergies
+   lines:  8, 56
+
+2. come back about six weeks
+   type:   followup
+   reason: (not stated)
+   lines:  59

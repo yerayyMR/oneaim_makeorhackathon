@@ -1,0 +1,191 @@
+Conversation 6 of 100 in dev (primock57_4_1)
+
+     1  DOCTOR   Hello.
+     2  PATIENT  Hello.
+     3  PATIENT  Can you hear me?
+     4  DOCTOR   Yeah, I can.
+     5  DOCTOR   Can you hear me?
+     6  DOCTOR   Hi, my name is Doctor Gohill.
+     7  DOCTOR   I'm one of, Hi, I'm one of the physicians that works at Babylon.
+     8  DOCTOR   Are you in a quiet and private space to talk?
+     9  PATIENT  I am, yes.
+    10  DOCTOR   Good, and can I confirm your name and date of birth please?
+    11  PATIENT  Uh, it's Joe Bloggs.
+    12  PATIENT  It's the seventh, of June, nineteen seventy four.
+    13  DOCTOR   Seventy four, and how old does that make you?
+    14  PATIENT  Sorry, fifty four .
+    15  PATIENT  I'm, suppose I'd be fifty three, well, yeah.
+    16  DOCTOR   Perfect.
+    17  DOCTOR   Great, and it says here, um, it says you're having chest discomfort.
+    18  DOCTOR   Is that correct?
+    19  PATIENT  That, that is correct, yes.
+    20  PATIENT  I'm experiencing discomfort in my chest.
+    21  DOCTOR   OK, can you tell me a little bit more about your chest discomfort?
+    22  DOCTOR   When it started, and how you're feeling at the moment?
+    23  PATIENT  Sure, um, it's been ongoing for, a couple of hours now.
+    24  PATIENT  Um, I'd say that it's come on, quite suddenly.
+    25  PATIENT  I was, digging in the garden.
+    26  PATIENT  And it, if I had to describe where it is, it's somewhere in the middle of my chest.
+    27  PATIENT  And it's more, it feels like it's pressure, discomfort, than more, than a pain.
+    28  PATIENT  Um, if I, had to .
+    29  PATIENT  If I, if I had to describe what discomfort feeling, it's, it's like someone's sitting on my chest.
+    30  PATIENT  .
+    31  DOCTOR   OK.
+    32  PATIENT  And.
+    33  PATIENT  Yeah.
+    34  DOCTOR   Great.
+    35  DOCTOR   So, you've talked about your chest.
+    36  DOCTOR   Are you still in, discomfort at the moment?
+    37  PATIENT  Uh, yes I do smoke, yeah.
+    38  DOCTOR   OK, and when it started, how would you rate it out, out of ten?
+    39  PATIENT  Say about, say, seven out of ten.
+    40  DOCTOR   OK, .
+    41  PATIENT  Ten being, very sort of, unbearable and severe pain.
+    42  PATIENT  Seven is.
+    43  PATIENT  Quite manageable, well, it's quite .
+    44  DOCTOR   OK, and how about now?
+    45  PATIENT  Um, it's still the same.
+    46  DOCTOR   OK, and tell me before this happened, what were you doing?
+    47  PATIENT  Yeah.
+    48  PATIENT  Um, I was, relaxing.
+    49  PATIENT  My wife, and, we're watching Jeremy Kyle.
+    50  DOCTOR   OK.
+    51  PATIENT  still go out into the garden.
+    52  DOCTOR   OK, and how often do you do gardening?
+    53  PATIENT  Um, every other week.
+    54  PATIENT  So, fortnightly.
+    55  DOCTOR   OK, and are you normally fit and well?
+    56  DOCTOR   So, are you normally OK to garden as you would?
+    57  PATIENT  Uh, yes.
+    58  DOCTOR   Great, and apart from this, do you have any other medical problems?
+    59  PATIENT  Um, high cholesterol, and, I've had hypertension, hypertension.
+    60  DOCTOR   OK, so that's high blood pressure, and high cholesterol.
+    61  DOCTOR   Do you take any medicines for that?
+    62  PATIENT  No, I don't take any medicine.
+    63  DOCTOR   OK, and are you allergic to anything?
+    64  PATIENT  Uh, .
+    65  DOCTOR   OK.
+    66  DOCTOR   So, let me summarise what you've told me already.
+    67  DOCTOR   You were gardening a few hours ago, and you experienced chest discomfort, which was roughly seven out of ten.
+    68  DOCTOR   And it feels more like someone's sitting on your chest, as opposed to pain.
+    69  PATIENT  Yeah.
+    70  PATIENT  Yes, that's great.
+    71  DOCTOR   And apart from this, have you noticed anything else unusual, specifically with your breathing?
+    72  PATIENT  Uh, yes I have.
+    73  PATIENT  Um, I've got shortness of breath.
+    74  PATIENT  And I feel slightly, light-headed.
+    75  DOCTOR   OK, and is that getting worse or better?
+    76  PATIENT  Um, it's remained the same.
+    77  PATIENT  Although, I would say recently I've noticed, in terms of sort of breathing, I've had, some difficulty climbing the stairs.
+    78  PATIENT  And, if I have to sort of walk uphill, there's that sort of challenge as well.
+    79  DOCTOR   And when you get short of breath, when you're walking up the stairs, have you noticed any pain?
+    80  PATIENT  Um, no pain as such, but there's often calf pain and, leg swellings.
+    81  DOCTOR   OK.
+    82  DOCTOR   So, let me confirm.
+    83  DOCTOR   You have the pressure at the moment, and you have shortness of breath, is that correct?
+    84  PATIENT  That is correct, yes.
+    85  DOCTOR   .
+    86  DOCTOR   So, given what you've told me about your past medical history.
+    87  DOCTOR   I think it might be worth, you calling an ambulance.
+    88  PATIENT  OK.
+    89  DOCTOR   get you to the hospital as soon as possible.
+    90  DOCTOR   Because, my concern is, it might be something to do with your heart.
+    91  DOCTOR   So, While to you, I will ring an ambulance.
+    92  DOCTOR   Who, should come to your address.
+    93  PATIENT  Ohh, OK.
+    94  PATIENT  Ohh right.
+    95  DOCTOR   But in the meantime, I think we should stay on the phone.
+    96  DOCTOR   So I can gather some more information, that we can give to the paramedics.
+    97  DOCTOR   Is that OK?
+    98  PATIENT  OK.
+    99  PATIENT  Um, should I, be concerned about anything?
+   100  DOCTOR   It's nothing to worry about at the moment, but, given that you've got high blood pressure and high cholesterol, and you've got some chest pain.
+   101  DOCTOR   I'm always worried about the heart first, before anything else.
+   102  PATIENT  , OK, .
+   103  DOCTOR   , and we, and we need to look after your heart before anything else.
+   104  DOCTOR   So, apart from this light-headedness, and this chest discomfort, have you noticed anything else unusual?
+   105  PATIENT  Um, nothing, else unusual.
+   106  PATIENT  Um, I'm not sure if I spoke to you about nausea?
+   107  PATIENT  I've noticed nausea, but no vomiting, yet.
+   108  DOCTOR   Did you have anything to eat or drink this morning?
+   109  PATIENT  Um, no.
+   110  DOCTOR   And you feel, still feel nauseous at the moment?
+   111  PATIENT  I have, yeah.
+   112  PATIENT  I am, yeah.
+   113  DOCTOR   So, I have a couple of other questions to ask you, and I'm gonna reel them off.
+   114  DOCTOR   So, apologies for not letting you talk very much.
+   115  PATIENT  OK.
+   116  PATIENT  No, that's fine.
+   117  DOCTOR   Have you noticed this pressure, radiating to your head?
+   118  PATIENT  Uh, not to my head, no.
+   119  DOCTOR   And how about to your left, or right arm?
+   120  PATIENT  Uh, yes.
+   121  PATIENT  There is some pain in my left shoulder and arm.
+   122  DOCTOR   And does that pain go anywhere else?
+   123  DOCTOR   To your left arm, or to your back?
+   124  PATIENT  Uh, no.
+   125  DOCTOR   And, have you noticed any problems swallowing, or drinking water?
+   126  PATIENT  Uh, no.
+   127  DOCTOR   Good.
+   128  DOCTOR   And have you noticed any problems going to the loo?
+   129  PATIENT  Uh, no problems going to the loo.
+   130  DOCTOR   And you're normally fit and well, apart from the two things you told me about?
+   131  PATIENT  Um.
+   132  PATIENT  Yes, however, there's some problems just, performing daily activities.
+   133  PATIENT  Um, like I said, with the difficulties climbing up the stairs and going uphill.
+   134  PATIENT  Um, I try to limit my daily activity to just moving around the house, nothing too strenuous.
+   135  DOCTOR   And, do you live at home with your wife at the moment?
+   136  PATIENT  Uh, yes.
+   137  DOCTOR   OK.
+   138  DOCTOR   I would suggest, if she's there, you let her know that, you'll both be having an adventure to the hospital today.
+   139  DOCTOR   So, she might need to get your things together.
+   140  PATIENT  OK.
+   141  PATIENT  Got it, OK.
+   142  DOCTOR   The ambulance should be there very soon.
+   143  DOCTOR   In the meantime, I would suggest that you stay calm, and have some water if you need to.
+   144  PATIENT  OK.
+   145  DOCTOR   Don't take any of those medications.
+   146  PATIENT  Right.
+   147  PATIENT  OK.
+   148  DOCTOR   And the paramedics should be with you, very shortly.
+   149  PATIENT  All right.
+   150  DOCTOR   So, when they do come, there are two things they will be worried about.
+   151  PATIENT  OK.
+   152  DOCTOR   The one is your chest, so, your heart.
+   153  DOCTOR   And the second is your breathing, which is your lungs.
+   154  PATIENT  Yes.
+   155  PATIENT  OK.
+   156  DOCTOR   So, they will give you lots of things to breathe through, and attach things to your arms.
+   157  DOCTOR   Just to check, things like your blood pressure, and your heart rate.
+   158  DOCTOR   So, don't be worried.
+   159  PATIENT  OK.
+   160  DOCTOR   And, when you get to the hospital, you'll be seen by a consultant, pretty, pretty much immediately.
+   161  PATIENT  Yeah, .
+   162  PATIENT  Reassuring, I'm getting .
+   163  DOCTOR   Sure.
+   164  DOCTOR   So, I will let the paramedics do their job.
+   165  DOCTOR   And when, you're at the hospital, the consultant would normally call me within a couple of minutes, to let me know how everything's going.
+   166  PATIENT  Ohh, that's great.
+   167  DOCTOR   Great.
+>  168  DOCTOR   I'll um, book another appointment, to see you soon.
+   169  DOCTOR   Uh, , once you've had your adventure.
+   170  PATIENT  OK.
+   171  PATIENT  That is perfect.
+   172  PATIENT  Thank you so much.
+   173  DOCTOR   No problems.
+   174  DOCTOR   Do you have any questions for me?
+   175  PATIENT  Uh, no questions.
+   176  PATIENT  I'll just await the ambulance.
+   177  DOCTOR   Great, thank you very much.
+   178  PATIENT  No problems.
+   179  PATIENT  I'll speak to you soon.
+   180  DOCTOR   Bye bye.
+   181  PATIENT  Thank you so much.
+   182  PATIENT  Bye.
+
+Reference orders: 1
+
+1. book another appointment, to see you
+   type:   followup
+   reason: (not stated)
+   lines:  168

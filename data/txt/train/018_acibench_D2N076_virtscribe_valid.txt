@@ -1,0 +1,161 @@
+Conversation 18 of 63 in train (acibench_D2N076_virtscribe_valid)
+
+     1  DOCTOR   hello .
+     2  PATIENT  hi .
+     3  DOCTOR   i'm dr. evelyn , one of the kidney doctors .
+     4  DOCTOR   it's good to meet you guys .
+     5  PATIENT  it's nice to meet you also .
+     6  DOCTOR   yeah .
+     7  DOCTOR   so i was reading about this syndrome that i actually have never heard of .
+     8  PATIENT  yeah , me too .
+     9  DOCTOR   i do n't think it's very common .
+    10  PATIENT  definitely not .
+    11  PATIENT  it's c- pretty rare .
+    12  DOCTOR   so-
+    13  DOCTOR   can you start at the beginning ?
+    14  DOCTOR   i know she's a twin , so are these your first two babies ?
+    15  PATIENT  no , i have a son also who is nine .
+    16  PATIENT  he also has autism .
+    17  DOCTOR   okay .
+    18  PATIENT  and when the twins were born , katherine , she was about 4 pounds , 8 ounces .
+    19  PATIENT  and her twin was a bit smaller , at 3 pounds , 13 ounces .
+    20  PATIENT  katherine , she was doing fine .
+    21  PATIENT  she just had problems with eating , where she would stop breathing when she was eating .
+    22  DOCTOR   like preemie type stuff ?
+    23  PATIENT  uh- .
+    24  PATIENT  yeah .
+    25  PATIENT  she just had a hard time regulating her temperature , but she did fine .
+    26  PATIENT  she does have a gi doctor , because she has reflex really bad .
+    27  PATIENT  she also had a dietician , who told us to take her off cow's milk .
+    28  PATIENT  which we did .
+    29  PATIENT  and then she has seen an allergist , and also a neurologist ... who diagnosed her with this syndrome , because she still does n't walk and she was n't sitting by herself a year old .
+    30  DOCTOR   yeah .
+    31  PATIENT  but so now she is crawling and she is trying to take steps , so think she's doing pretty good .
+    32  DOCTOR   good .
+    33  DOCTOR   is she in therapy ?
+    34  PATIENT  she is in therapy .
+    35  PATIENT  she's in feeding therapy , occupational therapy , and also physical therapy .
+    36  DOCTOR   awesome .
+    37  DOCTOR   okay .
+    38  PATIENT  and we also have speech therapy , who is going to be starting within the next couple of weeks .
+    39  DOCTOR   that's great .
+    40  PATIENT  so , she has a lot of therapies .
+    41  PATIENT  we have also seen an orthopedic and an ophthalmologist .
+    42  PATIENT  i can never say that .
+    43  PATIENT  we have seen everything , really .
+    44  DOCTOR   and audiology too , right ?
+    45  PATIENT  yes .
+    46  DOCTOR   yeah , wow.
+    47  DOCTOR   .
+    48  PATIENT  yeah , it has definitely been a whirlwind of stuff .
+    49  PATIENT  when we saw the geneticist , she told us that sometimes people with this syndrome , they have trouble with their kidneys .
+    50  PATIENT  that they might actually fuse into one .
+    51  PATIENT  she also said sometimes they have problems with their legs , so that was why we saw ortho .
+    52  DOCTOR   okay .
+    53  DOCTOR   okay .
+    54  PATIENT  so we have seen everybody , really .
+    55  PATIENT  we are just here to make sure that her kidneys are looking good right now .
+    56  DOCTOR   yeah , okay .
+    57  DOCTOR   so , um , tell me about how many wet diapers she has in a 24 hour period ?
+    58  PATIENT  she has a lot .
+    59  DOCTOR   so like normal 8 to 10 , or like 20 ?
+    60  PATIENT  yeah , it's around 8 to 10 .
+    61  DOCTOR   okay .
+    62  DOCTOR   great .
+    63  PATIENT  yeah , she seems to pee a lot , and it feels like she drinks a lot too .
+    64  DOCTOR   that's perfect .
+>   65  PATIENT  and she used to only drink milk , and then i took her off dairy milk .
+    66  PATIENT  so when i say milk , i actually mean , you know , ripple pea protein milk .
+    67  DOCTOR   sure , yeah .
+    68  PATIENT  so i give her that milk , water now that she's used to it , and sometimes water with just a little bit of juice .
+    69  PATIENT  so i do feel like she's drinking a lot better now .
+    70  DOCTOR   that's great .
+    71  DOCTOR   and she's how old now ?
+    72  PATIENT  she'll be two mo- two next month .
+    73  DOCTOR   okay .
+    74  DOCTOR   is her twin a boy or a girl ?
+    75  PATIENT  she's a girl .
+    76  DOCTOR   okay , and how's she doing ?
+    77  PATIENT  she's doing really good .
+>   78  PATIENT  she's running around , and she does n't have any problems .
+    79  DOCTOR   all right .
+    80  DOCTOR   is she bigger than her or the same size ?
+>   81  PATIENT  they're about the same size .
+>   82  PATIENT  they're able to wear the same clothes , so ...
+    83  DOCTOR   okay .
+    84  PATIENT  i do n't even think she's a pound hav- heavier , actually .
+    85  DOCTOR   yeah .
+    86  DOCTOR   yeah .
+    87  PATIENT  but she is a little bit taller than her ... um , katherine .
+    88  PATIENT  she's just sh- a little shorter and chunkier , but i think that's a part of her syndrome .
+    89  DOCTOR   yeah .
+    90  DOCTOR   yeah , i was reading all the things associated with the syndrome .
+    91  DOCTOR   it sounds like we're looking for continual- congenital anomalies wi- of the kidney and urinary tract .
+    92  DOCTOR   which is basically something is wrong with the plumbing .
+    93  PATIENT  okay .
+    94  DOCTOR   so the only way to know that , is to do a kidney ultrasound .
+    95  PATIENT  okay , that sounds okay .
+    96  DOCTOR   okay .
+    97  DOCTOR   let me put that into the system , and then downstairs they can do the ultrasound .
+    98  PATIENT  all right , thank you .
+    99  DOCTOR   okay , yeah .
+   100  DOCTOR   where do you all live ?
+   101  PATIENT  uh , we live in dallas .
+   102  DOCTOR   okay .
+   103  DOCTOR   anybody in the family with kidney failure , dialysis or transplant ?
+   104  PATIENT  no .
+   105  DOCTOR   okay .
+   106  DOCTOR   so let's get your ultrasound done , and we'll see how it goes .
+   107  PATIENT  all right , that sounds good .
+   108  DOCTOR   all right .
+   109  DOCTOR   let me take a quick look at her .
+   110  PATIENT  sure .
+   111  DOCTOR   all right .
+   112  DOCTOR   please use my physical exam template .
+   113  DOCTOR   um , i wan na take a quick listen to her heart and lungs .
+   114  DOCTOR   i'll look in her ears too .
+   115  DOCTOR   and she can sit , she can just sit on your lap .
+   116  PATIENT  okay .
+   117  DOCTOR   all right .
+   118  DOCTOR   that's it .
+   119  PATIENT  all right , that was n't too bad .
+   120  DOCTOR   hmm .
+   121  DOCTOR   so , let's complete the ultrasound today .
+   122  DOCTOR   i'll call you with the results .
+   123  DOCTOR   if it's normal , you wo n't need to see me again , but if it's abnormal , you can see me in kennesaw .
+   124  PATIENT  okay , that sounds good .
+   125  DOCTOR   okay .
+   126  DOCTOR   we'll determine what the next steps are if there are any , after we see her results .
+   127  PATIENT  all right , sounds good .
+   128  PATIENT  thank you .
+   129  DOCTOR   you're welcome .
+   130  DOCTOR   the nurse will be in to have you complete some paperwork , and give you instructions for the ultrasound .
+   131  DOCTOR   we'll talk soon .
+   132  PATIENT  all right .
+   133  PATIENT  thank you , and have a good day .
+   134  DOCTOR   you too .
+   135  DOCTOR   all right .
+   136  DOCTOR   physical exams show the well-nourished female , who is slightly fussy when examined .
+   137  DOCTOR   eyes are small appearing .
+   138  DOCTOR   she has mild hypotonia of the lower extremities in her arms .
+   139  DOCTOR   normal external female genitalia .
+   140  DOCTOR   assessment and plan .
+   141  DOCTOR   katherine is a 22-month-old former 34 and 3-week-old , twin with smith magenis syndrome .
+   142  DOCTOR   several organ systems can be affected by this chromosomal deletion syndrome .
+   143  DOCTOR   congenital anomalies of the kidney and urinary tract have been reported in the literature .
+   144  DOCTOR   we will obtain the screening of the kidneys by ultrasound today .
+   145  DOCTOR   if there are abnormalities on the kidney ultrasound , we will determine next steps and future follow-up .
+   146  DOCTOR   the family lives in dallas , georgia , so her follow-up should be at the town center location .
+   147  DOCTOR   end of recording .
+
+Reference orders: 2
+
+1. kidneys by ultrasound ultrasound today .
+   type:   imaging
+   reason: smith magenis syndrome
+   lines:  78, 81
+
+2. kennesaw follow-up
+   type:   followup
+   reason: if there are abnormalities on the kidney ultrasound
+   lines:  65, 82
