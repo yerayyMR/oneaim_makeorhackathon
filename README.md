@@ -1,6 +1,8 @@
 # Medical Order Extraction with Local Models
 ### Challenge 1
 
+> **New here?** [The dataset, explained](data/README.md) describes the data in simple words and shows how to download this project step by step. No programming or AI knowledge needed.
+
 ## The challenge
 
 Build a system that turns a doctor–patient conversation into structured medical orders—without sending the conversation to a cloud service.

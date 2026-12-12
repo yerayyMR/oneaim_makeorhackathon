@@ -1,0 +1,7 @@
+# Downloads of scripts/prepare_data.sh. Keep this out of Git: it includes the final-test answers.
+/external/
+
+# Downloads of score.py
+/.cache/
+
+__pycache__/
