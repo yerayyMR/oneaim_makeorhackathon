@@ -1,0 +1,48 @@
+{
+  "about": "Corrections of Excel rows after comparing them with the conversation. They replace these facts before anything is said to a patient, and the corrected facts are not checked again. null removes a fact. \"remove\" leaves out a whole row. \"new\" adds a row, such as a symptom that the doctor did not talk about. \"first\": true puts a diagnosis at the beginning of the video. The Excel itself is not changed. 'why' names the lines of the conversation. To correct something, add it here and write the video text again. NOT YET APPROVED by a person with medical knowledge.",
+  "patients": {
+    "D2N093": {
+      "Diagnosis 1": {"facts": {"Name": "Heart failure that has got worse", "Confirmed / ruled out": "the doctor thinks so", "Brief explanation": "Your body is holding on to some fluid, the doctor thinks, probably because of what you have been eating. You already had heart failure before"},
+        "why": "9, 108-109, 126. Only the patient spoke of salty food (13)"},
+      "Medication 1": {"facts": {"What for": "shortness of breath, because the doctor thinks that the heart failure has got worse"}, "why": "126-127"},
+      "Diagnosis 2": {"facts": {"Name": "Type 1 diabetes, treated with an insulin pump (pre-existing)", "Brief explanation": "You already use an insulin pump. The doctor ordered a blood test in about one month, to see whether anything has to be adjusted"}, "why": "40, 138"},
+      "Action Taken 2": {"facts": {"What": "Examination: crackling sounds low in both lungs, a little swelling in the legs, and a slight heart murmur, which is an extra sound in the heartbeat. The doctor did not say what the murmur itself means"},
+        "why": "104-107, in words that a patient understands"},
+      "Unexplained Symptoms 3": {"remove": true, "why": "The heart murmur is in Action Taken 2. It is only told if the patient asks what the doctor saw or heard (decision of 2026-12-13)"},
+      "Not discussed 1": {"new": {"sheet": "Not discussed", "lines": "35"}, "facts": {"Symptom that the patient told": "woke up once at night, short of breath", "The doctor": "did not talk about it", "What to do": "contact the practice soon, and call 112 if it is severe or gets worse"},
+        "why": "34-38. The program does not find it, because the doctor later speaks of breathing in general"}
+    },
+    "D2N075": {
+      "Diagnosis 1": {"first": true, "facts": {"Name": "Heart problems as the cause of the chest pain"}, "why": "94: ruled out with the tests in the emergency room"},
+      "Diagnosis 2": {"facts": {"Name": "Anxiety as a cause of the chest pain", "Confirmed / ruled out": "suspected", "Brief explanation": "One of several possible causes; the stress of the job change could have contributed"},
+        "why": "95 and 101. 'Anxiety attack' was only dictated after the patient had left (124)"},
+      "Diagnosis 3": {"facts": {"Name": "Irritation of the food pipe (esophagitis), or strong heartburn for a few days", "Confirmed / ruled out": "suspected", "Brief explanation": "Other possible causes of the chest pain; an irritation would probably have healed by now"},
+        "why": "95, 97, 105. The patient did not report heartburn (42)"},
+      "Unexplained Symptoms 2": {"facts": {"Next steps": "no concern: the doctor said that everything on the exam looks normal and good"}, "why": "90"}
+    },
+    "D2N096": {
+      "Diagnosis 1": {"facts": {"Name": "Joint of the left shoulder, hurt a little bit", "Confirmed / ruled out": "the doctor thinks so", "Brief explanation": "Should be fine after resting and regular painkillers"}, "why": "46-49, 96-99"},
+      "Medication 2": {"facts": {"What for": "worse pain, instead of ibuprofen"}, "why": "118-125"},
+      "Warning Signs 2": {"facts": {"What to do": "Try Aleve instead of ibuprofen, but not both"}, "why": "118-125: the doctor suggests Aleve. Not together with ibuprofen, see web/medicines.json"}
+    },
+    "D2N122": {
+      "Diagnosis 1": {"facts": {"Brief explanation": "A 2 cm nodule with a smooth surface, found by chance. It could be benign, but the doctor recommends to remove it because of the smoking history"}, "why": "27"},
+      "Diagnosis 2": {"facts": {"Name": "Cancer in the lung nodule", "Confirmed / ruled out": "suspected", "Brief explanation": "Not known yet. The PET-CT helps to find out whether it could be cancer or an inflammation. It could also be benign"}, "why": "27"}
+    },
+    "primock57_1_12": {
+      "Medication 1": {"facts": {"What for": "feeling feverish and weak"}, "why": "131"},
+      "Medication 2": {"facts": {"What for": "replacing what you lost through the diarrhea. It's a fluid replacement drink from the pharmacy"}, "why": "127-129"},
+      "Diagnosis 1": {"facts": {"Name": "Gastroenteritis, a tummy bug", "Confirmed / ruled out": "the doctor thinks so", "Brief explanation": "An infection of the tummy. It normally lasts about three to five days and gets better"}, "why": "119-121"}
+    },
+    "D2N205": {
+      "Medication 1": {"facts": {"What for": "the inflammation of your lungs from the radiation. It helps you to breathe better"}, "why": "23, 25"},
+      "Medication 2": {"facts": {"What for": "painful swallowing from the radiation"}, "why": "25"},
+      "Behavior & Aids 2": {"facts": {"What": "Use the lidocaine solution before meals. The doctor said that you can eat right afterwards, but the instructions for the medicine say to wait 60 minutes, so please ask the doctor or pharmacist before you use it"},
+        "why": "25, and web/medicines.json. IMPORTANT: a person with medical knowledge must decide this"},
+      "Diagnosis 2": {"facts": {"Name": "Inflammation of the lungs from the radiation (radiation pneumonitis)", "Brief explanation": "It is mild, and prednisone helps against it"}, "why": "23, 25"},
+      "Diagnosis 4": {"facts": {"Name": "Skin redness on the left side of the chest, perhaps from the radiation", "Confirmed / ruled out": "suspected", "Brief explanation": "It gets better with time, especially after the radiation"}, "why": "23"},
+      "Diagnosis 3": {"facts": {"Name": "Painful swallowing from the radiation", "Brief explanation": "The inflammation is spreading to the food pipe. Lidocaine helps against the pain"}, "why": "25"},
+      "Diagnosis 1": {"facts": {"Brief explanation": "Chemotherapy and radiation continue. Afterwards there are more tests, and hopefully the tumor can be removed"}, "why": "5, 23, 25"}
+    }
+  }
+}

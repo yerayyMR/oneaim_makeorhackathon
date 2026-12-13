@@ -1,0 +1,340 @@
+"""Shared by avatar_script.py and avatar_answer.py: the Excel rows, the model, and the safety checks."""
+
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+from contextlib import contextmanager
+from contextvars import ContextVar
+from pathlib import Path
+
+import openpyxl
+
+PROJECT = Path(__file__).resolve().parent.parent
+PROMPTS = PROJECT / "prompts"
+EXCEL = PROJECT / "Doctor_Conversations_Train_all_63_EN.xlsx"
+MESSAGES = json.loads((PROMPTS / "avatar_messages.json").read_text(encoding="utf-8"))
+# Columns that the model does not need: the key, the name and our notes about the labels
+SKIPPED_COLUMNS = {"Conversation", "Patient", "Line no.", "Labeled in SIMORD?"}
+
+NUMBER_WORDS = {
+    word: str(number)
+    for number, word in enumerate(
+        "two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+        "fifteen sixteen seventeen eighteen nineteen twenty".split(),
+        start=2,
+    )
+} | {
+    "thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "seventy": "70",
+    "eighty": "80", "ninety": "90", "hundred": "100", "thousand": "1000",
+}  # fmt: skip
+ASK_DOCTOR = "What should I still ask my doctor?"
+EMERGENCY_WORDS = re.compile(r"\b112\b|one one two|emergency|ambulance", re.IGNORECASE)
+
+
+# --- Excel ---
+
+
+def load_rows(excel: Path, patient: str) -> tuple[dict, list[dict]]:
+    """The patient's line of the sheet Patients, and all rows about the patient with an id such as "Lab 1".
+
+    The conversations are American. For Germany, the emergency number 911 becomes 112 here; the Excel is not changed.
+    """
+    workbook = openpyxl.load_workbook(excel, read_only=True)
+    person, rows = None, []
+    for sheet in workbook.worksheets:
+        lines = list(sheet.iter_rows(values_only=True))
+        if not lines or lines[0][0] != "Conversation":
+            continue
+        header = lines[0]
+        mine = [dict(zip(header, line)) for line in lines[1:] if line[0] == patient]
+        if sheet.title == "Patients":
+            person = mine[0] if mine else None
+            continue
+        for number, values in enumerate(mine, start=1):
+            rows.append(
+                {
+                    "id": f"{sheet.title} {number}",
+                    "sheet": sheet.title,
+                    "lines": str(values.get("Line no.") or ""),
+                    "facts": {
+                        name: re.sub(r"\b911\b", "112", str(value))
+                        for name, value in values.items()
+                        if name and name not in SKIPPED_COLUMNS and value
+                    },
+                }
+            )
+    if person is None:
+        sys.exit(f"Error: {patient} is not in the sheet Patients of {excel.name}")
+    return person, rows
+
+
+def visit_row(person: dict) -> dict:
+    """Why the patient came, in the same form as the other rows."""
+    names = ("Patient", "Age", "Sex", "Reason for visit")
+    return {"id": "Visit 1", "sheet": "Visit", "lines": "", "facts": {name: str(person[name]) for name in names if person.get(name)}}
+
+
+def describe(rows: list[dict]) -> str:
+    """The rows as text for the model."""
+    return "\n".join(
+        f"[{row['id']}] " + "; ".join(f"{k}: {to_you(v)}" for k, v in row["facts"].items())
+        for row in rows
+    )
+
+
+def load_prepared(patient: str) -> list[dict]:
+    """Answers that a person wrote for this patient, or an empty list. The backup for the model, see web/answers_D2N093.json."""
+    file = PROJECT / "web" / f"answers_{patient}.json"
+    return json.loads(file.read_text(encoding="utf-8"))["answers"] if file.exists() else []
+
+
+def load_words() -> list[dict]:
+    """Explanations of common words that a person approved, see web/words.json."""
+    return json.loads((PROJECT / "web" / "words.json").read_text(encoding="utf-8"))["words"]
+
+
+VERBS = {"has": "have", "is": "are", "was": "were", "does": "do", "watches": "watch"}
+# The patient as a third person. "Your doctor" and "people" are fine, and so is "Please be patient".
+THIRD_PERSON = re.compile(r"\b(the|this|that|our|a) patient\b|\bpatient['’]s\b|\bthe patients?\b", re.IGNORECASE)
+
+
+def to_you(text: str) -> str:
+    """"The patient uses a pump" becomes "You use a pump", because the patient is the one who reads it."""
+
+    def verb(match: re.Match) -> str:
+        word = match[3]
+        return f"{'You' if match[1][0].isupper() else 'you'} {match[2] or ''}{VERBS.get(word.lower()) or word[:-1]}"
+
+    text = re.sub(r"\b(?:the )?patient['’]s\b", lambda m: "Your" if m[0][0].isupper() else "your", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b((?:the )?patient) ((?:already|also|still|never|only) )?(has|is|was|does|[a-z]{2,}[^s\W]s)\b", verb, text, flags=re.IGNORECASE)
+    return re.sub(r"\bthe patient\b", lambda m: "You" if m[0][0] == "T" else "you", text, flags=re.IGNORECASE)
+
+
+def third_person(text: str, rows: list[dict] = ()) -> str | None:
+    """Where a text talks about the patient instead of to them, or None."""
+    if found := THIRD_PERSON.search(text):
+        return found.group()
+    for row in rows:
+        name = re.sub(r"\s*\(.*", "", row["facts"].get("Patient", "")).strip()
+        if name and (found := re.search(rf"\b{re.escape(name)}(['’]s| (has|is|was|takes|uses|should|needs|feels|said|told|had|came|went))\b", text)):
+            return found.group()
+    return None
+
+
+def friendly(text: str) -> str:
+    """Excel words as people say them, without the remarks in brackets."""
+    text = to_you(re.sub(r"\s*\([^)]*\)", "", text))
+    text = re.sub(r"\bThe doctor\b", "Your doctor", text)
+    for pattern, word in (
+        (r"\bonce (daily|per day)\b", "once a day"),
+        (r"\btwice (daily|per day)\b", "twice a day"),
+        (r"\btimes (daily|per day)\b", "times a day"),
+        (r"\bonce weekly\b", "once a week"),
+        (r"^return visit to the (office|doctor)\b", "come back to see your doctor"),
+        (r", then appointment for\b", " to make an appointment for"),
+        (r"\bdaily\b", "every day"),
+        (r"\bapprox\.", "about"),
+        (r"(\d) ?mg\b", r"\1 milligrams"),
+        (r"\bthe doctor\b", "your doctor"),
+    ):
+        text = re.sub(pattern, word, text, flags=re.IGNORECASE)
+    return text.strip(" .")
+
+
+def spoken_row(row: dict) -> str:
+    """One row in fixed words, made without a model, so that nothing can be invented or mixed up."""
+
+    def fact(name: str) -> str:
+        value = row["facts"].get(name, "")
+        return "" if value.startswith("not mentioned") else friendly(value)
+
+    def join(*names: str) -> str:
+        return ", ".join(value for value in map(fact, names) if value)
+
+    sheet = row["sheet"]
+    if sheet == "Medication":
+        from avatar_medicines import spoken_medicine  # it needs this module
+
+        return spoken_medicine(row)
+    if sheet in ("Lab", "Imaging"):
+        name = re.sub(r"\s*\(already done(?:, )?([^)]*)\)", lambda m: f". The result: {m[1]}" if m[1] else "", row["facts"]["What"])
+        if row["facts"].get("Status") == "already done" or "already done" in row["facts"]["What"]:
+            return f"This test was already done: {friendly(name)}."
+        when = fact("When")
+        return f"This test is planned: {friendly(name)}{', ' + when if when else ''}."
+    if sheet == "Warning Signs":
+        return spoken_warnings([row])
+    if sheet == "Diagnosis":
+        name, status = fact("Name"), row["facts"].get("Confirmed / ruled out", "")
+        if status.startswith("ruled out"):
+            return f"Your doctor ruled this out: {name}."
+        if status.startswith("suspected"):
+            return f"Your doctor thinks that this is possible, but it's not certain: {name}."
+        return f"Your doctor {'thinks that you have this' if status.startswith('the doctor thinks') else 'noted this'}: {name}."
+    if sheet == "Unexplained Symptoms":
+        symptom, next_step = fact("Symptom"), fact("Next steps")
+        start = "Your doctor noticed this" if symptom.startswith("Finding: ") else "You told your doctor about this"
+        after = f"The next step is this: {next_step}." if not unexplained(row) else "Your doctor didn't explain it, so please ask about it."
+        return f"{start}: {symptom.removeprefix('Finding: ')}. {after}"
+    if sheet == "Not discussed":
+        return (f"You told your doctor about this: {fact('Symptom that the patient told')}. Your doctor didn't talk about it. Please "
+                "contact the practice soon, and call 112 if it's severe or gets worse.")  # fmt: skip
+    start, names = {
+        "Follow-up": ("This is planned next", ("What (appointment / referral)", "When")),
+        "Action Taken": ("This was done at your visit", ("What",)),
+        "Behavior & Aids": ("Your doctor asked you to do this", ("What", "How long")),
+        "Visit": ("You went to the doctor because of this", ("Reason for visit",)),
+    }[sheet]  # fmt: skip
+    return f"{start}: {join(*names)}."
+
+
+def unexplained(row: dict) -> bool:
+    """A symptom without an explanation or a next step, so the patient should ask about it."""
+    return row["sheet"] == "Unexplained Symptoms" and row["facts"].get("Next steps", "none").startswith(("none", "not mentioned"))
+
+
+def open_points(rows: list[dict]) -> dict | None:
+    """An answer in fixed words: what the doctor didn't explain, so that the patient can ask. Like a prepared answer."""
+    points = [row for row in rows if unexplained(row) or row["sheet"] == "Not discussed"]
+    if not points:
+        return None
+    urgent = [row for row in points if row["sheet"] == "Not discussed"]
+    symptoms = [friendly(row["facts"]["Symptom"]).removeprefix("Finding: ") for row in points if row not in urgent]
+    symptoms = [s[:1].lower() + s[1:] if s[1:2].islower() else s for s in symptoms]
+    text = []
+    if symptoms:
+        text.append(f"Your doctor didn't explain this, so please ask about it: {'; '.join(symptoms)}.")
+    text += map(spoken_row, urgent)
+    return {"id": "ask_doctor", "question": ASK_DOCTOR, "rows": [row["id"] for row in points], "text": " ".join(text), "fixed": True}
+
+
+def spoken_warnings(rows: list[dict]) -> str:
+    """Each instruction once, followed by its signs. The urgent ones come last, in their own sentence."""
+    signs: dict[str, list[str]] = {}
+    for row in rows:
+        signs.setdefault(friendly(row["facts"].get("What to do", "Call the doctor")), []).append(friendly(row["facts"]["Symptom"]))
+    ordered = sorted(signs.items(), key=lambda item: bool(EMERGENCY_WORDS.search(item[0])))
+    return " ".join(f"Please {todo[:1].lower()}{todo[1:]} if you notice this: {', or '.join(s[:1].lower() + s[1:] for s in found)}." for todo, found in ordered)
+
+
+# --- Model ---
+
+
+class TooSlow(Exception):
+    """The model did not answer before the time limit."""
+
+
+UNTIL: ContextVar[float | None] = ContextVar("until", default=None)
+
+
+@contextmanager
+def time_limit(until: float):
+    """All calls of ask_model() inside stop at this moment of time.monotonic(), with TooSlow."""
+    token = UNTIL.set(until)
+    try:
+        yield
+    finally:
+        UNTIL.reset(token)
+
+
+def ask_model(model: str, system: str, user: str, schema: dict, history: list[dict] = ()) -> dict | None:
+    """The model's answer in the given JSON schema, or None if it is not usable. history: earlier messages."""
+    url = os.environ.get("OLLAMA_HOST", "127.0.0.1:11434")
+    if not url.startswith("http"):
+        url = f"http://{url}"
+    body = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system},
+            *history,
+            {"role": "user", "content": user},
+        ],
+        "stream": False,
+        "think": False,
+        "format": schema,
+        "options": {"temperature": 0, "seed": 0, "num_predict": 2048},
+    }
+    request = urllib.request.Request(
+        f"{url}/api/chat",
+        data=json.dumps(body).encode(),
+        headers={"Content-Type": "application/json"},
+    )
+    # The server is on this machine, so never go through a proxy.
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    until = UNTIL.get()
+    seconds = 600 if until is None else until - time.monotonic()
+    if seconds <= 0:
+        raise TooSlow
+    try:
+        with opener.open(request, timeout=seconds) as response:  # the answer comes in one piece, at the end
+            reply = json.loads(response.read())
+    except OSError as error:
+        if until is not None and time.monotonic() >= until - 0.1:
+            raise TooSlow from error
+        raise
+    if reply.get("done_reason") == "length":
+        return None
+    try:
+        return json.loads(reply["message"]["content"])
+    except (KeyError, ValueError):
+        return None
+
+
+def json_object(**properties) -> dict:
+    return {
+        "type": "object",
+        "properties": properties,
+        "required": list(properties),
+    }
+
+
+def row_list(rows: list[dict]) -> dict:
+    return {"type": "array", "items": {"type": "string", "enum": [r["id"] for r in rows]}}
+
+
+# --- Checks ---
+
+
+def numbers(text: str) -> set[str]:
+    """All numbers in a text. "one" is left out, because it is often not a number ("that one")."""
+    words = re.findall(r"[a-z]+", text.lower())
+    digits = re.findall(r"\d+(?:[.,]\d+)?", text.lower().replace("one one two", "112"))
+    return {d.replace(",", ".") for d in digits} | {
+        NUMBER_WORDS[w] for w in words if w in NUMBER_WORDS
+    }
+
+
+def find_problem(model: str, text: str, cited: list[dict], explanations: str = "") -> str | None:
+    """Why a text must not be spoken as it is, or None. First fixed rules, then a second look by the model.
+
+    explanations: what medical words mean in general. The text may use it, although it is not in the rows.
+    """
+    if not cited:
+        return "no row"
+    source = describe(cited)
+    if found := third_person(text, cited):
+        return f'says "{found}", but the patient is the one who reads it: say "you"'
+    invented = numbers(text) - numbers(source) - numbers(explanations)
+    if "two" in text.lower() and "one one two" in text.lower():
+        invented.discard("2")
+    if invented:
+        return f"number not in the rows: {', '.join(sorted(invented))}"
+    if EMERGENCY_WORDS.search(text) and not EMERGENCY_WORDS.search(source):
+        return "mentions an emergency, the rows do not"
+    if EMERGENCY_WORDS.search(source) and not EMERGENCY_WORDS.search(text):
+        return "leaves out the emergency instruction of the row"
+    verdict = ask_model(
+        model,
+        (PROMPTS / "avatar_check.txt").read_text(encoding="utf-8").strip(),
+        f"Rows:\n{source}" + (f"\n\nGeneral explanations:\n{explanations}" if explanations else "") + f"\n\nText:\n{json.dumps(text, ensure_ascii=False)}",
+        json_object(
+            unsupported={"type": "string"},
+            all_supported={"type": "boolean"},
+        ),
+    )
+    if verdict is None or not verdict["all_supported"]:
+        return f"second check: {(verdict or {}).get('unsupported') or 'no usable answer'}"
+    return None

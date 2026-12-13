@@ -1,0 +1,137 @@
+{
+  "about": "The empathetic explainer video for Betty Hill, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Betty Hill, it's good to see you. You came to the doctor because you had chest pain and were referred from the emergency department. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "came to the doctor",
+          "text": "Reason for visit",
+          "detail": "New patient, suspected esophagitis"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor ruled this out: Heart problems as the cause of the chest pain. Your doctor thinks anxiety could be causing your chest pain. Waiting for a clear answer isn't easy, and that's understandable. [pause] Your doctor thinks irritation of the food pipe or heartburn could be causing your chest pain.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Heart problems as the cause of the chest ...",
+          "tag": "RULED OUT"
+        },
+        {
+          "at": "anxiety could be",
+          "text": "Anxiety suspected",
+          "detail": "Job stress may be a factor"
+        },
+        {
+          "at": "Your doctor thinks irritation of the food pipe or heartburn could be causing your chest pain.",
+          "text": "Esophagitis suspected",
+          "detail": "May have healed already"
+        }
+      ],
+      "tone": "gentle"
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "You have uterine fibroids and anemia that your doctor already knew about. Your doctor confirmed that your gallbladder was removed a few years ago.",
+      "points": [
+        {
+          "at": "You have",
+          "text": "Uterine fibroids and anemia",
+          "detail": "Already known to doctor"
+        },
+        {
+          "at": "Your doctor confirmed",
+          "text": "Gallbladder removed",
+          "detail": "Pre-existing condition"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "Your doctor is keeping the EGD appointment on hold for now. It will happen only if your symptoms come back. You may need to return for other gastrointestinal complaints. Your doctor will decide when.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "EGD on hold",
+          "detail": "Only if symptoms recur"
+        },
+        {
+          "at": "You may",
+          "text": "Return visit as needed",
+          "detail": "For other GI complaints"
+        }
+      ]
+    },
+    {
+      "title": "At home",
+      "icon": "house",
+      "color": "teal",
+      "say": "You will monitor your symptoms yourself. If it isn't clear to you when or how to do this, please ask your doctor.",
+      "points": [
+        {
+          "at": "You will",
+          "text": "Monitor symptoms yourself"
+        }
+      ]
+    },
+    {
+      "title": "When to get help",
+      "icon": "alert",
+      "color": "red",
+      "say": "Please call the office to make an appointment for EGD if you notice this: further episodes of pain or other worrying symptoms.",
+      "points": [
+        {
+          "at": "if you notice this",
+          "text": "Further episodes of pain or other worrying symptoms",
+          "detail": "Call the office to make an appointment for EGD"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. You will monitor your symptoms yourself. Your doctor is keeping the EGD appointment on hold for now. It will happen only if your symptoms come back. And please get help if you notice one of the warning signs from this video.",
+      "points": [
+        {
+          "at": "You will",
+          "text": "Monitor symptoms yourself"
+        },
+        {
+          "at": "Your doctor",
+          "text": "EGD on hold",
+          "detail": "Only if symptoms recur"
+        },
+        {
+          "at": "get help",
+          "text": "Know when to get help"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Betty Hill. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}

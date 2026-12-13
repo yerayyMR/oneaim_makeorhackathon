@@ -1,0 +1,360 @@
+"""Write the text of the empathetic explainer video for a patient: web/video_<patient>_<version>.json
+
+Started by scripts/submit_video_texts.sh. Lawrence's version "empathetic" was written by hand. With --version ai, the model
+writes another one for him from the Excel, so that both can be compared.
+
+The order of the slides, the warning signs, the urgent points, the kind sentences and the explanations of words are fixed
+here. The model writes the rest, one slide after the other, and only from the rows of avatar_sources.py. Each text is
+checked against its rows. If it fails twice, the row is read out in fixed words.
+
+Output: web/video_<patient>_<version>.json (normally "empathetic") for scripts/submit_explainer.sh, and runs/avatar/<patient>/video_text.txt to
+check (video_text_<version>.txt for other versions): each sentence with its rows, and the medical words that nobody has explained yet.
+A person with medical knowledge must check the text before a patient sees the video.
+"""
+
+import argparse
+import json
+import math
+import re
+from pathlib import Path
+
+from avatar_common import (
+    EXCEL,
+    PROJECT,
+    PROMPTS,
+    ask_model,
+    describe,
+    find_problem,
+    friendly,
+    json_object,
+    row_list,
+    spoken_row,
+    spoken_warnings,
+    unexplained,
+    visit_row,
+)
+from avatar_empathy import SENTENCES, feeling
+from avatar_explain import difficult_words, prepared_word, with_short
+from avatar_medicines import combinations, short_name, spoken_medicine, value, with_combination
+from avatar_sources import load_visit
+
+COMMON = set("your you're you'll doctor doctor's thinks there their about after again before because should would could please called might still".split())
+POINTS, HEIGHT = 3, 720  # on one slide: points, and the height of their cards in pixels
+TAGS = {"new": "NEW", "changed": "CHANGED", "continued": "CONTINUES", "discontinued": "STOPPED"}
+# title, icon, colour, sheets
+PARTS = [
+    ("What your doctor found", "heart", "teal", ["Diagnosis"]),
+    ("Your medicines", "pill", "blue", ["Medication"]),
+    ("Your tests", "tube", "blue", ["Lab", "Imaging"]),
+    ("What comes next", "calendar", "blue", ["Follow-up"]),
+    ("At home", "house", "teal", ["Behavior & Aids"]),
+    ("Please ask about", "person", "blue", ["Unexplained Symptoms"]),
+]
+
+
+def plain(word: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", word.lower())
+
+
+def position(text: str, phrase: str) -> int:
+    """The place of a phrase in a text, counted in words, or -1. The same rule as in avatar_narration.py."""
+    words, wanted = [plain(w) for w in text.split()], [plain(w) for w in phrase.split()]
+    return next((n for n in range(len(words) - len(wanted) + 1) if wanted and words[n : n + len(wanted)] == wanted), -1)
+
+
+def short(text: str, words: int) -> str:
+    cut = text.split()
+    return text if len(cut) <= words else " ".join(cut[:words]).rstrip(",;:") + " ..."
+
+
+def tag(rows: list[dict]) -> str | None:
+    if len(rows) != 1:
+        return None
+    facts = rows[0]["facts"]
+    if facts.get("Confirmed / ruled out", "").startswith("ruled out"):
+        return "RULED OUT"
+    return TAGS.get(facts.get("New / changed / discontinued", ""))
+
+
+def rule_problem(text: str, rows: list[dict]) -> str | None:
+    """Mistakes that the second check of the model has missed before."""
+    states = {row["facts"].get("Status") for row in rows}
+    if states == {"planned, not done yet"} and re.search(r"\b(did|was done|were done|showed|found|had an?)\b", text):
+        return "the test is only planned, so it has no result yet"
+    if re.search(r"didn't talk about|did not talk about", text):
+        return "do not say that the doctor didn't talk about something"
+    return None
+
+
+def new_words(text: str, rows: list[dict]) -> list[str]:
+    """Words that are not in the rows, for the person who checks the text. Most of them are harmless."""
+    known = {w[:5] for w in re.findall(r"[a-z]{4,}", describe(rows).lower())}
+    return [w for w in dict.fromkeys(re.findall(r"[a-z]{5,}", text.lower())) if w[:5] not in known and w not in COMMON]
+
+
+def medicine_items(rows: list[dict]) -> list[dict]:
+    """In fixed words, so that every dose is said exactly."""
+    together = combinations(rows)
+    items = []
+    for row in rows:
+        dose = ", ".join(part for part in (value(row, "Dose"), value(row, "How often")) if part)
+        long = value(row, "How long")
+        detail = f"{dose}, for {long}" if dose and long[:1].isdigit() else dose
+        text = " ".join(part for part in (spoken_medicine(row), together.get(row["id"], "")) if part)
+        if row["id"] in together:
+            detail = f"{detail + '. ' if detail else ''}Not together with {together[row['id']].split(' and ')[1].split(' together')[0]}"
+        elif not detail and "instructions for the medicine say" in text:
+            detail = "see the instructions in the pack"
+        items.append({"text": text, "rows": [row], "point": short(short_name(row), 8), "detail": short(detail, 14),
+                      "at": " ".join(text.split()[:2]), "problem": "in fixed words"})  # fmt: skip
+    return items
+
+
+def in_fixed_words(row: dict) -> dict:
+    text = spoken_row(row)
+    point = friendly(next(iter(row["facts"].values())))
+    return {"text": text, "rows": [row], "point": short(point, 8), "detail": "", "at": " ".join(text.split()[:2]), "problem": "in fixed words"}
+
+
+def write_part(model: str, topic: str, rows: list[dict]) -> list[dict]:
+    """The items of one slide or more. Every row is used: what the model leaves out is read out in fixed words."""
+    by_id = {row["id"]: row for row in rows}
+    good, rejected = [], ""
+    for _ in range(2):
+        todo = [row for row in rows if not any(row in item["rows"] for item in good)]
+        if not todo:
+            break
+        reply = ask_model(
+            model,
+            (PROMPTS / "avatar_video.txt").read_text(encoding="utf-8").strip() + rejected,
+            f"Topic: {topic}\n\nRows:\n{describe(todo)}",
+            json_object(
+                items={
+                    "type": "array",
+                    "items": json_object(
+                        text={"type": "string"}, rows=row_list(todo), point={"type": "string"}, detail={"type": "string"}, words={"type": "string"}
+                    ),
+                }
+            ),
+        )
+        problems = []
+        for item in (reply or {"items": []})["items"]:
+            cited = [by_id[i] for i in dict.fromkeys(item["rows"])]
+            text = re.sub(r"(\d) ?mg\b", r"\1 milligrams", " ".join(item["text"].split()))
+            if not text or any(row in other["rows"] for other in good for row in cited):
+                continue
+            slide = f"{item['point'].strip()}. {item['detail'].strip()}"
+            problem = "too long" if len(text.split()) > 45 else rule_problem(text, cited) or find_problem(model, f"{text} {slide}", cited)
+            if problem:
+                problems.append(f'"{text}": {problem}')
+                print(f"  rejected: {text} ({problem})", flush=True)
+                continue
+            at = item["words"] if position(text, item["words"]) >= 0 else " ".join(text.split()[:2])
+            detail = "" if re.search(r"not (mentioned|discussed|stated)", item["detail"]) else short(item["detail"].strip(), 14)
+            good.append({"text": text, "rows": cited, "point": short(item["point"].strip(), 8), "detail": detail, "at": at, "problem": ""})
+        rejected = "\n\nThese texts were rejected. Do not repeat their mistakes:\n" + "\n".join(problems) if problems else ""
+    good += [in_fixed_words(row) for row in rows if not any(row in item["rows"] for item in good)]
+    return sorted(good, key=lambda item: min(rows.index(row) for row in item["rows"]))
+
+
+def height(item: dict) -> int:
+    """About how high the card of a point is, see card() in avatar_slides.py."""
+    lines = math.ceil((len(item["point"]) + (9 if item.get("tag") else 0)) / 34)
+    return 90 + 66 * lines + 52 * math.ceil(len(item["detail"]) / 50)
+
+
+def groups(items: list[dict]) -> list[list[dict]]:
+    """The points that fit on one slide."""
+    result = [[]]
+    for item in items:
+        if result[-1] and (len(result[-1]) == POINTS or sum(map(height, result[-1])) + height(item) > HEIGHT):
+            result.append([])
+        result[-1].append(item)
+    return [group for group in result if group]
+
+
+def make_slides(title: str, icon: str, color: str, items: list[dict]) -> list[dict]:
+    """at is searched in the whole slide, so it has to be found at the right place."""
+    slides = []
+    for group in groups(items):
+        say, points, spoken_words = [], [], 0
+        for item in group:
+            at = item["at"]
+            before = " ".join(say)
+            if position(f"{before} {item['text']}", at) != spoken_words + position(item["text"], at):
+                # The same words came earlier on this slide, so take as many words as make it unique.
+                words = item["text"].split()
+                at = next(
+                    (" ".join(words[:n]) for n in range(2, len(words) + 1) if position(f"{before} {item['text']}", " ".join(words[:n])) == spoken_words),
+                    item["text"],
+                )
+            point = {"at": at, "text": item["point"][:1].upper() + item["point"][1:]}
+            if item["detail"]:
+                point["detail"] = item["detail"]
+            if item.get("tag"):
+                point["tag"] = item["tag"]
+            points.append(point)
+            whole = " ".join(part for part in (item["text"], item.get("after", "")) if part)
+            say.append(whole)
+            spoken_words += len(whole.replace("[pause]", "").split())
+        slide = {"title": title, "icon": icon, "color": color, "say": " ".join(say), "points": points}
+        if any(item.get("gentle") for item in group):
+            slide["tone"] = "gentle"
+        slides.append(slide)
+    return slides
+
+
+def add_kind_sentence(model: str, items: list[dict]) -> None:
+    """After the most difficult diagnosis. Only one, because repeated comfort sounds false."""
+    found = [feeling(model, "What did the doctor find?", {"type": "record", "text": item["text"]}, item["rows"]) for item in items]
+    for situation in ("serious", "suspected", "long_term"):
+        for item, kind in zip(items, found):
+            if kind and kind[1] in SENTENCES[situation]:
+                item["after"] = f"{kind[1]} [pause] {item['after']}".strip()
+                item["gentle"] = True
+                return
+
+
+def warning_slide(rows: list[dict], medicines: list[dict]) -> list[dict]:
+    """In fixed words, because a model once gave a symptom the instruction of another one."""
+    items = [
+        {"text": with_combination(spoken_warnings([row]), medicines), "rows": [row], "point": short(friendly(row["facts"]["Symptom"]), 10),
+         "detail": friendly(row["facts"].get("What to do", "Call the doctor")), "at": "if you notice this", "problem": "", "tag": None}
+        for row in rows
+    ]  # fmt: skip
+    for item in items:
+        if re.search(r"\b112\b|emergency", item["detail"], re.IGNORECASE):
+            item["tag"] = "URGENT"
+    return make_slides("When to get help", "alert", "red", sorted(items, key=lambda item: item["tag"] == "URGENT"))
+
+
+def write_video(model: str, patient: str) -> tuple[dict, str]:
+    person, rows, review = load_visit(model, EXCEL, patient)
+    name = re.sub(r"\s*\(.*", "", str(person["Patient"]))
+    hello = f"Hello {name}, it's good to see you." if name and not name.startswith("not mentioned") else "Hello, it's good to see you."
+    check, slides, told = [], [], set()
+
+    visit = write_part(model, "Why the patient came", [visit_row(person)])
+    check += visit
+    start = make_slides("Your visit", "person", "teal", visit)
+    start[0]["say"] = f"{hello} {start[0]['say']}"
+    start[-1]["say"] += " Let's go through what your doctor found, and what happens next."
+    slides += start
+
+    written = {}
+    for title, icon, color, sheets in PARTS:
+        mine = [row for row in rows if row["sheet"] in sheets and (row["sheet"] != "Unexplained Symptoms" or unexplained(row))]
+        if title == "What your doctor found":  # then what was ruled out, and then older illnesses
+            mine.sort(key=lambda row: 0 if row["first"] else 3 if "(pre-existing)" in row["facts"]["Name"] and row["id"] != "Diagnosis 1"
+                      else 2 if row["facts"].get("Confirmed / ruled out", "").startswith("ruled out") else 1)  # fmt: skip
+        items = medicine_items(mine) if title == "Your medicines" else write_part(model, title, mine) if mine else []
+        for item in items:
+            item["tag"] = tag(item["rows"])
+            item["after"] = with_short({"text": item["text"]}, told)["text"].removeprefix(item["text"]).strip()
+        if title == "What your doctor found":
+            add_kind_sentence(model, items)
+        if title == "At home" and items:
+            items[-1]["after"] += " If it isn't clear to you when or how to do this, please ask your doctor."
+        if title == "Please ask about":
+            items += [
+                {"text": spoken_row(row), "rows": [row], "point": friendly(row["facts"]["Symptom that the patient told"]), "problem": "",
+                 "detail": "contact the practice soon. If it's severe, or gets worse, call 112", "at": "contact the practice"}
+                for row in rows if row["sheet"] == "Not discussed"
+            ]  # fmt: skip
+        written[title] = items
+        check += items
+        slides += make_slides(title, icon, color, items)
+
+    warnings = [row for row in rows if row["sheet"] == "Warning Signs"]
+    slides += warning_slide(warnings, rows)
+    check += [{"text": spoken_warnings([row]), "rows": [row], "problem": "in fixed words"} for row in warnings]
+
+    # Said again in the same, checked words: the first new or changed medicine, and the first thing to do at home.
+    medicines = []
+    for item in written["Your medicines"]:
+        dose, often, long = (value(item["rows"][0], column) for column in ("Dose", "How often", "How long"))
+        if item["tag"] in ("NEW", "CHANGED") and dose and often:
+            how = ", ".join(part for part in (dose, often, ("for " if long[:1].isdigit() else "") + long) if part)
+            medicines.append(item | {"text": f"Take {item['point']}: {how}.", "at": f"Take {item['point']}"})
+    again = medicines[:1] + written["At home"][:1] + written["What comes next"][:1]
+    if again:
+        again = [{key: value for key, value in item.items() if key not in ("after", "tag")} for item in again]
+        if warnings:
+            again = again[:2] + [{"text": "And please get help if you notice one of the warning signs from this video.", "rows": warnings,
+                                  "point": "Know when to get help", "detail": "", "at": "get help"}]  # fmt: skip
+        recap = make_slides("Most important", "check", "teal", again)
+        recap[0]["say"] = f"So, here is the most important part again. {recap[0]['say']}"
+        slides += recap
+    who = f", {name}" if hello.startswith(f"Hello {name},") else ""
+    slides.append({
+        "title": "Any questions?", "icon": "check", "color": "teal",
+        "say": f"That was the summary of your visit{who}. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+        "points": [{"at": "any questions", "text": "Please ask your doctor", "detail": "This video is a summary of your visit, not medical advice."}],
+    })  # fmt: skip
+    for slide in slides:
+        slide["say"] = " ".join(slide["say"].split()).removesuffix(" [pause]")
+        for point in slide["points"]:
+            assert position(slide["say"].replace("[pause]", ""), point["at"]) >= 0, (slide["title"], point["at"])
+
+    said = " ".join(slide["say"] for slide in slides)
+    unknown = [w for slide in slides for w in difficult_words(model, slide["say"]) if prepared_word(w) is None]
+    lines = [f"{patient}, {person['Patient']}: {len(said.split())} words, about {len(said.split()) / 2.7:.0f} seconds", "NOT YET APPROVED by a person with medical knowledge", ""]
+    for slide in slides:
+        lines += [f"=== {slide['title']} ({slide.get('tone', 'normal')} voice)", slide["say"], ""]
+    lines.append("From here on, nothing is shown or spoken. It is only for checking the text.\n")
+    lines.append("=== Left out or doubtful: please compare with the conversation")
+    lines += [f"- {line}" for line in review] or ["nothing"]
+    used = {row["id"] for item in check for row in item["rows"]}
+    missing = [row for row in rows if row["id"] not in used and row["sheet"] != "Action Taken"]
+    lines += ["", "=== Not in the video"] + ([f"- {describe([row])}" for row in missing] or ["nothing"])
+    strange = [(item["text"], words) for item in check if not item["problem"] and (words := new_words(item["text"], item["rows"]))]
+    lines += ["", "=== Words that are not in the Excel row: is the meaning still the same?"] + ([f"- {', '.join(w)}: {t}" for t, w in strange] or ["none"])
+    lines += ["", "=== The rows behind the sentences"]
+    for item in check:
+        lines += [item["text"] + (f"   [{item['problem']}]" if item["problem"] else "")] + [f"    <- {describe([row])} (line {row['lines']})" for row in item["rows"]]
+    lines += ["", f"Medical words without an approved explanation in web/words.json: {', '.join(dict.fromkeys(unknown)) or 'none'}"]
+    about = (
+        f"The empathetic explainer video for {person['Patient']}, written by {model} with scripts/avatar_video_text.py. [pause]: a "
+        "short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge."
+    )
+    return {"about": about, "slides": slides}, "\n".join(lines) + "\n"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Write the texts of explainer videos.")
+    parser.add_argument("--model", default="qwen3:14b")
+    parser.add_argument("--patient", nargs="+", required=True)
+    parser.add_argument("--version", default="empathetic", help="part of the file name, such as ai")
+    parser.add_argument("--overwrite", action="store_true", help="also if the text exists, perhaps with corrections by a person")
+    args = parser.parse_args()
+    if not re.fullmatch(r"[a-z0-9]+", args.version):
+        parser.error("--version: only small letters and numbers")
+    reserved = json.loads((PROJECT / "data" / "excel_split.json").read_text(encoding="utf-8"))["test"]
+    failed = []
+    for patient in args.patient:
+        print(f"\n=== {patient}", flush=True)
+        output = PROJECT / "web" / f"video_{patient}_{args.version}.json"
+        if patient in reserved:
+            print("skipped: reserved for the final test")
+            continue
+        if output.exists() and not args.overwrite:
+            print(f"skipped: {output.name} exists, use --overwrite")
+            continue
+        try:
+            video, check = write_video(args.model, patient)
+        except Exception as error:  # the other patients still get their text
+            print(f"Error: {error!r}", flush=True)
+            failed.append(patient)
+            continue
+        folder = PROJECT / "runs" / "avatar" / patient
+        folder.mkdir(parents=True, exist_ok=True)
+        ending = "" if args.version == "empathetic" else f"_{args.version}"
+        (folder / f"video_text{ending}.txt").write_text(check, encoding="utf-8")
+        output.write_text(json.dumps(video, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(check)
+    if failed:
+        raise SystemExit(f"Error: no text for {', '.join(failed)}")
+
+
+if __name__ == "__main__":
+    main()

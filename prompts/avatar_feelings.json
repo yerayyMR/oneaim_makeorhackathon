@@ -1,0 +1,18 @@
+{
+  "about": "General sentences that the avatar adds once after it told a patient about their own diagnosis. They fit every patient, contain no medical facts and are recorded in advance in a calm voice. The model only chooses the situation, see scripts/avatar_empathy.py. NOT YET APPROVED by a person with medical knowledge.",
+  "serious": [
+    "That may be worrying to hear, and that's understandable.",
+    "This may be hard to hear, and it's okay to take your time with it.",
+    "That's not easy news, and it's normal if it takes a while to sink in."
+  ],
+  "long_term": [
+    "Living with this can be hard, and you don't have to face it alone.",
+    "Dealing with this every day can be tiring, and that's understandable.",
+    "This can take a lot of strength, and it's okay to ask for help."
+  ],
+  "suspected": [
+    "It can be hard not to know for sure yet.",
+    "Waiting for a clear answer isn't easy, and that's understandable.",
+    "Not knowing for certain can be stressful, and it's okay to ask your doctor about it."
+  ]
+}

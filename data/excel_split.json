@@ -1,0 +1,87 @@
+{
+  "about": "test: use once, at the very end, and do not read before. folds: train on four, check on the fifth, five times. Made by scripts/split_excel.py",
+  "never_in_test": {
+    "D2N093": "Lawrence: prompts, tests and video were written around this patient",
+    "D2N039": "example in the prompts of extract_orders.py",
+    "D2N047": "example in the prompts of extract_orders.py",
+    "D2N081": "example in the prompts of extract_orders.py",
+    "D2N131": "example in the prompts of extract_orders.py"
+  },
+  "test": {
+    "D2N005": "acibench_D2N005_virtassist_train",
+    "D2N049": "acibench_D2N049_aci_train",
+    "D2N057": "acibench_D2N057_aci_train",
+    "D2N072": "acibench_D2N072_virtassist_valid",
+    "D2N074": "acibench_D2N074_virtscribe_valid",
+    "D2N115": "acibench_D2N115_aci_clinicalnlp_taskB_test1",
+    "D2N128": "acibench_D2N128_virtassist_clinicalnlp_taskC_test2",
+    "D2N178": "acibench_D2N178_virtscribe_clef_taskC_test3",
+    "D2N196": "acibench_D2N196_aci_clef_taskC_test3",
+    "D2N207": "acibench_D2N207_aci_clef_taskC_test3",
+    "primock57_1_2": "primock57_1_2",
+    "primock57_2_9": "primock57_2_9",
+    "primock57_3_10": "primock57_3_10"
+  },
+  "folds": [
+    {
+      "D2N031": "acibench_D2N031_virtscribe_train",
+      "D2N041": "acibench_D2N041_aci_train",
+      "D2N075": "acibench_D2N075_virtscribe_valid",
+      "D2N091": "acibench_D2N091_virtassist_clinicalnlp_taskB_test1",
+      "D2N096": "acibench_D2N096_virtassist_clinicalnlp_taskB_test1",
+      "D2N122": "acibench_D2N122_aci_clinicalnlp_taskB_test1",
+      "D2N131": "acibench_D2N131_virtassist_clinicalnlp_taskC_test2",
+      "D2N135": "acibench_D2N135_virtassist_clinicalnlp_taskC_test2",
+      "D2N162": "acibench_D2N162_aci_clinicalnlp_taskC_test2",
+      "primock57_2_10": "primock57_2_10"
+    },
+    {
+      "D2N018": "acibench_D2N018_virtassist_train",
+      "D2N024": "acibench_D2N024_virtscribe_train",
+      "D2N039": "acibench_D2N039_aci_train",
+      "D2N055": "acibench_D2N055_aci_train",
+      "D2N155": "acibench_D2N155_aci_clinicalnlp_taskC_test2",
+      "D2N165": "acibench_D2N165_aci_clinicalnlp_taskC_test2",
+      "D2N169": "acibench_D2N169_virtassist_clef_taskC_test3",
+      "D2N200": "acibench_D2N200_aci_clef_taskC_test3",
+      "primock57_2_5": "primock57_2_5",
+      "primock57_4_10": "primock57_4_10"
+    },
+    {
+      "D2N017": "acibench_D2N017_virtassist_train",
+      "D2N037": "acibench_D2N037_aci_train",
+      "D2N047": "acibench_D2N047_aci_train",
+      "D2N063": "acibench_D2N063_aci_train",
+      "D2N086": "acibench_D2N086_aci_valid",
+      "D2N142": "acibench_D2N142_virtscribe_clinicalnlp_taskC_test2",
+      "D2N168": "acibench_D2N168_virtassist_clef_taskC_test3",
+      "D2N203": "acibench_D2N203_aci_clef_taskC_test3",
+      "primock57_2_6": "primock57_2_6",
+      "primock57_3_2": "primock57_3_2"
+    },
+    {
+      "D2N070": "acibench_D2N070_virtassist_valid",
+      "D2N076": "acibench_D2N076_virtscribe_valid",
+      "D2N082": "acibench_D2N082_aci_valid",
+      "D2N093": "acibench_D2N093_virtassist_clinicalnlp_taskB_test1",
+      "D2N110": "acibench_D2N110_aci_clinicalnlp_taskB_test1",
+      "D2N121": "acibench_D2N121_aci_clinicalnlp_taskB_test1",
+      "D2N145": "acibench_D2N145_virtscribe_clinicalnlp_taskC_test2",
+      "D2N205": "acibench_D2N205_aci_clef_taskC_test3",
+      "primock57_1_12": "primock57_1_12",
+      "primock57_1_4": "primock57_1_4"
+    },
+    {
+      "D2N011": "acibench_D2N011_virtassist_train",
+      "D2N025": "acibench_D2N025_virtscribe_train",
+      "D2N081": "acibench_D2N081_aci_valid",
+      "D2N108": "acibench_D2N108_aci_clinicalnlp_taskB_test1",
+      "D2N133": "acibench_D2N133_virtassist_clinicalnlp_taskC_test2",
+      "D2N160": "acibench_D2N160_aci_clinicalnlp_taskC_test2",
+      "primock57_4_2": "primock57_4_2",
+      "primock57_4_9": "primock57_4_9",
+      "primock57_5_10": "primock57_5_10",
+      "primock57_5_8": "primock57_5_8"
+    }
+  ]
+}

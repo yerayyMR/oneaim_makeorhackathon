@@ -1,0 +1,178 @@
+{
+  "about": "The empathetic explainer video for Angela, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Angela, it's good to see you. You came for a follow-up during treatment for non-small cell lung cancer. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "You came",
+          "text": "Reason for visit",
+          "detail": "Follow-up during treatment"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor confirmed stage III non-small cell lung cancer. It's already been treated with chemotherapy and radiation. That may be worrying to hear, and that's understandable. [pause] Your doctor confirmed inflammation of the lungs from radiation. Prednisone helps with this. Your doctor confirmed painful swallowing from radiation. Lidocaine helps with the pain.",
+      "points": [
+        {
+          "at": "confirmed stage III",
+          "text": "Lung Cancer Confirmed",
+          "detail": "Already treated with chemo and radiation"
+        },
+        {
+          "at": "Your doctor confirmed inflammation of the lungs from radiation. Prednisone helps with this.",
+          "text": "Lung Inflammation Confirmed",
+          "detail": "Prednisone helps with radiation pneumonitis"
+        },
+        {
+          "at": "Your doctor confirmed painful swallowing from radiation. Lidocaine helps with the pain.",
+          "text": "Swallowing Pain Confirmed",
+          "detail": "Lidocaine helps with radiation pain"
+        }
+      ],
+      "tone": "gentle"
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor thinks skin redness on your chest may be from radiation. It should get better over time.",
+      "points": [
+        {
+          "at": "skin redness",
+          "text": "Skin Redness Suspected",
+          "detail": "May be from radiation, gets better over time"
+        }
+      ]
+    },
+    {
+      "title": "Your medicines",
+      "icon": "pill",
+      "color": "blue",
+      "say": "Prednisone is a new medicine. It's for the inflammation of your lungs from the radiation. It helps you to breathe better. Your doctor said: 40 milligrams, 1 tablet, once a day, for 5 days. Viscous lidocaine is a new medicine. It's for painful swallowing from the radiation. Your doctor said: 4 times a day. Your doctor didn't say how much to take. The instructions for the medicine say: The usual amount for adults is 15 millilitres for each dose, with at least three hours between doses. This comes from the instructions for the medicine, not from your doctor. Important: Don't eat for 60 minutes after it, because your throat is numb and you could choke. If your doctor told you something else, please ask your doctor or pharmacist before you use it. This warning also comes from the instructions, not from your doctor. Your chemotherapy with Cisplatin + etoposide continues, until the treatment regimen is completed.",
+      "points": [
+        {
+          "at": "Prednisone is",
+          "text": "Prednisone",
+          "detail": "40 milligrams, 1 tablet, once a day, for 5 days",
+          "tag": "NEW"
+        },
+        {
+          "at": "Viscous lidocaine",
+          "text": "Viscous lidocaine",
+          "detail": "4 times a day",
+          "tag": "NEW"
+        },
+        {
+          "at": "Your chemotherapy",
+          "text": "Cisplatin + etoposide",
+          "tag": "CONTINUES"
+        }
+      ]
+    },
+    {
+      "title": "Your tests",
+      "icon": "tube",
+      "color": "blue",
+      "say": "Your doctor noticed a mild radiation pneumonitis on your chest X-ray.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Chest X-ray result",
+          "detail": "Mild radiation pneumonitis found"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "You will have a return visit in two weeks here at the practice. Further examinations will happen after completing your treatment.",
+      "points": [
+        {
+          "at": "return visit",
+          "text": "Return visit in two weeks",
+          "detail": "Here at the practice"
+        },
+        {
+          "at": "Further examinations",
+          "text": "Further exams after treatment",
+          "detail": "Not mentioned with whom"
+        }
+      ]
+    },
+    {
+      "title": "At home",
+      "icon": "house",
+      "color": "teal",
+      "say": "You should drink as much as possible, like Ensure or milkshakes, to avoid dehydration during your cancer treatment. Use the lidocaine solution before meals. Your doctor said you can eat right after, but the medicine instructions say to wait 60 minutes. Please ask your doctor or pharmacist before using it. If it isn't clear to you when or how to do this, please ask your doctor.",
+      "points": [
+        {
+          "at": "You should",
+          "text": "Drink plenty to avoid dehydration",
+          "detail": "During cancer treatment"
+        },
+        {
+          "at": "Use the",
+          "text": "Use lidocaine before meals",
+          "detail": "Ask doctor or pharmacist"
+        }
+      ]
+    },
+    {
+      "title": "Please ask about",
+      "icon": "person",
+      "color": "blue",
+      "say": "You told your doctor that you have a dry, irritating cough without sputum.",
+      "points": [
+        {
+          "at": "You told",
+          "text": "Dry cough without sputum",
+          "detail": "You told your doctor about it"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. Take Prednisone: 40 milligrams, 1 tablet, once a day, for 5 days. You should drink as much as possible, like Ensure or milkshakes, to avoid dehydration during your cancer treatment. You will have a return visit in two weeks here at the practice.",
+      "points": [
+        {
+          "at": "Take Prednisone",
+          "text": "Prednisone",
+          "detail": "40 milligrams, 1 tablet, once a day, for 5 days"
+        },
+        {
+          "at": "You should",
+          "text": "Drink plenty to avoid dehydration",
+          "detail": "During cancer treatment"
+        },
+        {
+          "at": "return visit",
+          "text": "Return visit in two weeks",
+          "detail": "Here at the practice"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Angela. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "about": "The empathetic explainer video for Kyle, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Kyle, it's good to see you. You came to the doctor because a lung nodule was found by accident during another test. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "You came",
+          "text": "Reason for visit",
+          "detail": "Incidentally discovered lung nodule"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor found a 2 cm nodule in your right upper lung. It was found by chance and could be benign. Your doctor thinks it could be cancer or inflammation. A PET-CT will help find out. Waiting for a clear answer isn't easy, and that's understandable. [pause] Your doctor ruled out pulmonary emphysema. No signs of it were found on CT.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Lung nodule found",
+          "detail": "2 cm, smooth surface"
+        },
+        {
+          "at": "Your doctor thinks",
+          "text": "PET-CT needed",
+          "detail": "To check for cancer"
+        },
+        {
+          "at": "Your doctor ruled out pulmonary emphysema. No signs of it were found on CT.",
+          "text": "Emphysema ruled out",
+          "detail": "No evidence on CT",
+          "tag": "RULED OUT"
+        }
+      ],
+      "tone": "gentle"
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor confirmed that you have pre-existing rheumatoid arthritis.",
+      "points": [
+        {
+          "at": "Rheumatoid arthritis",
+          "text": "Rheumatoid arthritis",
+          "detail": "Already confirmed"
+        }
+      ]
+    },
+    {
+      "title": "Your medicines",
+      "icon": "pill",
+      "color": "blue",
+      "say": "You keep taking Methotrexate. It's for rheumatoid arthritis. Your doctor said: 7.5 milligrams, once a week.",
+      "points": [
+        {
+          "at": "You keep",
+          "text": "Methotrexate",
+          "detail": "7.5 milligrams, once a week",
+          "tag": "CONTINUES"
+        }
+      ]
+    },
+    {
+      "title": "Your tests",
+      "icon": "tube",
+      "color": "blue",
+      "say": "You will have a pulmonary function test to check your lung function before the surgery. You will have a PET-CT to see if the lung nodule is active, which could mean cancer or inflammation. Your doctor saw a 2 cm lung nodule in the right upper lobe on a chest CT scan.",
+      "points": [
+        {
+          "at": "pulmonary function test",
+          "text": "Pulmonary Function Test",
+          "detail": "Planned before surgery"
+        },
+        {
+          "at": "You will have a PET-CT",
+          "text": "PET-CT Scan Planned",
+          "detail": "To check nodule activity"
+        },
+        {
+          "at": "Your doctor",
+          "text": "Chest CT Scan Result",
+          "detail": "2 cm nodule found"
+        }
+      ]
+    },
+    {
+      "title": "Your tests",
+      "icon": "tube",
+      "color": "blue",
+      "say": "Your doctor saw a lung nodule on a chest X-ray done at the GP.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Chest X-ray Result",
+          "detail": "Nodule found by chance"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "You will have surgery to remove the nodule in the hospital. It will be done under general anesthesia. You will continue follow-up with the rheumatologist for your rheumatoid arthritis.",
+      "points": [
+        {
+          "at": "You will",
+          "text": "Surgery to remove nodule",
+          "detail": "Under general anesthesia"
+        },
+        {
+          "at": "You will continue",
+          "text": "Continue rheumatology care",
+          "detail": "For rheumatoid arthritis"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. You will have surgery to remove the nodule in the hospital. It will be done under general anesthesia.",
+      "points": [
+        {
+          "at": "You will",
+          "text": "Surgery to remove nodule",
+          "detail": "Under general anesthesia"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Kyle. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}

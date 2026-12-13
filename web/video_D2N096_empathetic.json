@@ -1,0 +1,154 @@
+{
+  "about": "The empathetic explainer video for Mrs. Anderson, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Mrs. Anderson, it's good to see you. You came to the doctor because of pain in your left shoulder. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "came to the doctor",
+          "text": "Reason for visit",
+          "detail": "Left shoulder pain for 1 week"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor thinks that your left shoulder joint is hurt a little bit. Your doctor ruled out a fracture in your left shoulder.",
+      "points": [
+        {
+          "at": "left shoulder joint",
+          "text": "Left shoulder joint hurt",
+          "detail": "Should be fine after rest"
+        },
+        {
+          "at": "Your doctor ruled",
+          "text": "Fracture ruled out",
+          "detail": "X-ray showed no broken bone",
+          "tag": "RULED OUT"
+        }
+      ]
+    },
+    {
+      "title": "Your medicines",
+      "icon": "pill",
+      "color": "blue",
+      "say": "Ibuprofen is a new medicine. It's for left shoulder pain. Your doctor said: 600 milligrams, 3 times a day, for 1 week. Aleve is a new medicine. It's for worse pain, instead of ibuprofen. Your doctor didn't say how much to take, or how often. The instructions for the medicine say: Take one tablet of 220 milligrams every 8 to 12 hours, with a full glass of water, and not more than three tablets in 24 hours. This comes from the instructions for the medicine, not from your doctor. Please don't take Aleve and Ibuprofen together. Both are anti-inflammatory painkillers, and together they can harm your stomach. If you switch to Aleve, stop taking Ibuprofen. This also comes from the instructions for the medicine, not from your doctor.",
+      "points": [
+        {
+          "at": "Ibuprofen is",
+          "text": "Ibuprofen",
+          "detail": "600 milligrams, 3 times a day, for 1 week",
+          "tag": "NEW"
+        },
+        {
+          "at": "Aleve is",
+          "text": "Aleve",
+          "detail": "Not together with Ibuprofen",
+          "tag": "NEW"
+        }
+      ]
+    },
+    {
+      "title": "Your tests",
+      "icon": "tube",
+      "color": "blue",
+      "say": "Your left shoulder X-ray was already done and showed no fracture.",
+      "points": [
+        {
+          "at": "Your left",
+          "text": "Left Shoulder X-ray Result",
+          "detail": "No fracture found"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "You will have a return visit in about 3 weeks if the pain is still present.",
+      "points": [
+        {
+          "at": "return visit",
+          "text": "Return visit in 3 weeks",
+          "detail": "If pain is still present"
+        }
+      ]
+    },
+    {
+      "title": "At home",
+      "icon": "house",
+      "color": "teal",
+      "say": "If pain lasts, use ice or a heating pad. Rest your left arm and avoid heavy lifting for 3-4 weeks. If it isn't clear to you when or how to do this, please ask your doctor.",
+      "points": [
+        {
+          "at": "use ice",
+          "text": "Use ice or heat for pain",
+          "detail": "If pain lasts, use ice or heat"
+        },
+        {
+          "at": "Rest your",
+          "text": "Rest left arm, avoid heavy lifting",
+          "detail": "Rest left arm, avoid heavy lifting"
+        }
+      ]
+    },
+    {
+      "title": "When to get help",
+      "icon": "alert",
+      "color": "red",
+      "say": "Please come back to see your doctor for further workup if you notice this: pain still present after about 3 weeks. Please try Aleve instead of ibuprofen, but not both if you notice this: worse pain.",
+      "points": [
+        {
+          "at": "if you notice this",
+          "text": "Pain still present after about 3 weeks",
+          "detail": "come back to see your doctor for further workup"
+        },
+        {
+          "at": "Please try",
+          "text": "Worse pain",
+          "detail": "Try Aleve instead of ibuprofen, but not both"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. Take Ibuprofen: 600 milligrams, 3 times a day, for 1 week. If pain lasts, use ice or a heating pad. And please get help if you notice one of the warning signs from this video.",
+      "points": [
+        {
+          "at": "Take Ibuprofen",
+          "text": "Ibuprofen",
+          "detail": "600 milligrams, 3 times a day, for 1 week"
+        },
+        {
+          "at": "use ice",
+          "text": "Use ice or heat for pain",
+          "detail": "If pain lasts, use ice or heat"
+        },
+        {
+          "at": "get help",
+          "text": "Know when to get help"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Mrs. Anderson. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}

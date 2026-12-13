@@ -1,0 +1,143 @@
+{
+  "about": "The empathetic explainer video for Robert, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Robert, it's good to see you. You came to the doctor because you had watery diarrhea for 3 days and vomiting at first. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "came to the doctor",
+          "text": "Reason for visit",
+          "detail": "Robert, 48 years old, male"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor thinks you have gastroenteritis, a tummy bug. It's an infection of the tummy.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Gastroenteritis confirmed",
+          "detail": "Infection of the tummy"
+        }
+      ]
+    },
+    {
+      "title": "Your medicines",
+      "icon": "pill",
+      "color": "blue",
+      "say": "Paracetamol is a new medicine. It's for feeling feverish and weak. Your doctor said: when you need it. Your doctor didn't say how much to take. The instructions for the medicine say: Take one or two tablets of 500 milligrams for each dose. Leave at least 4 hours between doses, and don't take more than 8 tablets in 24 hours. This comes from the instructions for the medicine, not from your doctor. Dioralyte is a new medicine. It's for replacing what you lost through the diarrhea. It's a fluid replacement drink from the pharmacy. Your doctor didn't say how much to take, or how often. The instructions for the medicine say: Dissolve each sachet in 200 millilitres of drinking water. Drink one or two sachets after each loose stool. This comes from the instructions for the medicine, not from your doctor.",
+      "points": [
+        {
+          "at": "Paracetamol is",
+          "text": "Paracetamol",
+          "detail": "as needed",
+          "tag": "NEW"
+        },
+        {
+          "at": "Dioralyte is",
+          "text": "Dioralyte",
+          "detail": "see the instructions in the pack",
+          "tag": "NEW"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "You will have a return visit for reassessment next week if there's no improvement.",
+      "points": [
+        {
+          "at": "return visit",
+          "text": "Return visit next week",
+          "detail": "If no improvement"
+        }
+      ]
+    },
+    {
+      "title": "At home",
+      "icon": "house",
+      "color": "teal",
+      "say": "You should drink plenty of fluids to stay hydrated. You should stay off work for another 1-2 days or until 24-48 hours without diarrhea. If it isn't clear to you when or how to do this, please ask your doctor.",
+      "points": [
+        {
+          "at": "Drink plenty",
+          "text": "Drink plenty of fluids",
+          "detail": "To stay hydrated"
+        },
+        {
+          "at": "Stay off work",
+          "text": "Stay off work for 1-2 days",
+          "detail": "Until 24-48 hours without diarrhea"
+        }
+      ]
+    },
+    {
+      "title": "Please ask about",
+      "icon": "person",
+      "color": "blue",
+      "say": "You told your doctor about this: feeling very dehydrated. Your doctor didn't talk about it. Please contact the practice soon, and call 112 if it's severe or gets worse.",
+      "points": [
+        {
+          "at": "contact the practice",
+          "text": "Feeling very dehydrated",
+          "detail": "contact the practice soon. If it's severe, or gets worse, call 112"
+        }
+      ]
+    },
+    {
+      "title": "When to get help",
+      "icon": "alert",
+      "color": "red",
+      "say": "Please come back to see your doctor, or call if you notice this: still not better next week.",
+      "points": [
+        {
+          "at": "if you notice this",
+          "text": "Still not better next week",
+          "detail": "come back to see your doctor, or call"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. You should drink plenty of fluids to stay hydrated. You will have a return visit for reassessment next week if there's no improvement. And please get help if you notice one of the warning signs from this video.",
+      "points": [
+        {
+          "at": "Drink plenty",
+          "text": "Drink plenty of fluids",
+          "detail": "To stay hydrated"
+        },
+        {
+          "at": "return visit",
+          "text": "Return visit next week",
+          "detail": "If no improvement"
+        },
+        {
+          "at": "get help",
+          "text": "Know when to get help"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Robert. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}

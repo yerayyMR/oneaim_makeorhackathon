@@ -4,4 +4,7 @@
 # Downloads of score.py
 /.cache/
 
+# Outputs of scripts/extract_orders.py
+/runs/
+
 __pycache__/
