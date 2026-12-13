@@ -1,0 +1,73 @@
+Conversation 11 of 100 in test (acibench_D2N013_virtassist_train)
+
+     1  DOCTOR   hi , john , how are you doing ?
+     2  PATIENT  hi , good to see you .
+     3  DOCTOR   good to see you too .
+     4  DOCTOR   so i know the nurse told you about dax , i'd like to tell dax a little about you .
+     5  PATIENT  sure .
+     6  DOCTOR   so john is a 55-year-old male with a past medical history significant for anxiety and epilepsy who presents with an abnormal lab finding .
+     7  DOCTOR   so , john , um , i , uh , was notified by the emergency room that you , um , had a really high blood sugar and you were in there with , uh ... they had to treat you for that , what was going on ?
+     8  PATIENT  yeah , we've been going from place to place for different events and we've had a lot of visitors over the last couple of weeks and i just was n't monitoring my sugar intake and , uh , a little too much stress and strain i think over the last couple of weeks .
+     9  DOCTOR   okay , yeah , i had gone through your hemoglobin a1c's and you know , they were borderline in the past but-
+    10  PATIENT  mm-hmm
+    11  DOCTOR   -i guess , you know , i guess they're high now so how are you feeling since then ?
+    12  PATIENT  so far so good .
+    13  DOCTOR   okay , did they put you on medication ?
+    14  PATIENT  uh , they actually did .
+    15  DOCTOR   okay , all right .
+    16  DOCTOR   i think they have here metformin ?
+    17  PATIENT  yeah , that's- that sounds right .
+    18  DOCTOR   all right , um , and , um , in terms of your anxiety , i'm sure that this did n't help much-
+    19  PATIENT  did n't help , no , not at all .
+    20  DOCTOR   how are you doing with that ?
+    21  PATIENT  um , i had my moments but , um , it ... now that it's almost the weekend , it's- it's been a little bit better .
+    22  PATIENT  i think things are under control by now .
+    23  PATIENT  okay .
+    24  DOCTOR   okay ?
+    25  DOCTOR   um , how about your epilepsy , any seizures recently ?
+    26  PATIENT  not in a while , it's been actually quite a few months and it was something minor but noth- nothing major ever since .
+    27  DOCTOR   okay .
+    28  DOCTOR   all right , well you know i wanted to just go ahead and do , um , a quick review of the systems , i know you did a cheat with the nurse-
+    29  PATIENT  mm-hmm .
+    30  DOCTOR   any chest pain , shortness of breath , nausea , vomiting , dizzy- dizziness ?
+    31  PATIENT  no , no .
+    32  DOCTOR   okay , any recent fever , chills ?
+    33  PATIENT  no .
+    34  DOCTOR   okay .
+    35  DOCTOR   and all right , let's go ahead do a quick physical exam .
+    36  DOCTOR   hey , dragon , show me the vitals .
+    37  DOCTOR   so looking here at your vital signs today , um , they look really good .
+    38  DOCTOR   so i'm just gon na go ahead and take a listen to your heart and lungs .
+    39  PATIENT  mm-hmm .
+    40  DOCTOR   okay , so on physical examination , you know , everything seems to look really good , um lungs are nice and clear , your heart's at a regular rate and rhythm .
+    41  DOCTOR   you do have some trace pitting edema to your lower extremities so what that means is that it looks like you might be retaining a little bit of fluid-
+    42  PATIENT  mm-hmm .
+    43  DOCTOR   um , did they give you a lot of fluid in the emergency room ?
+    44  PATIENT  they actually did .
+    45  DOCTOR   okay , all right , so it might just be from that .
+    46  DOCTOR   okay , well let's look at some of your results .
+    47  DOCTOR   hey , dragon , show me the glucose .
+    48  DOCTOR   okay , so yeah , you know i know that they just checked your blood sugar now and it was 162 and you know , what ... you know , did you eat before this ?
+    49  PATIENT  uh , probably about two hours ago .
+    50  DOCTOR   okay , all right .
+    51  DOCTOR   hey , dragon , show me the diabetes labs .
+    52  DOCTOR   yeah , so your hemoglobin a1c here is is 8 , you know last time we had seen it , it was about 6 and we had n't put you on medications so , um , i think it's something we'll have to talk about , okay ?
+    53  PATIENT  you got it .
+    54  DOCTOR   um , so let's just talk a little bit about my assessment and my plan for you so for your first problem , this newly diagnosed diabetes .
+    55  DOCTOR   um , you know , i want to continue on the metformin 500 mg twice a day .
+    56  DOCTOR   we'll probably increase that over time .
+    57  PATIENT  mm-hmm .
+    58  DOCTOR   i'm gon na go ahead and order hemoglobin a1c for the future okay ?
+    59  PATIENT  sure .
+    60  DOCTOR   um for your second problem , your anxiety .
+    61  DOCTOR   it sounds like you know you might have , you know , some issues leading into the winter .
+    62  DOCTOR   how do you feel about that ?
+    63  PATIENT  well , i'll try something new just to help .
+    64  PATIENT  if it helps that'd be great .
+    65  DOCTOR   okay , all right , and so for your last ish issue , your- your epilepsy , you know , i think you saw your neurologist about three months ago , you must be due to see her again some time soon ?
+    66  PATIENT  i am .
+    67  DOCTOR   and we'll just continue you on the keppra , okay ?
+    68  PATIENT  sure .
+    69  DOCTOR   any questions ?
+    70  PATIENT  not at this point , no .
+    71  DOCTOR   okay , um , hey , dragon , finalize the note .

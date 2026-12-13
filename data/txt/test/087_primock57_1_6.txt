@@ -1,0 +1,248 @@
+Conversation 87 of 100 in test (primock57_1_6)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hello there.
+     3  DOCTOR   Uh, hello.
+     4  DOCTOR   Can you hear me OK?
+     5  PATIENT  Yes, I can hear you.
+     6  DOCTOR   OK, great.
+     7  DOCTOR   .
+     8  DOCTOR   I am, yes.
+     9  DOCTOR   Nice to see you here, Oscar.
+    10  DOCTOR   Um, how can I help you this afternoon?
+    11  PATIENT  Are you the doctor?
+    12  PATIENT  Um, I'm, contacting you because I've been, quite short of breath lately.
+    13  DOCTOR   OK. Do you want to tell me a bit more about it?
+    14  DOCTOR   When did it all start?
+    15  PATIENT  Uh, well it seems to have been, slowly getting worse over the last couple of weeks.
+    16  PATIENT  Um, now it's, become quite troublesome, in the last few days.
+    17  PATIENT  Uh, I kind of, normally I can walk to the shops, without a problem but, now I'm having to sort of sit down and catch my breath.
+    18  PATIENT  And I'm really starting to get a bit breathless, just about the house.
+    19  PATIENT  And uh, it's got me kind of worried, don't really know what's going on.
+    20  DOCTOR   OK.
+    21  DOCTOR   OK. OK. Is there anything you're particularly worried about?
+    22  PATIENT  Um, well, I've, I've uh, I've got um, heart failure.
+    23  DOCTOR   OK.
+    24  PATIENT  Uh, I was told that, uh, a while ago.
+    25  PATIENT  Um, and I got a bit breathless when I was first diagnosed, and put on some medicine that, that um, that helped, but I'm a bit worried it's just getting worse.
+    26  DOCTOR   OK.
+    27  DOCTOR   Right.
+    28  DOCTOR   Right, OK.
+    29  DOCTOR   So you mentioned you're feeling, uh, short of breath for the last couple of weeks, but mainly the last couple of days it's got a bit worse.
+    30  DOCTOR   Um, uh, and you're now feeling more breathless on kind of minimal, minimal exertion you mentioned.
+    31  DOCTOR   Um, have you noticed any other symptoms at all, uh, uh, with your breath?
+    32  DOCTOR   So, for example, any pain in your chest?
+    33  PATIENT  No pain in my chest.
+    34  DOCTOR   OK. And have you found yourself coughing, coughing at all?
+    35  PATIENT  Um.
+    36  PATIENT  Uh, I've got a bit of a dry cough, but it's not too troublesome.
+    37  DOCTOR   OK. OK. And how's your general health otherwise?
+    38  DOCTOR   Are you feeling uh, weak, lethargic?
+    39  PATIENT  Um, I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.
+    40  DOCTOR   OK.
+    41  PATIENT  I've noticed my ankles have got a bit bigger.
+    42  DOCTOR   OK. And what do you mean by that?
+    43  PATIENT  Uh, it's just like, it's sort of swollen up a bit.
+    44  DOCTOR   OK. Um, is that, is that both ?
+    45  PATIENT  Kind of .
+    46  PATIENT  Um, yeah, both ankles.
+    47  PATIENT  Yeah, it's a bit embarrassing.
+    48  DOCTOR   Both ankles?
+    49  DOCTOR   OK.
+    50  DOCTOR   Uh, I can imagine, yeah.
+    51  DOCTOR   Um, and again, over how long has this, have you noticed this for?
+    52  PATIENT  Um, I kind of noticed it the last few days.
+    53  DOCTOR   Past few days, OK. And is this something that you've had before, in the past?
+    54  PATIENT  Uh, I think my ankles did swell up a bit last time, the heart failure was a problem.
+    55  DOCTOR   OK. OK. Um, fine.
+    56  DOCTOR   OK.
+    57  DOCTOR   So, um, just to really recap, uh, so you're really, in the last couple of weeks, uh, you've been feeling breathless, uh, but worse in the last couple of days.
+    58  DOCTOR   You mentioned you had a bit of a dry cough.
+    59  DOCTOR   Um, and some swelling in your ankles.
+    60  DOCTOR   Um, reporting no chest pain.
+    61  DOCTOR   Um, and, and have you had any, have you any, have you noticed your heartbeat racing at all?
+    62  DOCTOR   So, palpitations or skipped heartbeat?
+    63  PATIENT  No, not really.
+    64  DOCTOR   OK. And any temperatures or fevers?
+    65  PATIENT  Uh, no.
+    66  DOCTOR   OK. And how about your appetite?
+    67  DOCTOR   Are you eating and drinking OK?
+    68  PATIENT  Yeah, I, , I'm, that's fine.
+    69  DOCTOR   OK. And your waterworks?
+    70  DOCTOR   Are you passing urine OK?
+    71  PATIENT  Uh, yeah, but yeah.
+    72  PATIENT  I usually pee a lot, , ever since the drugs .
+    73  DOCTOR   Yeah.
+    74  DOCTOR   Sure, OK. Alright.
+    75  DOCTOR   Um, fine.
+    76  DOCTOR   So, your uh, your past medical history.
+    77  DOCTOR   You mentioned heart failure.
+    78  DOCTOR   Any, any other medical history I should be aware of?
+    79  PATIENT  Uh, well I was told I had like a, they called it like a small heart attack.
+    80  PATIENT  About, five years ago.
+    81  PATIENT  Um, I uh, I had, I, I had like some chest pain and, they took me into hospital.
+    82  DOCTOR   OK.
+    83  PATIENT  And um, they, uh, but then I just got better.
+    84  DOCTOR   OK. And when, when you say a small heart attack, did they give you a name, for what happened, a, a name of a diagnosis?
+    85  PATIENT  Um.
+    86  PATIENT  Uh, I can't remember.
+    87  PATIENT  They just called it something a , uh, something like that, a small heart attack.
+    88  DOCTOR   It's more hard to say.
+    89  DOCTOR   OK. Was it like angina or, um,
+    90  PATIENT  Um.
+    91  PATIENT  Uh, no they, they said that it, uh, it seemed, it was like, more than angina.
+    92  DOCTOR   OK.
+    93  PATIENT  Um, uh, but um, I didn't, but I only had to stay in hospital for a few days, and, uh.
+    94  DOCTOR   OK.
+    95  DOCTOR   OK.
+    96  PATIENT  And yeah, I've been OK since then.
+    97  DOCTOR   You've been OK since then.
+    98  DOCTOR   OK, alright.
+    99  DOCTOR   So, apart from the uh, the heart, the heart problems, the heart failure, any other problems I should be aware of?
+   100  PATIENT  Uh, no, I think I'm otherwise, I'm OK.
+   101  DOCTOR   OK. Um, do you take any regular medications, apart from your diuretics that you're taking?
+   102  DOCTOR   And do you know which ones?
+   103  PATIENT  Uh, yeah, I take something called Furosemide.
+   104  DOCTOR   .
+   105  DOCTOR   Do you know which dose you're taking?
+   106  PATIENT  I can't remember, I'm sorry doctor.
+   107  PATIENT  I have to check.
+   108  DOCTOR   That's OK.
+   109  DOCTOR   No problems.
+   110  DOCTOR   Um,
+   111  DOCTOR   Any other medications?
+   112  PATIENT  Uh, yeah.
+   113  PATIENT  I take Aspirin.
+   114  DOCTOR   OK.
+   115  PATIENT  And uh, Bisoprolol.
+   116  DOCTOR   The Metoprolol, was it?
+   117  DOCTOR   Or?
+   118  PATIENT  Uh, Bisoprolol.
+   119  DOCTOR   Sorry, the connection's not very good.
+   120  DOCTOR   OK.
+   121  DOCTOR   Thank you, yeah.
+   122  PATIENT  Um, .
+   123  DOCTOR   And a thousand, OK. Alright.
+   124  DOCTOR   Any allergies at all?
+   125  DOCTOR   Any medications?
+   126  PATIENT  Uh, no, no allergies.
+   127  DOCTOR   No.
+   128  DOCTOR   OK. And is there anything in the family that's, uh, that, that's uh, that's important for me to know?
+   129  DOCTOR   Any family history of medical problems, heart problems, lung problems?
+   130  PATIENT  Uh , my, my father died of a, uh, of a heart attack.
+   131  DOCTOR   I'm sorry to hear that.
+   132  DOCTOR   And, um, how old was your father when he passed away?
+   133  PATIENT  Uh, he was, um, early sixties.
+   134  DOCTOR   Early sixties, OK. Alright.
+   135  DOCTOR   Anything else I should be aware of?
+   136  PATIENT  Um, my mother had osteoporosis.
+   137  DOCTOR   OK.
+   138  DOCTOR   Is your mother still with us?
+   139  PATIENT  Uh, yeah, she's still living.
+   140  DOCTOR   OK, alright.
+   141  DOCTOR   Um, and socially, sir, just tell me a bit more about your situation at home.
+   142  DOCTOR   Who lives at home with you?
+   143  PATIENT  Uh, I live on my own.
+   144  PATIENT  Well, I got two cats.
+   145  DOCTOR   You've got two cats.
+   146  DOCTOR   OK, great.
+   147  DOCTOR   Do they have names?
+   148  PATIENT  They're my family.
+   149  PATIENT  Uh, they're, they're called, um, they're called, Polly and Tim.
+   150  DOCTOR   OK.
+   151  DOCTOR   Um, so it's just you and your cats.
+   152  DOCTOR   And um, in terms of day to day, are you working at the moment?
+   153  PATIENT  Uh, I work part-time as, a, uh, lorry driver.
+   154  DOCTOR   OK. And how is that?
+   155  DOCTOR   Is that quite stressful, long hours?
+   156  PATIENT  Uh, it's OK. Um, I uh, yeah , when I'm working it's pretty exhausting.
+   157  DOCTOR   Mm.
+   158  PATIENT  Um, I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.
+   159  DOCTOR   Yeah, that's certainly a consideration, isn't it?
+   160  DOCTOR   So let's, let's try and get you better soon, so it doesn't have any um, impact on your, on your job.
+   161  PATIENT  No.
+   162  DOCTOR   Uh, and do you find yourself doing a lot of anti-social hours?
+   163  DOCTOR   Do you , do you do a lot of night driving, weekend driving?
+   164  PATIENT  Ohh no, I , I , I, I only take shifts during the day, I don't like working at night.
+   165  DOCTOR   OK.
+   166  DOCTOR   OK, alright.
+   167  DOCTOR   And what about smoking and alcohol?
+   168  DOCTOR   So, 'cause that can sometimes be very important when it comes to heart problems.
+   169  DOCTOR   Do you, do you smoke at all?
+   170  PATIENT  Not any more.
+   171  DOCTOR   So, you used to smoke?
+   172  PATIENT  Yeah.
+   173  DOCTOR   And how many did you smoke a day, on average?
+   174  PATIENT  Ooh it was about, about a pack a day, back in the day.
+   175  DOCTOR   Um, and how many, how many years was that for?
+   176  PATIENT  Ohh that was, oof, good twenty five years.
+   177  DOCTOR   OK. And what about the stopping?
+   178  DOCTOR   That must have been difficult for you.
+   179  DOCTOR   stopping.
+   180  DOCTOR   Um, and what, what about alcohol?
+   181  PATIENT  I don't drink alcohol.
+   182  DOCTOR   OK. Do you do much in the way of exercise, sir?
+   183  PATIENT  Uh, I try and walk to the shops, at least once a day.
+   184  DOCTOR   OK.
+   185  PATIENT  Um, but uh, that's about it, I've.
+   186  PATIENT  Yeah, I don't, I don't go running like I used to when i was young.
+   187  DOCTOR   OK.
+   188  DOCTOR   Right, OK. And certainly now your symptoms, you, you're, you said you're feeling more breathless even walking to the uh, to the shop, she said.
+   189  DOCTOR   Um, right.
+   190  DOCTOR   Ohh um, based on your, based on you history, and having listened to your story, I, I wonder whether you've had a flare-up of your heart failure, sir.
+   191  DOCTOR   Um,
+   192  DOCTOR   Which can sometimes happen.
+   193  DOCTOR   Um, um, and uh,
+   194  PATIENT  Mmm.
+   195  PATIENT  That.
+   196  DOCTOR   It's .
+   197  DOCTOR   So, it seems like your heart's not pumping as well as it should be.
+   198  DOCTOR   Um, and obviously having diagnosed with heart failure, there's obviously
+   199  PATIENT  What's going on.
+   200  DOCTOR   Um, that's the first thing that comes to my mind.
+   201  DOCTOR   Um, now there's a couple of options move forward.
+   202  DOCTOR   Um,
+   203  PATIENT  Mmm.
+   204  DOCTOR   Given that you're otherwise well at the moment, and having examined you, your chest, and your saturations and blood pressure are all OK,
+   205  DOCTOR   I'm quite happy to increase your dose of Furosemide.
+   206  DOCTOR   Maybe, rather than one tablet a day, we can do two tablets a day, for the first few days.
+   207  DOCTOR   Um, and see, and see how you're getting on.
+   208  PATIENT  OK.
+   209  PATIENT  If you think that'll be better.
+   210  DOCTOR   Uh,
+   211  DOCTOR   I think, I think, it's, it's, it's definitely worth treating your symptoms.
+   212  DOCTOR   But what we should also think about is maybe doing a couple of other tests, like a blood test, and maybe an echocardiogram of your heart, to see how well your heart's pumping.
+   213  PATIENT  OK.
+   214  DOCTOR   Is that something you've had before?
+   215  DOCTOR   Yeah, so um, an , it's a, it's a general scan of your heart.
+   216  DOCTOR   You might have had this done before, when you were diagnosed.
+   217  DOCTOR   And it's just to get a good
+   218  PATIENT  What does that?
+   219  PATIENT  Ohh yes, I remember now.
+   220  DOCTOR   Sorry?
+   221  PATIENT  Uh, yeah, I remember now.
+   222  PATIENT  .
+   223  DOCTOR   You remember that.
+   224  DOCTOR   OK, fine.
+   225  DOCTOR   That's something I can organize for you today.
+   226  DOCTOR   And, and that might take a week or two weeks for that to be organized.
+   227  DOCTOR   But, I think certainly in the meantime, let's, um,
+   228  DOCTOR   Let's, let's get a blood test done.
+   229  DOCTOR   We can check your um, you know your full blood count, look for signs of anemia.
+   230  DOCTOR   We can have a check of your kidney function.
+   231  DOCTOR   Um, and we can definitely increase your um, your Furosemide, uh, to you know, one tablet twice a day.
+   232  DOCTOR   But I really like, would like you to come back and see me in about a week's time, see how you're getting on.
+   233  DOCTOR   That sound reasonable?
+   234  PATIENT  I think that sounds like a good plan.
+   235  DOCTOR   And of course, in the meantime if you are getting more unwell, feel like you're getting more breathless, or you're having any other symptoms like chest pain, or palpitations or dizziness, then, uh, you know I want you to give me a call sooner than that, and we can have a chat on the phone as well.
+   236  PATIENT  OK.
+   237  PATIENT  I'll see how I get on.
+   238  DOCTOR   OK?
+   239  DOCTOR   Do you have any questions for me?
+   240  PATIENT  Uh, I think that's all pretty clear.
+   241  PATIENT  Thank you very much Doctor.
+   242  DOCTOR   Great, and then well I wish you all the best!
+   243  DOCTOR   Have a good day.
+   244  DOCTOR   OK.
+   245  DOCTOR   Thank you.
+   246  PATIENT  OK. See you soon.

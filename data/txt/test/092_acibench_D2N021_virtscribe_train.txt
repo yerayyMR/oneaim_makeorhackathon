@@ -1,0 +1,234 @@
+Conversation 92 of 100 in test (acibench_D2N021_virtscribe_train)
+
+     1  DOCTOR   next patient is christine hernandez , uh , date of birth is january 13th , 1982 .
+     2  DOCTOR   hey , miss christine , how are you doing today ?
+     3  PATIENT  i'm good , thanks .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm pretty good .
+     6  DOCTOR   so it looks like you've completed the covid vaccine , that's great .
+     7  PATIENT  yes , i did .
+     8  DOCTOR   anything new since your last visit ?
+     9  PATIENT  no , i did all the tests that you had recommended me to take .
+    10  PATIENT  i have n't been able to take the thyroid medicine , the one that you prescribed , as i'm still taking my old one .
+    11  PATIENT  um , the price was a little high on the new one .
+    12  DOCTOR   okay , so did ... did you try the coupon that i gave you ?
+    13  PATIENT  i did not try the coupon , uh , there was a charge of $ 75 .
+    14  DOCTOR   okay , well , next time that ... that coupon should help , and it should only be about $ 3 .
+    15  PATIENT  okay , um ... i do n't have it , do you happen to have another one you can give me ?
+    16  DOCTOR   yep , right here .
+    17  PATIENT  wonderful , thank you so much , and ... and then the gel , they are charging me $ 100 for it .
+    18  PATIENT  so , i do n't know if this is because it's a ... it's wal-mart , or if i should try somewhere else , or ... maybe you know how or where i can get it cheaper .
+    19  DOCTOR   yeah , let's try something else , um ... sometimes it can be cheaper if we just prescribe you the individual ingredients of a medication , rather than the , the combined medication itself .
+    20  PATIENT  that would be great .
+    21  DOCTOR   so , that's clindamycin gel and benzoyl peroxide , uh , maybe by doing them separately , they could be a lot cheaper .
+    22  DOCTOR   so , that we can do .
+    23  DOCTOR   the unithroid , with the discount code , should only be about $ 9 for 90 days .
+    24  PATIENT  okay , that would be great .
+    25  PATIENT  yeah , they were charging me $ 75 , and i just could n't pay that .
+    26  DOCTOR   maybe we'll try different pharmacy , as well .
+    27  PATIENT  okay .
+    28  PATIENT  so , do you think that my weight gain could have been the birth control that i was taking before that caused it ?
+    29  DOCTOR   maybe .
+    30  DOCTOR   i do n't really see an endocrine cause for it , at least , so i would need to see the , the hyperandrogynism or high testosterone .
+    31  DOCTOR   or , a high dhea , to cause acne , or hair growth , or any of that stuff .
+    32  DOCTOR   but , the numbers are n't showing up out of range .
+    33  PATIENT  okay .
+    34  DOCTOR   i really do n't see any endocrine cause for it , like i said .
+    35  DOCTOR   your growth hormone was fine , but we definitely want to and need to treat it .
+    36  DOCTOR   um , i do n't know if we talked about maybe a little weight loss study .
+    37  PATIENT  you mentioned the weight loss study , and you mentioned that i have some meal plans , um , that you had given me .
+    38  PATIENT  i still have those , too .
+    39  DOCTOR   have you tried to make any changes in the diet since the last time we spoke ?
+    40  PATIENT  i've been trying to get better .
+    41  PATIENT  i will start back at the gym in july , because of my contract , i had to put a hold on it until then .
+    42  DOCTOR   okay .
+    43  PATIENT  so , i do want to start doing that .
+    44  PATIENT  i will be a little freer since , um , i'll be on vacation after july 8th .
+    45  DOCTOR   okay , good .
+    46  PATIENT  and then my cousin was telling me to ask you about cla , because it's supposed to help your metabolism .
+    47  PATIENT  is that okay to take ?
+    48  DOCTOR   um , i'm not sure .
+    49  DOCTOR   what is c , cla ?
+    50  PATIENT  i'm not sure what it is , either .
+    51  DOCTOR   okay , well , i'm unfamiliar with it , so ...
+    52  PATIENT  okay .
+    53  PATIENT  i also have a coworker who has a thyroid issue too , and she suggested to try chromium for weight loss .
+    54  DOCTOR   so , that likely will not help too much .
+    55  DOCTOR   you can try either , if you really want to , but then ... it will not accept you into the weight loss study if you try those two .
+    56  PATIENT  okay .
+    57  DOCTOR   chromium is just a supplement and it wo n't help that much .
+    58  PATIENT  it wo n't , okay , thank you .
+    59  DOCTOR   it wo n't hurt ... okay , i should n't say that it wo n't hurt , but , it also wo n't help that much .
+    60  DOCTOR   so , it's up to you .
+    61  PATIENT  okay .
+    62  PATIENT  and so , my cousin also suggested amino acids , and that i might find them in certain foods , i guess , for my workout .
+    63  DOCTOR   yeah .
+    64  DOCTOR   amino acids are fine , they wo n't , wo n't really help with weight loss either , but it might help , uh , you replenish , and just kind of , feel hydrated .
+    65  PATIENT  okay .
+    66  PATIENT  are they proteins ?
+    67  PATIENT  um , my cousin said she had lost some weight , and has been working out every day , but she does n't work , so ... i do n't know .
+    68  DOCTOR   yes , amino acids are what make up the protein , which is in any food you eat , with any protein .
+    69  DOCTOR   so , meats , dairy , nuts , any of that sort of thing .
+    70  PATIENT  okay , thank you .
+    71  PATIENT  got it .
+    72  DOCTOR   all right .
+    73  DOCTOR   um , are you allergic to any medications ?
+    74  PATIENT  no , not that i know of .
+    75  DOCTOR   okay .
+    76  DOCTOR   is your s- skin pretty sensitive ?
+    77  PATIENT  yes .
+    78  DOCTOR   all right .
+    79  PATIENT  um , yeah , my size , i will start getting rashes , with different products .
+    80  DOCTOR   and have you ever tried clindamycin topical , as an antibiotic for your acne ?
+    81  PATIENT  no , i've never tried anything for it .
+    82  DOCTOR   okay .
+    83  DOCTOR   we might give you some of that .
+    84  PATIENT  okay .
+    85  PATIENT  and i also want to mention that my feet do swell up a lot .
+    86  DOCTOR   okay .
+    87  DOCTOR   i'm ... let me take a look at that for just a moment .
+    88  DOCTOR   um , any constipation ?
+    89  PATIENT  yes , i also do have that problem .
+    90  DOCTOR   all right .
+    91  DOCTOR   mira- miralax will definitely help with that .
+    92  PATIENT  okay , yes , my doctor did also recommend that .
+    93  DOCTOR   great .
+    94  DOCTOR   all right , let's do an exam real quick .
+    95  DOCTOR   please have a seat on this table and i'll listen to your lungs and heart .
+    96  PATIENT  okay .
+    97  DOCTOR   all right , deep breath .
+    98  DOCTOR   all right , again .
+    99  PATIENT  okay .
+   100  DOCTOR   all right , sounds good .
+   101  PATIENT  great .
+   102  DOCTOR   let me take a look at your feet and ankles .
+   103  PATIENT  okay .
+   104  DOCTOR   all right , they look okay right now , certainly let your doctor know about this if it gets any worse or reoccurs .
+   105  PATIENT  okay , i will do that .
+   106  DOCTOR   now , let's go over your lab work .
+   107  DOCTOR   so , when you took that pill , the dexamethasone test , you passed , which means you do n't have cushing's syndrome .
+   108  DOCTOR   on that test , at least .
+   109  DOCTOR   the salivary cortisol , though , unless you did one wrong ... two of them were completely normal and one was abnormal , so , we might need to repeat that in the future .
+   110  PATIENT  okay , that's okay .
+   111  DOCTOR   all right , so , your cholesterol was quite high .
+   112  DOCTOR   the total cholesterol was 222 .
+   113  DOCTOR   the good cholesterol was about 44 .
+   114  DOCTOR   the bad was 153 , and it should be less than 100 .
+   115  DOCTOR   the non-hdl was about 178 , and it should be less than 130 .
+   116  DOCTOR   the good cholesterol should be over 50 , and it was 44 .
+   117  DOCTOR   so , your screen for diabetes is ... was fine .
+   118  DOCTOR   you do have a vitamin d deficiency , and , i do n't know if we started the vitamin d yet , or not .
+   119  PATIENT  yes , we did .
+   120  PATIENT  i- i do need to take one today , though .
+   121  DOCTOR   okay .
+   122  DOCTOR   so , i also checked a lot of other pituitary hormones , iron levels ... everything else seemed to be pretty good , and in decent range .
+   123  PATIENT  okay , that sounds great .
+   124  PATIENT  so , i wanted to also show you my liver enzymes , um , because i have n't come back since then ... but i was also happy , because one of them was back to normal .
+   125  DOCTOR   okay , great .
+   126  DOCTOR   let's see them .
+   127  PATIENT  okay .
+   128  PATIENT  so , the one that's 30 , that was almost 200 not so long ago .
+   129  DOCTOR   yeah , your alt was about 128 .
+   130  PATIENT  okay , and , and back in october was 254 .
+   131  DOCTOR   yeah , this is much better .
+   132  PATIENT  okay , great .
+   133  PATIENT  and then it dropped in january , and then it dropped a little more in march , since i stopped taking the medicine in december .
+   134  DOCTOR   okay , that's good .
+   135  DOCTOR   so ... i'm proud of you with the course of your labs , so before i forget , i'm going to , uh , just put your labs into the computer today , and i wo n't be checking your vitamin d level for some time .
+   136  PATIENT  okay .
+   137  PATIENT  so , with the thyroid , and the low vitamin d , does that always happen together ?
+   138  DOCTOR   um , i do have a lot of people that have thyroid , thyroid issues and they have vitamin d deficiency .
+   139  PATIENT  okay .
+   140  DOCTOR   this is what i'm , um , i'm going to do .
+   141  DOCTOR   i'm going to put , print out your prescriptions , so you can shop around at the pharmacies and see if you can find better prices .
+   142  PATIENT  okay , that way i can go ask them and try cvs .
+   143  DOCTOR   yeah , that sounds like a plan .
+   144  PATIENT  okay , good .
+   145  PATIENT  so , the weight loss study that you mentioned , when does that start ?
+   146  PATIENT  or , how does that work ?
+   147  DOCTOR   so , we are about to start , as we just got approval last week , and we are just waiting on our paperwork so we can get started .
+   148  PATIENT  okay , and what's involved with that ?
+   149  DOCTOR   so , it'll involve you receiving a medication which has been used for diabetes treatment , and it works mostly in the gut on satiety , or satiety hormones .
+   150  DOCTOR   um , the most common side effects are going to be nausea , vomiting , diarrhea and constipation .
+   151  DOCTOR   they are s- uh , six arms , to the study .
+   152  DOCTOR   one is a placebo , the other ones are a , various as ... various dosages of the medication , excuse me .
+   153  DOCTOR   um , you would receive an injection once a week .
+   154  DOCTOR   also , keep in mind that most of the weight loss medications are not covered by insurance .
+   155  PATIENT  okay .
+   156  DOCTOR   so , it's a way of getting them , but , the odds of getting one of the arms with the medication that are in your favor , right , might be only one out of five of our hundred patients that we have on the list for the study that will receive the placebo .
+   157  PATIENT  okay .
+   158  DOCTOR   does that make sense ?
+   159  PATIENT  yes , it does .
+   160  DOCTOR   so , we do expect pretty big weight loss , because of what we learn in diabetes study .
+   161  DOCTOR   so , it's a year long , uh , process , and it's an injection once a week .
+   162  DOCTOR   you come in weekly for the first four , five weeks , i believe .
+   163  DOCTOR   and then , after that , it's once a month .
+   164  DOCTOR   you do get a stipend for partici- for participating in the study , and parking is validated , and whatever else that you need for the study .
+   165  PATIENT  okay , do you know how much the stipend is ?
+   166  DOCTOR   um , i will have to double check for you , and , you do n't have to be my patient , you just have to meet the criteria .
+   167  DOCTOR   so the criteria is a bmi greater than 30 , if you do n't have any other medical condition .
+   168  DOCTOR   or , a bmi greater than 27 , if you do have another medical condition , like your cholesterol .
+   169  DOCTOR   um , a bmi greater than 27 would quali- uh , qualify you .
+   170  PATIENT  i have a friend who might be interested , and she does have diabetes .
+   171  DOCTOR   if she has d- diabetes , then she wo n't qualify .
+   172  PATIENT  okay , you ca n't if you ... if you have diabetes , got it .
+   173  DOCTOR   correct .
+   174  DOCTOR   yeah , the only thing that , um , they can not have , really , is diabetes .
+   175  DOCTOR   so , either a psychiatric disease , or schizophrenia , bipolar , things like that .
+   176  PATIENT  okay .
+   177  DOCTOR   but , if they have hypertension , high cholesterol , things like that ... they can definitely sign up .
+   178  PATIENT  and they can , okay .
+   179  PATIENT  thank you for explaining that .
+   180  DOCTOR   of course .
+   181  DOCTOR   so , do you want me to try to get you into that study ?
+   182  DOCTOR   or , would you just like to try , me to prescribe something ?
+   183  DOCTOR   it's kind of up to you .
+   184  PATIENT  i think i'll just wait for a little bit now .
+   185  DOCTOR   all right , sounds good .
+   186  DOCTOR   i'll give you the information for the research , it's just in my office .
+   187  DOCTOR   um , it is a different phone number , though .
+   188  DOCTOR   so then , if you're interested , just call us within a month , because i do n't know how long , uh , the , the wait will be .
+   189  PATIENT  okay , will do .
+   190  DOCTOR   perfect .
+   191  DOCTOR   so , let me go grab your discount card for the unithroid .
+   192  DOCTOR   um , when you go in to activate it , the instructions are on this card , and then you use your insurance ... then , show them this , and ask how much it'll cost .
+   193  DOCTOR   if it's too expensive , just let me know .
+   194  PATIENT  i will .
+   195  PATIENT  thank you so much for your help on that .
+   196  DOCTOR   you're welcome .
+   197  DOCTOR   then , what i did is , i gave you a topical antibiotic , plus i gave you the benzoyl peroxide .
+   198  DOCTOR   so , the peroxide may bleach your sheets , but , you want to make sure to take it and apply it at night , so you do n't have a reaction from the sun during the day .
+   199  PATIENT  okay , i can do that .
+   200  DOCTOR   but , you do also want to make sure that you do n't mess up your sheets .
+   201  PATIENT  okay , sounds good .
+   202  DOCTOR   um , so , that's that .
+   203  DOCTOR   and then , let's see how you do on the other medications .
+   204  DOCTOR   i think this will , this will get better .
+   205  DOCTOR   in the meantime , a low-carb diet , avoid alcohol and fatty foods , and low chole- cholesterol foods .
+   206  PATIENT  okay .
+   207  DOCTOR   and again , once you finish your dose of vitamin d , for the vitamin d deficiency , you're gon na start with the 2000iu daily , so that you're able to maintain those levels .
+   208  DOCTOR   sound good ?
+   209  PATIENT  yes , that sounds great .
+   210  DOCTOR   i really think your liver enzymes are going to get better once you lose the weight , though .
+   211  PATIENT  okay , that would be great .
+   212  DOCTOR   since we stopped your birth control , we can try once called phexxi , which is kind of like a spermicide , basically .
+   213  PATIENT  okay .
+   214  DOCTOR   and you just apply it before intercourse .
+   215  PATIENT  okay .
+   216  DOCTOR   if you need some , uh , just let me know .
+   217  PATIENT  okay , i will .
+   218  PATIENT  i'll let you know .
+   219  DOCTOR   okay , perfect .
+   220  DOCTOR   so , stay put for me now .
+   221  DOCTOR   i'm going to go see if they have discount samples , and bring you that prescription .
+   222  DOCTOR   and then , i'm going to order the labs for next time .
+   223  PATIENT  okay , great , thank you so much .
+   224  DOCTOR   you're welcome .
+   225  DOCTOR   so , under the plan , under abnormal liver enzymes , they have improved since discontinuation of her birth control .
+   226  DOCTOR   under abnormal weight gain , her dexamethasone suppression test was normal .
+   227  DOCTOR   two out of three salivary cortisol tests were normal , not consistent with cushing's , and therefore we're ruling out cushing's .
+   228  DOCTOR   under her hirsutism , her androgen levels were normal .
+   229  DOCTOR   for the acne vulgaris , the epiduo was not covered , so we'll try benzoyl peroxide with clindamycin , and remove the previous information .
+   230  DOCTOR   on the hyperthyroidism , we'll print out her prescriptions .
+   231  DOCTOR   unithroid should be better priced with the discount card , and we'll repeat levels of everything before next visit .
+   232  DOCTOR   thanks .

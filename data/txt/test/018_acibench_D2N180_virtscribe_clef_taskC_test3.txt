@@ -1,0 +1,79 @@
+Conversation 18 of 100 in test (acibench_D2N180_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   patient shirley taylor .
+     2  DOCTOR   date of birth 5/4/1961 .
+     3  DOCTOR   mrn 0000123 .
+     4  DOCTOR   patient is a 60 year old right-handed female new patient referred by dr. jacob ward for evaluation of bilateral hand numbness and tingling .
+     5  DOCTOR   please note that i personally reviewed the ct brain with and without contrasting did 2/5/21 .
+     6  DOCTOR   uh , no metastatic disease .
+     7  DOCTOR   no acute intercranial abnormalities .
+     8  DOCTOR   hello ms. taylor .
+     9  DOCTOR   how are you doing this morning ?
+    10  PATIENT  hi dr .
+    11  PATIENT  lopez .
+    12  PATIENT  this weekend was a bit rough .
+    13  PATIENT  i've had this numbness and tingling for a few weeks now .
+    14  DOCTOR   so , in both of your hands ?
+    15  PATIENT  yeah .
+    16  PATIENT  ever since my car wreck last december when i broke them .
+    17  PATIENT  well , once they heal , i mean , i noticed it more , the , the tingling and numbness .
+    18  DOCTOR   are you still wearing the splint only on your right wrist ?
+    19  PATIENT  no .
+    20  PATIENT  i wear the left one also sometimes .
+    21  PATIENT  the right one's just worse .
+    22  PATIENT  the splint seems to help .
+    23  PATIENT  both have gotten worse over the last month .
+    24  PATIENT  when i broke them though , my wrist was definitely in worse shape than it is today .
+    25  PATIENT  i've been having some mild stiffness in my neck too .
+    26  PATIENT  i hit my head during the accident , and they told me it was a contusion .
+    27  DOCTOR   okay .
+    28  DOCTOR   and where exactly on the right side would you say the tingling and numbness is ?
+    29  PATIENT  on the right , i can really notice it from my middle and ring finger all the way up to my forearm , and on my left , a bit more the pinky and the ring and not the middle .
+    30  DOCTOR   all right .
+    31  DOCTOR   and , um , is there is pain or , or just tingling and numbness ?
+    32  PATIENT  uh , mainly just sore .
+    33  PATIENT  sometimes they throb , but overall , they feel weaker too , especially when i'm using them .
+    34  PATIENT  the tingling happens some more , but when they hurt , you know , it goes away and then the tingling's just dull .
+    35  DOCTOR   what kind of activities ?
+    36  PATIENT  well , really , i guess , just more so at night , and then it just kind of comes and goes throughout the day .
+    37  DOCTOR   okay .
+    38  DOCTOR   and do you experience any loss of sensation in your hands or fingers ?
+    39  PATIENT  uh , like , like feeling something ?
+    40  PATIENT  no , not that i can think of really .
+    41  PATIENT  in general , they might be less sensitive than they should be , but i can still feel .
+    42  PATIENT  they gave me some nerve pain medicine , but i have n't been taking it like i should be .
+    43  DOCTOR   okay .
+    44  DOCTOR   looks like your medical history is notable for chronic kidney disease , gout , hypertension , anxiety , gerd , and diabetes .
+    45  PATIENT  well , i had pre-diabetes , but i got in under control changing my diet .
+    46  DOCTOR   okay .
+    47  DOCTOR   good .
+    48  DOCTOR   and are you still on the carvedilol 25 milligrams two times a day for hypertension and lexapro 10 milligrams a day for anxiety ?
+    49  DOCTOR   looks like your allergic to sulfa drugs as well .
+    50  DOCTOR   is that correct ?
+    51  PATIENT  yeah , i'm still taking those and sulfa just causes me to break out in a rash .
+    52  DOCTOR   and no history of thyroid issues , right ?
+    53  PATIENT  nope .
+    54  DOCTOR   all right .
+    55  DOCTOR   thank you ms. taylor .
+    56  DOCTOR   i'll be right back for your exam .
+    57  DOCTOR   i want to look up that medication you mentioned for your nerve pain .
+    58  PATIENT  all right .
+    59  PATIENT  thanks .
+    60  DOCTOR   review of systems , please make the following changes .
+    61  DOCTOR   uh , constitutional , patient reports fatigue and weight gain .
+    62  DOCTOR   gi , um , excessive appetite and bloating .
+    63  DOCTOR   eyes , floaters .
+    64  DOCTOR   uh , cardiovascular , shortness of breath and leg swelling .
+    65  DOCTOR   endocrine , positive diabetes , always hungry .
+    66  DOCTOR   skin , nail bed trenches , dryness , itching .
+    67  DOCTOR   musculoskeletal , gout , muscle pain .
+    68  DOCTOR   neurological , parasthesia , bilateral hands .
+    69  DOCTOR   um , please use the default normal neuro-physical exam with the following changes .
+    70  DOCTOR   sensations normal except pin prick sensation diminished in the third and forth fingers on the right .
+    71  DOCTOR   and the fourth and fifth fingers on the left .
+    72  DOCTOR   reflexes are one plus and symmetric , two plus knees , toes are down going bilaterally , tinel's sign positive at both wrists and both elbows .
+    73  DOCTOR   let's move onto assessment and plan , bilateral carpal tunnel syndrome , question of bilateral cubital tunnel syndrome .
+    74  DOCTOR   i discussed my impression with the patient , i will schedule her for emg , ncv .
+    75  DOCTOR   if her symptoms do not resolve , we can consider hand clinic referral for possible symptomatic injections or carpal tunnel release surgery although she can pursue these uh , through her current orthopedist .
+    76  DOCTOR   i encouraged her to wear her splints , returned for emg , ncv .
+    77  DOCTOR   end of note .

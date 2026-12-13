@@ -1,0 +1,146 @@
+Conversation 76 of 100 in test (acibench_D2N016_virtassist_train)
+
+     1  DOCTOR   hi , edward , how are you ?
+     2  PATIENT  i'm doing well , yourself ?
+     3  DOCTOR   i'm doing okay .
+     4  PATIENT  good .
+     5  DOCTOR   so , i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  PATIENT  absolutely .
+     8  DOCTOR   edward is a 59 year old male with a past medical history significant for depression , hypertension and prior rotator cuff repair who presents for followup of his chronic problems .
+     9  DOCTOR   so , edward , it's been a little while since i saw you .
+    10  PATIENT  mm-hmm .
+    11  DOCTOR   how are you doing ?
+    12  PATIENT  i'm doing pretty well , actually .
+    13  PATIENT  it's been a good , uh , good six months .
+    14  DOCTOR   good .
+    15  DOCTOR   okay .
+    16  DOCTOR   so , you know , the last time we spoke , you know , you were trying to think of some new strategies to manage your depression .
+    17  DOCTOR   you did n't wan na go on medication because you're already on a bunch of meds .
+    18  PATIENT  absolutely .
+    19  DOCTOR   so , how are you doing with that ?
+    20  PATIENT  i'm doing well .
+    21  PATIENT  i see a counselor , uh , once a week .
+    22  PATIENT  uh , and i've been out swimming at the pool a lot this , this , uh , summer , and , uh , fall .
+    23  PATIENT  so , things have been well , going well with my depression .
+    24  DOCTOR   okay , so , you do n't wan na , you do n't feel the need to start any medications at this time ?
+    25  PATIENT  no , no , no .
+    26  PATIENT  but , i know i can call you if i do .
+    27  DOCTOR   yeah , absolutely .
+    28  PATIENT  okay .
+    29  DOCTOR   yeah .
+    30  DOCTOR   all right .
+    31  DOCTOR   and then , in terms of your high blood pressure , how are you doing with that ?
+    32  DOCTOR   i know we , we were kind of struggling with it la- six months ago .
+    33  DOCTOR   how are you doing ?
+    34  PATIENT  i still have my good days and my bad days .
+    35  PATIENT  i do take my medicine daily .
+    36  PATIENT  uh , but , you know that burger and wine , every once in a while , sneaks in there , and that salt be ... we know what that does .
+    37  DOCTOR   yeah .
+    38  DOCTOR   so , i love burgers and wine too .
+    39  PATIENT  okay .
+    40  DOCTOR   so , i get it .
+    41  DOCTOR   um , okay , so , and you're taking the norvasc ?
+    42  PATIENT  norvasc , yep .
+    43  DOCTOR   okay .
+    44  DOCTOR   um , and , you're checking your blood pressures at home , it sounds like ?
+    45  PATIENT  i , i do .
+    46  PATIENT  well , i go to cvs pharmacy .
+    47  PATIENT  they , they have a , uh , machine that i can sit down at quickly and get my , uh , blood pressure taken .
+    48  PATIENT  and , i go there about once a week .
+    49  DOCTOR   okay .
+    50  DOCTOR   all right .
+    51  DOCTOR   and then , i know that you had that rotator cuff repaired about eight months ago .
+    52  DOCTOR   how are you doing ?
+    53  PATIENT  um , it's doing well .
+    54  PATIENT  i , i'm , i'm , been stretching with a yoga ball .
+    55  DOCTOR   uh- .
+    56  PATIENT  and , uh , i'm getting stronger each time .
+    57  PATIENT  and , i can continue that once a week also .
+    58  DOCTOR   okay .
+    59  DOCTOR   are you still seeing the physical therapist in the center , or are you just doing exercises at home ?
+    60  PATIENT  i'm just , i progressed to exercises at home .
+    61  DOCTOR   okay .
+    62  DOCTOR   all right .
+    63  DOCTOR   great .
+    64  DOCTOR   all right .
+    65  DOCTOR   well , i know you did a review of systems sheet when you checked in .
+    66  PATIENT  mm-hmm .
+    67  DOCTOR   and , you know , it seems like you're doing well .
+    68  DOCTOR   any symptoms at all ?
+    69  DOCTOR   any nasal congestion or chest pain , shortness of breath , anything ?
+    70  PATIENT  no .
+    71  PATIENT  none of those .
+    72  PATIENT  i do , do notice that i get a little bit of a de- , uh , swelling in my ankles .
+    73  DOCTOR   okay .
+    74  PATIENT  uh , mainly near the end of the day .
+    75  DOCTOR   okay .
+    76  PATIENT  um , it seems to go away by the next morning .
+    77  DOCTOR   okay .
+    78  DOCTOR   all right .
+    79  DOCTOR   all right .
+    80  DOCTOR   maybe that has to do with some of the salt intake you're , you're eating .
+    81  PATIENT  okay .
+    82  DOCTOR   all right .
+    83  DOCTOR   well , i wan na go ahead and do a quick physical exam , okay ?
+    84  PATIENT  mm-hmm .
+    85  DOCTOR   hey , dragon ?
+    86  DOCTOR   show me the blood pressure .
+    87  DOCTOR   yeah , so , your blood pressure's a little elevated today , 156 over 94 .
+    88  PATIENT  okay .
+    89  DOCTOR   you know , you could be a little happy to see me .
+    90  DOCTOR   i do n't know .
+    91  DOCTOR   um , but let's look at some of the readings .
+    92  DOCTOR   hey , dragon ?
+    93  DOCTOR   show me the blood pressure readings .
+    94  DOCTOR   yeah , so , they've been a , running a little high over the past couple months .
+    95  PATIENT  okay .
+    96  DOCTOR   so , we'll have to just kinda talk about that , okay ?
+    97  PATIENT  okay .
+    98  DOCTOR   i'm gon na go ahead and listen to your heart and lungs , and i'll let you know what i find , okay ?
+    99  PATIENT  okay .
+   100  DOCTOR   okay .
+   101  DOCTOR   all right .
+   102  DOCTOR   so , on physical exam , you know , everything looks good .
+   103  DOCTOR   on your heart exam , i do appreciate a slight three out of six systolic ejection murmur , but we've heard that in the past .
+   104  PATIENT  okay .
+   105  DOCTOR   so , that seems stable to me .
+   106  DOCTOR   um , on your lung exam , everything sounds nice and clear , and on your lower extremity exam , i do appreciate , you know , 1 to 2+ pitting edema in your legs , okay ?
+   107  DOCTOR   so , we'll have to just talk a little bit about your diet and decreasing the salt intake , okay ?
+   108  PATIENT  okay .
+   109  DOCTOR   so , let me just look at some of your results , okay ?
+   110  DOCTOR   hey , dragon ?
+   111  DOCTOR   show me the labs .
+   112  DOCTOR   so , looking here at your lab results , everything looks really good .
+   113  DOCTOR   you know , your creatinine , that's your kidney function , that looks stable .
+   114  DOCTOR   everything looks good from that standpoint .
+   115  DOCTOR   hey , dragon ?
+   116  DOCTOR   show me the ekg .
+   117  DOCTOR   and , looking here at your ekg , everything , you know , looks fine .
+   118  DOCTOR   there's no evidence of any coronary artery disease .
+   119  DOCTOR   it's a nice , normal ekg , which is good .
+   120  PATIENT  okay .
+   121  DOCTOR   okay ?
+   122  PATIENT  good .
+   123  DOCTOR   so , let me just talk a little bit about my assessment and my plan for you .
+   124  DOCTOR   okay ?
+   125  DOCTOR   so , from a depression standpoint , it's , you know , your first problem , i think that that sounds like you're doing really well managing it .
+   126  DOCTOR   you know , you have good strategies .
+   127  DOCTOR   it sounds like you have a good support system , um , and i agree .
+   128  DOCTOR   i do n't think you need to start on any medication at this time , but you said before , you know you can call me , okay ?
+   129  PATIENT  yes .
+   130  DOCTOR   for your second problem , your hypertension , i , i do n't believe it's well controlled at this time .
+   131  DOCTOR   so , i wan na go ahead and , you know , increase the norvasc up to 10 mg a day , and i wan na go ahead and order an echocardiogram and a lipid panel , okay ?
+   132  PATIENT  okay .
+   133  DOCTOR   hey , dragon ?
+   134  DOCTOR   order an echocardiogram .
+   135  DOCTOR   and , for your third problem , your rotator cuff repair , i , i think you're doing really well with that .
+   136  DOCTOR   i would just continue with the exercises and , uh , i do n't think we need to intervene upon that anymore .
+   137  DOCTOR   it sounds like that's pretty much resolved , okay ?
+   138  PATIENT  good .
+   139  PATIENT  good .
+   140  DOCTOR   do you have any questions about anything ?
+   141  PATIENT  no questions .
+   142  DOCTOR   okay , great .
+   143  DOCTOR   hey , dragon ?
+   144  DOCTOR   finalize the note .

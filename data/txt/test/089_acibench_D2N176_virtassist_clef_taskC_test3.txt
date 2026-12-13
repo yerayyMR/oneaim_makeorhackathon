@@ -1,0 +1,115 @@
+Conversation 89 of 100 in test (acibench_D2N176_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi , alexander .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm doing really well .
+     4  PATIENT  thank you .
+     5  DOCTOR   so , i know the nurse told you a little bit about dax .
+     6  DOCTOR   i'd like to tell dax about you .
+     7  DOCTOR   okay ?
+     8  PATIENT  sure .
+     9  DOCTOR   so , alexander is a 62-year-old male , with a past medical history significant for reflux , who presents for follow-up of his chronic problems .
+    10  DOCTOR   so , alexander , what's being going on ?
+    11  PATIENT  well , i am so thankful you put me on that medicine for my , my reflux .
+    12  DOCTOR   the protonix ?
+    13  PATIENT  the protonix .
+    14  PATIENT  that , i had , w- made an amazing change in my life .
+    15  DOCTOR   yeah .
+    16  PATIENT  i'm really comfortable now .
+    17  PATIENT  i eat whatever i want , and i feel so much better .
+    18  DOCTOR   okay , great .
+    19  DOCTOR   i'm glad to hear that .
+    20  DOCTOR   i know you were having a lot of discomfort there before , so that's good .
+    21  DOCTOR   okay .
+    22  DOCTOR   and how are you doing , kind of , managing your diet ?
+    23  DOCTOR   i know , you know , you have to do some lifestyle modifications , like cutting back on caffeine and spicy foods and alcohol .
+    24  DOCTOR   how are you doing with that ?
+    25  PATIENT  i'm doing really well .
+    26  PATIENT  i moved over from caffeine , over to green tea .
+    27  DOCTOR   okay .
+    28  PATIENT  and it , it is so , m- it does n't cause as much problem as it did with , when i was drinking so many energy drinks a day .
+    29  DOCTOR   all right .
+    30  DOCTOR   good .
+    31  DOCTOR   i'm glad to hear that .
+    32  DOCTOR   great .
+    33  DOCTOR   all right .
+    34  PATIENT  uh , i think getting that , rid of that reflux , really helped my attitude improve .
+    35  DOCTOR   okay .
+    36  PATIENT  uh , my job's going great .
+    37  PATIENT  everything's phenomenal right now .
+    38  DOCTOR   okay .
+    39  DOCTOR   okay .
+    40  DOCTOR   and you have a , a good support system at home ?
+    41  DOCTOR   i know you have a big-
+    42  PATIENT  yeah .
+    43  DOCTOR   .
+    44  DOCTOR   family .
+    45  PATIENT  yes .
+    46  PATIENT  yes .
+    47  PATIENT  all my kids-
+    48  DOCTOR   okay .
+    49  PATIENT  .
+    50  PATIENT  call and check on me every day .
+    51  DOCTOR   okay .
+    52  DOCTOR   great .
+    53  DOCTOR   i'm glad to hear that .
+    54  DOCTOR   now , i know you did a review of systems sheet when you checked in .
+    55  PATIENT  yes .
+    56  DOCTOR   i , are you having any symptoms ?
+    57  DOCTOR   any chest pain , shortness of breath , belly pain , of , nausea or vomiting ?
+    58  DOCTOR   anything like that ?
+    59  PATIENT  no .
+    60  PATIENT  no symptoms at all .
+    61  DOCTOR   okay , great .
+    62  DOCTOR   um , well , let me go ahead .
+    63  DOCTOR   i wan na do a quick physical exam .
+    64  DOCTOR   hey , dragon .
+    65  DOCTOR   show me the vital signs .
+    66  DOCTOR   so , your vital signs here in the office look really good .
+    67  DOCTOR   so , you're doing a great job managing your , your blood pressure .
+    68  DOCTOR   your heart rate's nice and low .
+    69  DOCTOR   i'm gon na go ahead and take a listen to your heart and lungs .
+    70  PATIENT  okay .
+    71  DOCTOR   and i'll let you know what i find .
+    72  DOCTOR   okay ?
+    73  PATIENT  okay .
+    74  DOCTOR   okay .
+    75  DOCTOR   good .
+    76  DOCTOR   all right .
+    77  DOCTOR   so , on physical examination , i , i do n't hear any carotid bruits in your neck , which is really good .
+    78  DOCTOR   you know , your heart exam , i do hear a slight 2/6 systolic ejection murmur , which i've heard in the past , so that's stable .
+    79  DOCTOR   uh , your lungs are nice and clear , and you do have , you know , 1+ pitting edema bilaterally in your lower extremities .
+    80  PATIENT  okay .
+    81  DOCTOR   so , what does that mean ?
+    82  DOCTOR   you know , i , i think , you know , you're doing a ... it sounds like a doing a good job watching your diet .
+    83  DOCTOR   you could ... you just are retaining a little bit of fluid , maybe just from standing all day .
+    84  PATIENT  okay .
+    85  DOCTOR   okay ?
+    86  DOCTOR   let's take a look at some of your results .
+    87  DOCTOR   okay ?
+    88  PATIENT  okay .
+    89  DOCTOR   hey , dragon .
+    90  DOCTOR   show me the endoscope results .
+    91  DOCTOR   so , this was the endoscopy that you had last year when you were having all that pain .
+    92  DOCTOR   it just showed that you had had some mild gastritis .
+    93  DOCTOR   so , it's good to hear that that , you know , protonix is helping you a lot .
+    94  DOCTOR   okay ?
+    95  PATIENT  okay .
+    96  PATIENT  i'll do a little more exercise too .
+    97  DOCTOR   that sounds great .
+    98  DOCTOR   all right .
+    99  DOCTOR   so , let's talk just a little bit about , you know , my assessment and my plan for you .
+   100  DOCTOR   for your reflux , i want you to continue on the protonix 40 mg a day , and continue with those lifestyle modifications with the dietary stuff-
+   101  PATIENT  okay .
+   102  DOCTOR   .
+   103  DOCTOR   okay ?
+   104  DOCTOR   do you have any questions ?
+   105  PATIENT  no questions .
+   106  DOCTOR   okay .
+   107  DOCTOR   all right .
+   108  DOCTOR   well , the nurse is gon na come in soon , and she's gon na check you , get you checked out .
+   109  DOCTOR   okay ?
+   110  PATIENT  okay .
+   111  PATIENT  thank you .
+   112  DOCTOR   hey , dragon .
+   113  DOCTOR   finalize the note .

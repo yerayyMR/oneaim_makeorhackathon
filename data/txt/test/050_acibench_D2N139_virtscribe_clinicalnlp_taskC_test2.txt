@@ -1,0 +1,163 @@
+Conversation 50 of 100 in test (acibench_D2N139_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   all right , new patient , jordan roberts .
+     2  DOCTOR   date of birth : 3/2/1972 .
+     3  DOCTOR   he's a 49 year old , uh hm , with hypertension and palpitations .
+     4  DOCTOR   please copy forward his thyroid profile from march 1st , 2021 .
+     5  DOCTOR   hello mr. roberts , how are you doing today ?
+     6  PATIENT  i'm fine , thank you .
+     7  DOCTOR   good .
+     8  DOCTOR   good .
+     9  DOCTOR   so , i saw you were recently in the emergency room with high blood pressure and some palpitations .
+    10  PATIENT  yeah .
+    11  PATIENT  that was back in march i think , but my girlfriend and i , we talked about it , and on that day i had a few cups of coffee , and no breakfast .
+    12  PATIENT  so , i think it was probably more of a panic attack than anything else .
+    13  DOCTOR   yeah .
+    14  DOCTOR   have you , uh , have you felt it again since ?
+    15  PATIENT  uh , no .
+    16  DOCTOR   okay .
+    17  DOCTOR   uh , so tell me about the blood pressure then .
+    18  PATIENT  well , i've had issues with my blood pressure since i was young .
+    19  DOCTOR   do you have a family history of this ?
+    20  PATIENT  yeah .
+    21  PATIENT  a lot of my family does have high blood pressure .
+    22  DOCTOR   i see .
+    23  PATIENT  yeah , i thought it was getting better , and , uh , i have a new primary doctor , and she put me on a new medication about a month ago .
+    24  DOCTOR   uh , can you tell me which medications you're taking ?
+    25  PATIENT  my new med is , uh , a combo med , something 40-25 .
+    26  DOCTOR   okay .
+    27  DOCTOR   um .
+    28  DOCTOR   yes , i see that in your chart .
+    29  DOCTOR   the benicar hct .
+    30  DOCTOR   it has hydrochlorothiazide in it .
+    31  PATIENT  yeah , that's it .
+    32  PATIENT  my water pill i call it .
+    33  DOCTOR   okay .
+    34  DOCTOR   are you still taking the amlodipine , 10 milligrams daily ?
+    35  PATIENT  uh , yes i am .
+    36  DOCTOR   that's- that's a good start on a regimen .
+    37  DOCTOR   are you checking your blood pressure at home , and if yes , what numbers are you seeing ?
+    38  PATIENT  um , every day .
+    39  DOCTOR   awesome .
+    40  PATIENT  yeah .
+    41  PATIENT  every morning , i take it when i get up , and it's been running at about , uh , 146 to 155 lately .
+    42  DOCTOR   so you're not down in the 120s yet ?
+    43  PATIENT  no , not yet .
+    44  PATIENT  well , we're trying to get there though .
+    45  DOCTOR   okay .
+    46  DOCTOR   uh , how are you doing with your salt intake ?
+    47  PATIENT  i'm trying to back off of it .
+    48  PATIENT  i think i'm doing good with it , not eating too much .
+    49  DOCTOR   good , uh , it plays a huge part in lowering your pressure and , uh , staying away from salt is important .
+    50  DOCTOR   um , i'll give you some information on the dash eating plan , which is the only eating plan that has been shown to lower blood pressure .
+    51  PATIENT  sounds good .
+    52  DOCTOR   are you doing any exercise ?
+    53  PATIENT  i do try to walk on the treadmill when i can .
+    54  DOCTOR   okay , great .
+    55  DOCTOR   um , all right .
+    56  DOCTOR   so , let's take a look .
+    57  PATIENT  all right .
+    58  DOCTOR   uh , you're gon na hear me talk throughout your exam , just so i can make sure i get everything documented .
+    59  PATIENT  okay .
+    60  DOCTOR   so , use my general physical exam template .
+    61  DOCTOR   let me take a listen to you and make sure everything sounds good .
+    62  PATIENT  all right .
+    63  DOCTOR   your heart and lungs sound good , so that's great .
+    64  PATIENT  good to hear .
+    65  DOCTOR   all right .
+    66  DOCTOR   go ahead and lie down .
+    67  DOCTOR   uh , and let me know if anywhere i press hurts .
+    68  PATIENT  nope .
+    69  PATIENT  nowhere .
+    70  DOCTOR   all right .
+    71  DOCTOR   so , i'm gon na take a look at your ankles and feet .
+    72  DOCTOR   i'm just gon na look for some swelling .
+    73  PATIENT  all right .
+    74  DOCTOR   all right .
+    75  DOCTOR   it all looks good .
+    76  DOCTOR   go ahead and sit up .
+    77  DOCTOR   so , in terms of getting that pressure down , you're on three meds that are maxed out and your blood pressure is still not down .
+    78  DOCTOR   and , the question is what do we need to do to get your- to get it down .
+    79  DOCTOR   uh , your potassium one week ago was 4.0 .
+    80  DOCTOR   uh , has it been redone since in the last week ?
+    81  PATIENT  uh , no .
+    82  DOCTOR   okay .
+    83  DOCTOR   uh , four is good for your potassium level , some people have what is called resistant hypertension that is driven by something else in their body , uh , often it is a form , uh , hormonal response .
+    84  DOCTOR   if i were to take 10 people under the age of 50 who have high blood pressure who developed it at a young age , eight out of 10 would respond to reduced salt in their diet with a lower blood pressure .
+    85  DOCTOR   but , for the two out of 10 , there is something else driving it , uh , parathyroid levels or something called your adrenal glands overproduce , um , aldosterone , which we call hyperaldosterone .
+    86  PATIENT  okay .
+    87  PATIENT  so , is there something we can do about it ?
+    88  DOCTOR   um , in these cases , there's medicine called , uh , spironolactone , that is very effective at dropping the ald- aldosterone level , and your blood pressure , and i think we should give that a try .
+    89  PATIENT  all right .
+    90  PATIENT  i mean , i'm willing to give it a try .
+    91  DOCTOR   okay .
+    92  DOCTOR   so , let's discuss the piss- the possible risk of , uh , being on hydrochlorothiazide , which is the fluid med that you're now on .
+    93  DOCTOR   and , the spironolactone .
+    94  DOCTOR   one issue is that they can affect your electrolyte balance .
+    95  DOCTOR   um , they can also cause dehydration .
+    96  DOCTOR   so , when ... so , you got ta make sure that you hydrate .
+    97  DOCTOR   if you do not hydrate , and you get dehydrated , you will know it because you will get dizzy standing up .
+    98  DOCTOR   um , second thing is the spironolactone can raise your potassium too far , it's rare , but it can .
+    99  DOCTOR   uh , you're starting with your potassium at four , so that gives us some room .
+   100  PATIENT  all right .
+   101  PATIENT  i guess that makes me feel a little bit better .
+   102  DOCTOR   yeah .
+   103  DOCTOR   and then the third thing is that spironolactone combined with hydrocholorozide- chlorothiazide can cause your sodium levels to go down .
+   104  DOCTOR   now , this does not mean- mean that you need to be eating more salt , okay ?
+   105  DOCTOR   but , it does mean that you will need to do blood tests in two weeks to make sure that it's okay .
+   106  PATIENT  all right .
+   107  PATIENT  no , that i can do .
+   108  PATIENT  um , are there any other side effects i need to worry about ?
+   109  DOCTOR   uh , dizziness possibly , as well as , uh , one in 100 guys might develop tenderness in their chest , swollen breasts , or enlarged breasts .
+   110  DOCTOR   this is a rare side effect , um , called gynecomastia , and if it happens , you just cut the medication and you let me know , but it is very uncommon .
+   111  PATIENT  i'll definitely let you know if that happens .
+   112  DOCTOR   okay .
+   113  DOCTOR   uh , we'll keep working at it until your blood pressure gets better .
+   114  DOCTOR   um , it can be tricky when your blood pressure starts to go up at a young age though , it is important to get it under control because it can lead to your heart getting bigger or enlarged .
+   115  DOCTOR   um , same thing that happens when you lift weights and your muscles get bigger , uh , and if your heart pumps against high blood pressure , it can eventually lead to heart failure .
+   116  PATIENT  i understand .
+   117  DOCTOR   yeah , so getting that under control is really important to help prevent kidney failure , strokes , and- and things like that- that you're at high risk for with high blood pressure .
+   118  PATIENT  okay .
+   119  DOCTOR   um , the american heart association has a website called heart.org , it has a lot of really good information about blood pressure to teach- to teach you about it and how to control your diet with exercise .
+   120  DOCTOR   um , if you do your treadmill routinely for 30 minutes or so most days , that could be seven to 10 points off your blood pressure .
+   121  PATIENT  really ?
+   122  PATIENT  i did n't realize that .
+   123  DOCTOR   yeah , yeah .
+   124  DOCTOR   it's very important to be active , lower your salt , and increase your potassium .
+   125  DOCTOR   um , the goal is to keep your salt under 2000 milligrams a day , the actual recommendation is- is 1500 milligrams per day , but most people have a hard time with that .
+   126  DOCTOR   um , so just take a look at the website and the dash diet information .
+   127  DOCTOR   um , that will give you a lot of tips and information to help you start learning about this stuff .
+   128  PATIENT  okay .
+   129  PATIENT  i'll definitely check that out .
+   130  DOCTOR   all right .
+   131  DOCTOR   so , we'll try the spironolactone and schedule a followup in two weeks to check your blood pressure and electrolytes .
+   132  DOCTOR   uh , if the new med does n't work , the next up is going to be the resistant hypertension clinic .
+   133  PATIENT  all right .
+   134  DOCTOR   all right .
+   135  DOCTOR   so , there they will look into secondary causes of your hypertension .
+   136  DOCTOR   they have access to newer procedure based technologies that can lower your blood pressure without medication , uh , for example , there is something called a renal , uh , denervation , uh , where they go inside the artery that feeds your kidney with almost like a little coil and heat that artery up .
+   137  DOCTOR   when they do that , they can block the nerve endings that get into your kidneys and lower your blood pressure .
+   138  PATIENT  that's interesting .
+   139  DOCTOR   yeah .
+   140  DOCTOR   so , that procedure has been shown to lower blood pressure by 10 points .
+   141  DOCTOR   um , there are of course some risks , so not everyone is a candidate .
+   142  DOCTOR   uh , but we'll cross that road , uh , when we need to , and let's just- let's just see how you do with the addition of the medication .
+   143  PATIENT  sounds good to me .
+   144  DOCTOR   all right .
+   145  DOCTOR   so , we will see you in two weeks then .
+   146  PATIENT  sounds good .
+   147  PATIENT  thanks doc .
+   148  DOCTOR   yeah , you're welcome .
+   149  DOCTOR   let me know if you have any questions .
+   150  PATIENT  will do .
+   151  DOCTOR   all right .
+   152  DOCTOR   have a great day mr. roberts .
+   153  PATIENT  you too .
+   154  DOCTOR   mr. roberts presents with resistant hypertension .
+   155  DOCTOR   he's on three meds and maximum dose .
+   156  DOCTOR   i have added spironolactone to his regiment .
+   157  DOCTOR   we will need to monitor his potassium and sodium .
+   158  DOCTOR   he will have a metabolic panel and blood pressure check in two weeks .
+   159  DOCTOR   uh , next medication would be carvedilol , uh , which i try to avoid giving , it's potential for erectile dysfunction .
+   160  DOCTOR   i have talked to the patient about that , and the potential side effects of spironolactone , including the gynecomastia and electrolyte disturbances .
+   161  DOCTOR   if he is not controlled on spironolactone , the next step would be sending him to resistant hypertension clinic .

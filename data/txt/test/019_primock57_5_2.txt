@@ -1,0 +1,171 @@
+Conversation 19 of 100 in test (primock57_5_2)
+
+     1  DOCTOR   Good morning.
+     2  DOCTOR   I'm Doctor Smith from Babylon.
+     3  DOCTOR   Can you just confirm your name, date of birth, and the first line of your address please?
+     4  PATIENT  Hi.
+     5  PATIENT  My name is Susan.
+     6  PATIENT  Um, thirty, Redbridge Street, SW two two HZ.
+     7  DOCTOR   Hello.
+     8  DOCTOR   And your date of birth?
+     9  PATIENT  forty, oh two, nineteen seventy four.
+    10  DOCTOR   OK. Are you in a private place so you can have a consultation today?
+    11  PATIENT  Yes I am.
+    12  DOCTOR   OK. What can I do for you?
+    13  PATIENT  It hurts when I pee.
+    14  DOCTOR   OK, and how long has that been going on for?
+    15  PATIENT  It stays now.
+    16  DOCTOR   Pardon?
+    17  PATIENT  Uh, six days.
+    18  DOCTOR   Six days, OK. And just tell me a bit more about that.
+    19  DOCTOR   How did it start?
+    20  PATIENT  Um, I've got this thing when I pee, and it hurts when I go to the loo, and I've got this very unpleasant smell that comes out.
+    21  DOCTOR   OK. And, have you had any other symptoms along with that?
+    22  DOCTOR   Have you had any abdominal pain, or back, lower back pain at all?
+    23  PATIENT  I've got, pain in my tummy.
+    24  DOCTOR   Uh, whereabouts?
+    25  PATIENT  In my lower tummy.
+    26  DOCTOR   OK. Is it one-sided, or in the middle?
+    27  PATIENT  In the middle.
+    28  DOCTOR   And how bad would you say that is on a scale of one to ten?
+    29  DOCTOR   With ten being the worst pain.
+    30  PATIENT  Seven.
+    31  PATIENT  Seven.
+    32  DOCTOR   And is it, constant, or does it come and go?
+    33  PATIENT  Comes and goes.
+    34  DOCTOR   OK. And have you actually been able to pass water OK?
+    35  PATIENT  Yes, but I've had spotted, uh, blood in my urine.
+    36  PATIENT  Spots.
+    37  DOCTOR   OK. And is that just over the last, six days?
+    38  PATIENT  Yes.
+    39  DOCTOR   Right.
+    40  DOCTOR   And have you been able to eat and drink OK?
+    41  PATIENT  Yes.
+    42  DOCTOR   Um, and, have you had a temperature?
+    43  DOCTOR   Do you feel like you've been feverish, or had a temperature with this?
+    44  PATIENT  No, not at all.
+    45  DOCTOR   Um, and any, did you , you said you didn't have any lower back pain?
+    46  PATIENT  No, I've got.
+    47  PATIENT  Um, and no loin pain as well.
+    48  DOCTOR   OK. And, have you had these symptoms before?
+    49  PATIENT  No.
+    50  DOCTOR   Never.
+    51  PATIENT  No.
+    52  DOCTOR   And was there anything you were doing recently, which you think may have contributed to it?
+    53  DOCTOR   Have you , have you been doing lots of exercise, been dehydrated, um, been having regular sexual intercourse or anything?
+    54  PATIENT  No.
+    55  DOCTOR   No, OK. And, any, any other symptoms, any vaginal discharge or, anything like that?
+    56  PATIENT  No, just the blood spot, in my.
+    57  DOCTOR   No.
+    58  DOCTOR   Do you have regular periods?
+    59  PATIENT  Yes I do.
+    60  DOCTOR   OK.
+    61  DOCTOR   Um, and , in the past, have you had any medical problems at all?
+    62  PATIENT  No medical, no.
+    63  DOCTOR   Have you had any problems with your kidneys, or any urine infections?
+    64  PATIENT  I had IBS before.
+    65  DOCTOR   OK.
+    66  DOCTOR   And how's that been recently?
+    67  DOCTOR   Any change in your bowel habit?
+    68  DOCTOR   Any blood when you pass stool?
+    69  PATIENT  Yeah, I've had spotting in my urine.
+    70  DOCTOR   In your, OK. Um, any change in your bowel habit?
+    71  DOCTOR   Any weight loss or anything?
+    72  PATIENT  No.
+    73  PATIENT  No.
+    74  DOCTOR   Any other medical problems, or surgery in the past?
+    75  PATIENT  No.
+    76  DOCTOR   Do you take regular medications?
+    77  PATIENT  I've had Mebeverine, Mebeverine.
+    78  PATIENT  I've had Mebeverine.
+    79  DOCTOR   Pardon?
+    80  DOCTOR   No birth .
+    81  DOCTOR   Do you take that regularly?
+    82  PATIENT  Yes.
+    83  DOCTOR   OK. And it, do you take it three times a day?
+    84  PATIENT  Yes I do.
+    85  DOCTOR   Two hundred milligrams?
+    86  PATIENT  Yes.
+    87  DOCTOR   Any allergies?
+    88  DOCTOR   Any allergies?
+    89  PATIENT  Clindamycin.
+    90  DOCTOR   You're allergic to Clindamycin, OK.
+    91  DOCTOR   And anyone in your family had any medical problems?
+    92  PATIENT  No.
+    93  DOCTOR   That's fine.
+    94  DOCTOR   And whereabouts, do you live?
+    95  DOCTOR   Do you live with friends, family?
+    96  PATIENT  I live with friends.
+    97  DOCTOR   OK. And where do you work?
+    98  DOCTOR   What's your job?
+    99  PATIENT  I'm a support worker.
+   100  DOCTOR   OK. Do you drink alcohol at all?
+   101  PATIENT  Occasionally.
+   102  DOCTOR   So how much in a average week?
+   103  PATIENT  One glass of wine a week.
+   104  DOCTOR   OK. And do you smoke?
+   105  PATIENT  No.
+   106  DOCTOR   OK. Um, it sounds very much like you, might have an infection in your urine.
+   107  DOCTOR   Did you say, you haven't felt feverish?
+   108  PATIENT  No fever at all.
+   109  DOCTOR   Have you got a thermometer at home?
+   110  PATIENT  No.
+   111  DOCTOR   OK.
+   112  DOCTOR   It would be helpful if you could get a thermometer from the pharmacy and, do check your temperature, just to make sure that it isn't, going up and down.
+   113  PATIENT  OK.
+   114  DOCTOR   Um, normally we can treat this infection without having to test your urine.
+   115  DOCTOR   Uh, with, with a course of antibiotics.
+   116  PATIENT  OK.
+   117  DOCTOR   Um, how do you feel about that?
+   118  DOCTOR   Are you happy to take a course of antibiotics?
+   119  PATIENT  Yes I would be.
+   120  DOCTOR   It would just be for three days.
+   121  PATIENT  OK.
+   122  DOCTOR   Um.
+   123  PATIENT  , get my prescription.
+   124  DOCTOR   Yes, so I can send a prescription through to your requested pharmacy for that.
+   125  DOCTOR   If you take them, as soon as you can, get them, pick them up as soon as you can, and start taking them.
+   126  DOCTOR   The other thing which is important to do is to drink, lots of water.
+   127  DOCTOR   So, two and a half to three litres a day.
+   128  DOCTOR   Um, you can get some cranberry juice and take, drink that as well, that sometimes helps.
+   129  DOCTOR   And also some, sachets um, which you can get from the chemist, some sachets which just help change the acidity of your urine.
+   130  DOCTOR   So I, I can put the details of that on your notes.
+   131  PATIENT  Yeah.
+   132  PATIENT  OK then.
+   133  DOCTOR   Um, if you feel like your pain is getting worse or not settling, you get lower back pain, um, or you're getting a high temperature, or you have any problems actually passing urine.
+   134  DOCTOR   Then it's very important that we speak to you again.
+   135  PATIENT  OK.
+   136  DOCTOR   Um, the other thing is that if it becomes a, common, thing or a recurrent problem.
+   137  DOCTOR   Then we need to talk to you again about it.
+   138  PATIENT  So, do I have to call after I finish my course of antibiotics.
+   139  DOCTOR   No, not if you're better.
+   140  DOCTOR   If you're, if you feel like your symptoms get worse at any point, or they're not resolving with the treatment.
+   141  DOCTOR   Or you keep getting a similar, um, you keep getting a similar, problem, reccurently.
+   142  DOCTOR   Then it's important for us to talk, talk to you in more detail about that.
+   143  PATIENT  OK.
+   144  PATIENT  Yeah.
+   145  PATIENT  OK then.
+   146  DOCTOR   Um, have you got any other questions?
+   147  PATIENT  Uh, no.
+   148  PATIENT  Uh, where will be the pharmacy I'll be picking up, my medication from?
+   149  DOCTOR   Um, so have you already requested a pharmacy through Babylon?
+   150  PATIENT  Yes I did.
+   151  DOCTOR   Can I just check that with you?
+   152  PATIENT  Knightsbridge, Practice.
+   153  DOCTOR   OK, that's fine.
+   154  DOCTOR   So the antibiotics, that I'm gonna prescribe, um, will go through to that, pharmacy.
+   155  PATIENT  How soon?
+   156  DOCTOR   And then , you'll be able to pick them up from there.
+   157  PATIENT  How soon is that gonna be, at the practice?
+   158  PATIENT  In five minutes?
+   159  DOCTOR   Um, I would give it longer than that.
+   160  DOCTOR   Give it a, an hour or so.
+   161  PATIENT  All right then.
+   162  PATIENT  Thank you, I'll pick that at lunchtime.
+   163  DOCTOR   OK. All right then.
+   164  DOCTOR   Take care.
+   165  DOCTOR   Bye.
+   166  PATIENT  Thank you.
+   167  PATIENT  .
+   168  PATIENT  Bye.
+   169  DOCTOR   Sorry, I .

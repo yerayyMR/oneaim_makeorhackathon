@@ -1,0 +1,122 @@
+Conversation 65 of 100 in test (acibench_D2N170_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi joyce , how are you ?
+     2  PATIENT  i'm good .
+     3  PATIENT  how are you ?
+     4  DOCTOR   i'm doing well .
+     5  DOCTOR   so , i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you when we get started , okay ?
+     7  PATIENT  okay .
+     8  DOCTOR   all right .
+     9  DOCTOR   so , joyce is a 50 year old female with a past medical history significant for copd , congestive heart failure who presents for follow-up to an abnormal lab finding .
+    10  DOCTOR   so , joyce , i , i got the results of your lab , uh , your labs .
+    11  DOCTOR   your hemoglobin was low .
+    12  DOCTOR   uh , so , i asked them to schedule a follow-up appointment with me .
+    13  DOCTOR   so , how are you feeling ?
+    14  PATIENT  i've been feeling really tired lately .
+    15  PATIENT  over the past couple of months , i've noticed that my energy has really gone down .
+    16  PATIENT  i used to be really active , um , just trying to be as healthy as i can be , running, climbing .
+    17  PATIENT  um , i at least try to do an hour or two a day .
+    18  PATIENT  and over the past month , it's gone slowly downhill .
+    19  PATIENT  i've just been so tired and exhausted and i have n't been able to really keep up with the way i , i was g- was going with my exercise .
+    20  DOCTOR   okay .
+    21  DOCTOR   all right .
+    22  DOCTOR   um , now , have you had ... have you noticed any blood in your stools at all ?
+    23  PATIENT  uh , no , not really .
+    24  PATIENT  not , not at this time .
+    25  DOCTOR   okay .
+    26  DOCTOR   and are your stools , like , dark or charry or black looking ?
+    27  PATIENT  no .
+    28  PATIENT  not that i've noticed .
+    29  DOCTOR   okay .
+    30  DOCTOR   and are you spotting a lot with your periods ?
+    31  PATIENT  no , i'm not .
+    32  DOCTOR   okay .
+    33  DOCTOR   all right .
+    34  DOCTOR   um , and do you have any other ... i know that you are endorsing this fatigue and you feel kind of dizzy and that type of thing .
+    35  DOCTOR   do you have any other symptoms like chest pain , shortness of breath , fever , chills , body aches , anything ?
+    36  PATIENT  no , nothing like that .
+    37  DOCTOR   okay .
+    38  DOCTOR   any weight loss ?
+    39  PATIENT  um , i've noticed a little bit , but that's because i think i've been doing really well with my exercise .
+    40  PATIENT  um , but nothing too significant .
+    41  DOCTOR   okay .
+    42  DOCTOR   all right .
+    43  DOCTOR   well , let me ask you a little bit about how's the , the copd doing .
+    44  DOCTOR   i , i know that , you know , you've stopped smoking several years ago , but , you know , you still have that em- those emphysema changes on your chest x-ray .
+    45  DOCTOR   so , how are you doing with that ?
+    46  DOCTOR   how's your breathing ?
+    47  PATIENT  it's been okay .
+    48  PATIENT  um , i have n't been smoking .
+    49  PATIENT  i ... after i quit , i quit cold turkey and i have n't gone back since .
+    50  PATIENT  so , that's been doing well .
+    51  PATIENT  i think , uh , during the changes of season , it gets a little bit harder for me to breathe , but i think that's just because of my allergies .
+    52  DOCTOR   okay .
+    53  DOCTOR   all right .
+    54  DOCTOR   and then from a congestive heart failure standpoint , are you watching your diet , you're watching your salt intake ?
+    55  PATIENT  yeah .
+    56  PATIENT  i've been doing really well with that .
+    57  PATIENT  i've been staying away from the french fries , and all the other salty foods that i love to eat , uh , and everything looks great .
+    58  DOCTOR   um , so , french fries are one of my favorite foods , that and fried chicken , so-
+    59  DOCTOR   i give you a lot of credit for staying away from french fries .
+    60  PATIENT  thank you .
+    61  DOCTOR   um , okay .
+    62  DOCTOR   so , you ... so , no swelling in your legs or any- anything like that .
+    63  PATIENT  no , not that i've noticed .
+    64  DOCTOR   okay .
+    65  DOCTOR   and you feel like you have a good support system ?
+    66  PATIENT  yeah .
+    67  PATIENT  my boyfriend is , is great and i have , um , my brother right down the road .
+    68  DOCTOR   okay .
+    69  DOCTOR   all right .
+    70  DOCTOR   good .
+    71  DOCTOR   i'm glad to hear that .
+    72  DOCTOR   uh , so , let's go ahead .
+    73  DOCTOR   i wan na just do a quick physical exam , okay ?
+    74  PATIENT  okay .
+    75  DOCTOR   hey , dragon , show me the vital signs .
+    76  DOCTOR   all right .
+    77  DOCTOR   well , your vital signs here in the office look good , so , i'm , i'm really happy to see that with the abnormal hemoglobin that we saw .
+    78  DOCTOR   um , i'm gon na just listen to your heart and lungs and press on your belly a little bit and i'll let you know if i find anything , okay ?
+    79  PATIENT  okay .
+    80  DOCTOR   all right .
+    81  DOCTOR   okay .
+    82  DOCTOR   all right .
+    83  DOCTOR   so , on physical exam , you know , i , i do n't appreciate anything cervical lymphadenopathy .
+    84  DOCTOR   your heart sounds really good , but i do hear a , a slight two out of six systolic heart , uh , murmur , um , systolic ejection murmur on your heart exam .
+    85  DOCTOR   your lungs sound clear .
+    86  DOCTOR   your abdomen ... you know , you did have a little tenderness to palpation in your right lower quadrant on your abdominal exam , uh , but i do n't appreciate any lower extremity edema .
+    87  DOCTOR   so , all that means it that we , you know , we hear that heart murmur , which we heard in the past , um , and your belly had some tenderness , so we'll have to talk about that a little bit , uh , going forward , okay ?
+    88  PATIENT  okay .
+    89  DOCTOR   let's look at some of your results , okay ?
+    90  PATIENT  mm-hmm .
+    91  DOCTOR   hey , dragon , show me the hemoglobin .
+    92  DOCTOR   so , here , looking at this , you know , your hemoglobin level is 8.2. somebody like you should have a hemoglobin o- of about 13 , 14 , okay ?
+    93  PATIENT  okay .
+    94  DOCTOR   so , we need to investigate why it's low .
+    95  DOCTOR   hey , dragon , show me the anemia labs .
+    96  DOCTOR   okay .
+    97  DOCTOR   so , looking here at your labs , uh , everything looks good from , from this standpoint .
+    98  DOCTOR   i think some of your anemia labs are still pending at this time that's part of the workup .
+    99  PATIENT  mm-hmm .
+   100  DOCTOR   so , let's go over a little bit about the assessment and plan for you .
+   101  DOCTOR   so , you know , your main problem , this abnormal lab , this low hemoglobin that we found , so , you're anemic and we nee- ... you know , i'm waiting for those anemia labs to come back to find out exactly , you know , what type of anemia you have .
+   102  DOCTOR   i'd like to go ahead and schedule you for an endoscopy a- and a colonoscopy just to make sure that you're not bleeding from your , inside your belly , okay ?
+   103  DOCTOR   um , and i'm ... i'll be in touch when those labs come back to see what further workup we need to do , okay ?
+   104  PATIENT  mm-hmm .
+   105  DOCTOR   for your next problem , the copd , i think you're doing great .
+   106  DOCTOR   you know , i , i do n't think that you , uh , need any further referrals at this time for that .
+   107  DOCTOR   i would just continue staying away from smoking .
+   108  DOCTOR   it does n't sound to be like you need any inhalers at this time .
+   109  DOCTOR   uh , for your third problem , your congestive heart failure , you know , i wan na continue you on the toprol , continue you on the lisinopril and we'll continue you on your current diuretic dosing of 20 , lasix 20 milligrams a day .
+   110  DOCTOR   i'm gon na go ahead and order that referral to g- to gastroenterology .
+   111  DOCTOR   they're the ones who will do the endoscopy and the colonoscopy , okay ?
+   112  PATIENT  okay .
+   113  DOCTOR   hey , dragon , order the referral to gastroenterology .
+   114  DOCTOR   so , i'll be in touch .
+   115  DOCTOR   i'm gon na stay in close contact with you over the next week or so and , uh , we'll get this all sorted out , okay ?
+   116  PATIENT  okay .
+   117  DOCTOR   all right .
+   118  DOCTOR   take care , joyce .
+   119  PATIENT  thank you .
+   120  DOCTOR   hey , dragon , finalize the note .

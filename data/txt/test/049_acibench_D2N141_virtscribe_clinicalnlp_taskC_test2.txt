@@ -1,0 +1,120 @@
+Conversation 49 of 100 in test (acibench_D2N141_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   okay , so our next patient is christopher watson .
+     2  DOCTOR   date of birth 04/12/1934 .
+     3  DOCTOR   mr .
+     4  DOCTOR   watson is- is an 86-year-old male who returns in follow-up for adult hydrocephalus .
+     5  DOCTOR   this is his first visit since undergoing sh- shunt surgery , excuse me , on august 1st , 2020 .
+     6  DOCTOR   i have followed mr .
+     7  DOCTOR   watson since may of 2020 when he first presented with eight to ten years of progressive gait impairment , cognitive impairment , and decreased bladder control .
+     8  DOCTOR   we established a diagnosis of adult hydrocephalus with a spino catheter protocol in june 2020 , and he underwent shunt surgery on august 1st , 2020 .
+     9  DOCTOR   a medtronic strata programmable shunt in the ventricular peritoneal configuration was programmed at a level 2.0 was placed .
+    10  DOCTOR   good morning , mr .
+    11  DOCTOR   watson , who is the nice lady you have with you today ?
+    12  PATIENT  hi , doc .
+    13  PATIENT  this is my daughter , theresa .
+    14  PATIENT  she is the one who helps me keep things straight .
+    15  DOCTOR   mr .
+    16  DOCTOR   watson , have you been sick or been hosp -- hospitalized since your shu- shunt surgery three months ago .
+    17  PATIENT  uh , not that i recall .
+    18  PATIENT  no , he has n't .
+    19  PATIENT  he has been doing much better .
+    20  DOCTOR   good , i'm glad to hear that .
+    21  DOCTOR   before surgery , you were having some progressive problems that affected your walking , thinking , and bladder control .
+    22  DOCTOR   are these symptoms better , worse , or unchanged ?
+    23  PATIENT  his walking has improved .
+    24  PATIENT  he's now able to walk to the dining room just fine .
+    25  PATIENT  but he could not do that before surgery .
+    26  PATIENT  he still has times where i have to help him .
+    27  DOCTOR   that's impressive , mr .
+    28  DOCTOR   watson .
+    29  PATIENT  yeah , i guess .
+    30  PATIENT  now his bladder control did improve some after surgery , but now seems to have leveled out .
+    31  PATIENT  so he is wearing diapers .
+    32  DOCTOR   no issues with sores from wearing the diaper ?
+    33  DOCTOR   and any decreased or painful urination ?
+    34  PATIENT  no , not at all .
+    35  DOCTOR   and how about cognition ?
+    36  PATIENT  i think i'm better .
+    37  PATIENT  i do n't feel lost when talking to someone anymore .
+    38  PATIENT  dad and i both think my sister , hannah , summarized it best .
+    39  PATIENT  she said " i feel like i can have a normal conversation with him again , "
+    40  DOCTOR   that's so wonderful !
+    41  DOCTOR   now have you had any headaches or pain where the shunt is ?
+    42  PATIENT  no .
+    43  PATIENT  has n't bothered me one bit .
+    44  DOCTOR   okay .
+    45  DOCTOR   and any pain in your belly at all ?
+    46  PATIENT  ca n't say that i have .
+    47  DOCTOR   okay , sounds like you have been improving .
+    48  DOCTOR   alrighty , mr .
+    49  DOCTOR   watson , i'm going to step out of the room while my resident comes in to do a few tests for me .
+    50  DOCTOR   is that all right ?
+    51  PATIENT  sounds good .
+    52  DOCTOR   okay , i'm going to go out and review the ct scan you had last month , and then we'll chat about it when i come in .
+    53  DOCTOR   all righty , mr .
+    54  DOCTOR   watson , so you definitely have made some improvements since the shunt surgery .
+    55  DOCTOR   now on ct scan though i do believe i see a tiny bit of blood fluid collection in the right parietal region .
+    56  DOCTOR   now , i do n't believe that that's causing any symptoms , and i , it actually was n't documented by the radiologist when he read the ct scan .
+    57  PATIENT  so what does that mean ?
+    58  DOCTOR   just that i would like to leave the shunt set for another two to three months before we go in changing it .
+    59  DOCTOR   like i said , if you're not having any headaches or pain and you have improved so that's all good for me .
+    60  DOCTOR   so really there's , there's nothing to worry about .
+    61  PATIENT  all right so i'll come back in three months ?
+    62  DOCTOR   yep , that's right .
+    63  PATIENT  i do have a question for you though .
+    64  DOCTOR   yeah , of course .
+    65  PATIENT  do you think i will be able to drive again ?
+    66  DOCTOR   ah man , mr .
+    67  DOCTOR   watson , i knew you were gon na ask me that one .
+    68  DOCTOR   i think at this point it's unlikely that your movement speed will improve to the level that would be needed for you to pass the driver safety evaluation .
+    69  DOCTOR   now , i will say that i do occasionally have patients who surprise me by improving over a nine to 12 month range .
+    70  DOCTOR   and that , that definitely could be you .
+    71  DOCTOR   you could definitely pass it at that point .
+    72  DOCTOR   so if you improve and we can continue to talk about that then , ya know , i think it could be possible , um , and i'd be happy to recommend it .
+    73  DOCTOR   now , you could definitely also enroll in a driver safety program without my recommendation .
+    74  DOCTOR   so you could kind of do that preemptively , and then we could continue to watch for your improvement as we go .
+    75  PATIENT  okay .
+    76  PATIENT  i kinda figured that anyway but i just thought i'd ask .
+    77  PATIENT  i do n't like to burden anyone when i just need to run to the store but i also know that i need to be safe .
+    78  DOCTOR   yeah , your safety is our number one priority and , ya know , i'm sure your daughters do n't mind as much , right , they want to keep you here and have you safe .
+    79  DOCTOR   but , i overall am very pleased with how much you have improved .
+    80  DOCTOR   and so , i'm sure when we talk again in three months , we'll continue to be on that upward trajectory or improvement .
+    81  PATIENT  i sure hope so , doc .
+    82  PATIENT  we really appreciate all that you've done .
+    83  PATIENT  do we make the appointment out front ?
+    84  DOCTOR   yeah , that would be great .
+    85  DOCTOR   the girls up front will take care of you and get you settled for three months from now , and you both take care , all right ?
+    86  PATIENT  thanks
+    87  PATIENT  thank you .
+    88  DOCTOR   all righty , so ros is constitutional significant for impaired ability to carry out daily functions .
+    89  DOCTOR   negative for fever or unintentional weight loss .
+    90  DOCTOR   gu is significant for urinary incontinence and wearing a diaper .
+    91  DOCTOR   negative for genital sores , decreased or painful output .
+    92  DOCTOR   neurological significant for continued walking impairment and cognitive impairment .
+    93  DOCTOR   negative for headaches , recent falls , or hallucinations .
+    94  DOCTOR   psychiatric is negative for depression , excessive worrying , or mood swings .
+    95  DOCTOR   let's go ahead and use the short pe .
+    96  DOCTOR   vitals , let's see , blood pressure is 124/80 , heart rate 64 , respirations 18 , weight 174 pounds , and pain zero out of 10 .
+    97  DOCTOR   mr .
+    98  DOCTOR   watson is a pleasant and cooperative man who's able to converse easily through , um , though his daughter does add some details .
+    99  DOCTOR   the shunt sight was clean , dry , and intact with a confirmed setting of two .
+   100  DOCTOR   um he was tested um for recent and remote memory , attention span , and concentration in fund of knowledge .
+   101  DOCTOR   he scored a 26 out of 30 on the mmse when tested with spelling and 25 out of 30 when tested with calculations .
+   102  DOCTOR   of note , he was able to get two of the three memory words with cuing , and the third with multiple choice .
+   103  DOCTOR   this was a slight improvement over his initial score of 23 out of 30 with calculations and 24 out of 30 with spelling .
+   104  DOCTOR   and at the time he was unable um in the previous test , excuse me , he was unable to remember any memory words with cuing without and only one with multiple choice .
+   105  DOCTOR   gait testing using the tinetti assessment tool .
+   106  DOCTOR   he was tested without an assistive device and received a gait score of six to eight out of 12 and a balance score of 12 out of 16 for a total score of 18 to 20 out of 28 .
+   107  DOCTOR   this is slightly improved from his initial score of 15 to 17 out of 28 .
+   108  DOCTOR   cranial nerves , pupils are equal .
+   109  DOCTOR   eoms are intact .
+   110  DOCTOR   face symmetric .
+   111  DOCTOR   no disarchria .
+   112  DOCTOR   motor normal for bulk and strength .
+   113  DOCTOR   coordination slow from no- finger to nose .
+   114  DOCTOR   of note , the ct scan from the head of 10/15/2020 shows a frontal horn span at the level of foramen of monro of 4.6 centimeters with a third ventricular contour that is flat with a span of 10 millimeters .
+   115  DOCTOR   by my reading there is a tiny amount of blood in the right front region with a tiny subdermal collection .
+   116  DOCTOR   this was not noticed or noted by the radiologist who stated any extra axial fluid collections .
+   117  DOCTOR   there is also substantial small vessel ischemic change .
+   118  DOCTOR   diagnosis adult hydrocephalus , gait impairment , urinary incontinence and urgency , and cognitive impairment .

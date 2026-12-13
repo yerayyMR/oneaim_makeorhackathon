@@ -1,0 +1,53 @@
+Conversation 75 of 100 in test (acibench_D2N051_aci_train)
+
+     1  DOCTOR   hi jeremy how are you
+     2  PATIENT  i'm really good thank you how are you
+     3  DOCTOR   i'm okay the the medical assistant told me that you had this ulcer on your foot that's been there for a couple of weeks
+     4  PATIENT  yes
+     5  DOCTOR   going away
+     6  PATIENT  yeah it's been there gosh it's like six or so weeks right now and it's and it's on my right foot and it's just yeah it's just not going away i'm not sure if it maybe even gotten a little worse from when i first noticed it
+     7  DOCTOR   okay and how long did you say it's going on for
+     8  PATIENT  probably about
+     9  DOCTOR   six eight weeks maybe
+    10  PATIENT  okay and do you have any pain in your foot no no no pain at all okay now i know that you're a diabetic and you are on some insulin have your sugars been running okay yeah they have been running
+    11  DOCTOR   okay
+    12  PATIENT  you know on the most part they seem to be running a little higher than normal
+    13  DOCTOR   your sugars are running higher than normal okay do you recall what your last hemoglobin a1c was was it above nine
+    14  PATIENT  yes it it it definitely was higher than nine
+    15  DOCTOR   okay alright now what do you think caused this ulcer were you wearing some tight fitting shoes or did you have some trauma to your foot or
+    16  PATIENT  yeah i was you know i think initially i'm you know i was out in the backyard you know kind of you know doing some work and you know i know i you know i could've stepped on a nail or you know there was some other work but you know i'm always outside so i do n't know if that kind of led to anything or caused anything
+    17  DOCTOR   okay alright and have you had any fever or chills
+    18  PATIENT  no no no fever or chills you know i kinda you know get headaches pretty often i do n't know if that you know i do n't know if that's a stress or but you know always have like the tension headaches in the front
+    19  DOCTOR   okay and do you have do you have neuropathy where you get like numbing and tingling in your feet
+    20  PATIENT  occasionally yeah occasionally especially when it's like colder outside
+    21  DOCTOR   mm-hmm kinda feels like it takes a little longer to
+    22  PATIENT  warm up but yeah i kinda have some sensation in in all my extremities
+    23  DOCTOR   okay alright and then are you are you a smoker or did you smoke
+    24  PATIENT  i did back you know kind of years ago i did but yeah i have n't smoked anything in in good number of years
+    25  DOCTOR   okay alright when did you stop smoking
+    26  PATIENT  couple years ago maybe four or so years ago
+    27  DOCTOR   okay alright and how many packs a day would you smoke
+    28  PATIENT  gosh back then yeah was at least two
+    29  DOCTOR   okay alright how many years did you smoke for like twenty
+    30  PATIENT  yeah at least twenty yeah twenty plus years
+    31  DOCTOR   okay alright now any other symptoms do you have any problems when you walk down the street do you get any pain in your calves at all when you walk
+    32  PATIENT  no no no no pain you know just kind of you know it's just i know that it's there
+    33  DOCTOR   okay and you said you're active you're out in the yard and things like that do you go on long walks at all or no
+    34  PATIENT  no no you know it's you know i just kinda feel like i've been just trying to take it easy lately
+    35  DOCTOR   mm-hmm
+    36  PATIENT  but yeah most most of the stuff i've been doing is just kind of hanging around the house
+    37  DOCTOR   okay alright so we talked a little bit about your diabetes let's talk about your heart disease now your heart disease you had a heart attack in twenty eighteen we put a stent into your right coronary artery you're still taking your medications for that you're still on your aspirin
+    38  PATIENT  i am yes yeah i do the baby aspirin every day
+    39  DOCTOR   okay alright and any chest pain or shortness of breath or anything like that no no yeah no nothing more than yeah i would n't attribute anything
+    40  PATIENT  okay and do you have a podiatrist for your yearly foot exams
+    41  DOCTOR   no i i i do n't okay alright alright well let's go ahead i wan na just do a quick physical exam i'm just gon na be calling out some of my exam findings so your vital signs here in the office you do n't have any fever so that's good your blood pressure is great it's like one twenty seven over eighty and your heart rate is nice and slow in the sixties on your neck exam i do n't appreciate any jugular venous distention or any carotid bruits on your lung exam your lungs are clear to auscultation bilaterally on your heart exam you do have a two out of six systolic ejection murmur heard at the left base and on your lower extremity exam i do n't appreciate any palpable dorsalis pedis or posterior tibial pulses there is a two by three centimeter ulcerated lesion on the right lateral foot near the fifth metacarpal metatarsophalangeal joint there is no associated cellulitis does it hurt when i press here
+    42  PATIENT  no
+    43  DOCTOR   there is no pain to palpation of the right foot there is associated granulation tissue and some slight purulent discharge from the wound okay so what does all that mean that just means that you have this ulcer that's you know fairly sizable with i think we need to do some good wound care on it let's talk a little bit about my assessment and plan so you know i you have a nonhealing ulcer of your right foot so we need to do some studies on you to see if you have an adequate blood supply to heal this foot wound and since you since you probably do n't because of your diabetes you're here in a vascular surgeon's office we may have to go ahead and talk about being able to open up some of your arteries to improve the blood supply to your foot so that might mean getting a stent to one of your arteries in your legs to open up the blood supply it might mean mean that we might have to do some bypass surgery to to improve the blood supply to your foot in order to heal that that wound i do think that you'll be able to heal it i do n't think that we need to do anything drastic i want you to continue with your aspirin because that will help
+    44  PATIENT  any questions
+    45  DOCTOR   yeah i mean is this do we have to do any more tests or anything what are you we're gon na do an arterial ultrasound i'm going to go ahead and order an arterial ultrasound of your lower extremities to see what the blood supply is like and then i'm gon na go ahead and order a podiatry consult because i want them to see this wound and improve the wound care that you're doing and then for your next problem your diabetes i wan na go ahead and talk to your primary care physician we need to get your diabetes better controlled because that impacts your wound healing as well okay
+    46  PATIENT  sure
+    47  DOCTOR   sure understood alright and for your last issue your coronary artery disease continue with your statin and i will talk to your cardiologist in case you need a procedure to see if you're cleared from a medical standpoint okay
+    48  PATIENT  okay perfect
+    49  DOCTOR   alright
+    50  PATIENT  perfect thank you so much
+    51  DOCTOR   okay bye

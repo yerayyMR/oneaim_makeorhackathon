@@ -1,0 +1,208 @@
+Conversation 31 of 100 in test (acibench_D2N138_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   next patient is emily hernandez .
+     2  DOCTOR   date of birth , march 26 2001 .
+     3  DOCTOR   this is a 20 year old female being seen today for our yearly follow-up for asthma , allergic rhinitis and food allergy .
+     4  DOCTOR   due to insurance changes since our last office appointment in april 2020 , she was switched from symbicort to wixela .
+     5  DOCTOR   she also uses zyrtec in the spring , summer and fall for her seasonal allergy symptoms , which tend to work well .
+     6  DOCTOR   she also has known peanut allergy , she does tolerate almonds and cashews .
+     7  DOCTOR   please put in the asthma section at the very bottom that the act score is 21 .
+     8  DOCTOR   please put under interval history , written consent is obtained today to use dax for documentation .
+     9  DOCTOR   hi emily , how are you ?
+    10  PATIENT  i'm pretty good , how are you ?
+    11  DOCTOR   i'm good , thank you .
+    12  DOCTOR   so gosh , we last talked a little bit over a year ago and it was just a telemedicine visit , but it seems like you've been doing pretty good .
+    13  DOCTOR   i know there was an insurance change .
+    14  DOCTOR   i think you had switched over to wixela , is that right ?
+    15  PATIENT  yep , that's right , and it's what i'm currently using .
+    16  DOCTOR   okay , and that's the 250/50 dose , correct ?
+    17  PATIENT  yes , correct .
+    18  DOCTOR   perfect .
+    19  DOCTOR   so how does that compare ?
+    20  PATIENT  i mean , it's working well .
+    21  PATIENT  i really have n't had any issues with it and i take it once in the morning and once at night .
+    22  DOCTOR   and that's one puff twice a day ?
+    23  PATIENT  mm-hmm .
+    24  DOCTOR   okay .
+    25  DOCTOR   and have you been having to use your albuterol inhaler at all ?
+    26  PATIENT  rarely , and if i do it's really just before a workout or something out that , if i know i'm really going to be pushing it .
+    27  DOCTOR   so it sounds like it's around strenuous activity .
+    28  PATIENT  yes .
+    29  DOCTOR   okay .
+    30  DOCTOR   so you can do things like go on a walk or going to the grocery store no problem , and just use it for more exertional stuff ?
+    31  PATIENT  yes .
+    32  PATIENT  like , if i'm gon na go for a run or something like that i'll really just take it before as a preventative .
+    33  DOCTOR   okay .
+    34  PATIENT  and i've been trying to use my daily if i can a little less because i'm trying to go into the military soon .
+    35  DOCTOR   no kidding , that's great .
+    36  PATIENT  yeah , so i have to be able to operate basically at a certain fitness level without an inhaler .
+    37  DOCTOR   really ?
+    38  PATIENT  yeah , and if i can prove that i'm capable of these activities without an inhaler it makes it easier .
+    39  DOCTOR   and so by inhaler do they mean both your daily and rescue inhalers ?
+    40  PATIENT  mm-hmm .
+    41  PATIENT  so it's like they'll have a fitness test and basically they'll tell me not to take my inhaler that day before the test , and then they'll see how the asthma affects me .
+    42  PATIENT  and they're looking to see if it's serious enough to hold me back from joining or whatever .
+    43  PATIENT  so i have been taking it less and less .
+    44  PATIENT  and really some days i feel like i do n't need it .
+    45  DOCTOR   and that is the wixela that you're not taking .
+    46  DOCTOR   so on average per week , how many days of the week do you use one puff in the morning and one puff at night ?
+    47  PATIENT  probably about three or four .
+    48  DOCTOR   okay , three to four days per week and the other days it's once a day ?
+    49  PATIENT  yes , that's correct .
+    50  DOCTOR   okay .
+    51  PATIENT  and it's either in the morning or at night that i'm taking it .
+    52  DOCTOR   okay , and do you think that's working okay ?
+    53  PATIENT  i do .
+    54  DOCTOR   great .
+    55  DOCTOR   and any urgent care or er visits at all for breathing over the past year ?
+    56  PATIENT  nope .
+    57  DOCTOR   okay , so i'm going to assume no one has put you on prednisone for breathing issues then .
+    58  PATIENT  nope .
+    59  DOCTOR   okay .
+    60  DOCTOR   and now , military wise , what's the time frame of when you'll be completing some of these exertional tests ?
+    61  DOCTOR   like , what are your next steps ?
+    62  PATIENT  so , hopefully i'm going to be enlisted early spring of 2022 .
+    63  PATIENT  so that gives me about six to seven months to get to a point where i'm able to exert my body where i do n't really need the inhaler .
+    64  PATIENT  or at least show them that i have it under control .
+    65  DOCTOR   now when you were in the other room you completed a breathing test , correct ?
+    66  PATIENT  correct .
+    67  DOCTOR   okay , great .
+    68  DOCTOR   so now let me ask you about the allergies , 'cause i know typically you'll use the zyrtec in the spring , summer and fall , correct ?
+    69  PATIENT  yeah , i do n't really ... um , or i'm sorry , i use it more during the spring and fall .
+    70  PATIENT  i do n't really have to use it too much in the summer .
+    71  DOCTOR   do you use it more just as needed in the summer ?
+    72  PATIENT  yeah , that's right .
+    73  DOCTOR   okay .
+    74  DOCTOR   and have you been taking the zyrtec every day recently since you're right in the mix of spring ?
+    75  PATIENT  not every day , but i do take it on days i know i'm going to be outside a lot .
+    76  PATIENT  um , i do tend to work outside about three days a week so i'll definitely take it on those days .
+    77  DOCTOR   and does it seem to work pretty well still ?
+    78  DOCTOR   are you happy with it ?
+    79  PATIENT  yeah , it does , it works great .
+    80  DOCTOR   wonderful , good to hear .
+    81  DOCTOR   and then i'm assuming you're staying away from the peanuts .
+    82  DOCTOR   uh , last year you had told me it worked with ... uh , you worked with enterprise rent-a-car and one of the cars had a lot of peanuts in it that you were cleaning out and that gave you hives , uh , when you had touched it , is that correct ?
+    83  PATIENT  yep , that's correct .
+    84  DOCTOR   okay .
+    85  DOCTOR   and has there been anything like that since that experience ?
+    86  PATIENT  no , i do n't think so .
+    87  PATIENT  i definitely became more cautious after that , so i usually wear , uh , wear long sleeves and change my gloves every time now .
+    88  PATIENT  so i have n't had a reaction , but i imagine that i probably came into contact with cars that had peanuts in them , but they just d- did n't touch my skin .
+    89  DOCTOR   super .
+    90  DOCTOR   and it sounds like you're really smart about it .
+    91  PATIENT  yeah , and the airplanes , they have peanuts .
+    92  PATIENT  they give everyone too , so .
+    93  DOCTOR   okay .
+    94  DOCTOR   and you have an epipen that k- that you keep with you , correct ?
+    95  PATIENT  yes .
+    96  DOCTOR   okay .
+    97  DOCTOR   and i'm assuming you're going to need refills , um , i can call you in a new set for the year .
+    98  DOCTOR   typically of course , they expire within a year .
+    99  PATIENT  yeah , okay .
+   100  DOCTOR   and i remember , um , sometime previously you've had some testing for tree nuts , but you do have almonds and cashews , correct ?
+   101  DOCTOR   and- and you do okay with them , or do you avoid all tree nuts ?
+   102  PATIENT  i do tend to avoid all of them but i recall eating some almonds at one point , uh , really soon after we discussed i might not be allergic to tree nuts anymore .
+   103  DOCTOR   okay .
+   104  PATIENT  and i remember having them and nothing happened , but i usually just tend to stay away from them , um , really if i can help it .
+   105  DOCTOR   okay .
+   106  DOCTOR   so sometimes when people have a peanut allergy , the nuts in general just are n't very important to them , so it is very common to avoid both .
+   107  DOCTOR   um , so let's do this .
+   108  DOCTOR   i'll have helen come in and i would love to complete a breathing test on you .
+   109  DOCTOR   if your breathing numbers are looking great we can work on getting you , uh , something lower than wixela .
+   110  DOCTOR   if you look at all of our asthma regimens it is a stepwise process , and wixela is a combination of two medications in one .
+   111  DOCTOR   and , well maybe you do n't need both of'em .
+   112  DOCTOR   uh , maybe you just need one of'em .
+   113  DOCTOR   so we can work our way backwards .
+   114  PATIENT  okay .
+   115  DOCTOR   and so the breathing test will help give us some- some more guidance , we will look at the results in just a moment .
+   116  PATIENT  all right , and so this past year i did get into the bad habit of vaping and smoking , but i have been trying to cut that out .
+   117  PATIENT  so i should be good , and , um , now i only do just a little bit and i am trying to quit .
+   118  PATIENT  so i am sure that might have an effect .
+   119  DOCTOR   it can .
+   120  DOCTOR   um , so what we can do today is compare your results with prior results , probably before you started smoking or using the vape .
+   121  PATIENT  okay .
+   122  DOCTOR   yeah .
+   123  DOCTOR   and we'll see where you stand at that point .
+   124  PATIENT  all right , that sounds good .
+   125  DOCTOR   well let me go ahead and listen , so hop on up here for me .
+   126  PATIENT  okay .
+   127  DOCTOR   all right so your ears look good , a little bit of wax on both sides .
+   128  DOCTOR   can i see inside your mouth ?
+   129  DOCTOR   big ahh .
+   130  PATIENT  ahh .
+   131  DOCTOR   good .
+   132  DOCTOR   okay let me take a peek in your nose .
+   133  DOCTOR   all right , good .
+   134  DOCTOR   you can put your mask back on .
+   135  PATIENT  okay .
+   136  DOCTOR   and go ahead take a big breath in and out .
+   137  DOCTOR   good , your lungs sound terrific .
+   138  DOCTOR   i'll listen to your heart , breathe quietly .
+   139  DOCTOR   okay very good .
+   140  PATIENT  awesome .
+   141  DOCTOR   so your breathing test is about the same as it was a couple years ago , and actually looks a little bit better .
+   142  DOCTOR   you may not remember but when we last completed the test in 2019 , uh , do you recall if you were feeling lousy at the time ?
+   143  PATIENT  i think it was the smoke .
+   144  PATIENT  there were so many fires at that point and i remember coming in and looking out the window and all you saw was the orange and the smoke .
+   145  DOCTOR   yes , you're absolutely right , that was a bad year .
+   146  DOCTOR   that was my first fall here and i was really alarmed .
+   147  DOCTOR   well that explains why at that time your numbers were a little bit lower and today they look better .
+   148  DOCTOR   here's what i think , so you'll have kaiser currently , correct ?
+   149  PATIENT  correct .
+   150  DOCTOR   okay .
+   151  DOCTOR   most insurances do limit what we can use .
+   152  PATIENT  yeah i do know that .
+   153  DOCTOR   okay so option one would be to continue using wixela like you're using it now .
+   154  DOCTOR   we would classify it as off-label and you can use it once a day instead of twice a day , which is fine .
+   155  DOCTOR   some people do that because they just need it once a day , so that's an option .
+   156  DOCTOR   option two would be to actually back up to an inhaler that just has one med .
+   157  PATIENT  mm-hmm
+   158  DOCTOR   so the one that kaiser covers is alvesco .
+   159  DOCTOR   the thing about alvesco , though , is that it would be two puffs in the morning and two puffs at night .
+   160  DOCTOR   so it's a bit more work .
+   161  DOCTOR   um , it's not breath activated but we could step down the lowest dose to see how you do .
+   162  DOCTOR   some of the newer guidelines for asthma that were published this year is recommending trying to treat people with inhalers like wixela or alvesco only when you're ill , or say during smoke season .
+   163  DOCTOR   so minimizing their use to those periods of time versus all year .
+   164  DOCTOR   unless you found out that you're getting
+   165  DOCTOR   sick having issues every month , then that would indicate would pull back too much .
+   166  PATIENT  okay .
+   167  DOCTOR   that we had too much , yeah .
+   168  PATIENT  okay .
+   169  DOCTOR   um , so we could step back and possibly get you to the point where you just use those inhalers , uh , when you're ill or it's smoke season , but at the first step to do any of that would be to try to drop down to just alvesco .
+   170  PATIENT  okay , that actually sounds really good .
+   171  DOCTOR   okay great .
+   172  DOCTOR   so i will call that in for you , it will be the lower dose , 80 mcg , and you'll have to do two puffs twice a day .
+   173  PATIENT  all right
+   174  DOCTOR   okay and that'll be on the box when i call it in .
+   175  DOCTOR   you can put the wixela off to the side , but do n't throw it away just in case the alvesco does n't work well for you .
+   176  PATIENT  okay , got it .
+   177  DOCTOR   and then ideally we would repeat your breathing test in four months to see how you're doing , and then be able to document that you're doing well .
+   178  DOCTOR   sometimes , not always , the military will require documentation on breathing tests .
+   179  PATIENT  okay .
+   180  DOCTOR   is your pharmacy still the same or did you update it with helen ?
+   181  PATIENT  yeah i believe she updated it .
+   182  PATIENT  it should be kaiser permanente broadway .
+   183  DOCTOR   okay perfect .
+   184  DOCTOR   i'll make sure it's the alvesco and then i'll renew your albuterol and epipen as well .
+   185  PATIENT  awesome , thank you .
+   186  DOCTOR   you're welcome .
+   187  DOCTOR   uh , then the zyrtec , do you pick it up over the counter or do get- do you get it as a prescription ?
+   188  PATIENT  i just get it over the counter .
+   189  DOCTOR   okay got it .
+   190  DOCTOR   and do you have a nebulizer that you would , uh , need refills on ?
+   191  PATIENT  i do n't think i need any refills , i have n't used that in such a long time .
+   192  PATIENT  i think the last time was when i had bronchitis , or there was few select times when i had to use it when i was kid .
+   193  DOCTOR   okay good .
+   194  DOCTOR   well i think we have our game plan .
+   195  PATIENT  okay awesome .
+   196  DOCTOR   and do the alvesco two puffs twice a day and your albuterol if you need it .
+   197  DOCTOR   the zyrtec 10 milligrams as you need it and continue to stay away from peanuts and tree nuts and i'll refill your epipen .
+   198  PATIENT  okay
+   199  DOCTOR   all right so we've got it .
+   200  PATIENT  great .
+   201  DOCTOR   all right i'll have you take this to the front and i'm gon na say four months re-check for asthma and we'll repeat the spirometer- spirometry at that time .
+   202  PATIENT  okay sounds good .
+   203  DOCTOR   all right well thanks so much and you have a great day .
+   204  PATIENT  you too .
+   205  DOCTOR   and we'll do a follow-up in four months with act and spirometry , sooner if needed .
+   206  DOCTOR   follow-up 25 minutes .

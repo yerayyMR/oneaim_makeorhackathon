@@ -1,0 +1,117 @@
+Conversation 45 of 100 in test (acibench_D2N003_virtassist_train)
+
+     1  DOCTOR   hi , john .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hey .
+     4  PATIENT  well , relatively speaking , okay .
+     5  PATIENT  good to see you .
+     6  DOCTOR   good to see you as well .
+     7  DOCTOR   so i know the nurse told you about dax .
+     8  DOCTOR   i'm gon na tell dax a little bit about you .
+     9  PATIENT  okay .
+    10  DOCTOR   so john is a 61-year-old male with a past medical history significant for kidney stones , migraines and reflux , who presents with some back pain .
+    11  DOCTOR   so john , what's going on with your back ?
+    12  PATIENT  uh , i'm feeling a lot of the same pain that i had when i had kidney stones about two years ago , so i'm a little concerned .
+    13  DOCTOR   yeah .
+    14  DOCTOR   and so wh- what side of your back is it on ?
+    15  PATIENT  uh , honestly , it shifts .
+    16  PATIENT  it started from the right side and it kinda moved over , and now i feel it in the left side of my back .
+    17  DOCTOR   okay .
+    18  DOCTOR   and , um , how many days has this been going on for ?
+    19  PATIENT  the last four days .
+    20  DOCTOR   okay .
+    21  DOCTOR   and is ... is the pain coming and going ?
+    22  PATIENT  um , at first it was coming and going , and then for about the last 48 hours , it's been a constant , and it's ... it's been pretty bad .
+    23  DOCTOR   okay .
+    24  DOCTOR   and what have you taken for the pain ?
+    25  PATIENT  tylenol , but it really does n't seem to help .
+    26  DOCTOR   yeah .
+    27  DOCTOR   okay .
+    28  DOCTOR   and do you have any blood in your urine ?
+    29  PATIENT  um , uh , it ... i think i do .
+    30  PATIENT  it's kind of hard to detect , but it does look a little off-color .
+    31  DOCTOR   okay .
+    32  DOCTOR   all right .
+    33  DOCTOR   um , and have you had , uh , any other symptoms like nausea and vomiting ?
+    34  PATIENT  um , if i'm doing something i'm ... i'm , uh , like exerting myself , like climbing the three flights of stairs to my apartment or running to catch the bus , i feel a little dizzy and a little light headed , and i ... i still feel a little bit more pain in my abdomen .
+    35  DOCTOR   okay .
+    36  DOCTOR   all right .
+    37  DOCTOR   um , so let- let's talk a little bit about your ... your migraines .
+    38  DOCTOR   how are you doing with those ?
+    39  DOCTOR   i know we started you on the imitrex a couple months ago .
+    40  PATIENT  i've been pretty diligent about taking the meds .
+    41  PATIENT  i ... i wan na make sure i stay on top of that , so i've been pretty good with that .
+    42  DOCTOR   okay , so no issues with the migraine ?
+    43  PATIENT  none whatsoever .
+    44  DOCTOR   okay .
+    45  DOCTOR   and how about your ... your acid reflux ?
+    46  DOCTOR   how are you doing with ... i know you were making some diet changes .
+    47  PATIENT  yeah , i've been pretty good with the diet , but with the pain i have been having, it has been easier to call and have something delivered.
+    48  PATIENT  so i have been ordering a lot of take-out and fast food that can be delivered to my door so i don't have to go out and up and down the steps to get it myself.
+    49  PATIENT  but other than that , it's been pretty good .
+    50  DOCTOR   okay .
+    51  DOCTOR   are you staying hydrated ?
+    52  PATIENT  yes .
+    53  DOCTOR   okay .
+    54  DOCTOR   all right .
+    55  DOCTOR   okay , well , let's go ahead and , uh , i know the nurse did a review of systems , you know , with you , and i know that you're endorsing some back pain and a little bit of dizziness , um , and some blood in your urine .
+    56  DOCTOR   any other symptoms ?
+    57  DOCTOR   you know , muscle aches , chest pain ... uh , body aches , anything like that ?
+    58  PATIENT  i have some body aches because i think i'm ... i'm favoring , um , my back when i'm walking because of the pain , like i kinda feel it in my muscles , but not out of the ordinary and not surprised 'cause i remember that from two years ago .
+    59  DOCTOR   okay .
+    60  DOCTOR   all right .
+    61  DOCTOR   well , let's go ahead and ... and look at your vital signs today .
+    62  DOCTOR   hey , dragon ?
+    63  DOCTOR   show me the blood pressure .
+    64  DOCTOR   yeah , so your blood pressure's a little high today .
+    65  DOCTOR   that's probably because you're in some pain , um , but let ... let me just take a listen to your heart and lungs , and i'll let you know what i find , okay ?
+    66  PATIENT  sure .
+    67  DOCTOR   okay , so on ... on physical exam , you do have some , uh , cda tenderness on the right-hand side , meaning that you're tender when i ... when i pound on that .
+    68  PATIENT  mm-hmm .
+    69  DOCTOR   um , and your abdomen also feels a little tender .
+    70  DOCTOR   you have some tenderness of the palpation of the right lower quadrant , but other than that , your heart sounds nice and clear and your lungs are clear as well .
+    71  DOCTOR   so let's go ahead and take a look at some of your results , okay ?
+    72  PATIENT  sure .
+    73  DOCTOR   hey , dragon ?
+    74  DOCTOR   show me the creatinine .
+    75  DOCTOR   so we ... we drew a creatinine when you came in here because i was concerned about the kidney stones .
+    76  DOCTOR   it ... it is uh ... it is up slightly , which might suggest that you have a little bit of a obstruction there of one-
+    77  PATIENT  mm-hmm .
+    78  DOCTOR   .
+    79  DOCTOR   of the stones .
+    80  DOCTOR   okay ?
+    81  DOCTOR   hey , dragon .
+    82  DOCTOR   show me the abdominal x-rays .
+    83  DOCTOR   okay , and there might be a question of a ... uh , of a stone there lower down , uh , but we'll wait for the official read there .
+    84  DOCTOR   so the , uh , abdominal x-rays show a possible kidney stone , okay ?
+    85  PATIENT  okay .
+    86  DOCTOR   so let's talk a little bit about my assessment and plan for you .
+    87  DOCTOR   so , for your first problem , your back pain , i think you're having a recurrence of your kidney stones .
+    88  DOCTOR   so i wan na go ahead and order a ct scan without contrast of your abdomen and pelvis .
+    89  DOCTOR   okay ?
+    90  PATIENT  mm-hmm .
+    91  DOCTOR   and i'm also gon na order you some ultram 50 milligrams as needed every six hours for pain .
+    92  DOCTOR   does that sound okay ?
+    93  PATIENT  okay .
+    94  DOCTOR   hey , dragon ?
+    95  DOCTOR   order ultram 50 milligrams every six hours as needed for pain .
+    96  DOCTOR   and i want you to push fluids and strain your urine .
+    97  DOCTOR   i know that you're familiar with that .
+    98  PATIENT  yes , i am .
+    99  DOCTOR   for your next problem , for your migraines , let's continue you on the imitrex .
+   100  DOCTOR   and for your final problem , uh , for your reflux , uh , we have you on the protonix 40 milligrams a day .
+   101  DOCTOR   do you need a refill of that ?
+   102  PATIENT  actually , i do need a refill .
+   103  DOCTOR   okay .
+   104  DOCTOR   hey , dragon ?
+   105  DOCTOR   order a refill of protonix 40 milligrams daily .
+   106  DOCTOR   okay .
+   107  DOCTOR   so the nurse will be in soon , and she'll help you get the cat scan scheduled .
+   108  DOCTOR   and i'll be in touch with you in ... in a day or so .
+   109  PATIENT  perfect .
+   110  DOCTOR   if your symptoms worsen , just give me a call , okay ?
+   111  PATIENT  you got it .
+   112  DOCTOR   take care .
+   113  PATIENT  thank you .
+   114  DOCTOR   hey ... hey , dragon ?
+   115  DOCTOR   finalize the note .

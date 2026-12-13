@@ -1,0 +1,91 @@
+Conversation 56 of 100 in test (acibench_D2N097_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   elizabeth , how are you ?
+     2  PATIENT  i'm doing okay .
+     3  PATIENT  how are you ?
+     4  DOCTOR   doing okay .
+     5  DOCTOR   so i know the nurse told you about dax .
+     6  DOCTOR   i'd like to tell dax a little bit about you , okay ?
+     7  PATIENT  okay .
+     8  DOCTOR   all right .
+     9  DOCTOR   elizabeth is a 66-year-old female with a past medical history of significant for depression and hypertension who presents for her annual exam .
+    10  DOCTOR   so elizabeth , it's been a year since i've seen you .
+    11  PATIENT  mm-hmm .
+    12  DOCTOR   how are you doing ?
+    13  PATIENT  i'm doing well .
+    14  PATIENT  there's been so many events now that we've been able to get vaccinated , i've been able to see my grandkids again , go to more birthday parties , it's been fantastic .
+    15  DOCTOR   yeah , i know .
+    16  DOCTOR   i've ... i mean , we've had some communication over telehealth and that type of thing , but it's not the same as being in-person , so i'm happy to see you today .
+    17  DOCTOR   now tell me a little bit about , you know , we have n't really got a chance to talk about your depression .
+    18  DOCTOR   how are you ... how are you doing with that ?
+    19  DOCTOR   i know we have n't had you on medication in the past because you're on medication for other things .
+    20  DOCTOR   what are your strategies with dealing with it ?
+    21  PATIENT  so i've been going to therapy once a week for the past year .
+    22  PATIENT  um , mostly virtually , um , but starting to get in-person .
+    23  PATIENT  virtual was a bit of a struggle , but i feel like being in-person with someone really helps me .
+    24  DOCTOR   okay .
+    25  DOCTOR   and do y- do you have a good support system at home ?
+    26  PATIENT  yes , i do .
+    27  PATIENT  i have my husband and , uh , my kids are right down the street from me , so i'm very lucky .
+    28  DOCTOR   okay .
+    29  DOCTOR   all right .
+    30  DOCTOR   so that's good to hear .
+    31  DOCTOR   how about your blood pressure ?
+    32  DOCTOR   did you buy the blood pressure cuff that i-
+    33  PATIENT  yes .
+    34  DOCTOR   .
+    35  DOCTOR   told you to ?
+    36  DOCTOR   okay .
+    37  DOCTOR   i know that we've been in communication and your blood pressures have been running okay .
+    38  DOCTOR   the last time i spoke with you , how are they doing since we last spoke ?
+    39  PATIENT  they've been doing well .
+    40  PATIENT  i've been using the cuff , um , once a day , and they seem pretty normal .
+    41  DOCTOR   okay .
+    42  DOCTOR   and are you taking the lisinopril that i prescribed ?
+    43  PATIENT  yes .
+    44  DOCTOR   okay .
+    45  DOCTOR   great .
+    46  DOCTOR   all right .
+    47  DOCTOR   so i know that you did a review of systems sheet with the nurse when you checked in .
+    48  DOCTOR   you know , i know that you were talking about some nasal congestion .
+    49  DOCTOR   do you have any other symptoms , chest pain , shortness of breath , abdominal pain , nausea or vomiting , anything like that ?
+    50  PATIENT  no .
+    51  DOCTOR   no ?
+    52  DOCTOR   okay .
+    53  DOCTOR   all right .
+    54  DOCTOR   well , i wan na go ahead and do a quick physical exam , okay ?
+    55  PATIENT  okay .
+    56  DOCTOR   hey , dragon , show me the vital signs .
+    57  DOCTOR   so here in the office , you know , your blood pressure looks really good , as does your heart rate .
+    58  DOCTOR   so you are doing a good job managing your blood pressure .
+    59  DOCTOR   so i'm gon na take a listen to your heart and lungs , okay ?
+    60  PATIENT  okay .
+    61  DOCTOR   okay .
+    62  DOCTOR   so on physical examination , i do n't appreciate any carotid bruits in your neck .
+    63  DOCTOR   on your heart exam i do notice a slight 2/6 systolic ejection murmur , which we've heard in the past , so i think that's stable .
+    64  DOCTOR   your lungs in- are nice and clear , and you have some trace lower extremity edema bilaterally , so all that means is , you know , i agree , you know , maybe we should watch your diet a little bit better , okay ?
+    65  DOCTOR   but i wan na take a look at some of your results , okay ?
+    66  PATIENT  okay .
+    67  DOCTOR   all right .
+    68  DOCTOR   hey , dragon , show me the ekg .
+    69  DOCTOR   and the nurses did an ekg before you came in , and that looks perfectly fine , okay ?
+    70  DOCTOR   so i wan na just go ahead and talk a little about your assessment and my plan for you .
+    71  DOCTOR   so for your first problem , your depression , i think you're doing a really good job with your strategies .
+    72  DOCTOR   i do n't think ... it does n't sound to me like i need to start you on any medication at this time , unless you feel differently .
+    73  PATIENT  no , i'm , i'm , good in that department .
+    74  DOCTOR   for your second problem , your high blood pressure , i agree , everything looks fine here now .
+    75  DOCTOR   i wan na just continue on the lisinopril , 20 milligrams a day .
+    76  DOCTOR   and i want you to continue to watch your blood pressures as well , and if they start rising , i want you to contact me , okay ?
+    77  PATIENT  okay .
+    78  DOCTOR   and for your third problem , for an annual exam maintenance , you know , you're due for a mammogram , so we'll go ahead and schedule that , okay ?
+    79  PATIENT  all right .
+    80  DOCTOR   all right .
+    81  DOCTOR   do you have any questions ?
+    82  PATIENT  um , can i take all my medicine at the same time ?
+    83  PATIENT  does it matter ?
+    84  DOCTOR   yeah .
+    85  DOCTOR   you can set an alarm so that it reminds you to take your medication .
+    86  DOCTOR   but yeah , you can , you can take them altogether .
+    87  PATIENT  okay .
+    88  DOCTOR   all right .
+    89  DOCTOR   hey , dragon , finalize the note .

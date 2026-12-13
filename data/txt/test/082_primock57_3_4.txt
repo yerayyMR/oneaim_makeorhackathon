@@ -1,0 +1,161 @@
+Conversation 82 of 100 in test (primock57_3_4)
+
+     1  PATIENT  Hi.
+     2  DOCTOR   Hi, hello.
+     3  DOCTOR   I'm Doctor Jacob and welcome to Babylon.
+     4  DOCTOR   Hello.
+     5  DOCTOR   Hi.
+     6  DOCTOR   So just before we start, is it alright if you could confirm your name for me please?
+     7  PATIENT  Hi there.
+     8  PATIENT  get to my name
+     9  DOCTOR   .
+    10  DOCTOR   And your date of birth?
+    11  PATIENT  Fourteenth November nineteen ninety six.
+    12  DOCTOR   And your address for me please?
+    13  PATIENT  And twenty eight Great Road SW nineteen one EZ.
+    14  DOCTOR   That's correct.
+    15  DOCTOR   And just to confirm that you're in a secure location, and we can have a confidential conversation.
+    16  PATIENT  Thank you.
+    17  DOCTOR   OK.
+    18  DOCTOR   So you've mentioned in in our notes that you've got some tightness.
+    19  DOCTOR   If you'd like to tell me a bit more about it please.
+    20  PATIENT  Yeah about two to three days ago, I was running with a friend.
+    21  PATIENT  And usually I can talk to her whilst I run, but I found myself actually short of breath.
+    22  PATIENT  I'm not really sure of that when I'm walking.
+    23  PATIENT  Um, but definitely um, if I'm walking briskly now.
+    24  PATIENT  Um, and I've used my blue inhaler but to no avail.
+    25  PATIENT  It hasn't really helped me.
+    26  DOCTOR   .
+    27  DOCTOR   OK.
+    28  PATIENT  Um, ohh yeah, so I'm having, I'm just wheezing a bit, and coughing and just generally a bit short of breath
+    29  DOCTOR   Wheezing and coughing, OK. And you've mentioned you're using the blue inhaler.
+    30  DOCTOR   So, how often are you using the blue inhaler?
+    31  PATIENT  Um, I think I'm just using that as and when I have symptoms.
+    32  DOCTOR   Yeah.
+    33  DOCTOR   So, um, at the moment you are having shortness of breath.
+    34  DOCTOR   So, are you using it every day at the moment?
+    35  PATIENT  Um, yeah, and morning or evening to kinda prevent it as well.
+    36  DOCTOR   OK, and um what, which colour?
+    37  DOCTOR   What's the name of your preventor?
+    38  PATIENT  Um, it's blue.
+    39  PATIENT  Um, I think, in totality, I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.
+    40  DOCTOR   Yeah.
+    41  DOCTOR   OK.
+    42  DOCTOR   So could you repeat that?
+    43  PATIENT  Er, Cetraben and Hydrocortisone.
+    44  DOCTOR   And hydrocortisone.
+    45  DOCTOR   So you'd have eczema also, yeah?
+    46  PATIENT  What's that, sorry?
+    47  DOCTOR   You do have a history of eczema, ?
+    48  PATIENT  Em, my brother is asthmatic and my sister has eczema.
+    49  PATIENT  Em, and I've got a few issues, um, that I think could be eczema as well.
+    50  DOCTOR   OK, right.
+    51  DOCTOR   So coming back to your, um, you know your shortness of breath.
+    52  DOCTOR   You've mentioned you're wheezy, and you're coughing.
+    53  DOCTOR   Are you bringing up any phlegm at all?
+    54  PATIENT  Um, no I don't, um, I'm not covering up much .
+    55  DOCTOR   OK, no sputum, OK.
+    56  DOCTOR   Right .
+    57  DOCTOR   And um, how are you using your, um, your ?
+    58  DOCTOR   So are you using it every day?
+    59  PATIENT  Um, I think I'm using that every day and the Salbutamol just like as and when
+    60  DOCTOR   So, how are you using the ?
+    61  DOCTOR   Is it twice a day?
+    62  PATIENT  Um, yes
+    63  DOCTOR   twice
+    64  DOCTOR   OK. And have you ever been admitted in hospital because your was so bad?
+    65  PATIENT  Um, no, I haven't.
+    66  DOCTOR   OK.
+    67  DOCTOR   Righty-ho.
+    68  DOCTOR   When was the last time you had an asthma attack?
+    69  PATIENT  Um, about three to four years ago.
+    70  DOCTOR   Three to four years ago.
+    71  DOCTOR   And what, what did the GP do at that time?
+    72  PATIENT  Um, just, um, encourage me to carry on using my inhalers as a preventative.
+    73  DOCTOR   OK.
+    74  DOCTOR   So you didn't have any oral steroids or antibiotics?
+    75  PATIENT  Not that I can remember.
+    76  DOCTOR   OK. Um, OK.
+    77  DOCTOR   Right, have you ever had oral steroids in the past?
+    78  PATIENT  Um, no.
+    79  DOCTOR   When was the last time you had an asthma review with our nurse?
+    80  PATIENT  Uh, about two years ago.
+    81  DOCTOR   OK. Two years ago.
+    82  DOCTOR   OK.
+    83  DOCTOR   But, your asthma was pretty under control till, till now, isn't it?
+    84  PATIENT  Uh, yes, just in the last two to three days .
+    85  DOCTOR   Yes.
+    86  DOCTOR   So do you do a peak flow meter at home?
+    87  DOCTOR   Peak flow reading?
+    88  DOCTOR   Where you blow into, you know
+    89  DOCTOR   Do you do that?
+    90  DOCTOR   No?
+    91  PATIENT  Um, just every now and then.
+    92  PATIENT  I haven't done overlap since I've has symptoms.
+    93  DOCTOR   OK.
+    94  DOCTOR   So, what was what's your peak flow reading when you're good?
+    95  DOCTOR   Like normally peak flow reading.
+    96  PATIENT  Um
+    97  PATIENT  Um, I think
+    98  DOCTOR   OK. Let's see it's about, um, three eighty, yeah?
+    99  DOCTOR   Yeah?
+   100  DOCTOR   three .
+   101  DOCTOR   OK.
+   102  PATIENT  Yeah.
+   103  DOCTOR   Right.
+   104  DOCTOR   So that's your normal, yeah?
+   105  DOCTOR   Righty-ho, OK.
+   106  DOCTOR   So what we need
+   107  PATIENT  Mm-hmm.
+   108  DOCTOR   OK. Do you have any allergies at all?
+   109  PATIENT  Erm, I have a fever.
+   110  DOCTOR   Sorry, could you repeat that please?
+   111  PATIENT  Sorry, I have hay fever.
+   112  DOCTOR   OK. Now any allergies to medication?
+   113  PATIENT  Ohh no
+   114  DOCTOR   OK.
+   115  DOCTOR   So you're not allergic to anything?
+   116  DOCTOR   OK.
+   117  DOCTOR   So no allergies.
+   118  DOCTOR   OK, excellent.
+   119  DOCTOR   Righty-ho.
+   120  DOCTOR   So what we need to do that obviously we you haven't had an asthma check for sometime and it looks like you can be having a small, small exacerbation.
+   121  DOCTOR   So what, I would like you to be seen by one of our GP's in the next few days.
+   122  PATIENT  Mm-hmm.
+   123  DOCTOR   In the interim, what I'd like you to do is you can use your blue inhaler as and when.
+   124  DOCTOR   OK. You can use it maximum about every two to four, four hours, but if you're using it that often that means pretty much that, you know, your asthma is really bad.
+   125  DOCTOR   You can use it, but that's not ideal.
+   126  PATIENT  Mm-hmm.
+   127  DOCTOR   But uh, the brown your Clenil.
+   128  DOCTOR   The brown inhaler.
+   129  PATIENT  Yeah.
+   130  DOCTOR   You can up the dose.
+   131  DOCTOR   If you're using just three puffs twice a day, you can increase it to four puffs twice a day.
+   132  DOCTOR   Yeah.
+   133  DOCTOR   And while, this is to do while you're waiting to see us.
+   134  PATIENT  Mm-hmm.
+   135  DOCTOR   Now, I've mentioned, you know, you're doing you know, increase the, uh, Clenil to four puffs twice a day and you're using the asthma, you know, the blue inhalers every two to four hours.
+   136  PATIENT  OK.
+   137  DOCTOR   And your breathing is getting really worse, then you would need to take yourself to A and E. You shouldn't wait for our appointment.
+   138  DOCTOR   OK.
+   139  DOCTOR   So, when you'd opt to sneeze you, what we're going to do is we're gonna examine your chest, yeah.
+   140  PATIENT  Yeah.
+   141  DOCTOR   Make you do the peak flow reading.
+   142  DOCTOR   So depending on what we find, you might need some antibiotics and some steroids.
+   143  PATIENT  Yeah.
+   144  DOCTOR   But anyway, while you're at home, we're going to by increasing your Clenil, we are increasing your steroid intake anyway.
+   145  PATIENT  OK.
+   146  DOCTOR   So, yeah.
+   147  DOCTOR   So, any questions you wanted to ask me?
+   148  PATIENT  No, that's thanks.
+   149  DOCTOR   Yeah.
+   150  DOCTOR   So, book an call support, book an appointment to see and I will recommend that meet her face to face.
+   151  DOCTOR   In the interim, increase your brown inhaler to four puffs twice a day, and your salbutamol inhalers up to every two hourly.
+   152  DOCTOR   But, if you breathing's getting worse and you've not seen us, do take your puffs to A and E.
+   153  DOCTOR   All right?
+   154  PATIENT  Great, OK.
+   155  PATIENT  Thank you so much for your time.
+   156  PATIENT  Thank you.
+   157  DOCTOR   You're welcome.
+   158  DOCTOR   You take care then, bye, bye now, bye.
+   159  DOCTOR   Bye.

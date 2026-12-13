@@ -1,0 +1,199 @@
+Conversation 60 of 100 in test (acibench_D2N032_virtscribe_train)
+
+     1  DOCTOR   good morning ms. reyes !
+     2  PATIENT  good morning .
+     3  DOCTOR   how are you doing ma'am ?
+     4  PATIENT  i'm doing well doctor , how are you ?
+     5  DOCTOR   i am fine thank you .
+     6  DOCTOR   so you've been having some problems with your right hip ?
+     7  PATIENT  yeah .
+     8  DOCTOR   okay , and where are you hurting ?
+     9  DOCTOR   can you show me ?
+    10  PATIENT  right in the groin area .
+    11  DOCTOR   okay , and this has been going on since february 2020 ?
+    12  PATIENT  yeah .
+    13  DOCTOR   okay .
+    14  DOCTOR   and is it worse with movement ?
+    15  PATIENT  well when it catches and i almost fall , yeah .
+    16  DOCTOR   okay .
+    17  DOCTOR   so it kinda grabs you ?
+    18  PATIENT  yeah .
+    19  DOCTOR   okay , and this all started when you were walking ?
+    20  PATIENT  well , walking around the infusion room .
+    21  DOCTOR   okay .
+    22  PATIENT  so it started if i took a step back or , you know , stuff like that .
+    23  PATIENT  now it happens anywhere .
+    24  DOCTOR   okay , so now it hurts whenever you move ?
+    25  PATIENT  it hurts when i pivot .
+    26  DOCTOR   okay .
+    27  DOCTOR   so if you pivot then it hurts , got it .
+    28  DOCTOR   um ...
+    29  PATIENT  anything can sometimes do it .
+    30  PATIENT  sometimes it wo n't though , and sometimes it'll do it several times in a row .
+    31  DOCTOR   several times in a row , okay .
+    32  PATIENT  and sometimes i fall .
+    33  DOCTOR   okay .
+    34  DOCTOR   and you rate the pain to range from two through seven out of 10 ?
+    35  PATIENT  yeah , that's correct .
+    36  DOCTOR   okay .
+    37  DOCTOR   and are you experiencing fever or chills ?
+    38  PATIENT  no .
+    39  DOCTOR   okay .
+    40  DOCTOR   and any tingling or numbness ?
+    41  PATIENT  no .
+    42  DOCTOR   and have you had any problems with your bowel or bladder ?
+    43  PATIENT  no .
+    44  DOCTOR   okay .
+    45  DOCTOR   and if you stay still , do you feel better ?
+    46  PATIENT  yes , but i do n't want to stay still .
+    47  DOCTOR   i understand , no problem .
+    48  DOCTOR   and for past medical history , do you have anything going on ?
+    49  PATIENT  i've had a lot of surgeries .
+    50  PATIENT  i've had pcl , i had infertility , a gall bladder removed , but that's it .
+    51  DOCTOR   okay .
+    52  DOCTOR   and for family history , it looks like there's high blood pressure , diabetes , thyroid disease , heart disease , kidney disease and gastric ulcers .
+    53  DOCTOR   for your current medications , it does n't look like you're taking anything at this time .
+    54  DOCTOR   and you're allergic to percocet , vicodin and regulin .
+    55  DOCTOR   and it looks like you've had intentional weight loss ?
+    56  PATIENT  yes , i've lost 110 pounds .
+    57  DOCTOR   that is awesome .
+    58  DOCTOR   and how did you do that ?
+    59  PATIENT  with weight watchers .
+    60  DOCTOR   that's great .
+    61  PATIENT  mm-hmm .
+    62  DOCTOR   and how many months have you been participating in weight watchers ?
+    63  PATIENT  i started in 2018 , and i've been at my current weight for a little over a year .
+    64  DOCTOR   that is awesome .
+    65  PATIENT  yeah , thank you .
+    66  DOCTOR   yeah , very good , and congratulations .
+    67  DOCTOR   and so , for social history , it looks like you work at an infusion center ?
+    68  PATIENT  yes , over at .
+    69  DOCTOR   okay .
+    70  DOCTOR   and you live with your roommate , no history of tobacco and you limit alcohol intake to less than five drinks per month .
+    71  PATIENT  that's correct .
+    72  DOCTOR   all right .
+    73  DOCTOR   well let's go ahead and take a look at your hip .
+    74  PATIENT  okay .
+    75  DOCTOR   please use my general physical exam template .
+    76  DOCTOR   physical exam .
+    77  DOCTOR   ms. reyes is a pleasant 56-year-old woman who is five feet , six inches in height , weighing 169 pounds .
+    78  DOCTOR   blood pressure is 115 over 75 .
+    79  DOCTOR   pulse rate is 67 .
+    80  DOCTOR   ankles , no ankle edema is noted , no calf tenderness .
+    81  DOCTOR   okay , ms. reyes , can you go ahead and stand up for me please and take a couple of steps ?
+    82  DOCTOR   great .
+    83  PATIENT  okay .
+    84  DOCTOR   and can you walk on your tippy toes ?
+    85  DOCTOR   good , okay .
+    86  DOCTOR   and can you walk on your heels ?
+    87  DOCTOR   kind of a heel walk and toe walk are intact .
+    88  DOCTOR   um , go ahead and turn around please .
+    89  PATIENT  okay .
+    90  DOCTOR   examination of the cervical spine , any pain here now ?
+    91  PATIENT  no .
+    92  DOCTOR   okay , no tenderness .
+    93  DOCTOR   look at your right and your left and then over to the right , then go ahead and look up , then look down , and look straight ahead .
+    94  DOCTOR   range of motion is full in the neck without pain .
+    95  DOCTOR   spurling's test is negative .
+    96  DOCTOR   exam of the low back .
+    97  DOCTOR   any pain here ?
+    98  PATIENT  no .
+    99  DOCTOR   okay .
+   100  DOCTOR   skin is intact , no midline tenderness to palpitation .
+   101  DOCTOR   go ahead and lean back .
+   102  DOCTOR   and lean to your right , to your left .
+   103  DOCTOR   does that hurt at all ?
+   104  PATIENT  no .
+   105  DOCTOR   okay , great .
+   106  DOCTOR   and go ahead and bend forward and then come back up .
+   107  DOCTOR   and that does n't bother you ?
+   108  PATIENT  no .
+   109  PATIENT  i did or do have several bulging discs .
+   110  DOCTOR   okay .
+   111  DOCTOR   but you're not hurting right now ?
+   112  PATIENT  no , the weight loss has really decreased all the pain .
+   113  DOCTOR   okay .
+   114  DOCTOR   range of motion is decreased in exertion .
+   115  DOCTOR   lateral flection without pain .
+   116  DOCTOR   any pain when i push ?
+   117  PATIENT  no .
+   118  DOCTOR   okay .
+   119  DOCTOR   you can go ahead and , um , sit down please .
+   120  DOCTOR   no pain ?
+   121  PATIENT  no .
+   122  DOCTOR   okay .
+   123  DOCTOR   sacroiliac signs are negative .
+   124  DOCTOR   examination of the hips .
+   125  DOCTOR   trochanteric is non tender .
+   126  DOCTOR   go ahead and lift your knee up , does that bother you ?
+   127  PATIENT  um , just a little bit .
+   128  DOCTOR   okay , little bit .
+   129  DOCTOR   and then back one , probably bothers you ?
+   130  PATIENT  right there , like there , yeah .
+   131  DOCTOR   okay .
+   132  DOCTOR   how about this way ?
+   133  DOCTOR   not too bad ?
+   134  PATIENT  no .
+   135  DOCTOR   okay .
+   136  DOCTOR   range of motion is decreased in right hip with pain in the groin and internal and external rotation .
+   137  DOCTOR   okay , go ahead and keep it up , do n't let me push it down .
+   138  DOCTOR   does that hurt ?
+   139  PATIENT  right there .
+   140  DOCTOR   okay .
+   141  DOCTOR   resisted right hip flection causes pain in the right groin region .
+   142  DOCTOR   no tenderness is noted .
+   143  DOCTOR   do you feel me touching you all the way down ?
+   144  PATIENT  yeah .
+   145  DOCTOR   okay .
+   146  DOCTOR   motor control is normal in the lower extremities .
+   147  DOCTOR   go ahead and lift your knee up .
+   148  PATIENT  okay .
+   149  DOCTOR   okay , lift it up .
+   150  DOCTOR   any pain ?
+   151  PATIENT  no .
+   152  DOCTOR   okay .
+   153  DOCTOR   and this one ?
+   154  PATIENT  yeah .
+   155  DOCTOR   and squeeze your knees together , push it out and kick your leg out straight .
+   156  DOCTOR   now go ahead and bring it back and kick it out straight again .
+   157  DOCTOR   and go ahead and lean back , keep it loose .
+   158  DOCTOR   okay , all set .
+   159  DOCTOR   you can go ahead and sit up now .
+   160  PATIENT  okay , thank you .
+   161  DOCTOR   you're welcome .
+   162  DOCTOR   so what i think we're dealing with is right hip degenerative joint disease .
+   163  PATIENT  okay .
+   164  DOCTOR   and we do have some options .
+   165  DOCTOR   so first is to start some low impact exercises .
+   166  DOCTOR   i can provide you with a hand out with what exercises you can do .
+   167  DOCTOR   you should take nsaids as needed to help with the pain and discomfort , as well as use of a cane to help offload the right side .
+   168  DOCTOR   a cane will help support your painful side to help reduce the pain .
+   169  PATIENT  hmm , i do n't love that idea but i'll give it a try .
+   170  DOCTOR   okay , that would be great .
+   171  DOCTOR   and we can also try a cortisone injection into the right hip joint to see if that offers any relief .
+   172  PATIENT  i would like to definitely get the injection .
+   173  DOCTOR   okay .
+   174  DOCTOR   we can take care of that today while you're here and then schedule a follow up appointment in three months to see how you're doing , and then receive another injection if needed .
+   175  PATIENT  okay , that sounds good .
+   176  DOCTOR   okay .
+   177  DOCTOR   and here are the risks associated with getting the inje- injection .
+   178  DOCTOR   um , please just take a moment to review it and consent to the shot .
+   179  PATIENT  i'm good .
+   180  DOCTOR   great .
+   181  DOCTOR   we'll get that set up for ya .
+   182  DOCTOR   all right , well i hope things , um , feel better , and we will see you back here in three months .
+   183  PATIENT  see you .
+   184  PATIENT  have a nice day .
+   185  DOCTOR   thank you so much , you as well .
+   186  DOCTOR   deep tendon reflex is one plus throughout .
+   187  DOCTOR   no focal motor weakness is noted .
+   188  DOCTOR   no focal sensory deficit noted .
+   189  DOCTOR   can you please include the surgical list ?
+   190  DOCTOR   next radiographs , mr arthrogram of the right hip done june 3rd 2021 show high grade condromalacia involving the interosuperior right acetabulum with subchondral marrow edema and cyst formation .
+   191  DOCTOR   next paragraph plan .
+   192  DOCTOR   options include low impact exercise program , use of an nsaid and use of a cane to offload the right .
+   193  DOCTOR   we discussed that she'd like to proceed with the cortisone injection in right hip joint .
+   194  DOCTOR   i explained the risks of injection , including needles , sterile and covid .
+   195  DOCTOR   she understood and decided to proceed with the injection .
+   196  DOCTOR   she will follow up with me in three months for another injection if needed .
+   197  DOCTOR   end of dictation .

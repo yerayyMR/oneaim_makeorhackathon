@@ -1,0 +1,177 @@
+Conversation 39 of 100 in test (primock57_5_3)
+
+     1  DOCTOR   Hi there.
+     2  DOCTOR   I'm Doctor Smith from Babylon.
+     3  PATIENT  Hi.
+     4  DOCTOR   Hi there.
+     5  DOCTOR   Can you just confirm your name, date of birth, and the first line of your address, first of all please?
+     6  PATIENT  Yeah.
+     7  PATIENT  Uh, my name is Valerie Cole.
+     8  PATIENT  My date of birth is the nineteenth of September, nineteen ninety three.
+     9  DOCTOR   My name's .
+    10  PATIENT  My address is, uh, sixty four, Cliveden Place, in, South Wimbledon.
+    11  DOCTOR   OK. Are you in a private place where you can have a confidential consultation today?
+    12  PATIENT  Yes I am, yeah.
+    13  DOCTOR   What can I do for you?
+    14  PATIENT  Um, I've been feeling really anxious over the past few months.
+    15  PATIENT  Um, I just get really nervous every morning about leaving the house, and it's started to really worry me, and just add up, and build up on that anxiety.
+    16  PATIENT  And I just didn't know, who to talk to or, so I wanted to check with my GP.
+    17  DOCTOR   OK. Do you mind just telling me a bit more about, when it started?
+    18  DOCTOR   Do you think there's something which changed in your life at that time?
+    19  PATIENT  Um, I guess so, I think um, I would say maybe about two months or so, I've been feeling like this, and that probably coincides with, me starting a new job, um.
+    20  PATIENT  Which I , I would say it's quite , I mean every job is stressful, and when you first start, but it's been really stressful I think over the past two months, definitely.
+    21  DOCTOR   What's your job?
+    22  PATIENT  Um, so I work for a, a, a fashion retailer, in um, the head office team, and it's just a brand new sector.
+    23  PATIENT  I've never worked in retail before, my boss is not very nice to me and I don't.
+    24  PATIENT  But I also think that, it's just been, I just really dread, going there.
+    25  PATIENT  I just hate, speaking to her, I hate like seeing everyone and, really worried about whether I'm doing well or not.
+    26  PATIENT  And it's really impacting on like, on the rest of my life, like my sleep and stuff like that.
+    27  DOCTOR   OK.
+    28  DOCTOR   So, um, just day-to-day, tell me, from the start of your day, how it affects you.
+    29  DOCTOR   You said that you, you dread going to work.
+    30  DOCTOR   How, how does it affect you, in terms of like your sleep at night, and things like that?
+    31  PATIENT  Right.
+    32  PATIENT  Yeah, this is really so, I, I, I've, as I say like, I don't want to go to work in the morning, so I just find no way of, I can't get out of bed.
+    33  PATIENT  But it's also because, when I leave I just, when I've left work, I just feel so stressed and so worried about everything I've done, I can't get to sleep for hours and hours and hours.
+    34  PATIENT  So I.
+    35  DOCTOR   OK.
+    36  DOCTOR   So what time, what time do you go to bed at night-time?
+    37  PATIENT  About ten, eleven, probably.
+    38  DOCTOR   And what time do you get to sleep?
+    39  PATIENT  Not for ages, I'm, I'm lying awake all night
+    40  DOCTOR   OK. And, when you eventually get to sleep, do you wake up with your alarm in the morning, or does something else wake you up, before then?
+    41  PATIENT  Mmm.
+    42  PATIENT  So I find my, my heart kind of racing, and then I'm just like panicking that I'm gonna be late, and that that's gonna make work even more stressful.
+    43  PATIENT  So I do have an alarm, but I find myself waking up before that, 'cause I'm just my heart is racing.
+    44  PATIENT  And actually the other day, I was just like, I was lying in bed and I really thought my heart was racing so much, I thought I was gonna have a heart attack in the morning.
+    45  DOCTOR   OK. And, so how many hours sleep do you think you get a night?
+    46  PATIENT  , I just, I can't even tell because I feel like I'm, even when I'm in sleep it's such a shallow sleep, but maybe, three, four hours, I'm getting now.
+    47  DOCTOR   OK. And, what about your eating patterns, any change in how you're eating, or whether you, your appetite's changed?
+    48  PATIENT  Probably, not, significant changes maybe.
+    49  PATIENT  No I wouldn't say that, I wouldn't say that I'm eating like, much differently.
+    50  PATIENT  Ohh that, I probably have more chocolate than normal, just because I feel, so down.
+    51  DOCTOR   OK. You're eating regularly otherwise?
+    52  PATIENT  Yeah, .
+    53  DOCTOR   OK. And, you told me about the palpitations, just tell me a bit more about that.
+    54  PATIENT  Yeah, So um, it's, it's usually kind of like, when I realise in the morning that, either um, I feel like I'm gonna be late, because I've like overslept 'cause I'm so tired.
+    55  PATIENT  Um, or I wake up in a panic thinking I am gonna be late so, it's just kind of like, just a constant like, rapid heart beating.
+    56  PATIENT  It's just really, really stressful.
+    57  PATIENT  I don't know if it's, stress or if, , or I did think it was like, a heart problem really actually.
+    58  DOCTOR   Does it feel like a regular fast beat, or an irregular, beat?
+    59  PATIENT  Irregular, I think.
+    60  DOCTOR   And how long do you think it lasts for when you get it?
+    61  PATIENT  Ohh it can be anything, I think couple of minutes, or the other day I was actually just, sort of lying there for like, holding my hand on my chest for like ten minutes.
+    62  DOCTOR   OK. Is that something that you've had before this, or is that a new thing?
+    63  PATIENT  Yeah, but I would say this is only in the past.
+    64  PATIENT  Sort of like, couple of months as I say that I've been, experiencing this.
+    65  DOCTOR   OK. Any chest pain with that?
+    66  PATIENT  No, um, well yeah it's painful to , when the heart, when my heart is beating fast but, but, yeah.
+    67  DOCTOR   OK.
+    68  DOCTOR   And, in the daytime, how, how, you said you, you're not getting much sleep so, how's your energy level in the daytime?
+    69  PATIENT  It's just, really, really low, I mean I, I'm finding now that I'm just, I find no enjoyment at all.
+    70  PATIENT  It's kind of day-to-day, and anything that I'm doing.
+    71  PATIENT  It's not just my job it's, you know when I leave I'm just so tired that, anything that, previously was, really fun is just not, it's not enjoyable.
+    72  PATIENT  And I'm like, yeah, on edge the whole time.
+    73  DOCTOR   OK.
+    74  DOCTOR   So what do you do in the evenings?
+    75  PATIENT  Well right now I'm, I'm working so late, and everything is really, really stressful.
+    76  PATIENT  So I don't really get much time to myself but, when I do wanna go out, or, you know, see friends or just relax.
+    77  PATIENT  It, it seems quite difficult to do that.
+    78  DOCTOR   OK, and , are you avoiding contact with friends, or do you still see them?
+    79  PATIENT  I avoid them insomuch that I, feel like I'm.
+    80  PATIENT  Yeah, so I mean sometimes it just, I know that I'm not gonna have fun, because I don't want to, go out and, do things that I would normally have done.
+    81  DOCTOR   OK. What about, hobbies, or exercise, or anything else outside work?
+    82  DOCTOR   Do you do anything else outside work?
+    83  PATIENT  Yeah, as I say like everything that I had previously been doing has been, just difficult to continue with like, I did used to like to like go running, and.
+    84  PATIENT  And to play tennis and stuff, but now it's just not, I'm just not enjoying it, I'm not, I'm not like, I'm not going out to do that quite so much.
+    85  DOCTOR   And have you, has it ever got so bad that you've actually had to miss work?
+    86  PATIENT  No, 'cause I think that would just add to the tension, but I do like pretty much every morning I think, ohh I should call in sick or like, just not go.
+    87  DOCTOR   OK.
+    88  DOCTOR   And, what's the worst that it's got?
+    89  DOCTOR   Have you ever, been, um, so overwhelmed that you couldn't, get in to the office, you couldn't, go into a situation?
+    90  DOCTOR   Have you ever had a panic attack?
+    91  PATIENT  , um.
+    92  PATIENT  No I wouldn't say so, I think, I've always managed to make it to work.
+    93  PATIENT  But I, I wonder if it's building up.
+    94  PATIENT  So this is why I wanted to call, I'm just worried it's building up to that, and I don't know what to do 'cause I have, feel it, felt it, get worse and worse over the past couple of months.
+    95  DOCTOR   OK. And apart from work, are there any other situations which evoke quite extreme anxiety, like being, in public places, social situations, public transport, anything like that?
+    96  PATIENT  Yeah I mean, I find public transport really stressful anyway, especially being on the tube it's, 'cause it's quite, getting warmer so it's just really airless.
+    97  PATIENT  Um, but I think the majority of it, 'cause my life is just so focused around work right now, the majority of it is focused around work as well.
+    98  DOCTOR   OK. Before this did you have any similar times in your life when you felt like this?
+    99  PATIENT  Not really I, I'm, no, I would say.
+   100  PATIENT  I mean everybody always has a bit of tension, a bit of anxiety but, I've never felt, anything this bad before.
+   101  DOCTOR   OK. And what about your mood day-to-day?
+   102  DOCTOR   I mean, I can see that you're quite distressed by like that.
+   103  DOCTOR   Do you ever get really down about this?
+   104  PATIENT  Yeah.
+   105  PATIENT  Um, I mean, yeah, yeah, 'cause I do, yeah.
+   106  PATIENT  I'm pretty much, down like, I don't enjoy, being and not just my day at all 'cause.
+   107  PATIENT  I'm just so worried about everything, um, and I find that even when I'm not, like even at the weekends and stuff it's just the, kind of like constant, feeling of just being a bit, down, a bit unhappy.
+   108  DOCTOR   When do you think you last felt yourself?
+   109  PATIENT  Um.
+   110  PATIENT  I don't know, that's a good question, I can't really, I can't really put a on that at all.
+   111  DOCTOR   .
+   112  DOCTOR   And has your mood ever been so low that you've felt like you just couldn't carry on with your job, or with your life, or with your normal, uh, things as they we're going on?
+   113  PATIENT  I wouldn't, no I wouldn't say that I've had, I haven't had any suicidal thoughts or any, thoughts that have been that extreme like, I haven't.
+   114  PATIENT  You know I have, I have a good support system, like I do have good family and stuff.
+   115  PATIENT  So I, I have, I don't have, uh worries about, actually wanting to, um, not go on.
+   116  PATIENT  It's just that, I don't wanna go on like this.
+   117  DOCTOR   Yeah.
+   118  DOCTOR   OK. And where do you, who do you live with at home?
+   119  PATIENT  Sorry?
+   120  DOCTOR   Who do you live with at home?
+   121  PATIENT  Yeah, I live with my parents, just my parents.
+   122  DOCTOR   Um, and, how much alcohol do you have in an average week do you think?
+   123  PATIENT  Um, ooh I don't know, probably quite a lot on the Friday or Saturday, just because, that, that's kind of normal, um.
+   124  PATIENT  Uh, maybe I, maybe I do have like a bit during the week.
+   125  PATIENT  Like, my parents obviously are retired, so they just drink whenever they want, so, whenever they're having a glass of wine, they'll offer it to me and it's like.
+   126  PATIENT  I guess I don't really keep track of it that much.
+   127  DOCTOR   OK.
+   128  DOCTOR   So, how much would you, would you guess?
+   129  PATIENT  Probably like, probably quite a lot on a Friday or Saturday, because it's usually going out, so maybe like.
+   130  PATIENT  I probably go over my limit just on those days, anyway, and then like, maybe a glass of wine during the week .
+   131  DOCTOR   OK. Do you smoke or take any other drugs, or anything?
+   132  PATIENT  Um, I try not to smoke, but I do, occasionally, but I don't take drugs.
+   133  DOCTOR   OK. And have you done , anything yourself to help?
+   134  DOCTOR   Have you , have you talked to anyone, talked to any counsellors?
+   135  DOCTOR   Done any, online, looked online at all?
+   136  DOCTOR   Any ways to ?
+   137  PATIENT  I, well I talk to my mum, because she also suffers from, well she's , suffered from like depression in the past.
+   138  PATIENT  I didn't think that it was, that I was suffering from, actual depression because it just seems to be, manifesting as, as total , as just stress the whole time.
+   139  DOCTOR   OK.
+   140  PATIENT  But um, I did talk to my mum about it but I haven't sought any, she recommended that I come to the GP, um, but I haven't sought any other.
+   141  DOCTOR   OK.
+   142  DOCTOR   And would you be happy to, have, some one-to-one therapy?
+   143  PATIENT  Yeah I think, yeah I think so.
+   144  PATIENT  I've never done that before, but yeah.
+   145  DOCTOR   OK.
+   146  DOCTOR   I mean what we would suggest in the first instance is to, to.
+   147  DOCTOR   So you can self-refer via the NHS, for what we call like, talking therapy which is a type of inter-behavioural, where they can really look at your situation.
+   148  DOCTOR   How you're reacting to, the, , why, what's provoking anxiety, and what you can do, to try and overcome that.
+   149  PATIENT  OK.
+   150  PATIENT  Yeah.
+   151  DOCTOR   Um, so I can send you the link for that.
+   152  DOCTOR   Um, in the meantimes it can be a bit of a wait.
+   153  DOCTOR   There are some online resources that are really helpful.
+   154  DOCTOR   Um, can put the details, on there and you can, get on with them straight away and try and work through them as well.
+   155  PATIENT  Uh-huh.
+   156  DOCTOR   Um, and if you're feeling like it's not helping at all, or your anxiety is getting worse, to the point where you can't cope with work, or you can't, just do your normal things day-to-day.
+   157  DOCTOR   Then, it's important for us to, for you to give us a call, back and just discuss that, further.
+   158  PATIENT  OK. .
+   159  DOCTOR   I mean some people, with anxiety they, do need to take medication to control that but that's, not something that we'd suggest in the first instance.
+   160  PATIENT  OK.
+   161  DOCTOR   And I'll put some more information on your notes about, helping with your, sleep patterns and things like that.
+   162  PATIENT  That's great, I look forward to reading it.
+   163  DOCTOR   Um, in terms of palpitations, it is most likely to be a, , associated with anxiety, but it's probably worth having couple of basic blood tests just to make sure that, there's not something triggering that off.
+   164  DOCTOR   And then arranging a GP follow-up a week after you've had the tests, so we can just go through the results with you.
+   165  PATIENT  OK, OK. Yeah, .
+   166  DOCTOR   So if you call the support line you can arrange the, to have the blood test done.
+   167  PATIENT  OK, I'll call them up.
+   168  DOCTOR   OK?
+   169  PATIENT  Thank you so much.
+   170  DOCTOR   All right.
+   171  DOCTOR   Take care.
+   172  PATIENT  Have a good day.
+   173  PATIENT  Bye.
+   174  DOCTOR   Sorry.
+   175  DOCTOR   .

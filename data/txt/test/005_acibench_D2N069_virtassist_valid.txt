@@ -1,0 +1,87 @@
+Conversation 5 of 100 in test (acibench_D2N069_virtassist_valid)
+
+     1  DOCTOR   hi , ms. thompson .
+     2  DOCTOR   i'm dr. moore .
+     3  DOCTOR   how are you ?
+     4  PATIENT  hi , dr. moore .
+     5  DOCTOR   hi .
+     6  PATIENT  i'm doing okay except for my knee .
+     7  DOCTOR   all right , hey , dragon , ms. thompson is a 43 year old female here for right knee pain .
+     8  DOCTOR   so tell me what happened with your knee ?
+     9  PATIENT  well , i was , um , trying to change a light bulb , and i was up on a ladder and i kinda had a little bit of a stumble and kinda twisted my knee as i was trying to catch my fall .
+    10  DOCTOR   okay .
+    11  DOCTOR   and did you injure yourself any place else ?
+    12  PATIENT  no , no .
+    13  PATIENT  it just seems to be the knee .
+    14  DOCTOR   all right .
+    15  DOCTOR   and when did this happen ?
+    16  PATIENT  it was yesterday .
+    17  DOCTOR   all right .
+    18  DOCTOR   and , uh , where does it hurt mostly ?
+    19  PATIENT  it hurts like in , in , in the inside of my knee .
+    20  DOCTOR   okay .
+    21  PATIENT  right here .
+    22  DOCTOR   all right .
+    23  DOCTOR   and anything make it better or worse ?
+    24  PATIENT  i have been putting ice on it , uh , and i've been taking ibuprofen , but it does n't seem to help much .
+    25  DOCTOR   okay .
+    26  DOCTOR   so it sounds like you fell a couple days ago , and you've hurt something inside of your right knee .
+    27  PATIENT  mm-hmm .
+    28  DOCTOR   and you've been taking a little bit of ice , uh , putting some ice on it , and has n't really helped and some ibuprofen .
+    29  DOCTOR   is that right ?
+    30  PATIENT  that's right .
+    31  PATIENT  yeah .
+    32  DOCTOR   okay , let's review your past history for a second .
+    33  DOCTOR   it looks like , uh , do you have any other past medical history ?
+    34  PATIENT  uh , afib .
+    35  DOCTOR   okay , and are you taking any medications for that ?
+    36  PATIENT  yeah , i am .
+    37  PATIENT  um , begins with a d.
+    38  DOCTOR   uh , digoxin ?
+    39  PATIENT  that's it .
+    40  PATIENT  yeah , that's it .
+    41  DOCTOR   okay , all right .
+    42  DOCTOR   how about any surgeries in the past ?
+    43  PATIENT  i have had a nose job .
+    44  DOCTOR   all right .
+    45  DOCTOR   um , let's do your exam , okay ?
+    46  DOCTOR   so is it tender ... where is it mostly tender right now ?
+    47  PATIENT  right on the inside of my knee .
+    48  PATIENT  right here .
+    49  DOCTOR   all right , so if i bend your knee forward , does that seem to hurt ?
+    50  PATIENT  yes , that hurts .
+    51  DOCTOR   all right , how about if i twist it a little bit that way .
+    52  PATIENT  that hurts a lot .
+    53  DOCTOR   okay , okay .
+    54  DOCTOR   and how about down here ?
+    55  DOCTOR   do you feel me touch you down here ?
+    56  PATIENT  yes .
+    57  DOCTOR   all right .
+    58  DOCTOR   any other pain down here in your calves ?
+    59  PATIENT  no .
+    60  DOCTOR   no , okay .
+    61  DOCTOR   so on exam you do have some tenderness over the medial portion of your knee over the medial meniscus area .
+    62  DOCTOR   uh , there is no , uh , there is a little bit of tenderness when i flex your , uh , when i , uh , uh , do some valgus stressing on your , on your leg .
+    63  DOCTOR   um , you have normal sensation .
+    64  DOCTOR   so let's take a look at your x-rays .
+    65  PATIENT  okay .
+    66  DOCTOR   okay .
+    67  DOCTOR   hey dragon , show me the x-rays .
+    68  DOCTOR   so looking at the x-ray , um , of your left knee , uh , it appears to be there's no fractures there right now .
+    69  DOCTOR   i do n't see any , uh , there's a little bit of , uh , fluid , uh , but there is no , uh , there's no , um , fracture or there's no dislocation .
+    70  DOCTOR   everything else seems to be lined up properly , okay ?
+    71  PATIENT  okay .
+    72  DOCTOR   so in summary after my exam , uh , looking at your knee , uh , on the x-ray and your exam , you have some tenderness over the medial meniscus , so i think you have probably an acute medial meniscus sprain right now or strain .
+    73  DOCTOR   uh , at this point , my recommendation would be to put you in a knee brace , uh , and we'll go ahead and have you use some crutches temporarily for the next couple days .
+    74  DOCTOR   we'll have you come back in about a week and see how you're doing , and if it's not better , we'll get an mri at that time .
+    75  PATIENT  okay .
+    76  DOCTOR   i'm going to recommend we give you some motrin , 800 milligrams .
+    77  DOCTOR   uh , you can take it about every six hours , uh , with food .
+    78  DOCTOR   uh , and we'll give you about a two week supply .
+    79  PATIENT  okay .
+    80  DOCTOR   okay .
+    81  DOCTOR   uh , do you have any questions ?
+    82  PATIENT  no , i think i'm good .
+    83  DOCTOR   all right .
+    84  DOCTOR   hey , dragon , order the medications and procedures discussed , and finalize the report .
+    85  DOCTOR   okay , come with me and we'll get you checked out .

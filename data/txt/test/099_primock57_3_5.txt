@@ -1,0 +1,138 @@
+Conversation 99 of 100 in test (primock57_3_5)
+
+     1  PATIENT  Hello.
+     2  DOCTOR   Hello.
+     3  DOCTOR   Hi, I'm Doctor Jacob and welcome to Babylon.
+     4  DOCTOR   How are you doing?
+     5  PATIENT  I'm OK, thank you.
+     6  PATIENT  Um, not feeling that great actually.
+     7  DOCTOR   Good.
+     8  DOCTOR   Alright.
+     9  DOCTOR   I can't see your face properly , just, yeah that's it.
+    10  DOCTOR   That's good.
+    11  DOCTOR   Thank you.
+    12  DOCTOR   So, I'm sorry to hear that.
+    13  DOCTOR   But just before we start, is it alright if you could confirm your name for me please?
+    14  PATIENT  I'm Mary Jane Grey, um.
+    15  DOCTOR   Date of birth?
+    16  PATIENT  Date of birth, um nineteen eighty.
+    17  DOCTOR   OK. And your address for me please?
+    18  PATIENT  Um, I live on SW four zero NG.
+    19  DOCTOR   That's correct.
+    20  DOCTOR   And just to confirm that you're in a secure location, and we can have a confidential conversation.
+    21  PATIENT  Yeah.
+    22  DOCTOR   OK.
+    23  DOCTOR   So you've mentioned that you're feeling dizzy.
+    24  DOCTOR   , yes.
+    25  PATIENT  Yeah.
+    26  PATIENT  Yeah, I'm feeling I'm, I'm yeah, I'm feeling very sick.
+    27  PATIENT  It's probably because i'm feeling dizzy, um the the room is sort of spinning, um.
+    28  PATIENT  And I, I can't, I can't walk properly.
+    29  PATIENT  Uh, well I can walk properly but not straight, um.
+    30  PATIENT  and my ears are buzzing a bit.
+    31  PATIENT  I'm just, they're feeling a bit off.
+    32  DOCTOR   Mm-hmm.
+    33  DOCTOR   OK, ear's buzzing.
+    34  DOCTOR   So when did it all start?
+    35  PATIENT  Started probably about two hours ago maybe.
+    36  PATIENT  but I, I, um, I had a a similar sort of thing about a month ago, um
+    37  PATIENT  But I didn't really think anything of it, 'cause it it settled quite quickly.
+    38  PATIENT  Um, but this has been going for a bit more now.
+    39  DOCTOR   OK.
+    40  DOCTOR   So you said, you mentioned it started a few hours ago.
+    41  DOCTOR   So did it start?
+    42  DOCTOR   What were you doing?
+    43  PATIENT  Um, I was just actually making my husband some breakfast, um.
+    44  PATIENT  And I, yeah, I just suddenly felt very fuzzy and dizzy, um, and a bit shaky.
+    45  DOCTOR   OK.
+    46  DOCTOR   So you mentioned, like the room spinning around?
+    47  PATIENT  Yep.
+    48  DOCTOR   OK. And is, how long does it last for?
+    49  DOCTOR   Or is it there now, continuously now?
+    50  PATIENT  Yeah it's, it's there, the whole time.
+    51  DOCTOR   So it's there now for the past two hours you'd say, yeah?
+    52  PATIENT  Yep.
+    53  DOCTOR   OK. Did you have any kind of viral illness in the recent past, past couple of weeks?
+    54  PATIENT  No.
+    55  DOCTOR   No cold, cough, nothing.
+    56  PATIENT  No, I've been pretty healthy I think, um, yeah.
+    57  DOCTOR   Yeah, OK. Um, you've mentioned that you have a, some ear buzzing kind of thing.
+    58  DOCTOR   Any kind of ear pain or ear discharge, anything like that?
+    59  PATIENT  No, nothing.
+    60  DOCTOR   OK. Do you have a temperature at all?
+    61  PATIENT  I don't think so, um.
+    62  DOCTOR   OK, right.
+    63  DOCTOR   You also mentioned that you can walk, but you're not walking straight.
+    64  DOCTOR   Why is that?
+    65  DOCTOR   Is it because
+    66  PATIENT  I think just 'cause the room feels like it's moving a bit.
+    67  PATIENT  Um
+    68  DOCTOR   Feels like to move .
+    69  DOCTOR   That's why you're feeling like you're a bit unsteady, yeah?
+    70  PATIENT  I'll look .
+    71  PATIENT  My, my legs and arms and everything are working fine I just, I don't feel like I'm stable.
+    72  PATIENT  My, the room is spinning.
+    73  DOCTOR   So there's no weakness of your arms and legs.
+    74  DOCTOR   OK.
+    75  PATIENT  No.
+    76  DOCTOR   K. Right.
+    77  DOCTOR   Um, so you mentioned you had something like this a month ago.
+    78  DOCTOR   So how, how, how long did that episode last for?
+    79  PATIENT  Probably only about five, ten minutes.
+    80  DOCTOR   OK, right.
+    81  DOCTOR   And do you have any problems hearing at the moment?
+    82  DOCTOR   Like, is it muffled or something?
+    83  PATIENT  No.
+    84  PATIENT  It's just a bit of a buzzy noise in my ears, but otherwise I can hear everything.
+    85  DOCTOR   OK. Righty-ho.
+    86  DOCTOR   OK.
+    87  DOCTOR   So, have you been physically sick?
+    88  PATIENT  No, but now I'm feeling very sick.
+    89  DOCTOR   Nausea, OK.
+    90  DOCTOR   Righty-ho.
+    91  DOCTOR   And, I don't have much information of your past medical history.
+    92  DOCTOR   So is there any medical conditions you'd like to tell me, surgical, medical conditions?
+    93  PATIENT  Um, I've had premature ovarian failure, um, and I've taken HRT.
+    94  DOCTOR   OK charting premature hearing failure.
+    95  DOCTOR   OK, and um any other medications at all?
+    96  PATIENT  No.
+    97  DOCTOR   OK, do you have any allergies at all?
+    98  PATIENT  No.
+    99  DOCTOR   OK.
+   100  DOCTOR   Right.
+   101  DOCTOR   OK so , talking to you today, um, in the , the most common um, you know, diagnosis we would you're suffering from at the moment is something called labyrinthitis.
+   102  DOCTOR   Yeah?
+   103  DOCTOR   OK, that's when your middle ear...there is something um, some inflammation going on there, and there is some imbalances in the crystals there in your middle ear.
+   104  DOCTOR   OK, so what the most important treatment is actually giving you some kind of middle ear stability so that you won't feel as if you're going around in a boat, kind of feeling.
+   105  DOCTOR   OK?
+   106  DOCTOR   So that's what we need to .
+   107  DOCTOR   Because to actually make you function a bit more, we'll start you on certain medications.
+   108  DOCTOR   I would still like you to be seen by one of our doctors to take a look inside your ears to just make sure.
+   109  DOCTOR   So this is like just symptomatic relief like you have a fever we just give paracetamol.
+   110  DOCTOR   So just to, you know, make you able to come and see one of the doctors and things like that.
+   111  DOCTOR   while you're with the doctors, we'd like to do your blood pressure, just examine your, you know, you know, how your walking and everything is.
+   112  DOCTOR   OK, while we're waiting, while you're waiting on seeing the doctor if you double up any weakness of your legs or arms or, or, you know, a sudden headache.
+   113  PATIENT  OK.
+   114  DOCTOR   Any of those symptoms, or you start being violently sick with it, then you know, you would need to take your to A and E.
+   115  PATIENT  OK.
+   116  DOCTOR   But if not, wait for the appointment for the doctor to examine you um and we'll take it from there.
+   117  DOCTOR   So i'll, i'll send the a prescription at cross pharmacy looks like it's the Lloyd pharmacy on our system.
+   118  DOCTOR   Is that correct?
+   119  PATIENT  Yeah.
+   120  DOCTOR   Yeah.
+   121  DOCTOR   So we'll send you across that prescription.
+   122  DOCTOR   Um, it's called , yeah?
+   123  DOCTOR   It's one tablet three times a day.
+   124  DOCTOR   So I'll give you about ten days worth.
+   125  DOCTOR   In the interim, obviously in the next few days, you'll get to see one of my doctors and we'll have to just take it from there.
+   126  PATIENT  OK, thank you so much.
+   127  DOCTOR   Any questions at all?
+   128  PATIENT  Um, can you take, do you need to take those tablets with food?
+   129  PATIENT  Or can you just take them any time?
+   130  DOCTOR   It doesn't really matter, you can take it, because sometimes, you know, you get the symptoms as soon as you wake up, so probably you'll feel a bit sick to eat anything so might as well just take the tablets.
+   131  PATIENT  OK, that's great.
+   132  PATIENT  Thank you so much, that's so helpful.
+   133  DOCTOR   Just make sure you call support to book that appointment, OK?
+   134  PATIENT  I will, thank you very much.
+   135  DOCTOR   Bye bye now.
+   136  DOCTOR   Bye

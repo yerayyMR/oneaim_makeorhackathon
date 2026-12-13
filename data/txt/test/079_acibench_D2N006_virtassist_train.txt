@@ -1,0 +1,143 @@
+Conversation 79 of 100 in test (acibench_D2N006_virtassist_train)
+
+     1  DOCTOR   hi , anna .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm doing okay .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm doing okay .
+     6  DOCTOR   so i know the nurse told you about dax .
+     7  DOCTOR   i'd like to tell dax a little bit about you .
+     8  PATIENT  all right .
+     9  DOCTOR   so , anna is a 44-year-old female with a past medical history significant for arthritis , gout , and reflux , who presents today for follow up of her chronic problems .
+    10  DOCTOR   so , anna , it's been probably about six months since i've seen you .
+    11  DOCTOR   how are you doing ?
+    12  PATIENT  i'm doing okay .
+    13  PATIENT  um , my arthritis is starting to get better .
+    14  PATIENT  um , i've been trying to move my body , doing pilates , lifting weights , um , and that's , kind of , helped me build up some muscle , so the joint pain is , has been going away .
+    15  DOCTOR   okay .
+    16  DOCTOR   yeah .
+    17  DOCTOR   i know you were having , you know , some problems with your right knee , uh , and we sent you for physical therapy .
+    18  DOCTOR   so , so that's going well ?
+    19  PATIENT  yeah .
+    20  PATIENT  the physical therapy's gone really well .
+    21  PATIENT  i've built up my strength back and it's been really great .
+    22  DOCTOR   okay .
+    23  DOCTOR   so you feel like you're able to walk a little bit further now ?
+    24  PATIENT  yup .
+    25  PATIENT  i'm walking about a mile , a mile and a half a day .
+    26  DOCTOR   okay .
+    27  DOCTOR   great .
+    28  DOCTOR   that's good .
+    29  DOCTOR   i'm glad to hear that .
+    30  DOCTOR   okay .
+    31  DOCTOR   and then , in terms of your gout , um , how are you doing with that ?
+    32  DOCTOR   i know you had an episode of gout of your , your right first big toe , um , about two months ago .
+    33  DOCTOR   how are you doing with that ?
+    34  PATIENT  i'm doing , doing well .
+    35  PATIENT  the medication helped it , you know , go down and go away .
+    36  PATIENT  hopefully , , it does n't come back .
+    37  DOCTOR   okay .
+    38  DOCTOR   and are you taking the allopurinol that i prescribed ?
+    39  PATIENT  yes .
+    40  DOCTOR   okay .
+    41  DOCTOR   and no issues with that ?
+    42  PATIENT  nope .
+    43  DOCTOR   okay .
+    44  DOCTOR   great .
+    45  DOCTOR   um , no further flare ups ?
+    46  PATIENT  no .
+    47  DOCTOR   okay .
+    48  DOCTOR   great .
+    49  DOCTOR   all right .
+    50  DOCTOR   and then , you know , how about your reflux ?
+    51  DOCTOR   we had placed you on , um , omeprazole , you know , to help with some of those symptoms and i know that you were gon na do some dietary modifications .
+    52  DOCTOR   how are you doing with that ?
+    53  PATIENT  so , i started to make some dietary modifications .
+    54  PATIENT  unfortunately , i have n't cut the stone out quite yet .
+    55  PATIENT  um , i've still been having some episodes and , and throwing up in the mornings , um , things like that .
+    56  DOCTOR   you're throwing up in the morning ?
+    57  PATIENT  yup .
+    58  DOCTOR   like , just , like , reflux into your throat or are you actually vomiting ?
+    59  PATIENT  um , actually vomiting .
+    60  DOCTOR   okay .
+    61  DOCTOR   that's a problem .
+    62  PATIENT  yup .
+    63  DOCTOR   all right .
+    64  DOCTOR   well , um , let's talk about any other symptoms that you might have .
+    65  DOCTOR   have you had any abdominal pain ?
+    66  DOCTOR   um , diarrhea ?
+    67  DOCTOR   um , do you feel like your belly's bigger than usual ?
+    68  PATIENT  um , the , the first and the last .
+    69  PATIENT  so , i've been having some abdominal pain and then i feel like i'm bloated all the time .
+    70  DOCTOR   okay .
+    71  DOCTOR   and when was your last bowel movement ?
+    72  PATIENT  uh , probably two days ago .
+    73  DOCTOR   okay .
+    74  DOCTOR   was it normal ?
+    75  PATIENT  yes .
+    76  DOCTOR   okay .
+    77  DOCTOR   any blood ?
+    78  PATIENT  no .
+    79  DOCTOR   okay .
+    80  DOCTOR   all right .
+    81  DOCTOR   and any weight loss ?
+    82  DOCTOR   anything like that ?
+    83  PATIENT  no , not that i've noticed .
+    84  DOCTOR   okay .
+    85  DOCTOR   and any fever or chills ?
+    86  PATIENT  no .
+    87  DOCTOR   okay .
+    88  DOCTOR   all right .
+    89  DOCTOR   uh , well , sounds like we just did the review of systems with you .
+    90  DOCTOR   it sounds like you're endorsing this , you know , nausea , vomiting , abdominal distension .
+    91  DOCTOR   um , any other symptoms ?
+    92  PATIENT  no .
+    93  DOCTOR   no ?
+    94  DOCTOR   okay .
+    95  DOCTOR   all right .
+    96  DOCTOR   well , i wan na go ahead and do a quick physical exam .
+    97  DOCTOR   okay ?
+    98  DOCTOR   hey , dragon , show me the vital signs .
+    99  DOCTOR   all right .
+   100  DOCTOR   well , your , your vital signs here look quite good .
+   101  DOCTOR   all right .
+   102  DOCTOR   so , i'm , i'm reassured by that .
+   103  DOCTOR   i'm just gon na check out your heart and lungs and your belly and , and l- let you know what i find , okay ?
+   104  PATIENT  okay .
+   105  DOCTOR   all right .
+   106  DOCTOR   so , on physical examination , you know , everything looks good .
+   107  DOCTOR   your heart sounds good .
+   108  DOCTOR   your lungs sound good .
+   109  DOCTOR   you know , on your abdominal exam , you do have some pain to your right upper quadrant when i press on it , um , and there's no rebound or guarding and there's no peritoneal signs and your right knee does show a little bit of , uh , an effusion there and there's , uh , some slight pain to palpation and some decreased range of motion .
+   110  DOCTOR   so what does that mean , you know ?
+   111  DOCTOR   that means that you have some findings on your belly exam that concern me about your gall bladder , okay ?
+   112  DOCTOR   so , we'll have to look into that and then , um , your right knee looks a little swollen , but you know , we know you have some arthritis there , okay ?
+   113  PATIENT  okay .
+   114  DOCTOR   let's take a look at some of your results .
+   115  DOCTOR   hey , dragon , show me the autoimmune panel .
+   116  DOCTOR   hey , dragon , show me the autoimmune labs .
+   117  DOCTOR   okay .
+   118  DOCTOR   so looking at your autoimmune panel here , you know , we sent that because , you know , you're young and you have , you know , arthritis and gout and that type of thing and everything seemed to be fine .
+   119  PATIENT  okay .
+   120  DOCTOR   hey , dragon , show me the right knee x-ray .
+   121  DOCTOR   so , looking here at your right knee x-ray , you know , there's no fracture or anything , but you know , it does show that you do have that residual arthritis there , um , that we're , you know , we're working on improving so that we do n't have to do some type of surgery or intervention , okay ?
+   122  PATIENT  okay .
+   123  DOCTOR   so let's talk a little bit about my assessment and plan for you , okay ?
+   124  DOCTOR   so , for your first problem , um , your reflux and your nausea and vomiting , uh , i wan na go ahead and get a right upper quadrant ultrasound to rule out any gallstones , okay ?
+   125  DOCTOR   um , and then i'm gon na check some labs on you .
+   126  DOCTOR   okay ?
+   127  PATIENT  okay .
+   128  DOCTOR   i want you to continue on the omeprazole , 40 milligrams , once a day and continue with those dietary modifications .
+   129  DOCTOR   um , for your second problem , your gout , um , you know , everything seems controlled right now .
+   130  DOCTOR   let's continue you on the allopurinol , 100 milligrams , once a day .
+   131  DOCTOR   um , do you need a refill of that ?
+   132  PATIENT  yes , i do actually .
+   133  DOCTOR   hey , dragon , order allopurinol , 100 milligrams , once daily .
+   134  DOCTOR   and then from your last problem , your arthritis , i'm very pleased with how your right knee is doing and i want you to continue pilates and using the knee and let me know if you have any issues and we can , and we can talk about further imaging or intervention at that time , okay ?
+   135  PATIENT  okay .
+   136  DOCTOR   any questions ?
+   137  PATIENT  uh , no .
+   138  PATIENT  that's it .
+   139  DOCTOR   okay .
+   140  DOCTOR   great .
+   141  DOCTOR   hey , dragon , finalize the note .

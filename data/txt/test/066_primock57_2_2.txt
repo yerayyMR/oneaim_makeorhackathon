@@ -1,0 +1,219 @@
+Conversation 66 of 100 in test (primock57_2_2)
+
+     1  DOCTOR   Hi there.
+     2  DOCTOR   Good morning.
+     3  PATIENT  Hello, good morning.
+     4  DOCTOR   Um, I'm Doctor Deen Mirza from GP at Hand.
+     5  DOCTOR   Nice to see you.
+     6  PATIENT  Nice to see you.
+     7  DOCTOR   OK. Before we start your appointment, could you please tell me your first name and your date of birth.
+     8  PATIENT  Yes.
+     9  PATIENT  Uh, my name is John Smith.
+    10  PATIENT  And I was born on the fifth of April, uh, nineteen seventy three.
+    11  DOCTOR   OK, that's great.
+    12  DOCTOR   Thank you for that.
+    13  DOCTOR   Um, are you in a private place where you're OK to speak freely?
+    14  PATIENT  Yes.
+    15  PATIENT  .
+    16  DOCTOR   OK, OK, great.
+    17  DOCTOR   OK, so um, tell me a bit about what's been happening?
+    18  DOCTOR   You said you mentioned in the notes that you've got a problem with your elbow.
+    19  PATIENT  Yeah.
+    20  PATIENT  Um, I just noticed this like about a week ago, or something?
+    21  PATIENT  Um, have like a weird swelling on, on, on my elbow.
+    22  PATIENT  I noticed that when I was in the shower.
+    23  PATIENT  Uh,
+    24  PATIENT  It's not painful at all, or like, I I feel fine.
+    25  PATIENT  But it's just, just a bit, a bit weird, to see that.
+    26  PATIENT  Um, it's, it's slightly warm.
+    27  PATIENT  Um, and I, I, cannot feel like this, little bit fluid in inside, or, uh, um?
+    28  DOCTOR   Sure.
+    29  DOCTOR   Sure, sure.
+    30  DOCTOR   , and .
+    31  PATIENT  So, I, I like to know what's going on with .
+    32  DOCTOR   , and so, did you say it was the left elbow or the right elbow?
+    33  PATIENT  Um, it's the, the left elbow.
+    34  DOCTOR   Left elbow, OK. , and have you banged that elbow?
+    35  DOCTOR   Do you have any kind of injury?
+    36  PATIENT  No, not really.
+    37  PATIENT  Um, not that I know of.
+    38  PATIENT  I haven't noticed anything.
+    39  PATIENT  I can actually like move it normally.
+    40  PATIENT  Um, it's just, I , I can just see that.
+    41  PATIENT  It feels a bit strange, a bit
+    42  DOCTOR   Sure, OK. , and um, , in terms of your job, do you do anything physical?
+    43  PATIENT  Not really.
+    44  PATIENT  No, I just, you know sit at a desk.
+    45  PATIENT  Um, yeah.
+    46  DOCTOR   Right.
+    47  DOCTOR   OK. , and um, has this happened before?
+    48  PATIENT  No, no I haven't noticed that before.
+    49  PATIENT  Um, I don't have any like history of, of seeing this.
+    50  PATIENT  I don't remember .
+    51  DOCTOR   Sure, OK.
+    52  DOCTOR   Uh, and can I um, can I just double-check?
+    53  DOCTOR   Has anyone in your family, got any, kind of rheumatology, diseases, like rheumatoid arthritis, or lupus or anything like that?
+    54  PATIENT  Um, no, well I, I do, well I think, I think I have something like uh, osteoarthritis.
+    55  PATIENT  Um,
+    56  PATIENT  Uh, uh, it sometimes kind of hurts, uh, my joints.
+    57  PATIENT  But uh, in my family, I'm not sure.
+    58  DOCTOR   OK.
+    59  PATIENT  .
+    60  PATIENT  No.
+    61  DOCTOR   Sure.
+    62  DOCTOR   , so you know you said you think you've got , uh, osteoarthritis.
+    63  DOCTOR   Has anyone ever told you that?
+    64  DOCTOR   Have you ever seen a doctor who's confirmed that, and told you you've got osteoarthritis?
+    65  PATIENT  Um, yes.
+    66  PATIENT  Yes, a few years ago.
+    67  DOCTOR   OK. , was that a GP or a specialist or, was it, a physiotherapist?
+    68  PATIENT  a a GP.
+    69  PATIENT  Um, yeah.
+    70  DOCTOR   GP, OK, all right.
+    71  DOCTOR   Um, look can I just, uh, sorry can I just double-check how old you are please?
+    72  PATIENT  I'm uh, fifty three.
+    73  DOCTOR   Fifty three, OK.
+    74  DOCTOR   Fantastic.
+    75  DOCTOR   All right.
+    76  DOCTOR   Um, and, do you have any other illnesses at all?
+    77  PATIENT  Um,
+    78  PATIENT  Well not, not really, no.
+    79  PATIENT  Um, I'm, I'm allergic to, to peanuts.
+    80  PATIENT  Um, but that's, that's pretty much all I uh, have to say about my medical history, yeah.
+    81  DOCTOR   Right, OK. .
+    82  DOCTOR   OK.
+    83  DOCTOR   Uh, are you, are, are you allergic to any medication?
+    84  PATIENT  Uh, no.
+    85  PATIENT  Not that I know of.
+    86  DOCTOR   No.
+    87  DOCTOR   Sure.
+    88  DOCTOR   , and um, do you um, are you on any medication on a regular basis?
+    89  PATIENT  Uh, no.
+    90  DOCTOR   No, OK. And are you normally fit and well?
+    91  DOCTOR   Mobile and active?
+    92  PATIENT  yeah.
+    93  PATIENT  I do, I do, I do some sports.
+    94  PATIENT  I run regularly, like two, three times a week.
+    95  PATIENT  Um, yeah, no, I'm, think I'm healthy.
+    96  DOCTOR   OK, good, good, glad to hear.
+    97  DOCTOR   Well done that's , it's good that you're doing that on a regular basis.
+    98  DOCTOR   OK. Um, and um, uh, can I, is it possible for me to have a look at your elbow, now?
+    99  PATIENT  Uh, yeah, sure.
+   100  DOCTOR   OK, good, bear with me one second.
+   101  DOCTOR   Right, OK. And if you can just raise your elbow up a little bit like that, a bit higher, so I can just see the underside.
+   102  DOCTOR   OK, fantastic, all right.
+   103  DOCTOR   And then, just, bring it round to this side, , I can see other side.
+   104  DOCTOR   OK, fantastic.
+   105  DOCTOR   All right.
+   106  DOCTOR   And if you can just touch the tip of your elbow with your fingers.
+   107  DOCTOR   There's, , is it, is it hot, compared to the surrounding skin, the adjacent skin?
+   108  PATIENT  Yeah.
+   109  PATIENT  It's a bit warm, yes.
+   110  DOCTOR   It's a bit warmer.
+   111  DOCTOR   OK. Um, and um, is it very tender when you're pressing on that nerve?
+   112  DOCTOR   Is it, if you, if you give it a press, does it hurt you at all?
+   113  PATIENT  On the, on the tip of the elbow, it's, it's OK, just like, next to it like where the, the swelling is, it's a bit, yeah it feels weird.
+   114  DOCTOR   OK. All right.
+   115  DOCTOR   Um, well, um, I noticed the skin was a bit dry, , on the tip of the elbow.
+   116  DOCTOR   Do you, do you have dry skin anywhere else on the body?
+   117  PATIENT  Uh, no not really.
+   118  PATIENT  I have skin really dry now.
+   119  DOCTOR   , do you , do you suffer from eczema at all?
+   120  PATIENT  No.
+   121  DOCTOR   No.
+   122  DOCTOR   Alright.
+   123  DOCTOR   OK.
+   124  DOCTOR   So um, what I think we should do, with regards to your elbow problem
+   125  DOCTOR   OK. Is um, I think, it would be worthwhile.
+   126  DOCTOR   , this seems like uh, what we call the Bursitis.
+   127  DOCTOR   OK.
+   128  DOCTOR   So, that's an inflammation of one of the fluid sacs around the joint.
+   129  DOCTOR   Um, what I think we should do is, I think you should be on some anti-inflammatory medication, in the, in the first instance.
+   130  PATIENT  OK.
+   131  DOCTOR   And, as well as that, what I would like to do, is to get some blood tests done, to check for other types of uh, causes of joint swelling.
+   132  DOCTOR   K?
+   133  PATIENT  Alright.
+   134  DOCTOR   So, um, what we're going to do is, we're going to arrange some, um, blood test forms to be sent out to your house.
+   135  DOCTOR   And, there'll be instructions within that pack, about where to go to get those blood tests done.
+   136  DOCTOR   And, that will involve you, um, having some tests done to check for inflammatory markers, infection, rheumatological antibodies.
+   137  DOCTOR   So we'll do a full screen, and also check for things like Gout as well, OK. Um.
+   138  PATIENT  OK.
+   139  DOCTOR   The time frame for that, will be um, the results will come back to us after about five or six days.
+   140  DOCTOR   Um.
+   141  PATIENT  K .
+   142  PATIENT  O
+   143  DOCTOR   From now, but it may take time for the form to come out to you.
+   144  DOCTOR   And if you get the form get the blood tests done straight away, by the time that we're expecting result back, you know one or two days after that, we're looking maybe six days.
+   145  DOCTOR   And, what I would suggest, is, we can arrange a follow-up appointment for you, in one of our clinics, where we can have a look at your joint, feel it, we can review the blood test.
+   146  PATIENT  OK.
+   147  DOCTOR   Uh, we can um, get a gauge as to, uh, what's going on.
+   148  DOCTOR   Now in terms of your joint right now,
+   149  DOCTOR   It doesn't look like, to me that's something called, excuse me, septic arthritis.
+   150  DOCTOR   So, we're worried sometimes that someone might have an acutely infected joint.
+   151  PATIENT  Mm-hmm.
+   152  DOCTOR   Um, and uh, your, your joint doesn't look like that.
+   153  PATIENT  Yeah.
+   154  DOCTOR   However, if your, the elbow was to become very red, very painful, uh, and the redness was to spread or become uh, you know more intense.
+   155  DOCTOR   Then you need to get on the phone or get, have a video appointment , with one of us as soon as possible.
+   156  PATIENT  OK.
+   157  DOCTOR   'Cause that would be an emergency.
+   158  DOCTOR   That would require more immediate assessment, more immediate treatment.
+   159  DOCTOR   OK?
+   160  PATIENT  do you, do you think it's something dangerous?
+   161  PATIENT  Like something, like could I die from that, or is it, is it
+   162  DOCTOR   No.
+   163  DOCTOR   I, I don't think this is anything dangerous.
+   164  DOCTOR   don't need to worry.
+   165  DOCTOR   OK?
+   166  DOCTOR   What I'm doing, is I'm just outlining the worst case scenario if things were to, to develop.
+   167  DOCTOR   K?
+   168  DOCTOR   So, , this, this is not the case right now.
+   169  DOCTOR   Right now, it looks quite straightforward.
+   170  PATIENT  OK.
+   171  PATIENT  Yeah, OK, I see.
+   172  DOCTOR   It's nothing , sinister or life-threatening.
+   173  DOCTOR   Um, what I'm doing is I'm just saying, in case things worsen, these are the things that we'd be looking out for, and this is what we have to do.
+   174  DOCTOR   But you don't have that now, thankfully, and I don't think you're going to have it.
+   175  PATIENT  OK.
+   176  DOCTOR   But I'm just saying, the what if scenario.
+   177  DOCTOR   Is that OK?
+   178  PATIENT  Yeah that, that sounds good.
+   179  PATIENT  Thank you.
+   180  DOCTOR   All right.
+   181  DOCTOR   Did you have any questions that you wanted to ask me?
+   182  PATIENT  Um, well just yeah I just wanted to know about this.
+   183  PATIENT  Um, yeah it feels a bit better now .
+   184  PATIENT  Uh, but yeah, no that's it.
+   185  PATIENT  Thank you.
+   186  DOCTOR   OK, all right.
+   187  DOCTOR   Um.
+   188  DOCTOR   OK.
+   189  DOCTOR   So, I, I would take Ibuprofen regularly, OK. You can get that , over the counter.
+   190  DOCTOR   Um, that's four hundred milligrams, two times a day.
+   191  DOCTOR   And you should take, take that after food, not on an empty stomach.
+   192  DOCTOR   If you get any heartburn, stop taking it.
+   193  DOCTOR   OK.
+   194  PATIENT  OK.
+   195  PATIENT  Sure.
+   196  PATIENT  thanks.
+   197  PATIENT  Bye.
+   198  DOCTOR   All right.
+   199  DOCTOR   So, what I wanna do is, I'll get the forms sent out to you.
+   200  DOCTOR   And, um, we are going to arrange a, a follow-up appointment.
+   201  DOCTOR   Maybe within a um, actually you know, the follow-up appointment doesn't have to be face-to-face, if it's more convenient for you do, to do it over the phone, we can do that over the phone, uh, over video.
+   202  DOCTOR   We can do that as well, that's, that's your call.
+   203  DOCTOR   But you contact us, , after you've had the blood test done, and we can review things then, OK.
+   204  PATIENT  OK.
+   205  PATIENT  OK, yeah that sounds good.
+   206  PATIENT  I, I'll do that.
+   207  PATIENT  And if I see that it's getting worse, I'll probably ask for a physical appointment.
+   208  DOCTOR   Sure, sure that's a good idea.
+   209  DOCTOR   All right then, OK. Um, take care then.
+   210  DOCTOR   So , look just leave that with me, I'll sort all those bits and pieces out, and then we'll get them sent out to you, and then we'll, we'll um, review you after the tests, things goes well, OK.
+   211  PATIENT  Thank you.
+   212  PATIENT  Alright.
+   213  PATIENT  Sounds
+   214  DOCTOR   All right then.
+   215  DOCTOR   Take care then, all the best.
+   216  DOCTOR   Bye bye.
+   217  PATIENT  Bye.

@@ -1,0 +1,65 @@
+Conversation 69 of 100 in test (acibench_D2N186_aci_clef_taskC_test3)
+
+     1  DOCTOR   hey sean nice to see you i heard you that you have some back pain
+     2  PATIENT  yeah it's nice to see you too it's been a while
+     3  DOCTOR   yeah
+     4  PATIENT  yeah yeah you know i had some back surgery and for some reason i always had lower
+     5  DOCTOR   left back pain when was your back surgery
+     6  PATIENT  it was in november of two thousand twenty
+     7  DOCTOR   was that long ago
+     8  PATIENT  yes
+     9  DOCTOR   wow what happened what did they do microdiscectomy my disk broke off and just wrapped around and connected to my spinal thecal sac sounds horrible it's not the poop sac though
+    10  PATIENT  that's good to know what kind of symptoms did you have with that horrible pain down my leg in my back just horrible awful things that you can think of
+    11  DOCTOR   horrible nerve pain it sounds like
+    12  PATIENT  i think so
+    13  DOCTOR   okay did they give you any meds for that they did i was highly highly dosed up on gabapentin
+    14  PATIENT  was that hard to withdraw from
+    15  DOCTOR   yeah it was terrible sounds like yeah there is certainly take too much of that and then stop suddenly you can definitely have some some issues okay so you have left side low back pain
+    16  PATIENT  mm-hmm
+    17  DOCTOR   does anything make it better or worse so my beautiful significant other always tells me to stretch and it always works
+    18  PATIENT  she sounds smart
+    19  DOCTOR   yeah she is so stretching helps okay what about any physical activities do they make it worse
+    20  PATIENT  a lot of bending over
+    21  DOCTOR   okay
+    22  PATIENT  and
+    23  DOCTOR   honestly it it just happens
+    24  PATIENT  you know randomly
+    25  DOCTOR   randomly okay so it hurt on the right side as well or just the left
+    26  PATIENT  depends on the day
+    27  DOCTOR   is it right around where you had surgery
+    28  PATIENT  generally
+    29  DOCTOR   okay did you try icing
+    30  PATIENT  no
+    31  DOCTOR   hmmm did you try any pain meds
+    32  PATIENT  yep
+    33  DOCTOR   what kind of pain meds did you
+    34  PATIENT  ibuprofen eight hundred milligrams a day
+    35  DOCTOR   it's quite a high dose okay let me do a quick physical exam on your back here if you bend forward does that hurt
+    36  PATIENT  not right now but normally it would
+    37  DOCTOR   okay so no pain with flexion how about if you stand back up
+    38  PATIENT  no
+    39  DOCTOR   okay no pain with extension either does it hurt while you're just standing here
+    40  PATIENT  yes
+    41  DOCTOR   okay so pain when you're weightbearing does it hurt when i push right here on the left side
+    42  PATIENT  yes
+    43  DOCTOR   pain with palpation to the left side around the l5 how about on the right side
+    44  PATIENT  no
+    45  DOCTOR   no pain with palpation to the right side okay i'm just gon na push down on your feet can you push back up on my hands
+    46  PATIENT  yes
+    47  DOCTOR   alright dorsiflexion is normal looks like that you have normal range of motion so that's good any pain down your legs
+    48  PATIENT  no
+    49  DOCTOR   great no nerve pain alright so we took an x-ray when you came in it looks like you do n't have any fractures or anything on the spinal bone that's good you can see where you had surgery it looks like everything has healed properly there so that's good news so what i think you did is you have a a muscle pull there from having a misalignment in your spine so what i'm gon na do is i'll prescribe some physical therapy for you you have great physical therapy here at the va so you can just come right to our physical therapist and that should help have you have you been there before
+    50  PATIENT  yes
+    51  DOCTOR   how do you feel about it
+    52  PATIENT  i really go to the dentist
+    53  DOCTOR   got it okay so i'm also gon na prescribe you some meloxicam instead of the ibuprofen that might help a little bit more with some of the pain management
+    54  PATIENT  is there any chance i can get some vicodin
+    55  DOCTOR   lem me check your record quick for for pain management it's kind of a strong drug for vicodin and we do n't really like to prescribe that unless it's totally necessary so why do n't we start with the meloxicam and i also write a referral to pain management and they can talk to you a little bit about some of your pain and maybe not using narcotics to manage it
+    56  PATIENT  how about some demerol
+    57  DOCTOR   hmmm sure i'll prescribe demerol
+    58  PATIENT  thank you
+    59  DOCTOR   yeah you're welcome any other problems going on today you want to talk about
+    60  PATIENT  no
+    61  DOCTOR   alright well it was nice to see you today
+    62  PATIENT  it's always nice to see you as well
+    63  DOCTOR   alright

@@ -1,0 +1,35 @@
+Conversation 7 of 100 in test (acibench_D2N202_aci_clef_taskC_test3)
+
+     1  DOCTOR   good morning sharon how you doing
+     2  PATIENT  hi i'm i'm okay today i'm having some shoulder pain
+     3  DOCTOR   i see that i see that here in the nurse's notes it looks like you're having some right shoulder pain says here that you've guys have been remodeling your house what do you do you remember what you were doing when that right shoulder pain started
+     4  PATIENT  yeah i was up on a ladder painting and kinda reaching out and fell took a fall and kinda braced myself but i i was painting
+     5  DOCTOR   okay so it does sound like there might have been some direct trauma to that area now it says here that this happened about three weeks ago were you able it sounds like you were able to get up and continue but you were having some pain did you take anything at that time to help with that shoulder pain
+     6  PATIENT  yeah i i iced the arm and then i also i also took some advil
+     7  DOCTOR   okay now have you had any shoulder pain before of that right shoulder or is this the first time or or the first insult to that area
+     8  PATIENT  first time
+     9  DOCTOR   okay and now are you able to move that right arm for me
+    10  PATIENT  yes i'm able to move but i do have some pain lifting overhead raising my arm overhead
+    11  DOCTOR   okay alright now do you have pain all the time or does it come and go
+    12  PATIENT  it is some pain is all the time but it some is intermittent
+    13  DOCTOR   okay now i you mentioned that you had taken some ibuprofen for that pain now let's talk a little bit about your pain rating okay zero being none ten being the worst pain you've ever felt in your life can you rate your pain for me without any tylenol or advil or any nsaid can you rate your pain for me
+    14  PATIENT  about a six
+    15  DOCTOR   okay now when you take that medication can you rate your pain for me what what's that pain level get to
+    16  PATIENT  it goes down to about a four
+    17  DOCTOR   okay so it does help take the edge off of that pain and and you're able to kinda move around a little bit then
+    18  PATIENT  yes
+    19  DOCTOR   okay so the remodel tell me a little bit about that my wife and i were working on our remodel and we went they just built the brand-new lowe's here in town have you guys been there yet
+    20  PATIENT  no we have not
+    21  DOCTOR   well i did n't know if you know this or not but you can save big money there that's the rumor
+    22  PATIENT  okay
+    23  DOCTOR   so yeah we we've been down there we got some pain we we got went and got some samples and then hey while we were there we ended up deciding to put down a bunch of flooring too so i really recommend you guys if you get a chance go over there and take a look at their sales and and see if you ca n't finish your remodeled project
+    24  PATIENT  that sounds great i'll have to take a look at the flooring as well
+    25  DOCTOR   that sounds good so now just out of curiosity are you experiencing any numbness or tingling in in your arm or hand
+    26  PATIENT  i did when i initially hurt it but i'm not no longer having any numbness or tingling
+    27  DOCTOR   okay so a little bit about my physical exam i'm gon na do a quick physical exam on you today now your vitals look good but specifically on your right shoulder exam you do have limited active and passive range of motion and there is tenderness to the greater tuberosity of the humerus now there is no tenderness at your sternoclavicular joint and you do have good strong bilateral hand grips and on your neurovascular exam of your right arm you do have brisk capillary refill of less than three seconds and you do have equal and bilateral response to sensation and touch which is good now taking a look at your x-ray that we did when you came in today good news is that right shoulder x-ray reveals no fracture or bony abnormality mkay so let me tell you a little bit about my assessment and plan now i your symptoms are most likely due to rotator cuff tendinopathy i think that you've injured the tendons of the muscles that make up the shoulder so that i think that's that's why you are having the that shoulder pain i do wan na order an mri of that right shoulder just to make sure that nothing else is going on now i'm gon na refer you to physical therapy and that's gon na be about six to eight weeks now my patients are very successful with their pt and let's see how you do before we make the decision that we would do additional treatment such as a steroid injection to that shoulder i do want you to continue to take an nsaid if you can tolerate tylenol i want you to go ahead and take tylenol for that pain do you have any questions comments or concerns about our treatment plan
+    28  PATIENT  no i think it sounds good ca n't wait to to get some relief
+    29  DOCTOR   okay so i know we ordered it for six to eight weeks but i wan na see you again in two weeks and we'll evaluate how you're doing and make some additional treatment plan at that at that time okay
+    30  PATIENT  okay
+    31  DOCTOR   alright sounds good we will get the nurse come in and she will take care of you and i will see you in two weeks
+    32  PATIENT  thank you
+    33  DOCTOR   thank you

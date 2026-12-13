@@ -1,0 +1,61 @@
+Conversation 2 of 100 in test (acibench_D2N188_aci_clef_taskC_test3)
+
+     1  DOCTOR   hi jaqueline how are you i heard that you injured your ankle
+     2  PATIENT  yeah it's not going so great
+     3  DOCTOR   what what happened to your ankle
+     4  PATIENT  well i was doing something i did n't really want to be doing and i fell and now my ankle hurts
+     5  DOCTOR   okay well what were you doing were you hiking or biking or what were you doing
+     6  PATIENT  i was in a mountain biking messenger
+     7  DOCTOR   you were in a mountain biking lesson and you fell off your bike and twisted your ankle
+     8  PATIENT  yes
+     9  DOCTOR   and what ankle was bothering you
+    10  PATIENT  the right one
+    11  DOCTOR   your right ankle okay and did it twist like did your ankle twist outward or did your ankle twist inward do you know
+    12  PATIENT  my ankle twisted outward
+    13  DOCTOR   your ankle twisted outward and where are you having the most pain is it is it kind of like right on your outer ankle or is it more in your foot
+    14  PATIENT  outer ankle
+    15  DOCTOR   it's in your outer ankle okay alright and do you have any numbing or tingling in your toes at all
+    16  PATIENT  i have some tingling i have no tingling i have some numbing going on and some numbing going on in other places
+    17  DOCTOR   really like where
+    18  PATIENT  my heart
+    19  DOCTOR   alright well i'm an orthopedic person so i ca n't talk to you about your numbing hearts okay now are you able to move your ankle
+    20  PATIENT  a little bit
+    21  DOCTOR   are you able to walk on your ankle
+    22  PATIENT  not really
+    23  DOCTOR   no
+    24  PATIENT  not so great
+    25  DOCTOR   are you limping
+    26  PATIENT  yeah
+    27  DOCTOR   you're limping okay have you taken anything for the pain
+    28  PATIENT  i've taken tylenol
+    29  DOCTOR   you took tylenol
+    30  PATIENT  mm-hmm
+    31  DOCTOR   okay did that help at all
+    32  PATIENT  no
+    33  DOCTOR   no it did n't help alright did you hear anything pop or anything like that when
+    34  PATIENT  i heard like an like a crack crackle so
+    35  DOCTOR   you heard a crack
+    36  PATIENT  yeah
+    37  DOCTOR   okay alright how long have you been mountain biking
+    38  PATIENT  for like three years
+    39  DOCTOR   three years wow
+    40  PATIENT  or so
+    41  DOCTOR   what where is your favorite place to go mountain biking
+    42  PATIENT  i do n't remember
+    43  DOCTOR   is it at north point
+    44  PATIENT  no
+    45  DOCTOR   no it's not at north point
+    46  PATIENT  maybe i do n't know
+    47  DOCTOR   do you or do you like going to colorado
+    48  PATIENT  hmmm kind of a time
+    49  DOCTOR   okay alright okay alright well let's go ahead and do a quick physical exam okay so i looked here at your vital signs and have you had any fever chills or anything like that since this happened
+    50  PATIENT  i've had a fever it hits the pain hits
+    51  DOCTOR   you've had a fever how high was your fever
+    52  PATIENT  like two hundred
+    53  DOCTOR   that's not a fever alright okay so lem me go ahead you looking at your vital signs you do n't have a fever now your temperature is ninety eight .
+    54  DOCTOR   six your blood pressure is fine at one eighteen over seventy seven and your heart rate looks good at seventy seven beats per minute on your right ankle exam there is some edema and erythema on the lateral malleolus on the right hand side there is associated ecchymosis and a few excoriations does it hurt when i press on it
+    55  PATIENT  yes
+    56  DOCTOR   there is pain to palpation of the right lateral malleolus there is decreased flexion and extension of the right ankle as well as internal and external rotation there is no apparent injury to the knee or the foot okay so what does that mean jacqueline seem awfully giggling right now so what does that mean so i took a i had the nurse do an x-ray on you before i came in and reviewing the results of your right ankle x-ray shows that you have no acute fracture or bony abnormality which is good you just have a some soft tissue injury so let's talk a little bit about my assessment and plan so for
+    57  PATIENT  really
+    58  DOCTOR   yeah so for your assessment and plan i do believe you have a an acute right ankle sprain i wan na go ahead and put you in an air cast we can give you some crutches i wan na go ahead and prescribe some meloxicam fifteen milligrams once a day you should ice the area for about twenty minutes five times a day and weight-bear as tolerated i am anticipating you to start feeling better in the next couple of weeks if you're not come back here and see me and we will consider physical therapy or pursuing further imaging okay
+    59  PATIENT  okay bye

@@ -1,0 +1,109 @@
+Conversation 36 of 100 in test (acibench_D2N137_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   morning christine , nice to see you .
+     2  PATIENT  nice to see you too .
+     3  DOCTOR   so i know my nurse told you a little bit of- ... um , about dax and i'm gon na tell dax a little bit about you , if that's okay ?
+     4  PATIENT  go for it .
+     5  DOCTOR   okay , great .
+     6  DOCTOR   um , uh , this is christine .
+     7  DOCTOR   she's a 63-year-old female patient .
+     8  DOCTOR   you're here for your routine , um , yearly exam .
+     9  DOCTOR   um , i know you have a history of high blood pressure and you've had some depression in the past .
+    10  DOCTOR   and i also know you did have a carpal tunnel release done about two years ago .
+    11  DOCTOR   um , how have you been doing ?
+    12  PATIENT  i've been doing well .
+    13  PATIENT  um , the depression standpoint is doing great .
+    14  PATIENT  i've been using , um , the medication you prescribed me last time and going to therapy every week .
+    15  PATIENT  and that's really helped me manage .
+    16  DOCTOR   okay .
+    17  DOCTOR   and you're sleeping well at night ?
+    18  DOCTOR   and everything's been going well from that standpoint ?
+    19  PATIENT  yeah , i've been getting a full eight hours .
+    20  DOCTOR   okay .
+    21  DOCTOR   and no thoughts of hurting yourself or anything like that ?
+    22  PATIENT  no .
+    23  DOCTOR   okay , good .
+    24  DOCTOR   um , and , um , i- i know you've had some high blood pressure in the past .
+    25  DOCTOR   have you been checking your blood pressure ?
+    26  PATIENT  i have .
+    27  PATIENT  it's been a little bit up and down-
+    28  DOCTOR   okay .
+    29  PATIENT  lately , i have n't had a normal , um , normal reading- reading in a couple of weeks .
+    30  PATIENT  um , it's either been high or low .
+    31  PATIENT  um , has n't really stayed put .
+    32  DOCTOR   has n't really stayed put ?
+    33  PATIENT  yeah .
+    34  DOCTOR   okay .
+    35  DOCTOR   and , um , you've been talking your medication though , right ?
+    36  PATIENT  yes , i have .
+    37  DOCTOR   okay .
+    38  PATIENT  my diet's been a little all over the place .
+    39  PATIENT  i have been really stressed with work and putting in more hours, so you know, it has been hard.
+    40  PATIENT  i have not had time to go to the grocery store, let alone prepare and cook meals.
+    41  PATIENT  so, i have been eating a lot of frozen meals.
+    42  DOCTOR   okay .
+    43  PATIENT  that type of thing .
+    44  DOCTOR   and have you had any headaches or swelling or anything like that that's been abnormal ?
+    45  PATIENT  i have some headaches but i just thought that was looking at a computer screen all day .
+    46  DOCTOR   okay , well , that's fair .
+    47  PATIENT  yeah , exactly .
+    48  DOCTOR   okay good .
+    49  DOCTOR   and , um ... i know my nurse did a review of systems .
+    50  DOCTOR   other than what we've just talked about , has there been anything else that you wanted to add to that ?
+    51  PATIENT  um , my carpal tunnel release has been doing well .
+    52  PATIENT  on , uh , we did that , i think it was two years ago now .
+    53  DOCTOR   okay .
+    54  PATIENT  uh , on my right , um , wrist , and that's been great .
+    55  DOCTOR   great , great .
+    56  DOCTOR   no numbness or tingling in your hands ?
+    57  PATIENT  no .
+    58  DOCTOR   fingers ?
+    59  DOCTOR   okay , good .
+    60  DOCTOR   all right , well , um , lem me do a quick exam if that's okay ?
+    61  PATIENT  okay .
+    62  DOCTOR   deep breath .
+    63  DOCTOR   squeeze my fingers for me .
+    64  DOCTOR   feel me touch you here ?
+    65  PATIENT  yup .
+    66  DOCTOR   can you touch down here ?
+    67  PATIENT  mm-hmm .
+    68  DOCTOR   can you push your leg out ?
+    69  DOCTOR   push this one up .
+    70  DOCTOR   pull it back .
+    71  DOCTOR   yeah , good .
+    72  DOCTOR   okay .
+    73  DOCTOR   so on my exam , um ... your exam's essentially normal , your lungs are clear , are- ... you do n't have any adenopathy in your neck , you do n't have any , um , uh , hyperthyroidism .
+    74  DOCTOR   um , your heart is regular without any murmurs .
+    75  DOCTOR   um , your grips are equal , neurologically intact , strength is good , pulses are good .
+    76  DOCTOR   so overall , um , your exam is fine .
+    77  DOCTOR   let's take a- a look at some of your labs and vital signs .
+    78  PATIENT  okay .
+    79  DOCTOR   hey dragon , show me the blood pressure .
+    80  DOCTOR   okay , so here in the office today it is a little bit elevated , okay ?
+    81  DOCTOR   so your blood pressure is a little bit high .
+    82  DOCTOR   so the results , um , do show that .
+    83  DOCTOR   um , hey dragon , show me the labs .
+    84  DOCTOR   okay , so good news is is your- your labs are all essentially normal , so the results of your labs are essentially normal , okay ?
+    85  DOCTOR   so ... um , my assessment is that your- ... you do have hypertension still .
+    86  DOCTOR   um , and i think we need to increase your blood pressure medicine a little bit , okay ?
+    87  DOCTOR   so i'm gon na increase your lisinopril to 10 milligrams a day , just once a day , um , but i'm gon na increase that a little bit , okay ?
+    88  DOCTOR   and then want you to check it and i'm gon na have you come back in a month and we'll see how you're doing with regards to that , okay ?
+    89  PATIENT  okay .
+    90  DOCTOR   um , your second problem is your dep- depression , you're doing great , i do n't wan na change anything at this point .
+    91  DOCTOR   let's just stay- ... we'll change one thing with your high blood pressure-
+    92  PATIENT  mm-hmm .
+    93  DOCTOR   so i do n't wan na change any other medications at this point in time , so let's just leave that as it is .
+    94  PATIENT  okay .
+    95  DOCTOR   and then your third problem was your carpal tunnel .
+    96  DOCTOR   that seems to be doing well .
+    97  DOCTOR   if you notice any tingling or any changes or you get some of those symptoms back , just let me know .
+    98  DOCTOR   okay ?
+    99  PATIENT  okay .
+   100  DOCTOR   all right .
+   101  DOCTOR   anything else i can do for you today ?
+   102  PATIENT  no , that's it .
+   103  DOCTOR   okay .
+   104  DOCTOR   great .
+   105  DOCTOR   uh , lem me get you checked out .
+   106  PATIENT  okay .
+   107  DOCTOR   hey dragon , finalize the report .
