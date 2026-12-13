@@ -1,0 +1,161 @@
+Conversation 74 of 100 in test (primock57_5_7)
+
+     1  DOCTOR   Hi there, it's Doctor Smith from Babylon.
+     2  PATIENT  Hi.
+     3  DOCTOR   Hi.
+     4  DOCTOR   Can you confirm you name, date of birth and your home address, please?
+     5  PATIENT  Uh, Sandra Bullock, uh, twentieth of February, nineteen fifty eight.
+     6  DOCTOR   Hello.
+     7  DOCTOR   And your home address?
+     8  PATIENT  Uh, seven three four, court in St. .
+     9  DOCTOR   OK, that's fine.
+    10  DOCTOR   Uh, are you in a private place that you can have a consultation at the moment?
+    11  PATIENT  Yeah, yeah, I am.
+    12  DOCTOR   OK, what can I do for you today?
+    13  PATIENT  Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming.
+    14  DOCTOR   OK. And, and are you normally fit and well?
+    15  PATIENT  Yeah, normally I'm diabetic, but other than that, like, generally pretty good.
+    16  DOCTOR   Right, OK.
+    17  DOCTOR   So, just tell me about the last, did you say five days?
+    18  PATIENT  Yeah, five days or so ago.
+    19  DOCTOR   OK. How about your cough at the moment?
+    20  PATIENT  Uh, it's quite bad.
+    21  PATIENT  It's kind of quite dry, um.
+    22  PATIENT  I'm coughing maybe every twenty, thirty minutes or so.
+    23  DOCTOR   OK, you bringing up any phlegm at all?
+    24  PATIENT  No.
+    25  DOCTOR   No.
+    26  DOCTOR   Any chest pain?
+    27  PATIENT  No.
+    28  PATIENT  Chest what, sorry?
+    29  DOCTOR   Any pain in your chest?
+    30  PATIENT  Uh, no.
+    31  DOCTOR   Any difficulty breathing, feeling short of breath or any pain when you take a deep breath?
+    32  PATIENT  No, that's all fine.
+    33  DOCTOR   Have you coughed up any blood or anything like that?
+    34  PATIENT  Nope.
+    35  DOCTOR   And what about your nose symptoms?
+    36  DOCTOR   Are you front of your sinuses or anything?
+    37  PATIENT  Uh, just .
+    38  PATIENT  Uh, nothing up in here but just constant streaming, like, using a million tissues.
+    39  DOCTOR   OK. And any blood coming from the nose?
+    40  PATIENT  No, it's pretty green.
+    41  DOCTOR   Right, OK. Any other symptoms, like sore ears?
+    42  DOCTOR   Sore throat?
+    43  PATIENT  Uh, I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.
+    44  DOCTOR   Have you checked your temperature with a thermometer?
+    45  PATIENT  Uhh, no, I haven't.
+    46  DOCTOR   OK. Um, and are you eating and drinking normally?
+    47  PATIENT  Uhh, yes.
+    48  PATIENT  Um, kind of around when it started, I had some diarrhoea, but I don't know if that was associated.
+    49  PATIENT  But since then it's all been pretty fine.
+    50  DOCTOR   OK.
+    51  DOCTOR   So, you're drinking well, holding down fluids OK?
+    52  PATIENT  Yeah.
+    53  DOCTOR   And passing water OK?
+    54  PATIENT  Yeah, that's fine.
+    55  DOCTOR   No vomiting, diarrhoea now?
+    56  PATIENT  No.
+    57  DOCTOR   OK, that's fine.
+    58  DOCTOR   Um, any rashes that you've noticed?
+    59  PATIENT  Rashes?
+    60  PATIENT  Uhh, no, nothing like that.
+    61  DOCTOR   Yeah.
+    62  DOCTOR   Any headaches or change in your vision?
+    63  PATIENT  No, um, I've had quite achy muscles, but that's pretty much it.
+    64  DOCTOR   OK. And normally, do you have any chest problems?
+    65  PATIENT  Uh, no.
+    66  DOCTOR   Do you ever get wheezing, short of breath?
+    67  PATIENT  Uh, I mean, like, if I do intense exercise, then yes.
+    68  PATIENT  But not .
+    69  DOCTOR   .
+    70  DOCTOR   And, do you regularly have any infections in your chest, or anything that needs treatment, normally?
+    71  PATIENT  No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.
+    72  DOCTOR   OK. Um, any other medical problems?
+    73  PATIENT  Uh, just the hypertension and the diabetes.
+    74  DOCTOR   OK, and what type of drugs are you on?
+    75  PATIENT  Uh, I think something called metformin, and lisinopril I think is the other one.
+    76  DOCTOR   OK, and when did you last have your blood pressure checked?
+    77  PATIENT  Uh, ooh, uh, a while ago.
+    78  PATIENT  Um, .
+    79  DOCTOR   Do you know if it, do you know if it's been stable?
+    80  PATIENT  Uh, I can't remember.
+    81  DOCTOR   OK. And with your blood, with your diabetes, have you had a blood test recently?
+    82  PATIENT  Um, yeah.
+    83  PATIENT  Like.
+    84  PATIENT  Yeah, it was normal.
+    85  PATIENT  It was around three weeks ago.
+    86  DOCTOR   OK, and do you know what dose of the lisinopril you're taking?
+    87  PATIENT  Uh, two hundred.
+    88  DOCTOR   OK. Have you been able to pass water normally?
+    89  DOCTOR   Any increase in in frequency that you're passing water or any increased thirst?
+    90  PATIENT  Uh, no, not particularly.
+    91  DOCTOR   And has your weight been stable?
+    92  PATIENT  Yeah.
+    93  DOCTOR   What is your weight and height?
+    94  PATIENT  Uh, my height is five foot five, and my weight is sixty five kilograms.
+    95  DOCTOR   OK. And do you smoke at all?
+    96  DOCTOR   You drink any alcohol?
+    97  PATIENT  Yes, the odd cherry.
+    98  DOCTOR   OK.Um, who do you live with at home?
+    99  PATIENT  Uh, my partner and my dog.
+   100  DOCTOR   And do you work?
+   101  PATIENT  Uh, yes.
+   102  PATIENT  I'm an office manager.
+   103  DOCTOR   OK.
+   104  DOCTOR   And have you been doing anything yourself to help with the symptoms?
+   105  DOCTOR   Anything that you've bought in the chemist?
+   106  PATIENT  Um, uh, a quite a few lemon sips.
+   107  PATIENT  Um, they seems to be helping.
+   108  DOCTOR   Do you, what, what do you mean by quite a few?
+   109  DOCTOR   How many in, in a day do you normally take?
+   110  PATIENT  Uh, maybe two or three.
+   111  PATIENT  Maybe, like, at the start of the day and at the end of the day.
+   112  DOCTOR   OK. Have you noticed any improvement in that?
+   113  PATIENT  Yeah.
+   114  PATIENT  It tends to soothe my throat a bit for when I'm going to sleep.
+   115  DOCTOR   OK. Um, do you have any allergies to anything?
+   116  PATIENT  Uh, I sometimes suffer from some, like, hay fever.
+   117  PATIENT  But, um, but it's not bad
+   118  DOCTOR   Any .
+   119  DOCTOR   Any allergies to any medications at all?
+   120  PATIENT  Not that I'm aware of, no.
+   121  DOCTOR   OK.
+   122  DOCTOR   So, what you've described to me, it sounds like you, you probably have got an infection in the chest, um, because it's, it, you know, you're obviously getting symptoms of from your nose and your chest.
+   123  DOCTOR   Um, it sounds like you might have a high temperature, it's definitely worth getting a thermometer and checking your temperature.
+   124  PATIENT  OK.
+   125  PATIENT  I can just get one of those at a pharmacy or something?
+   126  DOCTOR   Yeah, and most of the time, these infections are caused by viruses, so they do normally settle by themselves.
+   127  DOCTOR   But it can take, you know, a week or two, um, and you can persistently have the cough ongoing longer than that.
+   128  DOCTOR   Um, the important thing to do would be to take your temperature.
+   129  DOCTOR   Um, and if you feel like, if the temperature's ongoing, above thirty seven point five, thirty eight, um, and you keep spiking temperatures and that's not settling down, or your cough's getting worse, you're coughing up lots of nasty phlegm or you cough up any blood or get blood coming out your nose,
+   130  DOCTOR   um, or any shortness of breath, chest pain, then we certainly would need to speak to you again.
+   131  DOCTOR   With the diabetes you are a bit more likely to get a bacterial infection than if you didn't have the diabetes, so it's something we do need to be careful of.
+   132  PATIENT  OK.
+   133  PATIENT  OK.
+   134  PATIENT  So, then we would at potentially antibiotics at that time, perhaps?
+   135  DOCTOR   Yeah, potentially.
+   136  DOCTOR   If it is, if it's not settling or the temperature's ongoing, getting worse, then we definitely need to talk to you again.
+   137  PATIENT  OK.
+   138  DOCTOR   Um, have you got any other questions?
+   139  PATIENT  Um, no, that's all fine.
+   140  DOCTOR   It's fine to carry on what you're doing at the moment, with the lemsip.
+   141  DOCTOR   I wouldn't take, and that, that contains paracetamol so don't take any other paracetamol containing products, um, with that at the same time.
+   142  PATIENT  Yeah.
+   143  DOCTOR   Um, the cough syrup isn't advisable in the daytime because it's best for your body if you just keep coughing.
+   144  DOCTOR   But if you're kept up all night and you can't sleep at all, then it, it's OK to have a little bit of cough syrup, just to settle that down.
+   145  PATIENT  OK.
+   146  PATIENT  Cool.
+   147  DOCTOR   OK?
+   148  DOCTOR   Do you have blood sugar checking equipment?
+   149  DOCTOR   Do you check?
+   150  DOCTOR   No, OK. Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for?
+   151  PATIENT  Yep.
+   152  PATIENT  I'm not at home.
+   153  PATIENT  Yeah.
+   154  DOCTOR   OK, great.
+   155  DOCTOR   Alright then, take care.
+   156  DOCTOR   Bye.
+   157  PATIENT  Alright.
+   158  PATIENT  Thanks so much.
+   159  PATIENT  Bye.

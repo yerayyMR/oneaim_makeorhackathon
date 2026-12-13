@@ -1,0 +1,84 @@
+Conversation 20 of 100 in test (acibench_D2N143_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   next patient is grace ross .
+     2  DOCTOR   date of birth 8-23-97 .
+     3  DOCTOR   ms. ross is a new patient .
+     4  DOCTOR   she's here today for a full spectrum std testing .
+     5  DOCTOR   the patient states that she's having symptoms of discomfort , a change in discharge , and odor in her vaginal region .
+     6  DOCTOR   she says that the right side of her vagina is starting to become painful .
+     7  DOCTOR   she denies any fevers or chills .
+     8  DOCTOR   she reports , that she recently learned , her partner has been in sexual encounters with other people , and she wants to be evaluated for all stds .
+     9  DOCTOR   hello , ms. ross .
+    10  DOCTOR   i'm dr. diaz .
+    11  DOCTOR   it's good to meet you .
+    12  PATIENT  hi .
+    13  PATIENT  yes .
+    14  PATIENT  nice to meet you , too .
+    15  DOCTOR   so , how are you doing today ?
+    16  DOCTOR   i hear that you're here for std testing .
+    17  DOCTOR   is that correct ?
+    18  PATIENT  yeah .
+    19  PATIENT  actually , i found out earlier this week , that my boyfriend has been cheating on me , for some time .
+    20  PATIENT  i'm really worried , that i could have caught something , you know ?
+    21  DOCTOR   mm-hmm .
+    22  PATIENT  i wanted to make sure i do n't have anything .
+    23  DOCTOR   yeah .
+    24  DOCTOR   i'm sorry to hear that .
+    25  DOCTOR   of course , we can do that today .
+    26  DOCTOR   um .
+    27  DOCTOR   well , let's see .
+    28  DOCTOR   how do you feel ?
+    29  DOCTOR   do you have any symptoms ?
+    30  PATIENT  well , um , i started noticing some weird discharge last week .
+    31  DOCTOR   mm-hmm .
+    32  PATIENT  uh , it smells different .
+    33  PATIENT  it's not the same color , or consistency , as usually , it is .
+    34  DOCTOR   right .
+    35  PATIENT  um .
+    36  PATIENT  that part did n't even phase me , until i noticed that the right side of my vagina was hurting .
+    37  PATIENT  just sore , you know , but that has n't gone away .
+    38  DOCTOR   yep .
+    39  DOCTOR   nah , that does sound like a cause for concern .
+    40  DOCTOR   how long have you been with him ?
+    41  PATIENT  hmm , we've been dating for three years .
+    42  DOCTOR   mm-hmm .
+    43  PATIENT  as far as , i can figure , he started cheating on me , i think , about three months ago .
+    44  DOCTOR   uh- .
+    45  DOCTOR   um , okay .
+    46  DOCTOR   do you ... have you ever had an irregular pap smear ?
+    47  PATIENT  well , yeah , i did , but it was back whenever i was 20 or so .
+    48  PATIENT  it has n't ... and i have n't had one since .
+    49  DOCTOR   okay .
+    50  DOCTOR   and when was your last pap smear ?
+    51  PATIENT  uh , about six months ago .
+    52  PATIENT  it came back normal , though .
+    53  DOCTOR   okay .
+    54  DOCTOR   good , okay .
+    55  DOCTOR   well , let's see ... let's take a look at you , and then , we'll get some samples for std testing .
+    56  DOCTOR   okay ?
+    57  PATIENT  all right .
+    58  DOCTOR   you'll hear me talk through your exam , so that i can get it all documented .
+    59  DOCTOR   uh- ?
+    60  DOCTOR   use my general physical exam template .
+    61  DOCTOR   pelvic exam demonstrates no external lesions .
+    62  DOCTOR   normal labia majora and labia minora .
+    63  DOCTOR   normal physiological discharge , with normal color and smell .
+    64  DOCTOR   ms. ross , i'm going to touch you , now .
+    65  DOCTOR   you'll feel my fingers , and the speculum in your vagina .
+    66  DOCTOR   you'll feel some pressure , now .
+    67  DOCTOR   cervix is normal .
+    68  DOCTOR   vaginal wall is normal .
+    69  DOCTOR   no cervical motion tenderness and no adnexal tenderness or masses noted .
+    70  DOCTOR   swabs were done for std testing .
+    71  DOCTOR   okay , ms. ross .
+    72  DOCTOR   everything looks good from a visual standpoint .
+    73  DOCTOR   i'm going to send off std testing for , uh , gonorrhea , chlamydia , trichomoniasis , and i'll have you give some blood for syphilis , hiv and hepatitis c. some of these tests will take longer than others .
+    74  DOCTOR   we will call you , if we see anything , but if you have n't heard anything , you can call us in three days for results .
+    75  PATIENT  okay .
+    76  PATIENT  sounds good .
+    77  PATIENT  thank you , so much .
+    78  DOCTOR   of course , my pleasure .
+    79  DOCTOR   and , if everything is normal , i'll see you again , at your next annual checkup .
+    80  DOCTOR   assessment : is screen for std .
+    81  DOCTOR   plan : discussed with patient , and please add that she is high risk due to an abnormal pap smear in the past , and the recent discovery of her sexual partner having multiple partners , for some period of time .
+    82  DOCTOR   end of recording .

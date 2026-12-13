@@ -1,0 +1,80 @@
+Conversation 30 of 100 in test (acibench_D2N179_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   patient mrn : abc123 .
+     2  DOCTOR   date of birth : january 1st , 1960 .
+     3  DOCTOR   patient is a 60 year old , right-handed male , referred today for evaluation of numbness and tingling .
+     4  DOCTOR   hello , mr. cook .
+     5  DOCTOR   how are you doing this morning ?
+     6  PATIENT  hi , dr. martinez .
+     7  PATIENT  this weekend was a bit rough .
+     8  PATIENT  i've had this numbness and tingling for a few weeks now .
+     9  DOCTOR   so it's in both of your hands ?
+    10  PATIENT  yes , ever since my car wreck last december when i broke them ... well , once they healed , i mean , i noticed it more , the tingling and the numbness .
+    11  DOCTOR   and you still wear the splint only on the right wrist ?
+    12  PATIENT  no , i also wear the left sometimes .
+    13  PATIENT  the right is just worse , but the splint helps .
+    14  PATIENT  both have really gotten worse over the last month .
+    15  PATIENT  when i broke them , my right wrist was definitely in worse shape .
+    16  PATIENT  i've also been having some s- mild stiffness in my neck too .
+    17  PATIENT  i hit my head during the accident , and they told me it was a contusion .
+    18  DOCTOR   and where would you say the tingling and numbness is ?
+    19  PATIENT  on this side , it goes from here and here up to about here .
+    20  PATIENT  on the other side , it's from here to here .
+    21  DOCTOR   i see .
+    22  DOCTOR   so on the right side , you're pointing from the middle and ring finger , all the way up the forearm .
+    23  DOCTOR   and on the left , the symptoms extend from the pinky and ring finger .
+    24  DOCTOR   and is there any pain or just tingling and numbness ?
+    25  PATIENT  eh , it's mainly just sore .
+    26  PATIENT  sometimes they throb , but overall , they feel weaker too , especially when i'm using them .
+    27  PATIENT  the tingling happens more when they hurt , but when it goes away , the tingling is dull .
+    28  DOCTOR   and when do you feel these symptoms ?
+    29  PATIENT  well , really , i guess , just more so at night , and they come and go throughout the day .
+    30  DOCTOR   okay .
+    31  DOCTOR   and do you experience any loss of sensation in your hands or fingers ?
+    32  PATIENT  like , feeling something ?
+    33  PATIENT  no , not that i can really think of .
+    34  PATIENT  though , in general , they may be less sensitive than they should be , but i can still feel .
+    35  PATIENT  they also gave me some nerve pain medicine , but i have n't been taking it like i should .
+    36  DOCTOR   and are you still on the coreg for hypertension and the lexapro for anxiety ?
+    37  PATIENT  yes , i'm still taking those .
+    38  PATIENT  i had prediabetes too , but i got it under control by changing my diet .
+    39  DOCTOR   and no history of thyroid issues , correct ?
+    40  PATIENT  nope .
+    41  DOCTOR   all right , thank you , mr. cook .
+    42  DOCTOR   okay , first , we'll go over your review of systems .
+    43  DOCTOR   correct me if i'm wrong in any of this .
+    44  DOCTOR   constitutional , you have fatigue and weight gain ; gi , you have excessive appetite and bloating ; eyes have floaters ; cardiovascular shows shortness of breath and leg swelling ; endocrine , you're always hungry ; skin , you have some nail bed changes , dryness , itching ; musculoskeletal , you have gout and muscle pain .
+    45  DOCTOR   and the remainder of the review of systems is negative .
+    46  PATIENT  yep , that's all correct .
+    47  DOCTOR   all right , we're going to go ahead and do the neurologic examination .
+    48  DOCTOR   let's look at the right hand first .
+    49  DOCTOR   can you feel this ?
+    50  PATIENT  yeah , but a little less on these two fingers .
+    51  DOCTOR   sensation is normal , except pin prick sensation diminished in third and fourth fingers on the right .
+    52  DOCTOR   and how about on the left ?
+    53  PATIENT  um , yeah , but these two a little less .
+    54  DOCTOR   sensation is decreased in the fourth and fifth fingers on the left
+    55  DOCTOR   okay , let's test your reflexes now .
+    56  DOCTOR   reflexes are 1+ and symmetric ; 2+ knees ; toes are downgoing bilaterally .
+    57  DOCTOR   all right , i'm going to tap on your right wrist .
+    58  DOCTOR   do you feel anything ?
+    59  PATIENT  yeah , it feels like a zing up my wrist and something into my elbow too .
+    60  DOCTOR   and how about the left side ?
+    61  PATIENT  yeah , same on that side too .
+    62  DOCTOR   tinel sign positive at both wrists and both elbows .
+    63  DOCTOR   rest of exam is normal .
+    64  DOCTOR   all right , so what i am seeing today is bilateral carpal tunnel syndrome or , potentially , this could also be bilateral cubital tunnel syndrome .
+    65  DOCTOR   however , your symptom presentation suggests car- bilateral carpal syndrome , as the nerve in your wrists are aggravated by your past trauma .
+    66  DOCTOR   this is causing the pain and tingling you were describing to me .
+    67  PATIENT  okay , so how do we make it better ?
+    68  DOCTOR   first , i want to determine exactly where the nerve irritation is coming from .
+    69  DOCTOR   we'll need to schedule you for a nerve test , which is called an emg test .
+    70  DOCTOR   they will measure the responsiveness of your nerves to truly pinpoint where you are having your issues .
+    71  PATIENT  that sounds fine to me .
+    72  DOCTOR   great .
+    73  DOCTOR   after the tests are complete , you can return here for a follow-up visit .
+    74  DOCTOR   if you're still having symptoms , we can consider a referral to our hand clinic , possibly for injections or carpal tunnel release se- surgery .
+    75  DOCTOR   you could also refer ... we could also refer you to an orthopedist for the same treatment .
+    76  PATIENT  sounds good , doc .
+    77  DOCTOR   all right , keep wearing your splints , and i will see you after those studies .
+    78  PATIENT  thank you .

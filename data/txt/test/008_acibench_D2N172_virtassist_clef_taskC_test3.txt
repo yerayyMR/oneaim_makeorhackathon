@@ -1,0 +1,95 @@
+Conversation 8 of 100 in test (acibench_D2N172_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   morning roy , how are you doing ?
+     2  PATIENT  hey , good to see you .
+     3  DOCTOR   so , my nurse told you a little bit about dax ?
+     4  DOCTOR   so , if you do n't mind , i'm going to tell dax a little bit about you today .
+     5  PATIENT  perfect .
+     6  DOCTOR   great , great .
+     7  DOCTOR   so , roy is a 50-year-old male patient who comes in with a history of depression , you had some , um , high blood pressure and some hypertension .
+     8  DOCTOR   so , tell me how have you been doing?
+     9  PATIENT  sure .
+    10  PATIENT  so it's been a , a pretty stressful winter and spring .
+    11  PATIENT  and , uh , we've been onboarding a couple new employees and we have been pretty short-staffed in the meantime .
+    12  DOCTOR   um , any changes in , um , weight gain or anything like that ?
+    13  PATIENT  probably for the last month or so , we've been hosting some friends over vacation , and on ... you know , at the beach in the summer , so the diet is off the charts .
+    14  DOCTOR   okay .
+    15  DOCTOR   okay .
+    16  DOCTOR   gotcha , gotcha .
+    17  PATIENT  out the window .
+    18  DOCTOR   out the window .
+    19  DOCTOR   okay .
+    20  DOCTOR   and , um , now i know you've had a history of depression .
+    21  DOCTOR   you're on zoloft , uh , 50 milligrams a day .
+    22  DOCTOR   have you been doing okay with that ?
+    23  PATIENT  uh , for the most part .
+    24  PATIENT  again , it's been kind of a challenging year-and-a-half or so .
+    25  DOCTOR   sure .
+    26  PATIENT  so i have my bouts .
+    27  PATIENT  but i- it- it's under control .
+    28  DOCTOR   okay .
+    29  DOCTOR   uh , sleeping okay at night ?
+    30  PATIENT  mm-
+    31  DOCTOR   occasionally ?
+    32  PATIENT  i , i could use more sleep like everybody .
+    33  DOCTOR   okay .
+    34  PATIENT  but, uh, i'll, i'll usually wake up at about 5:00 in the morning .
+    35  DOCTOR   okay .
+    36  PATIENT  which is a little early .
+    37  DOCTOR   uh , no feelings of , uh , you want to hurt yourself or anybody ?
+    38  PATIENT  no , no .
+    39  DOCTOR   okay , good , good .
+    40  DOCTOR   and , um , your high blood pressure , um , that's been under relatively good control recently .
+    41  DOCTOR   have you found that ?
+    42  DOCTOR   your blood pressures have been okay ?
+    43  PATIENT  yes .
+    44  PATIENT  that's why this is a little concerning to me , because of the , uh , recent , the recent readings .
+    45  DOCTOR   okay , gotcha .
+    46  DOCTOR   gotcha .
+    47  DOCTOR   okay .
+    48  DOCTOR   so , um , if you do n't mind , i'm going to do a quick exam .
+    49  DOCTOR   okay ?
+    50  PATIENT  sure .
+    51  DOCTOR   okay .
+    52  DOCTOR   so , um , on my physical exam , your lungs are clear .
+    53  DOCTOR   your heart is , is regular .
+    54  DOCTOR   you do have a grade two systolic ejection murmur .
+    55  DOCTOR   we've had that before , so nothing new-
+    56  PATIENT  mm-hmm .
+    57  DOCTOR   .
+    58  DOCTOR   there .
+    59  DOCTOR   um , and not clinically relevant at all .
+    60  DOCTOR   um , your extremities are normal , no edema .
+    61  DOCTOR   um , you have put on a c- a , a little bit of weight .
+    62  PATIENT  okay .
+    63  DOCTOR   i want you to get back on that diet .
+    64  PATIENT  okay .
+    65  DOCTOR   because that's the key .
+    66  DOCTOR   right ?
+    67  PATIENT  okay .
+    68  DOCTOR   as far as your high blood pressure , not going to change anything there .
+    69  DOCTOR   okay ?
+    70  DOCTOR   we'll just leave you on your lisinopril 5 milligrams a day , that's good .
+    71  PATIENT  okay .
+    72  DOCTOR   that's also good for your kidneys , so everything , everything good ... is good there .
+    73  DOCTOR   your third problem is your depression .
+    74  DOCTOR   been a rough year .
+    75  DOCTOR   some of that's just normal reactive stuff .
+    76  DOCTOR   so i think we'll just keep you where you are at .
+    77  DOCTOR   not going to change the zoloft .
+    78  DOCTOR   do you need a refill on your zoloft ?
+    79  PATIENT  uh , actually i do .
+    80  DOCTOR   okay .
+    81  DOCTOR   hey dragon , order a zoloft 50 milligrams daily .
+    82  DOCTOR   we'll get that refilled for you .
+    83  DOCTOR   okay ?
+    84  DOCTOR   so , um , i'd like to see you back in about a month , an- and then in about , uh , three months
+    85  DOCTOR   okay .
+    86  PATIENT  a1c , if everything's getting back on track .
+    87  PATIENT  okay ?
+    88  PATIENT  anything else i can do for you today ?
+    89  DOCTOR   no .
+    90  DOCTOR   that should do it .
+    91  PATIENT  okay .
+    92  PATIENT  come with me , we'll get you checked out .
+    93  PATIENT  hey dragon , finalize the note .

@@ -1,0 +1,292 @@
+Conversation 38 of 100 in test (primock57_1_11)
+
+     1  DOCTOR   Hello?
+     2  PATIENT  Hello?
+     3  DOCTOR   Hello?
+     4  DOCTOR   Can you hear me OK?
+     5  PATIENT  Hello.
+     6  PATIENT  Uh I can hear you, but I can't really see you.
+     7  DOCTOR   That's perfect.
+     8  DOCTOR   Um
+     9  PATIENT  Is, is that OK?
+    10  PATIENT  Am I meant to
+    11  DOCTOR   this audio.
+    12  DOCTOR   And then it's absolutely fine.
+    13  PATIENT  Just connection on the screen.
+    14  DOCTOR   Uh, now before I go any further, can I confirm your name and your age?
+    15  PATIENT  OK.
+    16  PATIENT  Um so, um my name is uh Dan Choudhry.
+    17  PATIENT  I am seven, twenty seven.
+    18  DOCTOR   Twenty seven, OK. And how can I help you this afternoon, Dan?
+    19  PATIENT  Um so I've just um, been having some troubles, basically in the uh, I guess it's been a little while now.
+    20  PATIENT  And I've just been feeling not so great.
+    21  PATIENT  And
+    22  PATIENT  It's all come from like, uh it's like basically I think it's diarrhoea.
+    23  PATIENT  And it's like just coming out, like loads of it.
+    24  PATIENT  Like I go to the toilet and it's just super watery and it
+    25  PATIENT  Yeah it doesn't feel very solid.
+    26  PATIENT  It so, it just, it's just pouring straight from my bum, and like just coming out.
+    27  PATIENT  And it's, uh,
+    28  PATIENT  Yeah it's just uh not, not been very pleasant.
+    29  PATIENT  And like I just, it just kind of hasn't, doesn't feel like it's getting better.
+    30  PATIENT  So
+    31  DOCTOR   Wow, no.
+    32  DOCTOR   Sorry to hear.
+    33  DOCTOR   Seems like there's a lot going on there.
+    34  DOCTOR   Well, when did it all start, your symptoms?
+    35  PATIENT  Um, so I think it was a few, when I think about it
+    36  PATIENT  So Monday, Tuesday, I I, so I think it was about three, it's been about three days now.
+    37  DOCTOR   OK. And is it mainly diarrhoea?
+    38  DOCTOR   So, you mentioned watery stools.
+    39  DOCTOR   Um
+    40  DOCTOR   How many times are you going a day, would you say?
+    41  PATIENT  Um so I , I feel like it's like almost every hour, when I'm awake.
+    42  PATIENT  Um, so .
+    43  PATIENT  Sorry?
+    44  DOCTOR   Alright, wow.
+    45  DOCTOR   OK.
+    46  DOCTOR   So you're losing a lot of, a lot of, you're using a lot of fluid there.
+    47  PATIENT  Yeah, so I mean I'm , I'm trying to drink a lot of water.
+    48  PATIENT  But um, yeah it's just quite a lot and
+    49  PATIENT  Uh it's, yeah I I, I think I I feel like it's just, just fluids coming out.
+    50  DOCTOR   OK. Have you got any blood in your stools?
+    51  PATIENT  Um
+    52  PATIENT  So I, no I don't, I don't remember anything, like, no I , I think it's just I, nothing like that.
+    53  PATIENT  There's nothing like that.
+    54  DOCTOR   OK. And any, any tummy pain?
+    55  DOCTOR   Any, any, any pain in your tummy?
+    56  PATIENT  Yeah.
+    57  PATIENT  I mean I, it, I feel, I feel a cramp.
+    58  PATIENT  and then, and then I know it's time to go right?
+    59  PATIENT  So, around every hour I just feel something come up.
+    60  PATIENT  And then I have to go.
+    61  PATIENT  So, yeah I mean that's, that's the , kind of the first sign.
+    62  DOCTOR   Where is this crampy pain?
+    63  DOCTOR   Which part of your tummy?
+    64  PATIENT  It's kind of, .
+    65  PATIENT  If I think about it, it's like, it's like at the bottom.
+    66  PATIENT  Uh, I don't know if that makes sense.
+    67  PATIENT  Um
+    68  DOCTOR   .
+    69  DOCTOR   Well why don't we start with, is it, is it in the middle, or is it to one particular side?
+    70  PATIENT  Um I I think it it , it feels pretty , like in the middle, to me.
+    71  PATIENT  Not on any side, left or right.
+    72  DOCTOR   OK. And does the pain come and go, or is it there constantly?
+    73  PATIENT  Um, it it comes and goes.
+    74  PATIENT  It comes and goes.
+    75  DOCTOR   .
+    76  DOCTOR   Fine, OK. And if I was to ask you on a scale of one to ten, ten being the worst pain you ever had, how bad is this pain?
+    77  PATIENT  OK so like
+    78  PATIENT  Um
+    79  PATIENT  So
+    80  PATIENT  What do you mean by, uh pain?
+    81  PATIENT  So I, I think it's maybe a
+    82  DOCTOR   Is it, is this pain as in making you double over?
+    83  DOCTOR   Is it ten, is it ten out of ten, the worst pain you ever had?
+    84  DOCTOR   Or is it more of a kind of a mild pain, like a three out of ten?
+    85  PATIENT  I I guess so.
+    86  PATIENT  I'm, when I think about it, like when I get it, I can pretend that I don't feel it.
+    87  PATIENT  So I can still sit down and
+    88  PATIENT  Uh I can still like cover it up, and people don't really notice.
+    89  PATIENT  So I, I don't know what that means.
+    90  PATIENT  But maybe is that like a six, or a seven?
+    91  DOCTOR   solid six.
+    92  DOCTOR   OK, OK. Alright, good.
+    93  DOCTOR   Um, and apart from the pain and diarrhea, any other symptoms like nausea, vomiting?
+    94  PATIENT  OK.
+    95  PATIENT  Um, yeah I definitely, I definitely feel kind of nauseous.
+    96  PATIENT  Um
+    97  PATIENT  Like I and, like I've have vomited.
+    98  PATIENT  And when I like, I think it's maybe something to do with like, whenever I have like milk or something like that, I just feel like I want to vomit.
+    99  PATIENT  And actually, yeah one time I just like had some milk, and I just completely vomited it.
+   100  DOCTOR   Not sleeping.
+   101  DOCTOR   OK, alright.
+   102  DOCTOR   Uh
+   103  PATIENT  Um, I've been, I've been trying to avoid it.
+   104  PATIENT  But um, yeah.
+   105  DOCTOR   And the vomiting is not as pronounced as the diarrhea.
+   106  DOCTOR   Is that right?
+   107  PATIENT  Um, sorry could you repeat that?
+   108  DOCTOR   and the vomiting is not as, uh, prominent as the diarrhea.
+   109  DOCTOR   Is that right?
+   110  PATIENT  Uh no, no it's not.
+   111  DOCTOR   OK. OK, alright.
+   112  DOCTOR   Um, any other symptoms, like fevers or temperatures?
+   113  PATIENT  Um so I, yeah I think I am pretty, I feel kind of really hot all the time.
+   114  PATIENT  And uh I'm pretty sure I'm burning up.
+   115  PATIENT  I haven't actually done any temperature reading, or anything like that.
+   116  PATIENT  But it's, I, yeah I've, I've sure I'm, I'm not a, like not a normal temperature.
+   117  DOCTOR   OK.
+   118  DOCTOR   OK, so you're feeling hoarse.
+   119  DOCTOR   OK. And in terms of your waterworks, are you passing urine OK?
+   120  PATIENT  Um yeah a bit, I guess less frequently maybe.
+   121  PATIENT  Um but yeah, it seems to be OK.
+   122  DOCTOR   OK, alright.
+   123  DOCTOR   Um, fine.
+   124  DOCTOR   And, and you said that, you mentioned, three days ago was when it all kicked off.
+   125  DOCTOR   Are you aware of any triggers?
+   126  DOCTOR   I mean, have you for example gone out, had some takeaway food?
+   127  DOCTOR   Have you been around anyone else, um with diarrhea, for example?
+   128  PATIENT  Um so I , so my um my brother has had, actually had something like this for um he has it as well for five days, as well.
+   129  PATIENT  Um and I I've, I'm not, yeah I I can't think of what, what the trigger is for me.
+   130  PATIENT  I mean, my brother normally can deal, deals with this stuff a lot better than me.
+   131  PATIENT  But , yeah I, that's why
+   132  DOCTOR   Is your, is your brother now better?
+   133  PATIENT  Um
+   134  PATIENT  He, so he's been like this for five days.
+   135  PATIENT  I think he's getting better, but I'm not, I'm not really sure.
+   136  PATIENT  He said, he said he had, he's had something for a little while as well.
+   137  DOCTOR   OK, alright.
+   138  DOCTOR   Are you having anything to eat or drink?
+   139  DOCTOR   Have you, I can see you're drinking a coffee, but are you keeping it down?
+   140  DOCTOR   Are you keeping your fluids down?
+   141  PATIENT  Um so it just feels like the, the fluids do go down.
+   142  PATIENT  But it just feels like it's going straight through.
+   143  PATIENT  It just feels like it's going straight through.
+   144  DOCTOR   OK, alright.
+   145  DOCTOR   Fine.
+   146  DOCTOR   When was the last time you had anything solid to eat?
+   147  DOCTOR   And which , which uh which you kept in?
+   148  PATIENT  Um so, I had some, I mean I had some lunch today.
+   149  PATIENT  Um
+   150  PATIENT  But again it just it just came, come out pretty loose.
+   151  DOCTOR   OK, alright.
+   152  DOCTOR   Um and and Dan, moving forwards, are you otherwise fit and well, or do you have any other medical history?
+   153  PATIENT  Um, so I um, yeah I think, I think otherwise I'm fit and well.
+   154  PATIENT  I um
+   155  PATIENT  Yeah I mean I, I'm an OK weight.
+   156  PATIENT  And um, I I can't think of any related medical history.
+   157  PATIENT  Um, I mean like my, yeah I no I I don't think so.
+   158  DOCTOR   Good.
+   159  DOCTOR   I'll take it you don't take any regular medications, then.
+   160  PATIENT  So I
+   161  PATIENT  Um
+   162  PATIENT  No I mean I, I've been taking some like Paracetamols and stuff like that lately.
+   163  PATIENT  But uh, I haven't been, I'm not on any regular medication or anything like that.
+   164  DOCTOR   OK. And do you have any allergies to any medications?
+   165  PATIENT  Um, so I don't have any allergies that I know of.
+   166  DOCTOR   OK. And what about any family history?
+   167  DOCTOR   Do you have any family history of bowel problems?
+   168  PATIENT  Um bowel, so would, would bowel like, is is the colon like something that
+   169  DOCTOR   Yeah, yeah.
+   170  DOCTOR   So what I mean by bowel is the whole gut.
+   171  DOCTOR   So it could be anything from the mouth anus.
+   172  PATIENT  So my, yeah my, my dad actually has um colon cancer at the moment.
+   173  DOCTOR   Ohh dear.
+   174  DOCTOR   I'm very sorry to hear that.
+   175  DOCTOR   How is he?
+   176  PATIENT  So um, from what I heard he's kind of, So I don't I don't speak to him that often.
+   177  PATIENT  So I don't, I don't know the exact details.
+   178  PATIENT  And I, I don't exactly know the full things of like the steps of cancer, and all that kind of thing.
+   179  PATIENT  But um, he's sort of in his third stage.
+   180  PATIENT  Uh, I'm not sure what that means exactly.
+   181  PATIENT  Um, and yeah.
+   182  PATIENT  So yeah it's, it's um, he's, yeah you can, yeah I can see he's kind of weaker, and it's affecting him a lot.
+   183  PATIENT  And um, that's it's quite, I I guess he's um, had it for a little while now.
+   184  DOCTOR   Yeah, OK.
+   185  DOCTOR   Yeah I'll make a not of that 'cause uh, important to know these kind of details.
+   186  DOCTOR   Um, and socially, tell me more about your home situation.
+   187  DOCTOR   Who's at home with you, Dan?
+   188  PATIENT  Um so, uh not my brother.
+   189  PATIENT  He doesn't live with me.
+   190  PATIENT  I'm, I live with my, um sister and my mum.
+   191  DOCTOR   OK. And, uh, how are things at home?
+   192  PATIENT  Um, I think, I mean in what sense do you mean that?
+   193  DOCTOR   Don't .
+   194  DOCTOR   in general day-to-day life are you managing OK?
+   195  DOCTOR   Any particular ?
+   196  PATIENT  I mean uh
+   197  PATIENT  I think uh, yeah it's been, it's been tricky.
+   198  PATIENT  Um
+   199  PATIENT  Going to work with all of this.
+   200  PATIENT  Um I dislike um, taking time off work.
+   201  PATIENT  I feel like I I just want to go, um when I can.
+   202  PATIENT  So I I try and go um
+   203  PATIENT  I think at, at home, uh yeah I just haven't really um
+   204  PATIENT  I I don't normally actually um, eat with my family.
+   205  PATIENT  I normally am buying stuff and that kind of thing.
+   206  PATIENT  So, I don't think it's affected them.
+   207  PATIENT  And I haven't really been, haven't really gone into detail with my sister and my mom about it.
+   208  PATIENT  Um
+   209  PATIENT  Yeah.
+   210  PATIENT  I'd, I'd just rather deal with these things.
+   211  PATIENT  Um so
+   212  DOCTOR   Sure.
+   213  DOCTOR   you mentioned work.
+   214  DOCTOR   You mentioned work.
+   215  DOCTOR   What is it you do for work?
+   216  PATIENT  Um
+   217  PATIENT  So I work at a, I I work at um an office, um in Central London.
+   218  PATIENT  Um it's uh, so I work in government.
+   219  DOCTOR   , OK.
+   220  DOCTOR   So , OK right.
+   221  DOCTOR   And just a couple last final couple, uh couple questions.
+   222  DOCTOR   Uh, smoking and alcohol, do you do either?
+   223  DOCTOR   Do you smoke, or do you drink much in the way of alcohol?
+   224  PATIENT  Um so I I smoke um, I smoke uh, uh for like socially, but not like regularly.
+   225  PATIENT  Um
+   226  PATIENT  So normally if if it's a, a Friday or something like that I might, I might have a cigarette or something like that.
+   227  PATIENT  But um not .
+   228  PATIENT  Sorry?
+   229  DOCTOR   And alcohol?
+   230  PATIENT  So alcohol, um uh you know I might have a a beer during the weekdays, maybe uh not that many, maybe um .
+   231  PATIENT  On Fridays I have more um alcohol um
+   232  DOCTOR   But not .
+   233  PATIENT  But yeah uh, I'll have my units um
+   234  PATIENT  Uh, honest, I suppose um, not every week, but maybe I'll once or twice a month, that yeah, I'll go out with my friends and drink a lot so that that's um, yeah um
+   235  DOCTOR   Well thank you for me.
+   236  DOCTOR   That's really helpful to know.
+   237  DOCTOR   So um, Dan, just as a a conclusion, uh um, just to wrap it all up, I think your symptoms are suggestive of something called gastroenteritis.
+   238  PATIENT  OK.
+   239  DOCTOR   bit of a basic infection of your tummy.
+   240  DOCTOR   .
+   241  DOCTOR   There's nothing to worry about.
+   242  DOCTOR   Uh um uh uh I suspect this will just settle down in the next few days.
+   243  PATIENT  OK.
+   244  DOCTOR   Just like you did for you brother.
+   245  DOCTOR   Drink, make sure you drink plenty of fluids, OK?
+   246  DOCTOR   And you can
+   247  PATIENT  Uh-huh.
+   248  PATIENT  Should I just drink like normal water?
+   249  PATIENT  I just feel like every time I drink it's just coming out.
+   250  PATIENT  Um
+   251  DOCTOR   Right.
+   252  DOCTOR   fluid is probably best.
+   253  DOCTOR   But I am obviously worried about the fact that you are losing minerals and vitamins.
+   254  DOCTOR   Um so, you can get things like Diarolyte, which is um, a fluid replacement you can get from the pharmacy.
+   255  DOCTOR   It's probably worth uh recommending that.
+   256  PATIENT  Do i need like a prescription for that?
+   257  DOCTOR   no, you can just get that over the counter.
+   258  PATIENT  OK.
+   259  DOCTOR   Um, you can try just you know regular Paracetamol if you are feeling feverish.
+   260  DOCTOR   But if your symptoms aren't settling down in the next couple of days, so forty eight hours, I want you to give me a call back.
+   261  DOCTOR   Because um, you know if you are getting dehydrated then we need to do further investigations, OK?
+   262  DOCTOR   But I think let's, let's see how you are in the next one to two days.
+   263  PATIENT  OK.
+   264  DOCTOR   And uh, we'll catch up soon, OK?
+   265  PATIENT  OK.
+   266  PATIENT  So you're saying that I should, I could, uh I'll try and buy this Dioralyte.
+   267  PATIENT  What, what should I do in terms of um, food and that kind of thing?
+   268  PATIENT  Should I just focus on fluids?
+   269  DOCTOR   clear fluids.
+   270  DOCTOR   You can use soft diet, things like soup, mash.
+   271  DOCTOR   And then gradually build up, um as much as your body can tolerate.
+   272  DOCTOR   Um, but let's try and keep yourself well-hydrated first, OK?
+   273  PATIENT  OK. Is it OK for me to carry on having like, um Paracetamol and things like that?
+   274  DOCTOR   Absolutely.
+   275  DOCTOR   If you are having, if you've got a bit of tummy pain, if you're feeling feverish, then I think Paracetamol is very sensible.
+   276  PATIENT  OK.
+   277  DOCTOR   OK?
+   278  DOCTOR   Try and avoid alcohol if you can.
+   279  PATIENT  Uh, OK I'll try.
+   280  PATIENT  Yeah.
+   281  DOCTOR   OK. Alright then.
+   282  PATIENT  OK.
+   283  DOCTOR   Thank you for your help.
+   284  PATIENT  Alright.
+   285  PATIENT  Thank you very much.
+   286  PATIENT  Thanks, thanks for helping me out.
+   287  DOCTOR   .
+   288  DOCTOR   Thank you.
+   289  DOCTOR   Bye bye now.
+   290  PATIENT  K. Bye.

@@ -1,0 +1,106 @@
+Conversation 67 of 100 in test (acibench_D2N009_virtassist_train)
+
+     1  DOCTOR   hi , bryan .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm doing well .
+     4  PATIENT  i'm a little sore .
+     5  DOCTOR   yeah ?
+     6  PATIENT  yeah .
+     7  DOCTOR   all right , well , i know the nurse told you about dax .
+     8  DOCTOR   i'd like to tell dax a little bit about you , okay ?
+     9  PATIENT  that's fine .
+    10  DOCTOR   so bryan is a 55-year-old male with a past medical history significant for prior discectomy , who presents with back pain .
+    11  DOCTOR   so , bryan , what happened to your back ?
+    12  PATIENT  you ... my wife made me push a , uh , refrigerator out through the other room , and when i was helping to move it , i felt something in my back on the lower right side .
+    13  DOCTOR   okay , on the lower right side of this back ?
+    14  PATIENT  yes .
+    15  DOCTOR   okay .
+    16  DOCTOR   those wives , always making you do stuff .
+    17  PATIENT  yes .
+    18  DOCTOR   and what day did this happen on ?
+    19  DOCTOR   how long ago ?
+    20  PATIENT  uh , this was about five days ago .
+    21  DOCTOR   five days ago .
+    22  PATIENT  and , you know , i have that history of discectomy .
+    23  DOCTOR   yeah .
+    24  PATIENT  and i'm just worried that something happened .
+    25  DOCTOR   okay .
+    26  DOCTOR   all right .
+    27  DOCTOR   and , and what have you taken for the pain ?
+    28  PATIENT  um , i have , uh , been taking ibuprofen .
+    29  PATIENT  uh , and i tried once tylenol and ibuprofen at the same time , and that gave me some relief .
+    30  DOCTOR   okay .
+    31  DOCTOR   all right .
+    32  DOCTOR   and have you had any symptoms like pain in your legs or numbing or tingling ?
+    33  PATIENT  um , no , nothing significant like that .
+    34  DOCTOR   okay , just the pain in your back .
+    35  PATIENT  just the pain in the back .
+    36  PATIENT  it hurts to bend over .
+    37  DOCTOR   okay , and any problems with your bladder or your bowels ?
+    38  PATIENT  no , no .
+    39  DOCTOR   i know the nurse said to review a symptom sheet when you checked in .
+    40  PATIENT  mm-hmm .
+    41  DOCTOR   and i know that you were endorsing the back pain .
+    42  DOCTOR   any other symptoms ?
+    43  DOCTOR   chest pain ?
+    44  DOCTOR   shortness of breath ?
+    45  DOCTOR   abdominal pain ?
+    46  PATIENT  no .
+    47  DOCTOR   nausea ?
+    48  DOCTOR   vomiting ?
+    49  PATIENT  no other symptoms .
+    50  DOCTOR   okay .
+    51  DOCTOR   all right .
+    52  DOCTOR   well , let's go ahead and do a quick physical exam .
+    53  DOCTOR   hey , dragon , show me the vital signs .
+    54  DOCTOR   so your vital signs here in the office look really good .
+    55  DOCTOR   you do n't have a fever .
+    56  DOCTOR   your blood pressure's nice and controlled .
+    57  DOCTOR   so that ... that's good .
+    58  DOCTOR   i'm just gon na check out your back and your heart and your lungs , okay ?
+    59  PATIENT  okay .
+    60  DOCTOR   okay , so on physical examination , you know , your heart sounds great .
+    61  DOCTOR   there's ... it's a regular rate and rhythm .
+    62  DOCTOR   your lungs are nice and clear .
+    63  DOCTOR   on your back exam , you do have some pain to palpation of the right lumbar spine , uh , in the paraspinal muscles along with decreased flexion and extension of the back , and you have a positive straight leg on the right .
+    64  DOCTOR   or positive straight leg raise on the right , uh , but your strength is good bilaterally in your lower extremities .
+    65  DOCTOR   so that means that i think that you've injured your back .
+    66  PATIENT  okay .
+    67  DOCTOR   uh , but , you know , i think it's something that we can , we can fix , okay ?
+    68  PATIENT  okay , you do n't think there's anything wrong with the ... where i had the surgery before .
+    69  DOCTOR   i do n't think so .
+    70  PATIENT  okay .
+    71  DOCTOR   let's took at some of your results .
+    72  DOCTOR   hey , dragon , show me the back x-ray .
+    73  DOCTOR   so this is an x-ray of your lumbar spine .
+    74  DOCTOR   you know , there's good bony , bony alignment .
+    75  DOCTOR   i do n't see any fracture or anything like that .
+    76  DOCTOR   so that's a good sign .
+    77  DOCTOR   um , hey , dragon .
+    78  DOCTOR   show me the labs .
+    79  DOCTOR   and your labs here all look good , so i'm , i'm happy to see that .
+    80  DOCTOR   uh , so let's talk a little bit about my assessment and my plan for you , okay ?
+    81  PATIENT  okay .
+    82  DOCTOR   so i ... my assessment for your first problem , your back pain .
+    83  DOCTOR   i think you have a lumbar strain .
+    84  DOCTOR   i do n't think that anything else is going on , but i wan na go ahead and order an mri-
+    85  PATIENT  okay .
+    86  DOCTOR   just to be sure .
+    87  PATIENT  okay .
+    88  DOCTOR   okay ?
+    89  DOCTOR   and then i'm gon na prescribe you some meloxicam 15 milligrams once a day along with some ultram , 50 milligrams every four hours as needed , okay ?
+    90  PATIENT  okay .
+    91  DOCTOR   um , and then we'll go ahead and refer you to some physical therapy once we get the mri results back , okay ?
+    92  PATIENT  should i continue to take the tylenol and the ibuprofen ?
+    93  DOCTOR   you can stop the ibuprofen .
+    94  PATIENT  okay .
+    95  DOCTOR   you can take tylenol if you want .
+    96  PATIENT  okay .
+    97  DOCTOR   you know to call me if , if you need anything .
+    98  PATIENT  okay .
+    99  DOCTOR   okay ?
+   100  PATIENT  okay .
+   101  DOCTOR   any questions , uh , bryan ?
+   102  PATIENT  no , no questions .
+   103  DOCTOR   okay .
+   104  DOCTOR   hey , dragon , finalize the note .

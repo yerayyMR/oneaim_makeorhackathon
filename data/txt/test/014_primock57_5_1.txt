@@ -1,0 +1,143 @@
+Conversation 14 of 100 in test (primock57_5_1)
+
+     1  DOCTOR   Ohh, hello.
+     2  DOCTOR   Hello.
+     3  DOCTOR   I'm Doctor Geraghty.
+     4  DOCTOR   Ohh, sorry.
+     5  DOCTOR   .
+     6  DOCTOR   Can I take your, full name, date of birth, and, your home address please?
+     7  PATIENT  Uh, yeah it's uh, .
+     8  PATIENT  Um, and, five, um, Kings Place.
+     9  DOCTOR   And are you in a, uh, and your date of birth?
+    10  PATIENT  Uh, it's the twentieth, of the fourth, nineteen ninety.
+    11  DOCTOR   OK. And are you in a private place you can have a confidential consultation today?
+    12  PATIENT  Yes, I am.
+    13  DOCTOR   What can I do for you today?
+    14  PATIENT  Um, I've got a really bad headache, had it for about a day now.
+    15  DOCTOR   OK, and can you just tell me about, how it started?
+    16  DOCTOR   What were you doing when it came on?
+    17  PATIENT  Um, yeah, just ever since yesterday morning, since I woke up really.
+    18  PATIENT  Um, just yeah, kind of throbbing headache, haven't really wanted to leave the house much since then.
+    19  DOCTOR   OK, and whereabouts in your head is the pain?
+    20  PATIENT  Uh, mainly on the left side.
+    21  DOCTOR   OK. What does it feel like?
+    22  PATIENT  Um, it just, kind of feels like it's throbbing, it's quite intense, sort of comes and goes.
+    23  PATIENT  Um, yeah, quite sensitive to light, um, but yeah, quite painful.
+    24  DOCTOR   K and .
+    25  DOCTOR   When, when you say it comes and goes, does it completely go away?
+    26  PATIENT  Uh, just kind of fades, so it's still there a little bit but, it kind of gets more or less, severe.
+    27  DOCTOR   OK. And any, any other symptoms that you've had, any problems with your eyes, or your eyesight?
+    28  PATIENT  Uh, no, not at all.
+    29  DOCTOR   Any abnormal smells or tastes?
+    30  PATIENT  No.
+    31  DOCTOR   Any, any nausea, vomiting?
+    32  PATIENT  Uh, no, no, been feeling fine actually.
+    33  DOCTOR   And have you been eating and drinking OK?
+    34  PATIENT  Yeah, yeah, .
+    35  DOCTOR   OK. And, normally, do you get any headaches?
+    36  PATIENT  Uh, no not really, it's not something I've, ever had before.
+    37  DOCTOR   OK. And, has it occurred at a particular term in your menstrual cycle?
+    38  PATIENT  Um, no, not particularly, and my period was about a week ago.
+    39  DOCTOR   Right, OK. And how we're you the before it came on?
+    40  DOCTOR   Have you had any other symptoms, like feeling feverish, , runny nose, sore ears?
+    41  PATIENT  No, not really any sort of, cold symptoms, I seemed OK the day before.
+    42  DOCTOR   OK. And, at the moment, how are you feeling?
+    43  PATIENT  Um, it's still pretty bad.
+    44  PATIENT  Um, yeah, still the kind of throbbing, yeah.
+    45  DOCTOR   Have you had any changes in your skin?
+    46  PATIENT  No, skin feeling fine.
+    47  DOCTOR   Have you checked your temperature at all?
+    48  DOCTOR   Have you got a thermometer at home?
+    49  PATIENT  Um, I haven't.
+    50  PATIENT  Um, I don't feel like I'm feverish, but I haven't checked.
+    51  DOCTOR   And any problems with weakness, tingling, numbness in your arms or legs?
+    52  PATIENT  No, not at all.
+    53  DOCTOR   And what have you been doing since it came on?
+    54  DOCTOR   Have you been able to go to work, or have you been at home?
+    55  PATIENT  Um, taken some painkillers, mainly been at home.
+    56  PATIENT  Um, yeah just kind of, kind of seems to be worse, when I'm in a light room or like sunlight.
+    57  PATIENT  So I've kind of just been staying in as much as possible.
+    58  DOCTOR   OK.
+    59  DOCTOR   Does it get worse with any position that you're on?
+    60  DOCTOR   Is it worse when you lie flat, or when you bend forward?
+    61  PATIENT  Um, no, think I've generally been lying down, seems to be better that way.
+    62  DOCTOR   Any problems if you cough or sneeze?
+    63  PATIENT  Uh, no, but I haven't really got a cough or anything.
+    64  DOCTOR   OK. And can you just tell me a bit about, your medical history in the past?
+    65  DOCTOR   Have you had any significant medical problems?
+    66  DOCTOR   Any hospital admissions, operations, something like that?
+    67  PATIENT  Uh, no, not recently, nothing.
+    68  DOCTOR   Do you take any medication?
+    69  PATIENT  Uh, no, just contraception.
+    70  DOCTOR   And which contraception do you take?
+    71  PATIENT  Uh, Microgynon, pill.
+    72  DOCTOR   When did you start that one?
+    73  PATIENT  Uh, about six years ago.
+    74  DOCTOR   Do you get any side effects from it?
+    75  PATIENT  Um, not really, um, no, not too much.
+    76  DOCTOR   OK. And, anyone in your family had any medical problems?
+    77  PATIENT  Uh, my mum had, uh, high blood pressure, and she's got a history of migraines.
+    78  PATIENT  Um, but it's not really affected me before.
+    79  DOCTOR   OK.
+    80  DOCTOR   And have you had your blood pressure checked recently?
+    81  PATIENT  Uh, I haven't actually, no.
+    82  DOCTOR   Have you had it checked, when you've had the , repeat prescription done?
+    83  PATIENT  Yeah, yeah, so uh, probably about six months ago.
+    84  DOCTOR   Do you know if there's been any problems with it?
+    85  PATIENT  Um, it's always been fine I think.
+    86  DOCTOR   OK. Um, and whereabouts, whereabouts do you live at the moment?
+    87  DOCTOR   You've given me your, address.
+    88  DOCTOR   Do, who do you live with at home?
+    89  PATIENT  Uh, just with housemates, um, just friends.
+    90  DOCTOR   OK. And do you drink much alcohol day-to-day?
+    91  PATIENT  Um, I'd say a normal amount, um, probably, you know, a few drinks at the weekend.
+    92  DOCTOR   OK. And do you smoke?
+    93  PATIENT  No.
+    94  DOCTOR   Do you take any other drugs of any sort?
+    95  PATIENT  No.
+    96  DOCTOR   Um.
+    97  DOCTOR   So, , what, what tablets did you say you've been taking already?
+    98  DOCTOR   Yeah.
+    99  PATIENT  Sorry?
+   100  DOCTOR   What tablets have you been taking already, for it?
+   101  PATIENT  Uh, just Paracetamol.
+   102  PATIENT  Um, I'm allergic to Aspirin, so I haven't been taking that.
+   103  DOCTOR   What happens when you get a, when you take Aspirin?
+   104  PATIENT  Um, I just feel really sick.
+   105  DOCTOR   OK. And have you ever, taken any, non-steroidal anti-inflammatories, like Ibuprofen, Naproxen, anything like that?
+   106  PATIENT  Um, I have in the past, I haven't been taking it, last few days.
+   107  DOCTOR   OK. Um, so, this headache is new to you, and you've, you've not had regular headaches before?
+   108  PATIENT  Yeah.
+   109  DOCTOR   What I would, suggest is, taking, uh, um, some anti-inflammatories, along with the Paracetamol.
+   110  PATIENT  OK.
+   111  DOCTOR   Um, as a.
+   112  DOCTOR   Uh, you said you're eating OK?
+   113  PATIENT  Yeah, yeah, fine.
+   114  DOCTOR   I mean it, from the sounds of it, it does, sound quite like a migraine, but obviously if you had no history of that, in the past.
+   115  DOCTOR   Um, and is anything changed recently, or any, anything you've done recently might've, triggered it?
+   116  PATIENT  Uh, not that I can think of, um, may have been a bit stressed out at work, that kind of thing, but .
+   117  DOCTOR   Yeah.
+   118  DOCTOR   Um, well that would be the first thing to do, is to take some anti-inflammatories along with the Paracetamol.
+   119  DOCTOR   Make sure you're really well hydrated.
+   120  DOCTOR   Um, and, see how that goes, and if it, if it isn't settling, or it's getting worse, or you get any other change in your headache.
+   121  DOCTOR   Um, or you're unwell with it, with a high temperature, then we would certainly need to speak to you.
+   122  DOCTOR   Straight away about that.
+   123  DOCTOR   The other thing is if you, if you're getting persistent, um, headaches, or headaches associated with your menstrual cycle, or certain things seem to trigger these headaches.
+   124  DOCTOR   Then, it, it would be worth, having a further discussion about it, to see whether we can, work out if we can help the, that longer-term.
+   125  PATIENT  OK, brilliant, thank you.
+   126  DOCTOR   Um, I would, try and arrange to get your blood pressure checked, if you haven't had it checked for a while.
+   127  DOCTOR   Uh, and, thing to do is to have a thermometer at home, so you can make sure that your temperature's OK.
+   128  PATIENT  OK, sure.
+   129  PATIENT  Yep.
+   130  DOCTOR   If you have a raised temperature or, your headache's just getting worse, or you develop any rashes or anything like that.
+   131  DOCTOR   Then we'd need to speak to you straight away.
+   132  PATIENT  Yep, OK, that's brilliant.
+   133  PATIENT  OK, so I'll take some Ibuprofen and I'll um, hopefully, be a bit better in a day or two then, so yeah.
+   134  DOCTOR   OK, so, have you got any other questions?
+   135  PATIENT  Uh, no, that was it today.
+   136  DOCTOR   OK. OK then, we'll, we'll, we'll, um, speak to you again.
+   137  PATIENT  OK, brilliant.
+   138  PATIENT  Thanks so much.
+   139  DOCTOR   , very much.
+   140  DOCTOR   Bye.
+   141  PATIENT  Bye.

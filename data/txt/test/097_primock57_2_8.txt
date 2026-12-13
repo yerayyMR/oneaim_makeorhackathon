@@ -1,0 +1,186 @@
+Conversation 97 of 100 in test (primock57_2_8)
+
+     1  DOCTOR   Hi, good morning!
+     2  PATIENT  Hello there!
+     3  DOCTOR   Hi there, this is uh this is Doctor Dean from .
+     4  PATIENT  Hello there?
+     5  PATIENT  Um, I'm wondering if you can help me today.
+     6  DOCTOR   OK, sure, I'll try.
+     7  DOCTOR   Before we start, could I please confirm your full name and date of birth?
+     8  PATIENT  Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.
+     9  DOCTOR   That's great!
+    10  DOCTOR   Thank you, sir.
+    11  DOCTOR   So are you in a private place where you are OK to speak at the moment?
+    12  PATIENT  I am indeed, yes.
+    13  DOCTOR   OK, so tell me what's been going on.
+    14  PATIENT  OK.
+    15  PATIENT  I, I've really not been feeling so well at all recently.
+    16  PATIENT  I, I've been struggling with fever for the past week.
+    17  PATIENT  Yeah, I would say it's about seven days ago.
+    18  PATIENT  I'm just, I'm really hot and sweaty all the time, and just generally not feeling good.
+    19  DOCTOR   OK, alright, sorry to hear that.
+    20  DOCTOR   Now, um, uh, along with this fever and this any other symptoms at all?
+    21  PATIENT  Um, I'd say that I'm aching all over really, my muscles are really aching.
+    22  PATIENT  I'm feeling quite nauseous, uh, so I've not been able to eat very much, and I have been drinking but it's been quite a small amount.
+    23  PATIENT  Um, and, yeah, just generally quite tired and unwell.
+    24  PATIENT  I'm sweating during the the the night, I'm quite cold.
+    25  DOCTOR   OK, all right.
+    26  DOCTOR   Um, and um, so you're having periods of when you're feeling hot, and also periods when you're feeling cold as well.
+    27  PATIENT  Yes, yes, quite interchangeable, not really a pattern to it.
+    28  DOCTOR   OK, uh, and have you been taking your medication?
+    29  PATIENT  Uh, I've been trying to, like, take ibuprofen and paracetamol just to from over the counter, but it's not really helping, just been taking the recommended dose every day of those.
+    30  DOCTOR   Sure, and when you say it's not helping, is it bringing the temperature down at all?
+    31  PATIENT  Perhaps slightly, yes, but I'm still experiencing these symptoms, so, it does take the edge off a bit.
+    32  DOCTOR   OK, alright.
+    33  DOCTOR   And can I just double check have you gotten any cough or cold or sore throat or anything like that?
+    34  PATIENT  Mmm, not those sort of symptoms, really.
+    35  PATIENT  Um
+    36  DOCTOR   But which are you getting, other than the ones you've already mentioned to me?
+    37  PATIENT  Um, so, I have a habit
+    38  PATIENT  that it's mainly just the sweating, really, and the and the nausea, uh, that's overtaking all all day and, uh, the aching muscles all over.
+    39  DOCTOR   Sure.
+    40  DOCTOR   Have you have you had any ear pain ?
+    41  PATIENT  Mmm, no, my ears are fine, actually.
+    42  PATIENT  I haven't had any problems with my ears.
+    43  DOCTOR   OK, um, just, I just need to check for any other causes of infection in the body.
+    44  DOCTOR   So I'm gonna go through some, um, kind of systemic questions.
+    45  DOCTOR   Have you had any diarrhoea?
+    46  PATIENT  And not, not really no, not that I can find.
+    47  DOCTOR   OK. Have you got any neck stiffness at all?
+    48  PATIENT  Um, no.
+    49  PATIENT  My neck's, my neck's been fine.
+    50  DOCTOR   OK.
+    51  DOCTOR   Alright.
+    52  DOCTOR   Um, do you have any headache?
+    53  PATIENT  Not more than usual, no.
+    54  PATIENT  Just like the, general headaches but not, just from staring at the screen.
+    55  PATIENT  No migraines, or anything.
+    56  DOCTOR   OK.
+    57  DOCTOR   OK, so, you know your normal headache, where is that, in the back of your head or the front of the head?
+    58  PATIENT  Uum, it's quite centralized over, over the head.
+    59  DOCTOR   OK. and how long have you been having that for?
+    60  PATIENT  It's something that I've struggled with through, years really, just related to a screen use, or, uum, like changes in weather patterns.
+    61  PATIENT  Yeah, high pressure days, sometimes I struggle with migraines, and headaches.
+    62  DOCTOR   OK. Um, have you got any rash on your body anywhere at all?
+    63  PATIENT  Uh, I haven't noticed any rashes, no.
+    64  DOCTOR   Uh, any joints swollen or tender or sore?
+    65  PATIENT  Mmm, not really.
+    66  PATIENT  I mean, I, I often have problems with back pain but not really any other joints.
+    67  DOCTOR   OK, alright.
+    68  PATIENT  Any problems?
+    69  DOCTOR   Alright, and, um, have you got any kind of symptoms down below when you're passing urine?
+    70  PATIENT  Uh, no, there's been no problems there.
+    71  DOCTOR   OK. Any painful urination at all?
+    72  PATIENT  Uh, not at all, no.
+    73  DOCTOR   Are you passing urine more often than normal?
+    74  PATIENT  Uh, I don't think so, no it's been fairly regular.
+    75  DOCTOR   OK. Have you been abroad anywhere recently?
+    76  PATIENT  Yes, I have actually.
+    77  DOCTOR   Where have you been?
+    78  PATIENT  I went to Vietnam.
+    79  PATIENT  Uh, I came back four weeks ago now.
+    80  DOCTOR   OK.
+    81  DOCTOR   Uh, and, um, uh, did you take malaria preventative medication when you went out there?
+    82  PATIENT  I did, yes.
+    83  DOCTOR   Which one did you take?
+    84  PATIENT  Ooo, I can't remember now, off the top of my head.
+    85  DOCTOR   Was it a weekly tablet or a daily tablet?
+    86  PATIENT  I think it was daily.
+    87  DOCTOR   OK, um, and was it one tablet or was it another one that you would take on top of the first one?
+    88  PATIENT  I think it was, uh another one that I took on top of the first one.
+    89  DOCTOR   OK.
+    90  DOCTOR   And, and what were you doing out in Vietnam?
+    91  DOCTOR   Was it just seeing the cities or going through villages or hiking?
+    92  DOCTOR   What what kind of activities were you doing?
+    93  PATIENT  It was quite really, 'cause we were there for a few weeks, and we toured to, uh, several different parts of the country, and uh, the countryside and some cities as well.
+    94  DOCTOR   OK.
+    95  DOCTOR   Uh, and um, did you do any kind of, were you in rivers or things like that?
+    96  DOCTOR   Were you, you know, how adventurous were you?
+    97  PATIENT  I'm sorry, could you repeat that?
+    98  PATIENT  I missed that.
+    99  DOCTOR   Where you going out into the rivers?
+   100  DOCTOR   Were you going on beaches?
+   101  DOCTOR   I mean how adventurous was your trip?
+   102  PATIENT  Yes, it was quite adventurous.
+   103  PATIENT  We were sort of trekking and, um, cycling, uh, through the farmland and, um, seeing how people lived in a day-to-day life in, in, in farmland.
+   104  DOCTOR   Right, OK. Um, thank you for sharing that with me.
+   105  DOCTOR   Now, do you have, um, any other illnesses at all, in the past?
+   106  PATIENT  Mmm, as I said I've, I've been struggling with back pain for quite a while, but I haven't really had any, uh, major illnesses in the past, I can think of.
+   107  DOCTOR   And that back pain have you, um, have you seen anyone about that?
+   108  PATIENT  Yes, yeah, I'm under a physiotherapist at the moment for that.
+   109  DOCTOR   Have they, have they give you any kind of diagnosis at all?
+   110  PATIENT  Um, they've said that it's, u,h related to long periods of time sitting at a desk, and just, uh, bad posture.
+   111  PATIENT  So mainly the exercises are focused on improving posture and, and to strengthen the muscles in the back.
+   112  DOCTOR   Alright um, are there any illnesses in your family at all?
+   113  PATIENT  Hmm, the main one would be, um, heart attack.
+   114  PATIENT  My, my father passed away of that.
+   115  DOCTOR   I'm sorry to hear that.
+   116  DOCTOR   Um, how old was he when that happened?
+   117  PATIENT  in his sixties.
+   118  PATIENT  Um, sixty eight, I think.
+   119  PATIENT  Yeah.
+   120  DOCTOR   OK. Um, are you on any medication at all?
+   121  PATIENT  Uh, just Seroxat.
+   122  DOCTOR   OK.
+   123  DOCTOR   Uh, do you have any allergies at all?
+   124  DOCTOR   medication?
+   125  PATIENT  No, I've just really pollen allergy.
+   126  PATIENT  That's all I have.
+   127  DOCTOR   OK, so hay fever.
+   128  PATIENT  Yes, yeah, just hay fever.
+   129  DOCTOR   Alright.
+   130  DOCTOR   Um, are you, um, you're working at the moment?
+   131  PATIENT  Uh, I am, yes.
+   132  DOCTOR   What do you work at?
+   133  PATIENT  I work as a nurse.
+   134  DOCTOR   OK, all right.
+   135  DOCTOR   Um, and, um, you're up to date with all the vaccinations, Hepatitis B, and that kind of thing?
+   136  PATIENT  Yes, indeed.
+   137  PATIENT  Yeah.
+   138  DOCTOR   OK.
+   139  PATIENT  But I'm, I'm really struggling quite a lot at work at the moment.
+   140  PATIENT  It's been quite difficult, feeling so, uh, tired all the time.
+   141  DOCTOR   So, I can .
+   142  DOCTOR   Sure, OK. Um, and, are you a, uh, are you a smoker at all?
+   143  PATIENT  No, I'm not.
+   144  DOCTOR   OK, and ohh do you drink much alcohol?
+   145  PATIENT  Mmm, moderate alcohol intake.
+   146  PATIENT  Yeah, I don't drink too much.
+   147  DOCTOR   OK, and how much kind of physical exercise do you do normally?
+   148  PATIENT  I try and do, uh, some moderate physical exercise a few times a week.
+   149  DOCTOR   OK, that's good, alright, um, so, um
+   150  DOCTOR   What, uh, I think we're gonna need to do is we're gonna need to bring you into one of our clinics.
+   151  DOCTOR   Examine , and we're gonna need to arrange some blood tests as well.
+   152  PATIENT  OK.
+   153  DOCTOR   OK, um, so, what what I want to do is, the first question I have in my mind is that we need to find a reason for why you've got this fever and these symptoms, because there's no apparent reason from what you've told me.
+   154  PATIENT  OK.
+   155  DOCTOR   There's no, uh, when someone has got fever and sweats, we want to find out have they got chest infection, have they got a throat infection?
+   156  DOCTOR   Um, and if we can't find a focus of infection, then that's something, that, that's an outstanding question that needs to be answered, OK?
+   157  DOCTOR   Um, the second thing, second factor, is that you've recently come from, uh, Vietnam.
+   158  PATIENT  OK.
+   159  DOCTOR   And you've had exposure to rural areas.
+   160  DOCTOR   And we need to think about things like malaria or other exotic infections as well.
+   161  DOCTOR   So, um, you're probably gonna need some blood tests.
+   162  DOCTOR   After you've been seen by somebody.
+   163  DOCTOR   Um, now, the urgency of those blood tests depends partly on what we find when we examine you, which is why we're going to go, go for the examination first.
+   164  DOCTOR   You come into one of our clinics in central London, that's one option, and then the the GP there who examines you can then decide on how urgent the blood tests and things are going to be.
+   165  PATIENT  OK.
+   166  DOCTOR   Or, if it's inconvenient for you to come into central London because you you're living further out, you could actually just attend a local A and E.
+   167  DOCTOR   I'm going to type up what my thought process is and what kind of test I think you need in the notes for this appointment, so you could show that to them at reception.
+   168  DOCTOR   Um, I'll be asking for something called thick and thin blood films, to check for malaria.
+   169  DOCTOR   And inflammatory markers and things like those, technical terms, but they'll understand what that, what I'm talking about.
+   170  DOCTOR   But, um, I, I don't think you can go into work, uh, until we've sorted this out.
+   171  DOCTOR   And we, we, we need to sort this out sooner rather than later.
+   172  PATIENT  OK. That sounds great.
+   173  PATIENT  Thank you so much for your help.
+   174  PATIENT  I, I think, yeah, I can come straight into central London today to get that sorted.
+   175  DOCTOR   OK.
+   176  DOCTOR   OK, fine, so what I'm going to do is I will send a message to one of our admin team members asking them to book you in.
+   177  DOCTOR   And if you can ring the number that I leave in your consultation notes, after a few minutes, and then they'll slot you in, and then we can sort things out from there.
+   178  DOCTOR   OK?
+   179  PATIENT  That's brilliant.
+   180  PATIENT  Thank you very much.
+   181  DOCTOR   Alright then, OK. Take care then.
+   182  DOCTOR   All the best.
+   183  PATIENT  Goodbye.
+   184  DOCTOR   Bye.

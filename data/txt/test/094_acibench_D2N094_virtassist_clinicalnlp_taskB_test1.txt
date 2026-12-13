@@ -1,0 +1,76 @@
+Conversation 94 of 100 in test (acibench_D2N094_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hey , ms. james .
+     2  DOCTOR   nice to meet you .
+     3  PATIENT  nice to meet you , dr. cooper .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm well .
+     6  DOCTOR   hey , dragon , i'm seeing ms. james .
+     7  DOCTOR   she's a 42-year-old female , and what brings you in today ?
+     8  PATIENT  i hurt my , uh , finger when i was skiing this past weekend .
+     9  DOCTOR   really ?
+    10  PATIENT  yeah .
+    11  PATIENT  yeah , so , um , i was going down hill , double diamonds , uh , double black diamonds , and i just lost control , and i , you know , flipped down a few ways , but , uh , somewhere along the way , i , i jammed my , my index finger on something .
+    12  PATIENT  i'm not sure what .
+    13  DOCTOR   okay .
+    14  DOCTOR   so this happened last saturday , you said ?
+    15  PATIENT  it was saturday , yes .
+    16  DOCTOR   okay .
+    17  DOCTOR   so about five days of this right index finger pain .
+    18  PATIENT  mm-hmm .
+    19  DOCTOR   have you taken any medicine for it ?
+    20  PATIENT  i took some ibuprofen .
+    21  PATIENT  um , did n't really seem to help .
+    22  DOCTOR   okay .
+    23  DOCTOR   have you iced it or put a splint on it ?
+    24  PATIENT  no .
+    25  DOCTOR   okay .
+    26  DOCTOR   and what would you rate your pain ?
+    27  PATIENT  it's about a seven .
+    28  DOCTOR   a seven out of 10 pain .
+    29  DOCTOR   um , and no other injuries while you went down this double black diamond ?
+    30  PATIENT  no , interestingly enough , this is the only one .
+    31  DOCTOR   okay .
+    32  DOCTOR   well , i guess you escaped ... i mean ...
+    33  PATIENT  could have been much worse .
+    34  DOCTOR   could have been much worse , yes .
+    35  DOCTOR   so , um , do you have any medical problems ?
+    36  PATIENT  um ... yeah , i'm ... i have chronic constipation .
+    37  DOCTOR   do you take any medicine for it ?
+    38  PATIENT  miralax .
+    39  DOCTOR   and does that help ?
+    40  PATIENT  seems to flow nicely .
+    41  DOCTOR   good for you .
+    42  DOCTOR   um ... have you ever had any surgeries before ?
+    43  PATIENT  yes , i had my appendix out when i was seven .
+    44  DOCTOR   okay .
+    45  DOCTOR   um , let's look at your x-ray together .
+    46  DOCTOR   hey , dragon , show me the last x-ray .
+    47  DOCTOR   all right .
+    48  DOCTOR   so looking at your right hand here , and that index finger looks great .
+    49  DOCTOR   so all the joints , bones are in the right places , no fractures , so you've got a normal right hand x-ray .
+    50  DOCTOR   um , let's go ahead and check your finger out .
+    51  DOCTOR   now does it hurt when i push on your finger like this ?
+    52  PATIENT  yes .
+    53  DOCTOR   does it hurt when i pull your finger like this ?
+    54  PATIENT  yes .
+    55  DOCTOR   does it hurt when i squeeze over this joint here ?
+    56  PATIENT  yes .
+    57  PATIENT  please do n't do that .
+    58  DOCTOR   does it hurt when i squeeze over this ?
+    59  PATIENT  yes .
+    60  DOCTOR   okay .
+    61  DOCTOR   um ... so with your x-ray , and with your exam , looks like you have a sprain of your distar- distal interphalangeal joint .
+    62  DOCTOR   it's called your dip joint , of your right index finger , and so what we're gon na do for that is we're gon na put a splint on that right finger .
+    63  DOCTOR   i'm gon na give you a strong antiinflammatory called mobic .
+    64  DOCTOR   you'll take 15 milligrams once a day .
+    65  DOCTOR   i'll prescribe 14 of those for you .
+    66  DOCTOR   and i want you to come back and see me in two weeks , and let's make sure it's all healed up and if we need to start any hand therapy at that point , then we can .
+    67  DOCTOR   do you have any questions for me ?
+    68  PATIENT  no questions .
+    69  PATIENT  thank you .
+    70  DOCTOR   you're welcome .
+    71  DOCTOR   hey , dragon , order the medications and procedures mentioned .
+    72  DOCTOR   and why do n't you come with me , and we'll get you checked out ?
+    73  PATIENT  okay .
+    74  DOCTOR   hey , dragon , finalize the report .

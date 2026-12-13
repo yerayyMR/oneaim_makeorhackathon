@@ -1,0 +1,87 @@
+Conversation 47 of 100 in test (acibench_D2N100_virtscribe_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   kayla ward , date of birth , 4/28/07 .
+     2  DOCTOR   mrn 3-8-4-9-2-0 .
+     3  DOCTOR   she's here for a new visit with her mother for acne located on the face , which started about two years ago and is present most every day .
+     4  DOCTOR   she has been using persa-gel and washing regularly , which is somewhat helpful .
+     5  DOCTOR   there are no associated symptoms including itching , bleeding , or pain .
+     6  DOCTOR   no additional past medical history .
+     7  DOCTOR   she lives with her parents and sister .
+     8  DOCTOR   they have a dog , bird , and bunnies .
+     9  DOCTOR   she is in 7th grade .
+    10  DOCTOR   she plays basketball and volleyball and tap .
+    11  DOCTOR   she wears sunscreen in the summer , spf 30 .
+    12  DOCTOR   no additional family history .
+    13  DOCTOR   hi kayla , i'm dr. juan price .
+    14  DOCTOR   i hear you are starting to get some acne on the face .
+    15  DOCTOR   how about the chest and back ?
+    16  PATIENT  it's not too bad .
+    17  DOCTOR   so , it's not bad on the chest or back .
+    18  DOCTOR   you've used some over the counter items like washes and persa-gel ?
+    19  PATIENT  yeah .
+    20  DOCTOR   do those seem to be helping ?
+    21  PATIENT  yes , i think so , a little bit .
+    22  DOCTOR   good .
+    23  DOCTOR   what's your skin care routine like now ?
+    24  PATIENT  do you wan na know , like , the things i currently use ?
+    25  DOCTOR   yes .
+    26  DOCTOR   what do you do for your acne in the morning ?
+    27  DOCTOR   and then what do you do at nighttime ?
+    28  PATIENT  i wash my face , more like i wipe it down in the morning .
+    29  PATIENT  then at night i use an elf facial cleanser called the super clarity cleanser .
+    30  PATIENT  i finish with a toner and then the persa-gel .
+    31  DOCTOR   when you say , " wipe your face in the morning , " do you use a product or just water ?
+    32  PATIENT  mm , just water and a washcloth , really .
+    33  PATIENT  if i feel really greasy , sometimes i'll use the elf cleanser in the morning , too .
+    34  DOCTOR   okay .
+    35  DOCTOR   and is today a good day , bad day , or an average day for you ?
+    36  PATIENT  mm , i would say it's probably a good day for me , of course , since i'm here , right ?
+    37  DOCTOR   acne is always good when you come to see the doctor .
+    38  DOCTOR   do you find that your acne flares with your periods ?
+    39  PATIENT  no , not really .
+    40  DOCTOR   and do you get a regular period ?
+    41  PATIENT  yup .
+    42  DOCTOR   how long have you been getting a regular period ?
+    43  PATIENT  mm , i think about two years .
+    44  DOCTOR   okay .
+    45  PATIENT  the biggest flare , probably , was when she started school sports in the fall , just with all the sweating .
+    46  DOCTOR   yup , that will do it .
+    47  DOCTOR   is there anything else that you've noticed , mrs. ward ?
+    48  PATIENT  no .
+    49  PATIENT  kayla really has been doing a good job with the facial care regimen .
+    50  PATIENT  it just does n't seem to help as much as we wanted .
+    51  DOCTOR   got it .
+    52  DOCTOR   okay .
+    53  DOCTOR   well , let's take a look then .
+    54  DOCTOR   full exam is performed today , except for under the underwear and under the bra .
+    55  DOCTOR   multiple benign nevi on the trunk and extremities .
+    56  DOCTOR   scattered skin colored papules .
+    57  DOCTOR   open and closed comedones .
+    58  DOCTOR   and erythmateous papules on the face , primarily on the forehead and with also some on the central cheeks and chin .
+    59  DOCTOR   the chest and back are relatively spared .
+    60  DOCTOR   and the remainder of the examination is normal .
+    61  DOCTOR   so , what i'm seeing from your exam today is mild to moderate acne , mostly comodonal with small inflammatory component .
+    62  PATIENT  okay , so is there anything we can do to help it ?
+    63  DOCTOR   yes .
+    64  DOCTOR   i would like to start with a topical therapy first .
+    65  DOCTOR   every morning , you will wash your face with a mild cleanser then use a moisturizer labeled , " noncomedogenic , " with sunscreen spf 30 or higher .
+    66  DOCTOR   this means it wo n't clog your pores .
+    67  DOCTOR   now , in the evening , wash your face with the same cleanser and allow it to dry .
+    68  DOCTOR   apply adapalene , 0.1 % cream , in a thin layer to the areas you generally get acne .
+    69  DOCTOR   i want you to start off using this a few nights a week and slowly work up to using it every night .
+    70  DOCTOR   if it is ... excuse me , if it is very expensive or not covered by insurance , you can try different gel over the counter .
+    71  DOCTOR   you can follow that with clean and clear persa-gel in a thin layer , or where you generally get acne .
+    72  DOCTOR   and then a noncomedogenic moisturizer .
+    73  DOCTOR   you're atopic retinoid will cause some sensitivity , so you will need to wear sunscreen when you are outside .
+    74  DOCTOR   it may also cause some dryness or irritation .
+    75  PATIENT  okay , i can do that .
+    76  DOCTOR   you also have multiple benign moles on your arms , legs , back and abdomen .
+    77  DOCTOR   this means they all look normal with no worrisome features .
+    78  DOCTOR   we will see if you have any progress over the next six months and follow up at that time .
+    79  PATIENT  okay , that sounds good .
+    80  PATIENT  thank you .
+    81  DOCTOR   do you have any questions for me ?
+    82  PATIENT  no , i do n't think so .
+    83  DOCTOR   okay .
+    84  DOCTOR   if you have questions or concerns before your next visit , please call the office .
+    85  PATIENT  thank you , doctor , we will .

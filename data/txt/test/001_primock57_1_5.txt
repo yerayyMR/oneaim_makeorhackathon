@@ -1,0 +1,186 @@
+Conversation 1 of 100 in test (primock57_1_5)
+
+     1  DOCTOR   Hello?
+     2  DOCTOR   .
+     3  DOCTOR   Good morning, Tim.
+     4  DOCTOR   Um, how can I help you this morning?
+     5  PATIENT  Um, so I'm
+     6  PATIENT  Having some, some pain, uh, in my tummy, like the lower part of my tummy.
+     7  PATIENT  Um and I've just been feeling, quite, hot and sweaty.
+     8  DOCTOR   OK.
+     9  DOCTOR   Right, I'm sorry to hear that.
+    10  DOCTOR   When, when did your symptoms all start?
+    11  PATIENT  About two days ago.
+    12  DOCTOR   OK. And whereabouts in your tummy is the pain, exactly?
+    13  PATIENT  Uh, like below my belly button, it's like quite, sore when I press on it.
+    14  DOCTOR   OK. Did the pain come on quite suddenly, or was it more gradual?
+    15  PATIENT  , it hasn't been, it's more gradual and it's just, it is getting a bit worse now.
+    16  DOCTOR   OK, OK. And can you describe the pain to me?
+    17  PATIENT  Uh, it's kind of like a, a, I guess a burning pain.
+    18  PATIENT  Uh, and it's just right there yeah, in that spot, like uh, that's mostly where I'm feeling it.
+    19  PATIENT  It hasn't spread anywhere else.
+    20  DOCTOR   Just in, just below your belly button you uh, mentioned.
+    21  PATIENT  Yeah.
+    22  DOCTOR   OK. Um, and is the pain constant, or does it come and go?
+    23  PATIENT  It's pretty constant, it's like getting worse.
+    24  PATIENT  Um, it's not like, I , I can still move and walk around.
+    25  PATIENT  Uh, I mean I'm still kind of functioning, it's just uh, I'm aware of it time.
+    26  DOCTOR   .
+    27  DOCTOR   Mm-hmm.
+    28  DOCTOR   OK. Um, and with the pain have you noticed any other symptoms, at all?
+    29  DOCTOR   So, for example, let's, let's focus first on your bowels.
+    30  DOCTOR   Are your bowels working OK?
+    31  PATIENT  Yeah, I had a bit of constipation, but that's better, now.
+    32  PATIENT  That was like, since last week.
+    33  DOCTOR   OK.
+    34  DOCTOR   So you've got no other symptoms, like diarrhea or loose stools?
+    35  PATIENT  No, I'm , I'm, my bowel movements are normal now.
+    36  DOCTOR   No.
+    37  DOCTOR   OK. And, what about your waterworks?
+    38  DOCTOR   Are you passing urine OK?
+    39  PATIENT  Yeah, I'm fine, that's fine, that's.
+    40  PATIENT  I did notice that I was a little, the urine was a little pink, in colour.
+    41  PATIENT  But I haven't like, it hasn't really been burning, specifically or hurting when I pee and uh.
+    42  PATIENT  And I did notice I was going to the, I was peeing more, regularly, but I have been drinking lots of fluids.
+    43  PATIENT  So I wasn't sure, um, I wasn't sure, um, like you know, if that was related to the pain.
+    44  DOCTOR   Mm.
+    45  DOCTOR   And when you mentioned pink urine, do you, was there any blood at all in your urine?
+    46  DOCTOR   Or was it difficult to say?
+    47  PATIENT  I can't say, I mean maybe.
+    48  DOCTOR   OK, alright.
+    49  DOCTOR   But otherwise, it doesn't hurt, uh, or or or sting, when you pass urine?
+    50  PATIENT  And I haven't noticed that it really burns or anything like that.
+    51  PATIENT  Um, just that I'm, peeing more than , more regularly.
+    52  DOCTOR   OK.
+    53  DOCTOR   OK. Um, OK. And um, moving on to other symptoms, have you noticed any vomiting, or feeling nauseous at all?
+    54  PATIENT  Just a little nauseous, um, but no vomiting.
+    55  DOCTOR   No vomiting.
+    56  DOCTOR   Any temperatures or fevers?
+    57  PATIENT  I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.
+    58  DOCTOR   OK, fine.
+    59  DOCTOR   Um, uh, uh, and Kim, have to ask um, uh all all all patients.
+    60  DOCTOR   This this question is about your cycle, if you don't mind me asking.
+    61  DOCTOR   Um, are you currently um, are you currently sexually active?
+    62  PATIENT  Yes.
+    63  PATIENT  Uh, yeah I've, I have had the same partner, I am, we were last sexually active about four days ago.
+    64  PATIENT  Um, my last STD screen was normal, which was about six months ago.
+    65  DOCTOR   OK.
+    66  DOCTOR   So you've had no other partner since then.
+    67  PATIENT  No, the .
+    68  DOCTOR   OK. Um, uh, and do you use any contraception at all?
+    69  PATIENT  Uh, I'm, on the Implanon.
+    70  PATIENT  I had the Implanon inserted about a year ago.
+    71  DOCTOR   At the moment, OK, fine.
+    72  DOCTOR   Um, are you still having periods?
+    73  PATIENT  Yes.
+    74  DOCTOR   When was your last period?
+    75  PATIENT  Uh, my last period was about, three weeks ago.
+    76  PATIENT  I mean, two weeks ago.
+    77  DOCTOR   Two week scare, OK.
+    78  DOCTOR   So, is there any chance you could be pregnant?
+    79  DOCTOR   I know you've got an implement in there, but is there any chance you could potentially be pregnant?
+    80  DOCTOR   It's something for us to think about
+    81  PATIENT  Well, we don't use any other barrier, method so, we just use the , I just have the Implanon and the same partner.
+    82  PATIENT  Um.
+    83  PATIENT  Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .
+    84  DOCTOR   Yeah, OK. Well it's something for us to think about.
+    85  DOCTOR   Um, uh, maybe worth taking a pregnancy test later on, just to confirm that.
+    86  DOCTOR   Um
+    87  DOCTOR   OK. And, and so, just to summarize so far, if you don't mind, it's really for the last couple of days, it's tummy pain that's really affected you, mainly lower down towards your belly button.
+    88  DOCTOR   It's quite burning, you said.
+    89  DOCTOR   It's getting worse.
+    90  DOCTOR   Um, you noticed some pink urine.
+    91  DOCTOR   Um, but no burning or stinging pain when you pass urine.
+    92  DOCTOR   Your bowels are working OK.
+    93  DOCTOR   You've felt a little bit nauseous, um, and feeling hot and sweaty.
+    94  DOCTOR   Have I got that all right?
+    95  PATIENT  Yeah, that sounds, very accurate.
+    96  DOCTOR   Is there anything else, perhaps, that you feel like you should share with me at this stage, anything that might be important?
+    97  PATIENT  I don't think so, I think I've, you , we've covered everything that's really bothering me.
+    98  DOCTOR   Yeah, OK. Um, tell me, tell me a bit more about your um, medical history otherwise.
+    99  DOCTOR   Are you normally fit and well?
+   100  PATIENT  Yeah, , well, I haven't had any, surgical, I don't have any surgical history.
+   101  PATIENT  I don't have any previous, I haven't had any operations before, or, and I'm not on any other medication, I just have the Implanon.
+   102  DOCTOR   OK. Um, have you had anything like this before in the past?
+   103  DOCTOR   Any similar symptoms?
+   104  PATIENT  I've never , I've never had these symptoms before.
+   105  DOCTOR   No, OK. Um
+   106  DOCTOR   Fine.
+   107  DOCTOR   Um, any other family history I should be aware of?
+   108  DOCTOR   Anything relevant, family, uh related to bowels, maybe related to history?
+   109  PATIENT  No, not that , not that I'm aware of, no.
+   110  DOCTOR   OK. Alright.
+   111  DOCTOR   Um, and socially, just tell me a bit more about your home situation.
+   112  DOCTOR   Who's at home with you?
+   113  PATIENT  Uh, I live in a share house, and with two other, two other room-mates.
+   114  DOCTOR   OK. Um, and uh, are you currently working?
+   115  PATIENT  Yeah, I currently, I am currently .
+   116  DOCTOR   What do you do for work?
+   117  PATIENT  I am an accountant.
+   118  DOCTOR   OK. Um
+   119  DOCTOR   OK. Um, Do you smoke at all, Kim?
+   120  PATIENT  No.
+   121  DOCTOR   No.
+   122  DOCTOR   And do you drink much in the way of alcohol?
+   123  PATIENT  Uh , socially I drink, but uh, I don't think more, more than normal.
+   124  PATIENT  .
+   125  DOCTOR   No, OK.
+   126  DOCTOR   OK. Um, just before I go to the examination, I just want to go through just some few screening questions if that's OK, yes or no.
+   127  DOCTOR   Uh, we've, we've covered the majority of them already.
+   128  DOCTOR   Uh, but I just want to make sure I'm not missing anything else.
+   129  PATIENT  All right.
+   130  DOCTOR   Um, how's your, how's your chest?
+   131  DOCTOR   How's your breathing?
+   132  DOCTOR   Um, any
+   133  PATIENT  I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough or anything that's , worrying me.
+   134  DOCTOR   OK. Any uh, funny heartbeats or rhythms, palpitations?
+   135  PATIENT  Not that it, no.
+   136  DOCTOR   OK. Any headaches?
+   137  DOCTOR   Any problems with your vision?
+   138  PATIENT  No.
+   139  DOCTOR   No, OK. Alright.
+   140  DOCTOR   Um,
+   141  DOCTOR   Fine, OK. Um, So really just uh, moving on, um,
+   142  DOCTOR   And so based, based on your story really, uh, uh Kim it's, it's it's difficult.
+   143  DOCTOR   it's it's um, you know you've got some tummy pain.
+   144  DOCTOR   You don't exactly know what's causing it.
+   145  DOCTOR   It could be a few different things that could be causing your pain.
+   146  DOCTOR   Could just be a, you know, could just be a urine infection, for example.
+   147  DOCTOR   Could just be something related to your gut.
+   148  DOCTOR   Um, could just be something related to your, you know, a pregnancy-related cause.
+   149  DOCTOR   Um, and so it's probably worth doing some tests initially.
+   150  DOCTOR   to try and rule out um, what's going on here.
+   151  DOCTOR   Um, which I can organize for you today.
+   152  PATIENT  OK.
+   153  DOCTOR   Um, and basically those tests, we, we'll have a better idea in terms of how we should proceed.
+   154  DOCTOR   But certainly, it if it's been going on for the last couple of days, um,
+   155  DOCTOR   Uh, you know, it's probably maybe worth empirically treating you for a maybe urine infection.
+   156  DOCTOR   And, so it's an
+   157  PATIENT  .
+   158  PATIENT  Yeah, I , can we do that instead of me, going for tests, and then seeing how that goes?
+   159  DOCTOR   Yeah, absolutely.
+   160  DOCTOR   So, um I think it's certainly worth, you know covering you with some antibiotics today.
+   161  DOCTOR   Uh, but i still want you to bear in mind, you know, have a pregnancy test done to make sure we're not missing anything else here.
+   162  DOCTOR   And, um, and I want you to kind of really come back and see me in a few days time, if your symptoms are not getting any better, or indeed if they're getting worse.
+   163  DOCTOR   So, things to look out for would be, you know, worsening tummy pain, um, if you're feeling really hot or sweaty, your temperature's not coming down um, vomiting et cetera.
+   164  DOCTOR   Does that make sense?
+   165  PATIENT  Yeah, I think I'm happy with that plan.
+   166  DOCTOR   OK. Um, you can try just regular painkillers, uh, Paracetamol would be advisable.
+   167  DOCTOR   Um, make sure you drink plenty of fluids.
+   168  DOCTOR   You can try some cranberry juice as well, which uh, can sometimes help with your urine symptoms.
+   169  DOCTOR   Um, take the antibiotics, uh, and give me a call, you know, if you are worried about anything else.
+   170  PATIENT  Uh, sure.
+   171  PATIENT  That sounds great.
+   172  PATIENT  Thank you very much.
+   173  PATIENT  Um, should I just collect the script at my pharmacy?
+   174  DOCTOR   Yeah, if I send it straight to your pharmacy, start the antibiotics today, something called Trimethoprim.
+   175  DOCTOR   Um, you can take two tablets, uh, one tablet twice a day for three days.
+   176  PATIENT  OK.
+   177  PATIENT  OK, , that sounds great.
+   178  DOCTOR   Uh, , let's see how you get on.
+   179  PATIENT  OK.
+   180  PATIENT  Thank you very much.
+   181  DOCTOR   Great.
+   182  DOCTOR   All the best!
+   183  PATIENT  Bye.
+   184  DOCTOR   Bye bye.

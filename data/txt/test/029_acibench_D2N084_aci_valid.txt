@@ -1,0 +1,42 @@
+Conversation 29 of 100 in test (acibench_D2N084_aci_valid)
+
+     1  DOCTOR   alright david so you were just in the emergency department hopefully you can hear me okay through the zoom meeting what happened
+     2  PATIENT  well it seems that i was outside and i fell down i was walking a bit and i did have a pain in my chest but i did n't think anything of it and i just kept on going and then all of a sudden i'm here
+     3  DOCTOR   hmmm my gosh so it looks like you you went into the er and looks like they said that your ankles were swelling a little bit too and did you have some shortness of breath
+     4  PATIENT  i did but i did n't think anything of it
+     5  DOCTOR   sure yeah okay yeah i know we've been talking through your hypertension looks like your blood pressure was two hundred over ninety have you been taking those meds that we have you on
+     6  PATIENT  i have but i miss them every year and then so i think today i took one
+     7  DOCTOR   okay alright yeah i have you on bumex cozaar and norvasc does that sound right
+     8  PATIENT  i guess so that sounds about right
+     9  DOCTOR   alright okay yeah you need to make sure that you're you're taking those consistently that's really important and i know that we talked a little bit about watching your diet how have you been doing with that
+    10  PATIENT  i've just been eating anything honestly i try to watch it here and there but to tell you the truth i'd looks i was eating
+    11  DOCTOR   yeah i i know it's hard around the holidays and everything but it is really important that we watch that diet what kind of things are you eating is it is it salty foods or pizza chicken wing kinda stuff or what are you standing or
+    12  PATIENT  little bit of everything here and there i do lot of chips
+    13  DOCTOR   sure
+    14  PATIENT  they're pretty good i guess they're salty even though the light salt ones but
+    15  DOCTOR   mm-hmm
+    16  PATIENT  kinda whatever i can get my hands on really
+    17  DOCTOR   okay alright how are you feeling right now
+    18  PATIENT  i'm doing a little okay i guess i'm just out of breath a little bit but it's nothing i ca n't handle
+    19  DOCTOR   sure yeah okay so you're taking your meds mostly we talked about getting you a blood pressure cuff at home did you end up getting one of those
+    20  PATIENT  no i have n't got one yet i know i needed to get one
+    21  DOCTOR   yeah that's that will be good if you can take your blood pressures at home and definitely track those what about any problems with shortness of breath lately
+    22  PATIENT  just like i said when i was walking outside it helped a little bit but again i just walked it off
+    23  DOCTOR   sure any problems sleeping
+    24  PATIENT  no i sleep like a rock
+    25  DOCTOR   good good to hear have you had any chest pain
+    26  PATIENT  slightly here or there but i thought it was just heartburn
+    27  DOCTOR   sure okay alright let me do a quick physical exam your blood pressure is pretty good in the office today it looks like it's one twenty eight over seventy two your other vital signs look good on your neck exam there is no jugular venous distention on your heart exam just gon na take a listen here i do appreciate a two out of six systolic ejection murmur but i heard that before and that is stable your lungs you want to take a deep breath for me lungs are clear bilaterally now i know we talked about you stopping smoking a a couple of years ago i have here have you kept up with that
+    28  PATIENT  i've been pretty good on it very once every week maybe just one
+    29  DOCTOR   okay alright good to hear alright and your lower extremities show a trace edema so megan david david i'm looking at your results of your echocardiogram that you got when you were in the er and it it does show preserved ejection fraction of fifty five percent and normal diastolic filling and mild to moderate mild to moderate mitral regurgitation so let me tell you about what that means for the chf that you were in the hospital with sounds like you know based on your diet this is likely caused by your dietary indiscretion and uncontrolled hypertension that we've been monitoring so what i want you to do is continue your bumex two milligrams once daily definitely stay on top of that make sure that you get those meds in every time i'm gon na write you a consult to nutrition since it sounds like maybe we can give you some advice on on watching your diet definitely watching the salty foods that you've been eating does that sound okay
+    30  PATIENT  that sounds good document
+    31  DOCTOR   awesome weigh yourself daily do you have a scale at home
+    32  PATIENT  no but i can get one
+    33  DOCTOR   okay good get a scale weigh yourself daily call me if you gain three pounds in two days for the hypertension that we've been treating i want you to continue the cozaar one hundred milligrams daily continue the norvasc five milligrams once daily so i'll be written down in your discharge summary and i'm gon na order a test i'm gon na order a renal artery ultrasound just to make sure that we're not missing anything there does that sound good
+    34  PATIENT  that sounds good to me
+    35  DOCTOR   great okay david do you have any other questions
+    36  PATIENT  no other questions at this time just i guess i just need to make sure to take my medication on time that's about it
+    37  DOCTOR   yeah definitely take your medication on time and see that nutritionist and hopefully we can get your get your diet on track as well
+    38  PATIENT  i will do my best
+    39  DOCTOR   alright thanks hope you feel better
+    40  PATIENT  thank you

@@ -1,0 +1,126 @@
+Conversation 80 of 100 in test (acibench_D2N181_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   michelle king , date of birth 01/05/1986 , mrnq27631 .
+     2  DOCTOR   new patient visit for acid reflux .
+     3  DOCTOR   past medical history of anxiety and seasonal allergies .
+     4  DOCTOR   hello , are you mrs. king ?
+     5  PATIENT  i am .
+     6  DOCTOR   i'm dr. phillips .
+     7  DOCTOR   very nice to meet you .
+     8  PATIENT  you as well .
+     9  DOCTOR   how can i help you today ?
+    10  PATIENT  well , my primary doctor , dr. scott , he referred me here .
+    11  DOCTOR   okay .
+    12  PATIENT  i've just got really bad acid reflux .
+    13  DOCTOR   okay .
+    14  DOCTOR   can you tell me more about it ?
+    15  PATIENT  yeah .
+    16  PATIENT  though i mean i ... right now , i take 40 milligrams of omeprazole twice a day .
+    17  PATIENT  some days , it is fine , but others are just really bad .
+    18  DOCTOR   what do you feel ?
+    19  PATIENT  it feels like burning .
+    20  DOCTOR   in your chest ?
+    21  PATIENT  yes , in my chest and also in my throat .
+    22  DOCTOR   in your throat and chest .
+    23  DOCTOR   all right .
+    24  DOCTOR   any difficulty with swallowing ?
+    25  DOCTOR   feels like food or liquids kinda get stuck ?
+    26  PATIENT  no .
+    27  DOCTOR   okay .
+    28  DOCTOR   that's good .
+    29  DOCTOR   any abdominal pain ?
+    30  PATIENT  no , not really .
+    31  DOCTOR   nausea or vomiting , changes in bowel movements ?
+    32  PATIENT  no .
+    33  DOCTOR   constipation , diarrhea , rectal bleeding ?
+    34  PATIENT  nope .
+    35  DOCTOR   okay .
+    36  DOCTOR   very good .
+    37  DOCTOR   and how long have you had this problem ?
+    38  PATIENT  i've had acid reflux since i was around 12 , but it has gotten worse over the past few years .
+    39  DOCTOR   okay .
+    40  DOCTOR   and how long have you been on the omeprazole ?
+    41  PATIENT  on the way , it is now i think about a year .
+    42  DOCTOR   okay .
+    43  DOCTOR   do you find that it's done anything for you in the past ?
+    44  PATIENT  i mean , i can tell it's helped because some days , i'll be fine , and then some days , i eat something and it feels terrible .
+    45  DOCTOR   are there any things that make your symptoms worse that you can pinpoint , like food choices or stress ?
+    46  PATIENT  sure .
+    47  PATIENT  probably stress and food choices sometimes .
+    48  DOCTOR   okay .
+    49  DOCTOR   what things bother you ?
+    50  PATIENT  spicy foods , um , so i try not to eat them too often , but sometimes even drinking a soda can cause it .
+    51  DOCTOR   we do know that caffeine and caffeinated beverages will do that , even sodas .
+    52  DOCTOR   um , even just the carbonation can cause that .
+    53  DOCTOR   how about tomato-based products or citrus products ?
+    54  PATIENT  yeah , sometimes , but i still eat them .
+    55  DOCTOR   okay .
+    56  DOCTOR   it's reassuring that you are n't having any difficulty swallowing , though .
+    57  DOCTOR   how's your weight been ?
+    58  DOCTOR   pretty stable ?
+    59  PATIENT  i'd say pretty stable , although i have n't had much of an appetite for the past two months .
+    60  PATIENT  i have been under a lot of work stress .
+    61  DOCTOR   what do you do for work ?
+    62  PATIENT  i'm a paralegal .
+    63  DOCTOR   okay .
+    64  DOCTOR   and any family history of gi issues ?
+    65  PATIENT  um , my grandmother had esophageal cancer .
+    66  DOCTOR   on your mom or dad's side ?
+    67  PATIENT  mom's side .
+    68  PATIENT  and my mom had some issues like acid reflux , and she was taking some medication that coats the lining of your stomach .
+    69  DOCTOR   okay .
+    70  DOCTOR   have you ever had an upper endoscopy ?
+    71  PATIENT  i think maybe when i was younger .
+    72  DOCTOR   but not in the last 10 years ?
+    73  PATIENT  no .
+    74  DOCTOR   have you ever tried any medication other than omeprazole ?
+    75  PATIENT  um , at one point i was on omeprazole and ranititine -dine .
+    76  PATIENT  it did help .
+    77  PATIENT  but other than that , those are the only medications i have taken .
+    78  DOCTOR   okay .
+    79  DOCTOR   have a seat here , and let me listen to your heart and lungs , and then we can talk about a plan for you .
+    80  PATIENT  okay .
+    81  DOCTOR   so normal physical exam per my new patient template , except for well-healed abdominal surgical scars noted .
+    82  DOCTOR   what's the surgical scar here on your abdomen from ?
+    83  PATIENT  i always forget about that surgery .
+    84  PATIENT  i had it when i was a baby .
+    85  PATIENT  my mom said my intestines were twisted , so i had to have surgery when i was around one month old .
+    86  DOCTOR   hm , gotcha .
+    87  DOCTOR   okay .
+    88  DOCTOR   so let's talk about what you have going on .
+    89  DOCTOR   from what you've told me , it sounds like you've had a several-year history of gerd , which is the medical term for acid reflux .
+    90  DOCTOR   and recently your symptoms have been poorly controlled with the omeprazole , 40 milligrams twice daily .
+    91  DOCTOR   you've been having heartburn despite taking this medication , correct ?
+    92  PATIENT  yes .
+    93  DOCTOR   and you've identified trigger foods like spicy foods , carbonated bev- beverages , citrus , and tomato-based foods , but you have n't cut these foods out of your diet completely yet .
+    94  DOCTOR   so the first thing i'd try is changing your diet because these foods can exacerbate your gerd , even though you're taking the ppi .
+    95  PATIENT  okay , yeah , i could definitely do a better job of avoiding those foods .
+    96  DOCTOR   great .
+    97  DOCTOR   so stress is another trigger that we need to address .
+    98  DOCTOR   high stress can cause worsening of your symptoms .
+    99  PATIENT  yeah , stress and anxiety are definitely big problems for me .
+   100  DOCTOR   so working on that may help with your gerd .
+   101  DOCTOR   additionally , we can consider trying a different ppi since the only one you've tried up to this point is omeprazole .
+   102  DOCTOR   if you're okay with this , we can switch your omeprazole to nexium .
+   103  PATIENT  that's fine with me .
+   104  PATIENT  i'm definitely open to trying whatever .
+   105  DOCTOR   perfect .
+   106  DOCTOR   i will send a prescription for nexium 40 milligrams twice daily to your pharmacy on file .
+   107  DOCTOR   i'll also recommend that you have a procedure called a egd , or upper endoscopy , to look for potential causes of the gerd .
+   108  DOCTOR   we'd sedate you and then pass a small camera through your mouth , down your throat , through your stomach , and end in the small intestines .
+   109  DOCTOR   we'd look for any ulcers or signs of precancerous or cancerous conditions that we can take biopsies at the same time if we see anything .
+   110  PATIENT  okay .
+   111  PATIENT  can i schedule that today ?
+   112  DOCTOR   yeah .
+   113  DOCTOR   you can get scheduled at checkout desk .
+   114  DOCTOR   i'll have you follow up with me in the office for the egd so we can discuss the results and talk about how you're doing with the dietary , stress , and medication changes .
+   115  DOCTOR   how does all of that sound ?
+   116  PATIENT  that sounds good .
+   117  DOCTOR   perfect .
+   118  DOCTOR   i will walk you to the checkout desk .
+   119  DOCTOR   be sure to call my office and let me know if anything changes or if you have problems before your egd and follow-up appointment .
+   120  DOCTOR   please insert the procedure paragraph in the plan .
+   121  DOCTOR   i suspect that she likely has gerd with underlying functional etiology as well .
+   122  DOCTOR   reassuringly , she has no unintentional weight loss and denies any dysphagia .
+   123  DOCTOR   if her egd is normal and her symptoms pers- persist despite a trial of nexium , we can consider a trial of protonix and obtain a ph-impedance study .
+   124  DOCTOR   this will allow us to rule out abnormal acid reflux exposure and to decipher between a functional etiology and hypersensitivity .

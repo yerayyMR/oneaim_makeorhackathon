@@ -1,0 +1,93 @@
+Conversation 88 of 100 in test (acibench_D2N019_virtassist_train)
+
+     1  DOCTOR   hi ms. hernandez , dr. fisher , how are you ?
+     2  PATIENT  hi dr. fisher .
+     3  PATIENT  i'm doing okay except for my elbow here .
+     4  DOCTOR   all right .
+     5  DOCTOR   so it's your right elbow ?
+     6  PATIENT  it's my right elbow , yes .
+     7  DOCTOR   okay .
+     8  DOCTOR   hey dragon , ms. hernandez is a 48-year-old female here for a right elbow .
+     9  DOCTOR   so , tell me what happened .
+    10  PATIENT  well , i was , um , moving to a new home-
+    11  DOCTOR   okay .
+    12  PATIENT  and i was , um , moving boxes from the truck into the house and i lifted a box up and then i felt like this popping-
+    13  DOCTOR   hmm .
+    14  PATIENT  and this strain as i was lifting it up onto the shelf .
+    15  DOCTOR   okay .
+    16  DOCTOR   and when- when did this happen ?
+    17  PATIENT  this was just yesterday .
+    18  DOCTOR   all right .
+    19  DOCTOR   and have you tried anything for it ?
+    20  DOCTOR   i mean ...
+    21  PATIENT  i put ice on it .
+    22  PATIENT  and i've been taking ibuprofen , but it still hurts at lot .
+    23  DOCTOR   okay , what makes it better or worse ?
+    24  PATIENT  the ice , when i have it on , is better .
+    25  DOCTOR   okay .
+    26  PATIENT  but , um , as soon as , you know , i take it off then it starts throbbing and hurting again .
+    27  DOCTOR   all right .
+    28  DOCTOR   uh , let's review your past medical history .
+    29  DOCTOR   uh ... looks like you've got a history of anaphylaxis , is that correct ?
+    30  PATIENT  yes .
+    31  PATIENT  yes , i do .
+    32  PATIENT  yeah .
+    33  DOCTOR   do you take any medications for it ?
+    34  PATIENT  um , ep- ... just an epipen .
+    35  DOCTOR   just epipen for anaphylaxis when you need it .
+    36  DOCTOR   um , and what surgeries have you had before ?
+    37  PATIENT  yeah , so carotid .
+    38  PATIENT  yeah-
+    39  DOCTOR   .
+    40  DOCTOR   yeah , no , uh , your , uh , neck surgery .
+    41  DOCTOR   all right .
+    42  DOCTOR   well let's , uh , examine you here for a second .
+    43  DOCTOR   so it's your , uh , this elbow right here ?
+    44  PATIENT  yeah .
+    45  DOCTOR   and is it hurt- ... tender right around that area ?
+    46  PATIENT  yes , it is .
+    47  DOCTOR   okay .
+    48  DOCTOR   can you flex it or can you bend it ?
+    49  PATIENT  it hurts when i do that , yeah .
+    50  DOCTOR   all right .
+    51  DOCTOR   and go ahead and straighten out as much as you can .
+    52  PATIENT  that's about it .
+    53  DOCTOR   all right .
+    54  PATIENT  yeah .
+    55  DOCTOR   so there's some swelling there .
+    56  DOCTOR   and how about , uh , can you move your fingers okay ?
+    57  DOCTOR   does that hurt ?
+    58  PATIENT  no , that's fine .
+    59  DOCTOR   how about right over here ?
+    60  PATIENT  uh , no that's fine .
+    61  PATIENT  yeah .
+    62  DOCTOR   okay .
+    63  DOCTOR   so on exam you've got some tenderness over your lateral epicondyle .
+    64  DOCTOR   uh , you have some swelling there and some redness .
+    65  DOCTOR   uh , you have some pain with flexion , extension of your elbow as well .
+    66  DOCTOR   uh , and you have some pain on the dorsal aspect of your- of your forearm as well .
+    67  DOCTOR   okay ?
+    68  DOCTOR   so let's look at your x-rays .
+    69  DOCTOR   hey dragon , show me the x-rays .
+    70  DOCTOR   all right .
+    71  DOCTOR   your x-ray of your elbow-
+    72  DOCTOR   it looks like , i mean , the bones are lined up properly .
+    73  DOCTOR   there's no fracture-
+    74  DOCTOR   .
+    75  DOCTOR   it , uh , there's a little bit of swelling there on the lateral elbow but i do n't see any fracture , so that's good .
+    76  DOCTOR   so , looking at the x-ray and looking at your exam , uh , my diagnosis here would be lateral epicondylitis , and this is basically inflammation of this area where this tendon in- inserts .
+    77  DOCTOR   and probably that happened when you were moving those boxes .
+    78  DOCTOR   so we'll try some motrin , uh , about 800 milligrams every six hours .
+    79  DOCTOR   uh , i'll give you a sling for comfort , just so you can use it if- if it's causing a lot of pain .
+    80  PATIENT  hmm .
+    81  DOCTOR   and it should get better , uh , in about , you know , in a couple of days it should be improved .
+    82  DOCTOR   and if it does n't get better , give us a call and we'll see you some time next week .
+    83  DOCTOR   okay ?
+    84  DOCTOR   so we'll give you a sling , we'll give you the motrin , i'll give you about , uh , 30 , uh , uh , 30 , uh , uh , medications for that .
+    85  DOCTOR   uh , do you have any questions ?
+    86  PATIENT  no , no .
+    87  PATIENT  thank you .
+    88  DOCTOR   hey dragon , order the medications and the procedures .
+    89  DOCTOR   all right , why do n't you come with me and we'll get you signed out ?
+    90  PATIENT  okay , sounds good .
+    91  DOCTOR   hey dragon , finalize the report .

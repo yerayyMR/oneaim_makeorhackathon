@@ -1,0 +1,130 @@
+Conversation 55 of 100 in test (acibench_D2N134_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   we're gon na go right to the front- .
+     2  DOCTOR   so when you touch that- hi , michelle , how are you ?
+     3  PATIENT  i'm good .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm good .
+     6  DOCTOR   so i know the nurse told you about dax .
+     7  DOCTOR   i'd like to dax a little bit about you , okay ?
+     8  PATIENT  okay .
+     9  DOCTOR   all right .
+    10  DOCTOR   so , michelle is a 31-year-old female with a past medical history of type 2 diabetes and hypertension who presents with abnormal lab finding .
+    11  DOCTOR   so , michelle , it came back to me that you had had a positive long ... lyme titer .
+    12  PATIENT  yeah .
+    13  DOCTOR   and so , uh , can you , you , you know , can you tell me a little bit about it ?
+    14  DOCTOR   i know the last time i saw you , you had had an insect bite , and you know , it came back positive for lyme .
+    15  DOCTOR   so how are you feeling ?
+    16  PATIENT  i've been feeling ... i could feel better .
+    17  PATIENT  um ... i've been feeling tired , um , really lacking a lot of energy , and i have swollen joints in my elbows , just really hurts .
+    18  DOCTOR   okay .
+    19  DOCTOR   all right .
+    20  DOCTOR   and have you had any , any body aches ?
+    21  PATIENT  yeah , i have .
+    22  DOCTOR   okay .
+    23  DOCTOR   all right .
+    24  DOCTOR   um , and i know that you were out hiking in the woods and , and that type of thing a couple of weeks ago , and we thought that that's where you got the bite .
+    25  DOCTOR   so , um , how's your , how's your appetite ?
+    26  DOCTOR   have you been okay ?
+    27  DOCTOR   a little nauseous ?
+    28  PATIENT  yeah , i've been a little nauseous .
+    29  PATIENT  i have n't been able to eat much .
+    30  PATIENT  i've been trying just to keep , you know , toast and crackers and that's all about i've been able to stomach , really .
+    31  DOCTOR   okay , and , and i know that you had had that , that , uh , bite there .
+    32  DOCTOR   have you noticed any other rash anywhere else ?
+    33  PATIENT  yeah , i have .
+    34  DOCTOR   okay .
+    35  DOCTOR   all right .
+    36  DOCTOR   sometimes they kind of describe it as looking as like a bull's-eye .
+    37  PATIENT  yes .
+    38  DOCTOR   is that what it looked like ?
+    39  PATIENT  mm-hmm .
+    40  DOCTOR   okay .
+    41  DOCTOR   all right .
+    42  DOCTOR   well , um , have you had any , any high fevers ?
+    43  PATIENT  uh , no , not that i've noticed .
+    44  DOCTOR   all right .
+    45  DOCTOR   um , and how about from a diabetes standpoint ?
+    46  DOCTOR   how ... how's your blood sugar been running ?
+    47  DOCTOR   especially now that you kind of have this , like , acute thing going on ?
+    48  DOCTOR   have your blood sugars been okay ?
+    49  PATIENT  they've been okay .
+    50  PATIENT  i've noticed that they sometimes get a little high and a little low .
+    51  PATIENT  um , but nothing too far out of range .
+    52  DOCTOR   okay .
+    53  DOCTOR   all right .
+    54  DOCTOR   um , and you're still taking the metformin ?
+    55  PATIENT  yes .
+    56  DOCTOR   okay .
+    57  DOCTOR   all right .
+    58  DOCTOR   good .
+    59  DOCTOR   and then in terms of your high blood pressure , are you monitoring the blood pressures at home ?
+    60  PATIENT  yeah , i , i have a ... i bought a cuff last year , and i've been , um , taking it myself at home .
+    61  PATIENT  those have looked good .
+    62  PATIENT  i've been staying away from the salty foods .
+    63  DOCTOR   mm-hmm .
+    64  PATIENT  um , so that's been good .
+    65  DOCTOR   okay .
+    66  DOCTOR   and , um , so you're still taking the lisinopril ?
+    67  PATIENT  yes .
+    68  DOCTOR   okay , great .
+    69  DOCTOR   all right , well , you know , i know that you did the review of systems sheet when you checked in , and i know that you're endorsing some nausea and some joint pain and some body aches .
+    70  DOCTOR   any other symptoms ?
+    71  DOCTOR   abdominal pain ?
+    72  DOCTOR   diarrhea ?
+    73  DOCTOR   anything like that ?
+    74  PATIENT  no , nothing like that .
+    75  DOCTOR   okay .
+    76  DOCTOR   um , so let's go ahead , and we'll ... i'm gon na do a quick physical exam .
+    77  PATIENT  okay .
+    78  DOCTOR   hey , dragon , show me the vital signs .
+    79  DOCTOR   so i'm looking here at your vital signs .
+    80  DOCTOR   they look great .
+    81  DOCTOR   you do n't have a fever at that ... at this time , so that's really encouraging .
+    82  DOCTOR   i'm just gon na check you out , and , uh , i'm gon na listen to your heart and lungs and look for any rashes and let you know what i find , okay ?
+    83  PATIENT  okay .
+    84  DOCTOR   okay , so on physical examination , you know , you do have some swelling of your , uh , elbow joints bilaterally .
+    85  DOCTOR   um , does it hurt when i touch them ?
+    86  PATIENT  yeah , it does .
+    87  DOCTOR   okay , so she has pain to palpation to both elbow joints .
+    88  DOCTOR   um , and on your skin examination , you do have a bull's-eye rash on your , um , abdomen on the left-hand side .
+    89  DOCTOR   um , it's , it's warm to palpation .
+    90  DOCTOR   any pain with that ?
+    91  PATIENT  no , no pain for that .
+    92  DOCTOR   non-tender to palpation , no evidence of cellulitis .
+    93  DOCTOR   um , and the rest of , you know , the rest of your exam is pretty normal , okay ?
+    94  DOCTOR   so let me just go over some of the results with you , okay ?
+    95  PATIENT  okay .
+    96  DOCTOR   hey , dragon , show me the lyme titer .
+    97  DOCTOR   so you can see here , you know , in reviewing the results of your lyme titer , it is elevated .
+    98  DOCTOR   so we're gon na go ahead and do some further testing , but we're gon na , you know , we're gon na look into that , okay ?
+    99  PATIENT  okay .
+   100  DOCTOR   hey , dragon , show me the labs .
+   101  DOCTOR   and in reviewing the results of your labs , everything else looks good .
+   102  DOCTOR   so again , you know , you do n't have an elevated white blood cell count or anything like that .
+   103  DOCTOR   so i think we got this early enough , and we can go ahead and , and treat it , okay ?
+   104  PATIENT  okay .
+   105  DOCTOR   so i wan na talk a little bit about , you know , my assessment and my plan for you .
+   106  DOCTOR   so for your first problem , this newly diagnosed lyme disease , i wan na go ahead and prescribe you doxycycline , 100 milligrams twice a day .
+   107  DOCTOR   you have to take it for three weeks , okay ?
+   108  PATIENT  okay .
+   109  DOCTOR   i'm gon na just touch base with an infectious disease doctor to make sure that there's not anything else that we need to do , okay ?
+   110  DOCTOR   and i wan na see you again next week for a follow-up for this , okay ?
+   111  PATIENT  okay .
+   112  DOCTOR   so for your second problem , your type 2 diabetes , i wan na go ahead and order a hemoglobin a1c and just this ... make sure we do n't have to make any changes to the metformin , okay ?
+   113  PATIENT  okay .
+   114  DOCTOR   hey , dragon , order a hemoglobin a1c .
+   115  DOCTOR   and for your last problem , your high blood pressure .
+   116  DOCTOR   it looks today like everything is fine .
+   117  DOCTOR   i think you're doing a really good job of managing your hypertension , and i'm going to continue you on the lisinopril , 10 milligrams a day , and i'm gon na go ahead and order a lipid panel , and , um , i want you to continue to record your blood , blood pressure regularly , okay ?
+   118  PATIENT  okay .
+   119  DOCTOR   all right .
+   120  DOCTOR   do you need a refill of that ?
+   121  PATIENT  uh , yes , i do .
+   122  DOCTOR   okay .
+   123  DOCTOR   hey , dragon , order lisinopril , 10 milligrams daily .
+   124  DOCTOR   do you have any questions ?
+   125  PATIENT  no , i do n't .
+   126  DOCTOR   okay , so i'm gon na , you know , the nurse is gon na come in , and she's gon na check you out , and then we'll make a follow-up appointment for you , okay ?
+   127  PATIENT  okay .
+   128  DOCTOR   hey , dragon , finalize the note .

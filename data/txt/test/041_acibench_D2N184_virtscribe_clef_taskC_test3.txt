@@ -1,0 +1,89 @@
+Conversation 41 of 100 in test (acibench_D2N184_virtscribe_clef_taskC_test3)
+
+     1  DOCTOR   stephanie morales , medical record number 113322 .
+     2  DOCTOR   44-year-old female that presents today six weeks status post right medial unicompartmental arthroplasty .
+     3  DOCTOR   hello !
+     4  PATIENT  hi , how are you doing ?
+     5  DOCTOR   good , how are you ?
+     6  PATIENT  i'm all right .
+     7  DOCTOR   how's the knee treating you ?
+     8  PATIENT  it's good .
+     9  DOCTOR   good .
+    10  DOCTOR   any problems ?
+    11  PATIENT  no , no problems , uh , just still the numbness on this side .
+    12  DOCTOR   okay .
+    13  DOCTOR   that area of numbness will get smaller as the nerves that innervate the skin across the knee heal .
+    14  PATIENT  right .
+    15  PATIENT  okay .
+    16  DOCTOR   so lem me take a look at your right knee .
+    17  PATIENT  sure .
+    18  DOCTOR   all right , and relax for me .
+    19  DOCTOR   good .
+    20  DOCTOR   all right , and bend .
+    21  DOCTOR   good .
+    22  DOCTOR   that looks good .
+    23  DOCTOR   um , the incision looks nice .
+    24  PATIENT  mm-hmm .
+    25  DOCTOR   let's look at your x-rays .
+    26  DOCTOR   uh , they look good .
+    27  DOCTOR   so here's what you got going on in there .
+    28  DOCTOR   uh , it looks good .
+    29  DOCTOR   everything's lined up nicely .
+    30  DOCTOR   um , that's looking at it from the front .
+    31  DOCTOR   and this is looking at it from the side .
+    32  DOCTOR   and then this was underneath your kneecap , but we did n't do anything there .
+    33  DOCTOR   but things looks great .
+    34  PATIENT  okay .
+    35  PATIENT  i'm so happy with how the surgery went .
+    36  PATIENT  i have no pain .
+    37  DOCTOR   yeah , you know , you're still early in your recovery , so i expect you to get even better than what you are now .
+    38  DOCTOR   um , so keep doing your pt to work on your strength , range of motion , and endurance .
+    39  PATIENT  okay , will do .
+    40  DOCTOR   you're probably still gon na have aches and pains occasionally .
+    41  DOCTOR   i usually tell people it's two or three months before you feel like you're back to yourself again , so you're doing really well .
+    42  PATIENT  okay .
+    43  PATIENT  that's really good to know .
+    44  PATIENT  thank you .
+    45  DOCTOR   yeah , let's plan to talk again in six weeks .
+    46  DOCTOR   so if you stop at the desk on your way out today , they're going to get you set up for a telemedicine visit .
+    47  DOCTOR   and that visit'll just be to check in and see how you're doing and make sure things are progressing okay .
+    48  PATIENT  sure , okay .
+    49  PATIENT  and can i ask you about work before i go ?
+    50  DOCTOR   sure .
+    51  PATIENT  well , as you know , i work for ups , and i'm not able to go back yet because of going up and down steps with the position i have .
+    52  PATIENT  however , they're asking me to come back to work where i can sit for the shift with breaks .
+    53  DOCTOR   okay .
+    54  DOCTOR   i , i do n't want you lifting greater than five or 10 pounds , and no standing or sitting longer than a half an hour .
+    55  DOCTOR   uh , usually that means you ca n't do a ups job .
+    56  PATIENT  all right .
+    57  PATIENT  so would you write a note to excuse me for another six weeks ?
+    58  DOCTOR   sure .
+    59  DOCTOR   i'll have my nurse anna give it to you .
+    60  PATIENT  that's great .
+    61  PATIENT  thank you .
+    62  DOCTOR   okay , so we'll talk again in six weeks , and we can discuss your job again at that time .
+    63  PATIENT  sounds good .
+    64  DOCTOR   yeah , those , um , are the types of , of jobs that take a good three months until you're kind of ready to get back to doing that kind of labor-intensive work .
+    65  PATIENT  okay , and driving now ?
+    66  DOCTOR   uh , we have plenty of data that says normal reflex time is returned at six weeks , and then your return to driving is determined by when you're ready and feel safe to be driving .
+    67  PATIENT  okay .
+    68  DOCTOR   yeah .
+    69  DOCTOR   so hang tight .
+    70  DOCTOR   anna will bring that note back in to you , and we'll talk in six weeks .
+    71  PATIENT  all right , that sounds good .
+    72  DOCTOR   uh , but keep working hard on , on pt in the meantime though .
+    73  PATIENT  i definitely will .
+    74  PATIENT  thank you .
+    75  DOCTOR   all right , have a good rest of your day .
+    76  PATIENT  you as well .
+    77  DOCTOR   okay , this is a six-week post-op meeting exam for her .
+    78  DOCTOR   her gait was antalgic with a slight limp and decreased velocity .
+    79  DOCTOR   she's not using an assistive device .
+    80  DOCTOR   right knee focused exam has a healed surgical scar , mild swelling , tenderness- tenderness .
+    81  DOCTOR   .
+    82  DOCTOR   on the area of the incision .
+    83  DOCTOR   range of motion is zero to 120 degrees .
+    84  DOCTOR   everything else normal .
+    85  DOCTOR   radiographs were three views of the right knee taken today and show implants in stable position .
+    86  DOCTOR   no evidence of loosening or early complications .
+    87  DOCTOR   thanks .

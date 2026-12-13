@@ -1,0 +1,59 @@
+Conversation 62 of 100 in test (acibench_D2N035_aci_train)
+
+     1  DOCTOR   well hello christina so how are you doing i was notified you were in the hospital for some heart failure what happened
+     2  PATIENT  well i'm doing better now but i just started having problems that my ankles were swelling and could n't get them to go down even when i went to bed and could n't breathe very good had to get propped up in bed so i could breathe at night and so i just really got to feeling bad i called my friend diane and she said i probably ought to call nine one one since i was having a hard time talking and so i called nine one one and they sent out an ambulance and they took me into the er on the it was quite an experience
+     3  DOCTOR   yeah
+     4  PATIENT  having an ambulance ride and and i've never done that before so not an experience i wan na do again either
+     5  DOCTOR   i'm sure you do n't yeah i see that your blood pressure was high also it was two hundred over ninety have you been
+     6  PATIENT  yeah i guess is that really high
+     7  DOCTOR   yeah that's
+     8  PATIENT  i feel really bad
+     9  DOCTOR   yeah that's pretty high are you taking your medications or you missing some doses
+    10  PATIENT  i do n't know i might miss one now but i try to take them all time
+    11  DOCTOR   yeah yeah you really need to take them very consistently now you also said you were watching your diet did you did you have some slips with that you said your ankles were swelling
+    12  PATIENT  no i yeah i do i like to i like to eat
+    13  DOCTOR   are you eating a lot of salty foods and pizza or
+    14  PATIENT  i like potato chips
+    15  DOCTOR   yeah
+    16  PATIENT  i like the salt and vinegar potato chips they're really good so
+    17  DOCTOR   well so do you do you go out to eat a lot or do you where you where where are you eating those potato chips or is that just the home snacking or
+    18  PATIENT  that's home snacking i buy the the the the brand name salt and vinitive because brand wo n't taste real good but the the brand names really tastes good
+    19  DOCTOR   oh
+    20  PATIENT  so i eat those probably everyday
+    21  DOCTOR   goodness well you know you we need to probably stop eating those now
+    22  PATIENT  yeah well i hate to hate to give those up but i guess i might have to
+    23  DOCTOR   well since you've been in the hospital and and they've helped you out with some with all that how are you feeling now
+    24  PATIENT  well i'm i'm doing better
+    25  DOCTOR   mm-hmm and they
+    26  PATIENT  i do n't do n't have quite as much shortness of breath i think maybe getting up and walking a little more is helping
+    27  DOCTOR   and they gave you a water pill and is that is that helping is that making you pee a lot
+    28  PATIENT  yeah yeah i have almost incontinence so
+    29  DOCTOR   goodness
+    30  PATIENT  yes that's not very pleasant at all
+    31  DOCTOR   and so they added another blood pressure medication also how are you doing with that are you feeling a little bit better
+    32  PATIENT  yeah i think so
+    33  DOCTOR   okay
+    34  PATIENT  if i can remember to take the pills
+    35  DOCTOR   yeah
+    36  PATIENT  that seems to be a sticky point
+    37  DOCTOR   well a a pill box or maybe setting an alarm on your phone might really help
+    38  PATIENT  okay i'll i'll give that a try anything that will help
+    39  DOCTOR   yeah okay well that's good to hear so now have you bought a blood pressure cuff to have at home now
+    40  PATIENT  yes i already had one but i very failed if i ever used it
+    41  DOCTOR   okay
+    42  PATIENT  but
+    43  DOCTOR   got it
+    44  PATIENT  i'll i'll try to use it everyday now
+    45  DOCTOR   okay and you might even just keep a log of what your blood pressures are and when it's up think about you know what you've eaten if you've done something different because that may help you to figure out what you need to cut back on or how you might need to change your your eating habits a little bit so
+    46  PATIENT  okay okay
+    47  DOCTOR   have you been short of breath or any problems sleeping since you've been home
+    48  PATIENT  no i've been sleeping like a log
+    49  DOCTOR   okay good alright have you had any chest pain
+    50  PATIENT  no no chest pain
+    51  DOCTOR   okay alright well let's do a quick physical exam here so your vital signs your blood pressure looks pretty good today at one twenty eight over seventy two your temperature is ninety eight .
+    52  DOCTOR   seven and your heart rate is seventy two your respirations are eighteen your oxygen saturation looks pretty good at at ninety six percent okay now on your neck exam there is no jugular venous distention on your heart exam i appreciate a two over six systolic ejection murmur which i've heard before and so it's stable and your lungs are clear bilaterally and your lower extremities show just trace edema now now we since we did the echocardiogram i reviewed those results and it does show a preserved ef of fifty five percent abnormal diastolic filling and mild-to-moderate mitral regurgitation so let me tell you a little bit about my assessment and plan so for your first problem for your congestive heart failure it sounds like this was caused by dietary indiscretion and some uncontrolled hypertension so i want you to continue on your bumex two milligrams once daily continue to watch your diet and avoid salty foods might try keeping that log we talked about with your blood pressures and what you've eaten if if your blood pressure seems a little high also weigh yourself daily and call me if you gain three pounds in two days okay
+    53  PATIENT  okay
+    54  DOCTOR   and i also want you to see a nutritionist to give you some education about what foods you can eat okay now for your second problem for i know this sounds like this is just for you and so for your second problem for your hypertension i want you to continue on the cozaar one hundred milligrams daily continue on the norvasc five milligrams once daily also and i'm going to order a renal artery ultrasound just to be sure we're not missing anything and then like maybe you know some renal artery stenosis or something and so so for your third problem for your kidney disease i wan na get some more labs to make sure you tolerate this the new medications and then i'll see you again in three months do you have any questions
+    55  PATIENT  no i do n't think so not today
+    56  DOCTOR   alright it's good to see you and i hope we'll just keep getting you feeling better
+    57  PATIENT  okay

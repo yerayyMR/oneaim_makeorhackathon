@@ -1,0 +1,43 @@
+Conversation 16 of 100 in test (acibench_D2N159_aci_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   good afternoon alexis i understand you're having some issues with your hand
+     2  PATIENT  yes i sit at the keyboard all day long and recently i've been having some numbness and tingling in my right hand
+     3  DOCTOR   okay how long has that been going on
+     4  PATIENT  i do n't know probably on and off for six months but over the last month or so it's been a little more persistent
+     5  DOCTOR   okay okay and when does that numbness and tingling do you get a lot of pain with it first let me ask that question
+     6  PATIENT  some pain
+     7  DOCTOR   some pain
+     8  PATIENT  mostly when i'm actually typing on the keyboard is when i experience the pain
+     9  DOCTOR   okay
+    10  PATIENT  but the numbness and tingling is all the time now
+    11  DOCTOR   okay and when you get this pain what makes it better is it stopping and just resting for a while or do you take medications or try other
+    12  PATIENT  i've been taking ibuprofen so ibuprofen and seem like not typing on the keyboard helps the most
+    13  DOCTOR   okay
+    14  PATIENT  the other thing that makes it hurt is my mouse
+    15  DOCTOR   your mouth okay
+    16  PATIENT  wow
+    17  DOCTOR   yeah when you're moving that around okay
+    18  PATIENT  yeah
+    19  DOCTOR   does this pain ever wake you up in the middle of the night or the pain or the tingling
+    20  PATIENT  no
+    21  DOCTOR   no okay
+    22  PATIENT  not affecting my sleep hmmm
+    23  DOCTOR   okay so and you're using motrin for for ibuprofen for for the pain well let me go ahead and take a take a look here at your is it both hands or just your right hand
+    24  PATIENT  mostly my right hand
+    25  DOCTOR   mostly your right hand okay so let's go ahead and take a look at that right hand when i bend your wrist does that cause any pain
+    26  PATIENT  yes
+    27  DOCTOR   it does okay and so you do have some pain on extension and if you pull your your hand wrist up towards you does that cause the pain also
+    28  PATIENT  yes
+    29  DOCTOR   yeah okay so you do have pain on flexion and extension and when i touch the fingertips here now you said you had some numbness in your thumb and your index finger and a little bit in your your middle finger the other two fingers they feel okay or do you think that there is different than the other hand
+    30  PATIENT  yeah for some reason it really is just that the thumb the pointer in the middle finger that i experience the most symptoms with
+    31  DOCTOR   okay
+    32  PATIENT  not why that is
+    33  DOCTOR   okay so i i want you to grip my hands here and just squeeze tight okay so you do have a a little bit of a less grip strength on the right and that's typical that we would see with this type of pain and and numbness that you have going on now i want you to turn your arm over for me and i'm gon na touch on or tap on the inside of your wrist or or forearm and when i do that i can see your face you're grimacing so that that that must cause that shooting pain yeah okay so you do have a positive tinel's sign so in alexis what i think is going on is that you have a a carpal tunnel syndrome and we see that frequent
+    34  PATIENT  i was afraid of
+    35  DOCTOR   yeah you see this frequently but people who are doing data entry spend a lot of time on keyboards or you know some a lotta manufacturing people who do a repetitive procedure again and again will get that type of pain so here is my plan i'd like to put you in a splint and it's it's it's kind of a wrist splint i would like you to wear that at night that will help with that i want you to continue with the ibuprofens but i would like you to go up to six hundred milligrams four times a day and
+    36  PATIENT  okay
+    37  DOCTOR   we're gon na do that now i am going to order some a a outpatient test called an emg where we look at that nerve conduction study in that wrist and that's really what's happening here is you've got some thickening in the the in the wrist and the the the membranes of the wrist that are just pressing down and just compressing some of those nerves any other questions for me for now if that test comes back positive and we'll talk about that later on your next visit if it comes back positive we may have to do we're gon na stick with conservative treatment first but we may consider some surgery where i can go in and release that impingement on your nerves through your wrist it's a simple outpatient procedure and then i think you would feel better how does that sound
+    38  PATIENT  that sounds like a good plan i was hoping maybe i could get some relief with some therapy rather than having to go to surgery so i like that plan very much
+    39  DOCTOR   yeah we'll start with the the wrist splint and once i get the nerve conduction studies that will give me another idea whether or not i need to send you some physical therapy in addition or if we need to go directly to surgery but that will all hinge on that nerve conduction test do you so do you have any further questions
+    40  PATIENT  no that's great thank you so much
+    41  DOCTOR   thank you very much

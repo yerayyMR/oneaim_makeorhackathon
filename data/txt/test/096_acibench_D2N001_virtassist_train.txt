@@ -1,0 +1,147 @@
+Conversation 96 of 100 in test (acibench_D2N001_virtassist_train)
+
+     1  DOCTOR   hi , martha .
+     2  DOCTOR   how are you ?
+     3  PATIENT  i'm doing okay .
+     4  PATIENT  how are you ?
+     5  DOCTOR   i'm doing okay .
+     6  DOCTOR   so , i know the nurse told you about dax .
+     7  DOCTOR   i'd like to tell dax a little bit about you , okay ?
+     8  PATIENT  okay .
+     9  DOCTOR   martha is a 50-year-old female with a past medical history significant for congestive heart failure , depression and hypertension who presents for her annual exam .
+    10  DOCTOR   so , martha , it's been a year since i've seen you .
+    11  DOCTOR   how are you doing ?
+    12  PATIENT  i'm doing well .
+    13  PATIENT  i've been traveling a lot recently since things have , have gotten a bit lighter .
+    14  PATIENT  and i got my , my vaccine , so i feel safer about traveling .
+    15  PATIENT  i've been doing a lot of hiking .
+    16  PATIENT  uh , went to washington last weekend to hike in northern cascades, like around the mount baker area .
+    17  DOCTOR   nice .
+    18  DOCTOR   that's great .
+    19  DOCTOR   i'm glad to hear that you're staying active , you know .
+    20  DOCTOR   i , i just love this weather .
+    21  DOCTOR   i'm so happy the summer is over .
+    22  DOCTOR   i'm definitely more of a fall person .
+    23  PATIENT  yes , fall foliage is the best .
+    24  DOCTOR   yeah .
+    25  DOCTOR   um , so tell me , how are you doing with the congestive heart failure ?
+    26  DOCTOR   how are you doing watching your diet ?
+    27  DOCTOR   i know we've talked about watching a low sodium diet .
+    28  DOCTOR   are you doing okay with that ?
+    29  PATIENT  i've been doing well with that .
+    30  PATIENT  i resisted , as much , as i could , from the tater tots , you know , the soft pretzels , the salty foods that i , i love to eat .
+    31  PATIENT  and i've been doing a really good job .
+    32  DOCTOR   okay , all right .
+    33  DOCTOR   well , i'm glad to hear that .
+    34  DOCTOR   and you're taking your medication ?
+    35  PATIENT  yes .
+    36  DOCTOR   okay , good .
+    37  DOCTOR   and any symptoms like chest pains , shortness of breath , any swelling in your legs ?
+    38  PATIENT  no , not that i've noticed .
+    39  DOCTOR   okay , all right .
+    40  DOCTOR   and then in terms of your depression , i know that we tried to stay off of medication in the past because you're on medications for your other problems .
+    41  DOCTOR   how are you doing ?
+    42  DOCTOR   and i know that you enrolled into therapy .
+    43  DOCTOR   is that helping ?
+    44  DOCTOR   or-
+    45  PATIENT  yeah , it's been helping a lot .
+    46  PATIENT  i've been going every week , um , for the past year since my last annual exam .
+    47  PATIENT  and that's been really helpful for me .
+    48  DOCTOR   okay .
+    49  DOCTOR   so , no , no issues , no feelings of wanting to harm yourself or hurt others ?
+    50  PATIENT  no , nothing like that .
+    51  DOCTOR   okay , all right .
+    52  DOCTOR   and then in terms of your high blood pressure , i know that you and i have kind of battled in the past with you remembering to take some of your blood pressure medications .
+    53  DOCTOR   how are you doing with that ?
+    54  PATIENT  i'm still forgetting to take my blood pressure medication .
+    55  PATIENT  and i've noticed when work gets more stressful , my blood pressure goes up .
+    56  DOCTOR   okay .
+    57  DOCTOR   and , and so how has work going for you ?
+    58  PATIENT  it's been okay .
+    59  PATIENT  it's been a lot of long hours , late nights .
+    60  PATIENT  a lot of , um , you know , fiscal year end data that i've been having to pull .
+    61  PATIENT  so , a lot of responsibility , which is good .
+    62  PATIENT  but with the responsibility comes the stress .
+    63  DOCTOR   yeah , okay , all right .
+    64  DOCTOR   i understand .
+    65  DOCTOR   um , all right .
+    66  DOCTOR   well , i know that you did a review of system sheet when you checked in with the nurse .
+    67  DOCTOR   i know that you were endorsing some nasal congestion from some of the fall pollen and allergies .
+    68  DOCTOR   any other symptoms , nausea or vomiting , abdominal pain , anything like that ?
+    69  PATIENT  no , nothing like that .
+    70  DOCTOR   no , okay , all right .
+    71  DOCTOR   well , i'm gon na go ahead and do a quick physical exam , okay ?
+    72  PATIENT  okay .
+    73  DOCTOR   hey , dragon , show me the blood pressure .
+    74  DOCTOR   so , yeah , looking at your blood pressure today here in the office , it is a little elevated .
+    75  DOCTOR   you know , it could just , you could just be nervous .
+    76  DOCTOR   uh , let's look at some of the past readings .
+    77  DOCTOR   hey , dragon , show me the blood pressure readings .
+    78  DOCTOR   hey , dragon , show me the blood pressure readings .
+    79  DOCTOR   here we go .
+    80  DOCTOR   uh , so they are running on the higher side .
+    81  DOCTOR   um , y- you know , i , i do think that , you know , i'd like to see you take your medication a little bit more , so that we can get that under control a little bit better , okay ?
+    82  PATIENT  okay .
+    83  DOCTOR   so , i'm just gon na check out your heart and your lungs .
+    84  DOCTOR   and you know , let you know what i find , okay ?
+    85  PATIENT  okay .
+    86  DOCTOR   okay .
+    87  DOCTOR   so , on your physical examination , you know , everything looks good .
+    88  DOCTOR   on your heart exam , i do appreciate a three out of six systolic ejection murmur , which i've heard in the past , okay ?
+    89  DOCTOR   and on your lower extremities , i do appreciate one plus pitting edema , so you do have a little bit of fluid in your legs , okay ?
+    90  PATIENT  okay .
+    91  DOCTOR   let's go ahead , i wan na look at some of your results , okay ?
+    92  DOCTOR   hey , dragon , show me the echocardiogram .
+    93  DOCTOR   so , this is the result of the echocardiogram that we did last year .
+    94  DOCTOR   it showed that you have that low-ish pumping function of your heart at about 45 % .
+    95  DOCTOR   and it also sh- shows some mitral regurgitation , that's that heart murmur that i heard , okay ?
+    96  DOCTOR   um , hey , dragon , show me the lipid panel .
+    97  DOCTOR   so , looking at your lipid panel from last year , you know , everything , your cholesterol was like , a tiny bit high .
+    98  DOCTOR   but it was n't too , too bad , so i know you're trying to watch your diet .
+    99  DOCTOR   so , we'll repeat another one this year , okay ?
+   100  PATIENT  okay .
+   101  DOCTOR   um , so i wan na just go over a little bit about my assessment and my plan for you , okay ?
+   102  DOCTOR   so , for your first problem your congestive heart failure , um , i wan na continue you on your current medications .
+   103  DOCTOR   but i do wan na increase your lisinopril to 40 milligrams a day , just because your blood pressure's high .
+   104  DOCTOR   and you know , you are retaining a little bit of fluid .
+   105  DOCTOR   i also wan na start you on some lasix , you know , 20 milligrams a day .
+   106  DOCTOR   and have you continue to watch your , your diet , okay ?
+   107  PATIENT  okay .
+   108  DOCTOR   i also wan na repeat another echocardiogram , okay ?
+   109  PATIENT  all right .
+   110  DOCTOR   hey , dragon , order an echocardiogram .
+   111  DOCTOR   from a depression standpoint , it sounds like you're doing really well with that .
+   112  DOCTOR   so , i'm , i'm really happy for you .
+   113  DOCTOR   i'm , i'm glad to see that you're in therapy and you're doing really well .
+   114  DOCTOR   i do n't feel the need to start you on any medications this year , unless you feel differently .
+   115  PATIENT  no , i feel the same way .
+   116  DOCTOR   okay , all right .
+   117  DOCTOR   and then for your last problem your hypertension , you know , again i , i , i think it's out of control .
+   118  DOCTOR   but we'll see , i think , you know , i'd like to see you take the lisinopril as directed , okay ?
+   119  DOCTOR   uh , i want you to record your blood pressures within the patient , you know , take your blood pressure every day .
+   120  DOCTOR   record them to me for like , about a week , so i have to see if we have to add another agent , okay ?
+   121  DOCTOR   'cause we need to get that under better control for your heart failure to be more successful , okay ?
+   122  PATIENT  okay .
+   123  DOCTOR   do you have any questions ?
+   124  DOCTOR   , and i forgot .
+   125  DOCTOR   for your annual exam , you're due for a mammogram , so we have to schedule for that , as well , okay ?
+   126  PATIENT  okay .
+   127  DOCTOR   okay .
+   128  DOCTOR   do you have any questions ?
+   129  PATIENT  can i take all my pills at the same time ?
+   130  DOCTOR   yeah .
+   131  PATIENT  'cause i've been trying to take them at different times of the day , 'cause i did n't know if it was bad to take them all at once or i should separate them .
+   132  PATIENT  i do n't know .
+   133  DOCTOR   yeah .
+   134  DOCTOR   you can certainly take them , you know , all at the same time , as long , as yeah , they're all one scale .
+   135  DOCTOR   you can take them all at the same time .
+   136  DOCTOR   just set an alarm-
+   137  PATIENT  okay .
+   138  DOCTOR   .
+   139  DOCTOR   some time during the day to take them , okay ?
+   140  PATIENT  that might help me remember better .
+   141  DOCTOR   all right .
+   142  DOCTOR   that sounds good .
+   143  DOCTOR   all right , well , it's good to see you .
+   144  PATIENT  good seeing you too .
+   145  DOCTOR   hey , dragon , finalize the note .

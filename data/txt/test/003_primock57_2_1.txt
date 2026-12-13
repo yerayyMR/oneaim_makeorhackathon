@@ -1,0 +1,123 @@
+Conversation 3 of 100 in test (primock57_2_1)
+
+     1  DOCTOR   Hi, there.
+     2  DOCTOR   Good morning!
+     3  DOCTOR   Uh, I'm Dr. Dean Mesa from Babylon.
+     4  DOCTOR   Can you hear me OK?
+     5  PATIENT  Yep.
+     6  PATIENT  Can you find
+     7  DOCTOR   Yeah, OK, great.
+     8  DOCTOR   Well, nice to see you this morning.
+     9  DOCTOR   Um, before we start your appointment, could I confirm your full name and date of birth please?
+    10  PATIENT  Uh yeah, uh Jack Smith, uh thirty first October nineteen ninety.
+    11  DOCTOR   That's perfect, thank you, John.
+    12  DOCTOR   Um, are you in a private place where you're OK to speak at the moment?
+    13  PATIENT  I am, yes
+    14  DOCTOR   OK, great.
+    15  DOCTOR   So, um, tell me what's been going on.
+    16  DOCTOR   You've been saying there's a problem with your hearing.
+    17  DOCTOR   Is that right?
+    18  PATIENT  Yeah, so I just feel I can't really hear as well as I used to, like my hearing is kind of deteriorating in some way.
+    19  DOCTOR   Right, OK. How long has this been going on for?
+    20  PATIENT  Uh about six weeks.
+    21  DOCTOR   Six weeks, OK. Um, and before that have you had any hearing problem at all?
+    22  PATIENT  Um I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.
+    23  DOCTOR   Right, OK, OK. And, um, in this six week period, have you had anything else happen?
+    24  DOCTOR   Have you had any other ear symptoms at all?
+    25  PATIENT  Um, I occasionally get like a ringing in my left ear, uh just on the one side and um there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well.
+    26  DOCTOR   Right, OK.
+    27  DOCTOR   Uh, uh, um, just to clarify, the difficulty you've got in hearing, is that both ears or just the left ear?
+    28  PATIENT  Uh just the left ear, yeah.
+    29  DOCTOR   Alright, so your right ear is fine.
+    30  PATIENT  It seems be yeah.
+    31  DOCTOR   OK.
+    32  DOCTOR   So you've had ringing, difficulty hearing in your left ear, and feeling slightly sick.
+    33  PATIENT  Mh-mm.
+    34  DOCTOR   Um, that's been, on and off for the six weeks, or is it continuous there throughout that six weeks?
+    35  PATIENT  Yeah.
+    36  PATIENT  Uh it's kind of on and off.
+    37  PATIENT  Like some things trigger it as well.
+    38  PATIENT  So, for example, if I'm watching TV or listen to music or something that'll solve the ringing in the ear.
+    39  DOCTOR   Right, OK. Um, and, um, have you had any pain from the ear at all?
+    40  PATIENT  Uh no my left ear.
+    41  DOCTOR   OK. Any discharge coming out of the ear?
+    42  DOCTOR   No, OK. Um, have, have you been experiencing any fever?
+    43  PATIENT  Uh, not specifically apart from the dizziness so much.
+    44  DOCTOR   Right, OK. And, um, has your ear been itchy at all?
+    45  DOCTOR   OK. Now, do you use cotton ball buds to try and clean out wax from your ears?
+    46  PATIENT  Uh nah I'll do it.
+    47  DOCTOR   No, OK. Well, you're right, you should, you shouldn't be doing that.
+    48  DOCTOR   Doesn't clean up wax, it pushes it back in.
+    49  DOCTOR   Alright, um, the first thing that we need to do is we need to get someone to have a look inside your ear.
+    50  DOCTOR   'K.
+    51  DOCTOR   I'm just exclude the simple things.
+    52  DOCTOR   Simple things might be wax.
+    53  DOCTOR   You know.
+    54  DOCTOR   Someone might have impacted wax, blocking the tube going into the eardrum, which can
+    55  PATIENT  OK.
+    56  DOCTOR   lead to muffled hearing.
+    57  DOCTOR   Um, if that's the case, that that's something that's easy fixable.
+    58  DOCTOR   But, um, so we need to exclude that first.
+    59  DOCTOR   and then after that, we can consider other potential possibilities.
+    60  DOCTOR   Um, and for that we need to have a look inside the ear drum.
+    61  DOCTOR   So, um, what I think we could do is, um, maybe if we book you in for a face-to-face appointment in one of our clinics.
+    62  DOCTOR   It's not an emergency.
+    63  DOCTOR   It can be done within the next four, five days or so, OK?
+    64  DOCTOR   And then, um, what I'll do, I'll send a message to our admin team.
+    65  DOCTOR   I'll ask them to slot you into the clinic, one of our clinics in that time frame.
+    66  DOCTOR   You can come in and one of the GPs will just have a quick look in the ear and figure out
+    67  DOCTOR   whether there's physical blockage or whether there's something else going on, OK?
+    68  DOCTOR   Um, can I just double check, the dizziness that you've been getting, um, how severe is it?
+    69  PATIENT  OK.
+    70  PATIENT  Yeah.
+    71  PATIENT  Uh nothing major it's just kind of uh it's, it's not the kind of dizziness you get with nausea, like uh not, not proper room spinning or anything like that but just, just a little bit kind of off balance.
+    72  DOCTOR   Right, right, OK. Have, have you had any chest pain with it?
+    73  PATIENT  No.
+    74  DOCTOR   No.
+    75  DOCTOR   Any palpitations, heart beating fast?
+    76  DOCTOR   OK, fine, alright.
+    77  DOCTOR   Um, so let's get your ear checked out.
+    78  DOCTOR   I think that will be the, the most sensible thing to do.
+    79  DOCTOR   And then after that, we can, we'll be a step closer to figuring out which way we
+    80  DOCTOR   It might be that there's a problem inside the drum or the balance system within the ear.
+    81  DOCTOR   But, we just need to exclude whether there's
+    82  DOCTOR   physical blockage first and trying to deal with that if that's the case, OK?
+    83  DOCTOR   Um, but
+    84  PATIENT  is that the sort of thing that can cause uh like this uh ringing I've got in my ear, 'cause it seems .
+    85  DOCTOR   The ringing that you got, that you've got, it's something called Tinnitus.
+    86  DOCTOR   OK?
+    87  DOCTOR   Um
+    88  PATIENT  Right.
+    89  DOCTOR   and Tinnitus is something actually that medicine doctors, we don't really understand it fully.
+    90  DOCTOR   We haven't
+    91  PATIENT  OK.
+    92  DOCTOR   Uh, people can't give you a specific cause for why some patients get Tinnitus and some patients don't.
+    93  DOCTOR   It can be triggered by a wide range of different things, and in fact
+    94  DOCTOR   I'm glad that you've mentioned that.
+    95  DOCTOR   What I might do, in the time between now and when you come for the appointment, I'm going to, uh, put
+    96  DOCTOR   paste the link for a leaflet about Tinnitus, um, in the notes for this appointment.
+    97  DOCTOR   I'd really appreciate it if you could start reading about it.
+    98  PATIENT  OK.
+    99  PATIENT  Sure.
+   100  DOCTOR   OK. And often that, that, uh, awareness of what it is and what the treatment options are, and there are limited options
+   101  DOCTOR   um that helps us in terms of conversation about what we do next, if your ear is clear, OK?
+   102  DOCTOR   So, um, I'm going to paste a link to that, um, and you can read about that and
+   103  DOCTOR   what we'll do is we'll see you in about four, five days time.
+   104  DOCTOR   It won't be with me, it'll be another GP
+   105  DOCTOR   but they'll have my notes and they'll know exactly what, what my question is, which is just to check your ears.
+   106  DOCTOR   Is that OK?
+   107  PATIENT  OK.
+   108  PATIENT  Yeah it sounds great.
+   109  DOCTOR   Alright, great.
+   110  DOCTOR   So, um, bear with me five minutes and then you can ring the support team, I'll leave the number in the notes for this appointment.
+   111  DOCTOR   Ring them, and then they'll slot you in, OK?
+   112  PATIENT  OK brilliant.
+   113  DOCTOR   Alright.
+   114  DOCTOR   If there's any problem, any issues between now and when the clinic appointment is, just book another appointment and you can speak to one of us over video, OK?
+   115  PATIENT  OK.
+   116  DOCTOR   Alright then.
+   117  DOCTOR   Take care.
+   118  DOCTOR   Nice to see you this morning.
+   119  DOCTOR   OK. Bye bye.
+   120  PATIENT  Thank you.
+   121  PATIENT  See you later.

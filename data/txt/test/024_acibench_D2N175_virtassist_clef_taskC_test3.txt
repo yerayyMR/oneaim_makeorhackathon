@@ -1,0 +1,116 @@
+Conversation 24 of 100 in test (acibench_D2N175_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi , natalie .
+     2  DOCTOR   how are you ?
+     3  PATIENT  good .
+     4  PATIENT  how are you ?
+     5  DOCTOR   it's good to see you .
+     6  PATIENT  good to see you , too .
+     7  DOCTOR   i know my nurse has already told you about dax .
+     8  DOCTOR   is it okay if i tell dax a little bit about you ?
+     9  PATIENT  go for it .
+    10  DOCTOR   all right .
+    11  DOCTOR   so , natalie is a 39-year-old female , here today for a check-up for an abnormal lab .
+    12  DOCTOR   she's got a history of high blood pressure , diabetes , and acl repair .
+    13  DOCTOR   so , tell me what's going on .
+    14  PATIENT  so , uh , i got some re- routine blood work done last week and , uh , they said that my blood sugars were , were high , so that i should come in , um , and talk to you and get some more work done and , and , uh , see why that is .
+    15  DOCTOR   okay .
+    16  DOCTOR   well , were you having any symptoms at all or just , we had some blood work done routinely ?
+    17  DOCTOR   uh , any chest pain , shortness of breath ?
+    18  DOCTOR   any nausea , vomiting , or diarrhea ?
+    19  PATIENT  no , no symptoms .
+    20  PATIENT  uh , so i was a little shocked when i came back high and , and elevated , so hopefully we can figure out what's going on .
+    21  DOCTOR   we've been , kind of , checking on this for a while and you've been on metformin .
+    22  DOCTOR   we actually increased your dose last time-
+    23  PATIENT  yup .
+    24  DOCTOR   so right now you're on 100 , 1,000 milligrams a day , correct ?
+    25  PATIENT  correct .
+    26  PATIENT  yup .
+    27  DOCTOR   okay .
+    28  DOCTOR   all right .
+    29  DOCTOR   no , uh , no difficulty urinating or burning when you urinate at all ?
+    30  PATIENT  nope .
+    31  DOCTOR   okay .
+    32  DOCTOR   all right .
+    33  DOCTOR   um , hey , dragon , show me the hemoglobin a1c .
+    34  DOCTOR   so in reviewing your , that's the lab that we checked after when i saw before i walked in .
+    35  DOCTOR   it says 8.1 , which is elevated , so i think we need to do a maybe a better job with adjusting your medication .
+    36  DOCTOR   how are you doing with your diet for your diabetes ?
+    37  PATIENT  my diet's been really great lately .
+    38  PATIENT  i've been avoiding sugars , um , been really watching , uh , my weight and power walking every day , so i was a little surprised when the , the blood work came back that i- i had , um , an elevated , uh , test .
+    39  DOCTOR   okay .
+    40  DOCTOR   and , uh , have you had any , uh , any other , are you checking your blood sugars in the morning or your fasting blood sugars ?
+    41  PATIENT  yes , i am .
+    42  DOCTOR   okay .
+    43  DOCTOR   all right .
+    44  DOCTOR   how are you doing with your high blood pressure ?
+    45  PATIENT  that's been good and stable .
+    46  PATIENT  um , i've been stable on the medication , been taking that every day .
+    47  PATIENT  um , and i have a b- a cuff at home to , to measure it myself and that , everything's been normal .
+    48  DOCTOR   okay , great .
+    49  DOCTOR   and how's your knee doing that's the other issue we've been , kind of , following ?
+    50  DOCTOR   you had some surgery done for that ?
+    51  PATIENT  yeah .
+    52  PATIENT  about five years ago , i had , um , an acl repair on my right knee and everything's been going well so far .
+    53  PATIENT  i have n't had any , uh , issues with mobility .
+    54  PATIENT  um , it's been great .
+    55  DOCTOR   and you're pretty physically active and doing exercises ?
+    56  PATIENT  yeah .
+    57  PATIENT  i've been power walking about , at least 30 minutes every day .
+    58  DOCTOR   okay .
+    59  DOCTOR   great .
+    60  DOCTOR   well , let's review , uh , some of your vital signs .
+    61  DOCTOR   hey , dragon , show me the vitals .
+    62  DOCTOR   all right .
+    63  DOCTOR   blood pressure looks good right now .
+    64  DOCTOR   your oxygen level's great .
+    65  DOCTOR   uh , your temperature's good .
+    66  DOCTOR   so i know you checked in with the review of systems with my assistant before coming in .
+    67  DOCTOR   uh , anything else bothering you today except for the abnormal blood work ?
+    68  DOCTOR   no chest pain ?
+    69  DOCTOR   no shortness of breath ?
+    70  PATIENT  no , nothing like that ?
+    71  DOCTOR   no headaches ?
+    72  DOCTOR   no belly pain ?
+    73  PATIENT  no .
+    74  DOCTOR   good .
+    75  DOCTOR   great .
+    76  DOCTOR   well , let me examine you , okay ?
+    77  PATIENT  okay .
+    78  DOCTOR   alright .
+    79  DOCTOR   just gon na listen to your heart here .
+    80  DOCTOR   no belly pain ?
+    81  PATIENT  nope .
+    82  DOCTOR   okay .
+    83  DOCTOR   so on exam , uh , your hent or your neck exam is fine .
+    84  DOCTOR   your , uh , your eyes look fine .
+    85  DOCTOR   your lungs are clear .
+    86  DOCTOR   i do hear a systolic ejection murmur , about three over six .
+    87  DOCTOR   your belly's nice and soft .
+    88  DOCTOR   no swelling in your legs or extremities right now .
+    89  DOCTOR   so let's talk about some of the issues today .
+    90  DOCTOR   all right .
+    91  DOCTOR   for the first issue , for the diabetes , since your hemoglobin a1c is is elevated , uh , and you're already on 1,000 milligrams of metformin , i think we should add , uh , jardiance , uh , 10 milligrams a day .
+    92  DOCTOR   uh , so that's a new medication .
+    93  DOCTOR   we'll start that .
+    94  DOCTOR   i do want you to , uh follow your diet pretty , uh , aggressively .
+    95  DOCTOR   i wan na see if we can get that hemoglobin a1c down the next time .
+    96  DOCTOR   i'm also gon na add some labs today to see what that , to see a lipid panel and some other blood work .
+    97  DOCTOR   hey , dragon , order a cbc , cmp , and a lipid panel .
+    98  DOCTOR   and i'll go ahead and prescribe the jardiance , 10 milligrams a day .
+    99  DOCTOR   hey , dragon , prescribe , uh , order jardiance , 10 milligrams a day .
+   100  DOCTOR   all right .
+   101  DOCTOR   for the high blood pressure , i think you're doing great .
+   102  DOCTOR   you're on lisinopril for that , so i think that we should continue that .
+   103  DOCTOR   uh , we'll re-check it again next time and you are monitoring that at home , correct ?
+   104  PATIENT  yes , i am .
+   105  DOCTOR   okay , great .
+   106  DOCTOR   and for the knee , i think you're doing great with that .
+   107  DOCTOR   you know , continue with your physical exercise , with your physical therapy , uh , uh , with your normal exercise regimen .
+   108  DOCTOR   uh , if you have any issues with that , certainly give us a call .
+   109  PATIENT  okay .
+   110  DOCTOR   all right .
+   111  DOCTOR   any other questions ?
+   112  PATIENT  no , that's it .
+   113  DOCTOR   okay .
+   114  DOCTOR   hey , dragon , finalize the note .

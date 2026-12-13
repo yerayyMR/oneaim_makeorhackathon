@@ -1,0 +1,125 @@
+Conversation 77 of 100 in test (acibench_D2N073_virtscribe_valid)
+
+     1  DOCTOR   today i'm seeing christina cooper .
+     2  DOCTOR   her date of birth is 07/01/1954 .
+     3  DOCTOR   uh , ms. cooper is a new patient who was referred by diane nelson for a long-standing iron deficiency anemia .
+     4  DOCTOR   hello , how are you ?
+     5  PATIENT  i'm good , thank you .
+     6  DOCTOR   so tell me what brings you in today .
+     7  PATIENT  recently i tried to donate blood , around december i think , and they told me i was anemic , which is something i've been dealing with for a while , so it's not the first time i've been told i'm anemic .
+     8  DOCTOR   or how have you been feeling in general with this ?
+     9  PATIENT  not great .
+    10  PATIENT  i have been feeling fatigued often during the day , and even feverish with chills at times .
+    11  PATIENT  when i try to be active i like i ca n't catch my breath and i feel like i'm wheezing .
+    12  PATIENT  i've had some headaches too , which is not like me .
+    13  DOCTOR   okay .
+    14  DOCTOR   are there any other symptoms ?
+    15  PATIENT  i've been noting some chilling sensations .
+    16  PATIENT  i also get cold so easily .
+    17  PATIENT  it's annoying .
+    18  PATIENT  i feel like i have to really bundle up .
+    19  PATIENT  i do n't know if this is related but my anxiety and depression feel like it has been getting worse lately .
+    20  PATIENT  i feel like a mess .
+    21  DOCTOR   sounds like you're not feeling great , obviously .
+    22  DOCTOR   and i'm glad you came to see us .
+    23  DOCTOR   um , we're certainly going to try to figure this out and figure out what's going on , uh , but it sounds like you've been dealing with this anemia for a long time ?
+    24  PATIENT  yeah , i've been anemic since i was 13 years old .
+    25  DOCTOR   right .
+    26  DOCTOR   so why do your doctors think you're anemic ?
+    27  DOCTOR   do you have a history of heavy periods ?
+    28  PATIENT  well i did have heavy periods until i had a hysterectomy in 1996 .
+    29  PATIENT  but no , they have not told me why they think i'm anemic , which is frustrating honestly .
+    30  DOCTOR   yeah .
+    31  DOCTOR   i can imagine that is .
+    32  DOCTOR   um , let's see if we can help though .
+    33  DOCTOR   since you had your hysterectomy your periods , of course , are no longer the issue .
+    34  DOCTOR   um , when was your last colonoscopy ?
+    35  PATIENT  about five to six years ago .
+    36  DOCTOR   and was it relatively a normal exam ?
+    37  DOCTOR   did you have any polyps ?
+    38  PATIENT  no .
+    39  PATIENT  they said they'd see me in 10 years .
+    40  DOCTOR   well that's good news .
+    41  PATIENT  yeah , i agree .
+    42  DOCTOR   um , do you have a pacemaker or defibrillator , or have sleep apnea , or use oxygen at night ?
+    43  PATIENT  no .
+    44  DOCTOR   all right .
+    45  DOCTOR   do you ever drink alcohol ?
+    46  PATIENT  yeah , but only once or twice a year .
+    47  DOCTOR   okay .
+    48  DOCTOR   are you taking any supplements such as iron or vitamin b12 ?
+    49  PATIENT  i already started taking my iron pills which i have not taken in about a year .
+    50  DOCTOR   all right .
+    51  DOCTOR   and what are you taking ?
+    52  PATIENT  i'm taking 25 milligram tablets , twice daily .
+    53  DOCTOR   okay , and that's the , the ferrous sulfate ?
+    54  PATIENT  yeah , that's it .
+    55  PATIENT  i take one in the morning and one in the evening .
+    56  DOCTOR   okay .
+    57  DOCTOR   anything else ?
+    58  PATIENT  yeah , i take vitamin b12 , just the over the counter stuff .
+    59  DOCTOR   okay , very good .
+    60  DOCTOR   all right , well let's go ahead and take a look and see what's going on .
+    61  PATIENT  sounds good .
+    62  PATIENT  thank you .
+    63  DOCTOR   of course .
+    64  DOCTOR   you'll hear me , uh , talk through your exam so that i get all the information documented .
+    65  PATIENT  okay .
+    66  DOCTOR   all right .
+    67  DOCTOR   so use my general physical exam template .
+    68  DOCTOR   i will start by listening to your heart and lungs .
+    69  PATIENT  okay .
+    70  DOCTOR   all right .
+    71  DOCTOR   next , i'd like you to lay back so i can examine your abdomen .
+    72  PATIENT  okay .
+    73  DOCTOR   is there any tenderness where i'm pressing ?
+    74  PATIENT  no .
+    75  DOCTOR   okay .
+    76  DOCTOR   you can sit up .
+    77  DOCTOR   so your physical exam is normal without any significant findings .
+    78  DOCTOR   all right ms. cooper , often when we initially see anemia and your host of symptoms , we suspect internal bleeding .
+    79  PATIENT  is that why they want me to have another upper endoscopy ?
+    80  DOCTOR   actually it would be an upper endoscopy and a colonoscopy , but yes , likely that's the reason why .
+    81  PATIENT  lovely .
+    82  DOCTOR   yeah .
+    83  DOCTOR   unfortunately our cameras do not meet all the way in the middle , so if those tests back , come , if those tests come back fine , then we'll have you swallow a pill camera to take pictures as it moves through your , uh , system .
+    84  PATIENT  okay .
+    85  DOCTOR   we may not need to , but it's just the first thing we can do to make sure that you're not losing blood .
+    86  DOCTOR   um , the second thing we can do is have you see a hematologist .
+    87  DOCTOR   they will tell us if you need to give any , to give you any intravenous iron , or maybe something to help your body store the iron better .
+    88  PATIENT  all right .
+    89  DOCTOR   so let's go ahead , get your upper endoscopy and colonoscopy scheduled .
+    90  PATIENT  okay .
+    91  DOCTOR   um , have you ever had any issue with sedation in the past ?
+    92  PATIENT  no , i was just sleepy afterwards .
+    93  DOCTOR   okay .
+    94  DOCTOR   well we will give you a bowel prep to clean out your bowels ahead of time .
+    95  DOCTOR   um , if we do these tests and they are normal , like i said , then we will consider that capsule endoscopy .
+    96  PATIENT  okay .
+    97  PATIENT  sounds like a plan .
+    98  DOCTOR   all right .
+    99  DOCTOR   so after that you'll be all done and we will send you to the hematologist .
+   100  DOCTOR   additionally , i'm going to need you to start taking your iron pills with orange juice .
+   101  DOCTOR   uh , the vitamin c will help you absorb the iron better .
+   102  DOCTOR   do this for about 8-12 weeks , uh , and then we can reassess your blood work .
+   103  PATIENT  okay , that sounds great .
+   104  DOCTOR   all right .
+   105  DOCTOR   well i think we have our plan .
+   106  DOCTOR   on your way out , stop by and schedule your upper endoscopy and c- colonoscopy .
+   107  DOCTOR   uh , we will send a referral to dr. flores who is is the hematologist , so schedule that appointment .
+   108  DOCTOR   um , here are your instructions for the pre- uh , the bowel prep .
+   109  DOCTOR   uh , call us if you have any questions or worsening symptoms .
+   110  DOCTOR   we'll be happy to help you .
+   111  PATIENT  thank you .
+   112  DOCTOR   you're welcome .
+   113  DOCTOR   have a great day , have a great day ms. cooper .
+   114  PATIENT  you too .
+   115  DOCTOR   all right .
+   116  DOCTOR   this is christina cooper , pleasant 65 year old female who was diagnosed with iron deficiency anemia in 12-2019 , and w- and was unable to donate blood .
+   117  DOCTOR   um , her followup blood work on 01/20/20 was revealed a low hemoglobin , stable hematocrit and normal iron labs , although ferritin was low .
+   118  DOCTOR   um , she was taking ferrous sulfate , three hundred , twenty phil- 25 milligrams by mouth .
+   119  DOCTOR   i've asked her to continue each dose with vitamin c found in orange juice , for the next 12 weeks , then recheck to the cbc , iron , ferritin , b12 , and folate .
+   120  DOCTOR   um , a referral was sent to her hematologist .
+   121  DOCTOR   we will plan for an egd and a colonoscopy to assess for potential sources of anemia or gi bleed .
+   122  DOCTOR   if this is inconclusive , capsule endoscopy will be considered .
+   123  DOCTOR   thanks .

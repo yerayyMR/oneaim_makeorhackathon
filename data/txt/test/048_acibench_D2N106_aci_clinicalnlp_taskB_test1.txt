@@ -1,0 +1,66 @@
+Conversation 48 of 100 in test (acibench_D2N106_aci_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hey charles i'm using this cool new recording device to help me with my documentation is that okay with you
+     2  PATIENT  sure
+     3  DOCTOR   awesome how are you doing today
+     4  PATIENT  well i could be better you know i moved out in the city
+     5  DOCTOR   about two years ago bought this big plot of land
+     6  PATIENT  oh
+     7  DOCTOR   i love it lots of deer round awesome
+     8  PATIENT  you be hunter
+     9  DOCTOR   huge hunter i love hunter yeah
+    10  PATIENT  i have a refrigerator full of venison at home
+    11  DOCTOR   do you
+    12  PATIENT  mm-hmm
+    13  DOCTOR   you want to carry share sure yeah we can switch
+    14  PATIENT  nice but so the thing is i have noticed that for some reason my breathing
+    15  DOCTOR   is n't what it used to be
+    16  PATIENT  sure
+    17  DOCTOR   yeah it's you know i i seem to catch my breath a lot more than i used to and i consider myself to be pretty healthy
+    18  PATIENT  you look pretty healthy
+    19  DOCTOR   thanks so do you thank you you you're feeling short of breath
+    20  PATIENT  yes
+    21  DOCTOR   okay is there you know is there any other symptoms that you have with that i get like you know mid shortness of breath suddenly for some reason i'm not quite sure why
+    22  PATIENT  hmmm
+    23  DOCTOR   eyes they're water does n't make very much sense to me
+    24  PATIENT  mm-hmm
+    25  DOCTOR   i always think it's allergies
+    26  PATIENT  okay
+    27  DOCTOR   mostly could be
+    28  PATIENT  i have a dog that eyes water like that she always gets eyebugers
+    29  DOCTOR   yeah i get eyebugers too
+    30  PATIENT  uh
+    31  DOCTOR   crazy uh the last time it happened i went to the urgent care and they gave me a nebulizer that helped
+    32  PATIENT  they prescribed me an inhaler that i use now when i feel the symptoms coming on
+    33  DOCTOR   okay great do you ever notice a rash with any of this
+    34  PATIENT  no
+    35  DOCTOR   do you have any nausea vomiting
+    36  PATIENT  no
+    37  DOCTOR   besides when you go out heavy drinking right
+    38  PATIENT  i mean i diarrhea quite a bit once i go out
+    39  DOCTOR   i understand that
+    40  PATIENT  heavy drinking
+    41  DOCTOR   yeah do you ever get lip or throat swelling
+    42  PATIENT  no
+    43  DOCTOR   have you ever had any issues with allergies in the past
+    44  PATIENT  no
+    45  DOCTOR   hmmm what situations do you notice the symptoms come on when is it when you're near your cat or outside the house
+    46  PATIENT  i have noticed them in all three situations
+    47  DOCTOR   hmmm
+    48  PATIENT  in the house when the cat is n't around and outside as well
+    49  DOCTOR   hmmm yeah i'm not a big cat person
+    50  PATIENT  no neither
+    51  DOCTOR   do you do you have any symptoms now well which is
+    52  PATIENT  no
+    53  DOCTOR   no no travels and no symptoms right now
+    54  PATIENT  mm-hmm
+    55  DOCTOR   okay
+    56  DOCTOR   okay alright so i'm gon na do a physical exam for you right now your vital signs look good your pulse is okay and yeah your pulse ox is normal so that's good you do n't appear in any distress you may be might be a little bit nervous to come in and see me but looks pretty good i do not appreciate any rash on your body there is no angioedema which is just swelling of your lips like you mentioned no audible stridor which is a bad noise in your airway when it gets swollen so that's good news if you just want to take a deep breath listening to your lungs on your lungs exam i do appreciate some faint expiratory wheezing bilaterally in all lung fields so i know you had a chest x-ray when you came in i'm looking at that chest x-ray right now and your pulmonary function test and they were both normal so let's talk a little bit about what i think is going on for your first problem you have newly diagnosed allergic asthma so i want you to continue the albuterol inhaler i do n't want you to wait until your symptoms flare up or are bad take it as soon as you start to feel any symptoms at all i'm gon na prescribe something else called singulair ten milligrams you might have seen some commercials for it
+    57  PATIENT  hmmm
+    58  DOCTOR   you take that once daily and that's gon na help decrease the occurrences of your asthma
+    59  PATIENT  hmmm
+    60  DOCTOR   i also am gon na proceed with allergy testing have you ever had an allergy test before
+    61  PATIENT  no
+    62  DOCTOR   okay we'll start with skin testing and we'll see if we can target what the triggers in hopes in hopes that we can avoid any any other management and this can be successful if we ca n't figure out what it is from that we'll have to discuss more testing in your blood and do immunotherapy so i wan na see you next week to schedule the skin testing do you have any questions for me
+    63  PATIENT  should i come my cats
+    64  DOCTOR   yes

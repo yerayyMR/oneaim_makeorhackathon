@@ -1,0 +1,96 @@
+Conversation 98 of 100 in test (acibench_D2N144_virtscribe_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   tyler nelson , date of birth : 3 , 6 , 1949 , mrn , 385729 .
+     2  DOCTOR   he is here today for ongoing management of rheumatoid arthritis .
+     3  DOCTOR   last time he was here , he received a steroid injection in his right knee .
+     4  DOCTOR   hello mr. nelson , how are you ?
+     5  PATIENT  um , about the same as last time .
+     6  PATIENT  my knee is still swollen .
+     7  DOCTOR   that was your right knee , correct ?
+     8  DOCTOR   i take it the injection did n't help ?
+     9  PATIENT  it did , maybe for a couple of weeks .
+    10  DOCTOR   that's it ?
+    11  DOCTOR   and is it still painful ?
+    12  PATIENT  yeah , it's pretty painful , and now the whole leg is getting swollen .
+    13  DOCTOR   okay , what would you say your pain level is ?
+    14  PATIENT  i mean , right now it's about a 3 or so , but , typically on a normal day it's around 6 .
+    15  DOCTOR   okay , and its been swollen like that for how long now ?
+    16  PATIENT  since i was last here a couple weeks after that .
+    17  PATIENT  so about , maybe two months now .
+    18  DOCTOR   okay , but before it was just the knee ?
+    19  PATIENT  yeah , the whole thing was n't swollen like this , but i tried to wear compression socks a lot of the time , but it has n't been helping .
+    20  DOCTOR   okay , okay , so that has n't been working for you ?
+    21  PATIENT  i mean , it helps to some degree , but it's still swollen , especially around the knee .
+    22  DOCTOR   hmm .
+    23  DOCTOR   has it been keeping you from doing things during the day ?
+    24  PATIENT  well , i slowed down a little bit , and i found a few things too fast .
+    25  PATIENT  but when it really hurts , is when i've been sitting for a while , and then i have to try and get up .
+    26  PATIENT  i'm so stiff getting up i have to use a cane to get my bearings .
+    27  PATIENT  i mean , after a little bit , it loosens up , but that first getting up is real difficult .
+    28  DOCTOR   yeah , i can see , that makes sense .
+    29  DOCTOR   have you been taking your medication regularly ?
+    30  DOCTOR   your on xeljanz right ?
+    31  PATIENT  yeah , the xr , i think its , uhm , 11 milligrams a day ?
+    32  PATIENT  yeah , but i'm taking it everyday , and i'm also taking celebrex which i started maybe 2 months ago .
+    33  DOCTOR   yes , the 200mgs daily .
+    34  DOCTOR   how's that working for you ?
+    35  PATIENT  pretty good , up until it started swelling again .
+    36  DOCTOR   okay , well come sit over here , and if you could take of your socks and shoes , and we'll take a look at your knee .
+    37  DOCTOR   and just to let you know , i have a service now that writes my note about the visit , so you'll hear me call things out and describe what i see fully .
+    38  PATIENT  okay , gotcha .
+    39  DOCTOR   right , so let's check your leg .
+    40  DOCTOR   can you straighten it , and does it hurt ?
+    41  PATIENT  yeah , when i try to straighten it all the way it does .
+    42  DOCTOR   okay , range of motion slightly diminished .
+    43  DOCTOR   i'm going to press here , okay ?
+    44  DOCTOR   and how about here , hmm , i see some pitting around the knee and ankle .
+    45  DOCTOR   normal capillary refill in the toes .
+    46  DOCTOR   does any of this area hurt ?
+    47  PATIENT  um , just kinda sore , like an old bruise ?
+    48  DOCTOR   so , i can feel that the knee is hot , and that means there's something going on , like some inflammation .
+    49  DOCTOR   so we can give you another steroid injection for that .
+    50  DOCTOR   i also want to get an x-ray of that knee , so we can see where all the swelling is coming from .
+    51  PATIENT  yeah .
+    52  PATIENT  let's do it .
+    53  PATIENT  sounds go to me .
+    54  DOCTOR   okay , and did we set up physical therapy for you last time you were here ?
+    55  PATIENT  yeah , that was some years ago , but that was the other knee .
+    56  DOCTOR   okay .
+    57  DOCTOR   so i think we'll set that up for you now .
+    58  DOCTOR   we'll also do an x-ray on that knee .
+    59  DOCTOR   i can send you for a physical therapy , and if nothing is helping , then we really might need to get a surgery consult to see what we can do with that knee .
+    60  PATIENT  okay , sounds like a plan .
+    61  DOCTOR   all right , so for today we'll go ahead and we'll give you the steroid shot .
+    62  DOCTOR   i'll try to see if i can get a little bit of fluid out before i do give you the injection .
+    63  DOCTOR   there might be no fluid , but i'll see if i can get anything out regardless .
+    64  PATIENT  okay .
+    65  PATIENT  and that's a procedure you're going to do right now ?
+    66  DOCTOR   yep .
+    67  DOCTOR   once we're done talking here , and as far as the edema in your legs , uh , we'll take an x-ray to look for the cause , but there is a lot you can do as well .
+    68  DOCTOR   the compression socks are a good start .
+    69  DOCTOR   um , and also , do you eat a lot of salt ?
+    70  PATIENT  i mean , um , i mean i love my salty snacks .
+    71  DOCTOR   okay .
+    72  DOCTOR   well , salt does have a tendency to make your body hold on to water , reducing your salt intake could help with some of the swelling .
+    73  DOCTOR   you can also prop your feet up any time you get a chance , especially at night .
+    74  DOCTOR   and have you talked to your private care doctor about this at all ?
+    75  PATIENT  no , i figured i would just come here first .
+    76  DOCTOR   okay .
+    77  DOCTOR   so i think , try some of those things out first , and if it does n't help , definitely make an appointment with them , also , as you know , xeljanz is a high-risk medication , so we need to check your cmp levels every couple of months .
+    78  DOCTOR   so this time your levels are good , but do make sure to make an appointment for the blood work for next time .
+    79  PATIENT  all right .
+    80  PATIENT  i can do that .
+    81  PATIENT  thank you so much doc .
+    82  DOCTOR   yes , of course .
+    83  DOCTOR   well let me go ahead and get supplies and we'll get to work on your knee .
+    84  DOCTOR   fluid aspiration and steroid injection procedure .
+    85  DOCTOR   the risks , benefits , and alternatives were explained .
+    86  DOCTOR   the risks of steroid injection were explained , including , but not limited to : hypopigmentation , soft tissue atrophy , tendon ruptures , and transient hypoglycemia among others .
+    87  DOCTOR   verbal consent was attained .
+    88  DOCTOR   the right knee was , uh , um , accessed through the lateral approach with 3 milliliters of initially clear fluid , then bloo- blood tinged fluid .
+    89  DOCTOR   then the right knee was prepped in a standard-fashion .
+    90  DOCTOR   the right knee was injected with 80 milligrams of triamcinolone , and one milliliter of lidocaine .
+    91  DOCTOR   the procedure was tolerated well , with no complications .
+    92  DOCTOR   post-procedure instructions were given .
+    93  DOCTOR   patient will follow up with his pcp .
+    94  DOCTOR   thank you .

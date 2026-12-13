@@ -1,0 +1,86 @@
+Conversation 100 of 100 in test (acibench_D2N132_virtassist_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   hello mrs. lee , i see you're here for back pain .
+     2  PATIENT  yes .
+     3  DOCTOR   hey dragon , i'm seeing mrs. lee today for , uh , back pain .
+     4  DOCTOR   she's a 40-year-old female .
+     5  DOCTOR   so can you tell me what happened to you ?
+     6  PATIENT  yes .
+     7  PATIENT  i was at a birthday party and it was surprise party .
+     8  PATIENT  so we were all like crunched behind and hiding .
+     9  PATIENT  and when the person came in we all jumped out , and then i fell down the little stair and i rammed my back into the railing of the s- , uh , staircase .
+    10  DOCTOR   so it was a surprise for you too ?
+    11  PATIENT  yes it was .
+    12  DOCTOR   very good .
+    13  DOCTOR   okay .
+    14  DOCTOR   so , um , did it hurt because you hit it , or did you twist ?
+    15  DOCTOR   what happened when you ?
+    16  PATIENT  i think it was my motion-
+    17  DOCTOR   okay .
+    18  PATIENT  .
+    19  PATIENT  of jumping up , or something .
+    20  DOCTOR   okay .
+    21  PATIENT  and maybe a twisting .
+    22  DOCTOR   okay .
+    23  DOCTOR   any pain shooting down your legs at all ?
+    24  PATIENT  no .
+    25  DOCTOR   is it on one side or the other of your back ?
+    26  PATIENT  um , it's more on the right .
+    27  DOCTOR   on the right .
+    28  DOCTOR   is there anything that makes it better or worse ?
+    29  PATIENT  uh , if i'm lying flat it hurts a little more , and any twisting motion for sure .
+    30  DOCTOR   okay .
+    31  DOCTOR   all right .
+    32  DOCTOR   and do you have any history or any back problems before ?
+    33  PATIENT  i did .
+    34  PATIENT  i had a fusion done .
+    35  DOCTOR   okay , yeah that lumbar fusion .
+    36  DOCTOR   um , let's take an x-ray .
+    37  DOCTOR   hey .
+    38  DOCTOR   or let's look at an x-ray .
+    39  DOCTOR   hey dragon , show me the latest x-ray .
+    40  DOCTOR   okay , we can see where you had your fusion , t4 here on the x-ray .
+    41  DOCTOR   but i do n't see anything that looks , um , significantly abnormal .
+    42  DOCTOR   it does n't appear to have any compression fractures or anything like that .
+    43  DOCTOR   so , it's essentially , except for the fusion , a normal exam .
+    44  DOCTOR   let me do your exam for you here .
+    45  DOCTOR   can i have you stand up please ?
+    46  DOCTOR   does it hurt when i twist you that way ?
+    47  PATIENT  yes .
+    48  DOCTOR   okay .
+    49  DOCTOR   you can sit back down .
+    50  DOCTOR   if i lift your leg here , does that bother you ?
+    51  PATIENT  no .
+    52  DOCTOR   how 'bout when i lift this leg ?
+    53  PATIENT  no .
+    54  DOCTOR   any pain shooting down your legs when i do that ?
+    55  PATIENT  no .
+    56  DOCTOR   okay .
+    57  DOCTOR   and can you feel me touching down here .
+    58  PATIENT  yes .
+    59  DOCTOR   okay , great .
+    60  DOCTOR   so , you had a injury to your back when you were twisting at the birthday party .
+    61  DOCTOR   you do n't really have any pain or numbness down your legs .
+    62  DOCTOR   you have some stiffness with rotation , um , but you do n't have any evidence of a , um , what we would call a pinched nerved or radiculopathy .
+    63  DOCTOR   so , i think you basically have a strain of your lower back .
+    64  DOCTOR   um , have you been taking any medications ?
+    65  PATIENT  just some ibuprofen .
+    66  DOCTOR   okay .
+    67  DOCTOR   and do you have any other , um , medical problems ?
+    68  PATIENT  um i take medication for anxiety .
+    69  DOCTOR   okay .
+    70  DOCTOR   and that's all ?
+    71  DOCTOR   okay .
+    72  DOCTOR   um , so what we're gon na do is i'm gon na give you , um , just continue the motrin at 800mg , three times a day , with food .
+    73  DOCTOR   i want you to use some ice and heat , alternating on your back .
+    74  DOCTOR   but i do want you walking .
+    75  PATIENT  okay .
+    76  DOCTOR   um , and , uh , this should sort of take care of itself after a few days .
+    77  DOCTOR   if it's not , or it's getting worse , i want you to come back and see me over the next week .
+    78  PATIENT  okay .
+    79  DOCTOR   does that sound good ?
+    80  PATIENT  it does .
+    81  DOCTOR   okay , dragon .
+    82  DOCTOR   hey dragon , go ahead and order the medications and procedures and close out the note .
+    83  DOCTOR   come on i'll bring you out to check out .
+    84  PATIENT  thank you .

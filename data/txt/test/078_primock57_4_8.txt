@@ -1,0 +1,244 @@
+Conversation 78 of 100 in test (primock57_4_8)
+
+     1  DOCTOR   Hello.
+     2  PATIENT  Hi there.
+     3  DOCTOR   Hi!
+     4  DOCTOR   Hi there.
+     5  DOCTOR   Uh, my name's Joe.
+     6  DOCTOR   I'm one of the doctors at Babylon.
+     7  DOCTOR   I, just, can I confirm your name please?
+     8  PATIENT  , yeah.
+     9  PATIENT  Uh, my name's .
+    10  DOCTOR   Makes sense.
+    11  DOCTOR   Yeah.
+    12  DOCTOR   So, .
+    13  DOCTOR   Sorry, your name is?
+    14  PATIENT  Name was Brian.
+    15  DOCTOR   Brian.
+    16  DOCTOR   Hi Brian.
+    17  DOCTOR   Nice to
+    18  PATIENT  Hi.
+    19  DOCTOR   Um, uh, and your date of birth.
+    20  PATIENT  Yeah, my date of birth is the eighth of August, nineteen eighty two.
+    21  DOCTOR   Great.
+    22  DOCTOR   And uh, are you in a sort of, uh, confidential place where you can speak freely?
+    23  PATIENT  Yeah.
+    24  PATIENT  No, no one else can hear me.
+    25  DOCTOR   Great.
+    26  DOCTOR   And you're happy to continue with the consultation.
+    27  PATIENT  Yes.
+    28  DOCTOR   Marvelous.
+    29  DOCTOR   OK.
+    30  DOCTOR   So, um, how can i help today?
+    31  PATIENT  Yeah, um.
+    32  PATIENT  So basically it's, just been happening over the last few weeks or so.
+    33  PATIENT  But I don't really feel like um, like, getting up in the morning's really difficult, and I don't have much energy at all, during the day, um.
+    34  PATIENT  Often.
+    35  PATIENT  Yeah just like, doing most things that I would normally find, easy , is become quite difficult.
+    36  DOCTOR   OK.
+    37  DOCTOR   So, things have become quite difficult for you.
+    38  PATIENT  Yeah.
+    39  DOCTOR   Is there anything else?
+    40  PATIENT  Um, no it's quite hard to say like.
+    41  PATIENT  Things like, I'm not, I'm not eating very much at the moment.
+    42  PATIENT  I just don't feel like I have a lot of energy.
+    43  DOCTOR   OK.
+    44  DOCTOR   I'm sorry to hear that.
+    45  DOCTOR   Um, so you had difficulty waking up.
+    46  DOCTOR   No energy, not eating.
+    47  DOCTOR   And that's been going on for a few weeks.
+    48  DOCTOR   When you say a few weeks, do you mean two or three or five?
+    49  DOCTOR   how many hours of sleep?
+    50  PATIENT  Actually, well, now I kind of think about it maybe, maybe even longer, um.
+    51  PATIENT  I guess uh, , might be related to, so I also started a new job, um, slightly recently.
+    52  PATIENT  Um.
+    53  PATIENT  It might of even coincided, coincided with uh, with that, job, a couple of months ago.
+    54  DOCTOR   When did you start your new job?
+    55  DOCTOR   Two months ago, did you say?
+    56  PATIENT  Yeah.
+    57  DOCTOR   OK. And, um, so this has been going on perhaps for um, sort of, six weeks or so?
+    58  PATIENT  More like, , two months, I would say, yeah.
+    59  DOCTOR   OK.
+    60  DOCTOR   Alright.
+    61  DOCTOR   So, um,
+    62  DOCTOR   Is there anything that you're particularly, sort of concerned about, um, or hoping to get out of this consultation?
+    63  PATIENT  Well, um, I, I know that it's not really normal for me, so, before this phase.
+    64  PATIENT  So I'd have thing, you know I wouldn't have, uh, any problems sort of.
+    65  PATIENT  , eating, what I want to eat, or you know, doing standard things in life, and, and, what I want, to do is just like, kind of return to that previous state.
+    66  PATIENT  Uh, somehow.
+    67  PATIENT  Um, I'm not sure how that is.
+    68  PATIENT  Uh, what, what the best ways of doing that are, but, yeah.
+    69  PATIENT  Do you have some advice or?
+    70  PATIENT  Whatever, that'd be really useful.
+    71  DOCTOR   OK. Sure.
+    72  DOCTOR   OK. Um, well what would I like to do is just ask you a few more, sort of questions around what's been going on, um, and also around your background health and um, and things like that.
+    73  DOCTOR   And then we can go on to sort of what can be done from there.
+    74  DOCTOR   Is that alright?
+    75  PATIENT  OK.
+    76  DOCTOR   OK, great.
+    77  DOCTOR   so you say you've been, um, feeling unwell with not a lot of energy, difficult waking up in the mornings.
+    78  DOCTOR   Do you tend to just on that , do you tend to wake up early, and then stay in bed in the morning?
+    79  PATIENT  Um, actually I'm, just uh, not, not really waking up early.
+    80  PATIENT  It's more like I'm just having trouble sleeping at all, really.
+    81  PATIENT  I think that's probably closer.
+    82  DOCTOR   , difficulty sleeping as well.
+    83  PATIENT  Yeah.
+    84  DOCTOR   Um, and have you, and, how, how has your mood been over this period?
+    85  DOCTOR   Have you been feeling your usual self?
+    86  PATIENT  Um.
+    87  PATIENT  Distracted, , I'd say.
+    88  PATIENT  Uh, I, I kind of, um.
+    89  PATIENT  Yeah, uh, finding it really hard to, quite, difficult to keep focusing, I would say.
+    90  PATIENT  Um, not unhappy or, happy, but just uh, quite, just , not focused.
+    91  DOCTOR   OK.
+    92  DOCTOR   So difficulty focusing, quite distracted.
+    93  DOCTOR   And, would you say you've been in good spirits?
+    94  DOCTOR   Or is your mood low?
+    95  PATIENT  Um.
+    96  PATIENT  Actually uh, now you, you, you mention it like, my, mood is a bit lower recently.
+    97  PATIENT  Um, and so I've noticed like, uh, my sex drive has kind of decreased, um, a bit over the, the past few months as well, so, yeah.
+    98  DOCTOR   Right.
+    99  DOCTOR   K. And uh, so lower mood, decreased sex drive recently as well.
+   100  DOCTOR   And, just on that note, just a few questions around that.
+   101  DOCTOR   Are you able to, uh, it may be slightly personal questions, but if you're O. O. K. to answer this,
+   102  DOCTOR   Do you tend to, to have morning erections like you, is that something that you've noticed, ?
+   103  PATIENT  Yeah.
+   104  PATIENT  Um, I haven't noticed anything like that, specifically, no.
+   105  DOCTOR   So, you've not, so you're saying you have not noticed morning erections, and usually you would.
+   106  DOCTOR   So, normal thing to have, uh, waking up in the morning with something.
+   107  DOCTOR   But you have not noticed those recently.
+   108  PATIENT  Yes.
+   109  PATIENT  I have not noticed those recently.
+   110  DOCTOR   OK.
+   111  DOCTOR   So, and that's been a change, has it?
+   112  PATIENT  Um.
+   113  PATIENT  Important one I don't think, um, yeah.
+   114  PATIENT  Not, I don't think it's important to change, no.
+   115  DOCTOR   Sorry?
+   116  DOCTOR   Uh, so you, you, you, you don't think there's been a change there.
+   117  DOCTOR   You
+   118  PATIENT  No, there hasn't been a change there.
+   119  DOCTOR   Ohh OK, sorry.
+   120  DOCTOR   Right, so
+   121  DOCTOR   OK.
+   122  DOCTOR   So, um,
+   123  DOCTOR   Just going back to the mood symptoms as well.
+   124  DOCTOR   Uh, you have had uh, difficulty focusing, easily distracted.
+   125  DOCTOR   Your mood has been uh, slightly lower, with lower sex drive.
+   126  PATIENT  Yeah.
+   127  PATIENT  Yeah.
+   128  DOCTOR   Um, and in what way has your sex drive been lower?
+   129  DOCTOR   are you in a relationship at the moment?
+   130  PATIENT  Yeah, I, I'm married, um, have been for, many years.
+   131  DOCTOR   Mm-hmm.
+   132  PATIENT  And, uh, yeah just, um.
+   133  PATIENT  Over the last few months, just uh, been disinterested.
+   134  DOCTOR   Disinterested.
+   135  DOCTOR   OK.
+   136  DOCTOR   OK.
+   137  DOCTOR   Sorry, you froze there for a moment.
+   138  DOCTOR   Um, .
+   139  DOCTOR   So less interested as well, OK.
+   140  PATIENT  Yeah.
+   141  DOCTOR   And, just to ask you a few questions before we uh, wrap up is, uh, any significant past medical history?
+   142  DOCTOR   Um, so do you suffer from any, uh, mental health problems in the past, or any, uh, physical health problems?
+   143  PATIENT  Um, so, in the past, um, I have a, a history of, hypothyroidism, um.
+   144  DOCTOR   Hypo?
+   145  PATIENT  Hypothyroidism.
+   146  DOCTOR   Hyperthyroid.
+   147  PATIENT  Yeah.
+   148  DOCTOR   K, so that's high thyroid, just to sort of confirm that.
+   149  PATIENT  Um.
+   150  PATIENT  Sorry, can you say that again please?
+   151  DOCTOR   hyper, as in high, hyperthyroid.
+   152  PATIENT  Hypo.
+   153  DOCTOR   Hypo, OK. Hypothyroid.
+   154  DOCTOR   Thank you.
+   155  PATIENT  Thank you.
+   156  PATIENT  Um.
+   157  PATIENT  Yeah, and uh, also in the past, I mean, I haven't had any kind of specific, uh, medical diagnoses, along these lines.
+   158  DOCTOR   OK.
+   159  PATIENT  Um, but the suspicion, that it may have uh, had an impact on me, but my father has commited suicide, um, about fifteen years ago.
+   160  DOCTOR   OK.
+   161  DOCTOR   OK. And um,
+   162  DOCTOR   Uh, do you take any medications?
+   163  PATIENT  I had a, a, drug history of Thyroxine.
+   164  DOCTOR   Mm-hmm.
+   165  PATIENT  So, maybe, yes.
+   166  DOCTOR   Do you, do you continue to take Thyrocsin now?
+   167  PATIENT  Yes.
+   168  DOCTOR   You do.
+   169  DOCTOR   You're, so you're taking Thyrocsin at the moment?
+   170  PATIENT  Um.
+   171  PATIENT  Yes.
+   172  DOCTOR   Cool.
+   173  DOCTOR   And any drug allergies?
+   174  DOCTOR   Are you allergic to any medications?
+   175  PATIENT  No, I have no uh, medication allergies, no.
+   176  DOCTOR   No.
+   177  DOCTOR   No allergies.
+   178  DOCTOR   And you mentioned the , the suicide of your father fifteen years ago.
+   179  DOCTOR   I'm very sorry to hear that.
+   180  DOCTOR   Is there any other, um, uh, significant family history of medical conditions, or psychiatric conditions?
+   181  PATIENT  No.
+   182  DOCTOR   No depression or anything like that running in your family, or uh,
+   183  PATIENT  Uh, nothing, nothing, that sort.
+   184  DOCTOR   OK. And your mother is, is well?
+   185  DOCTOR   Any brothers or sisters?
+   186  PATIENT  Yeah she's fine, um, and no, I'm an only child.
+   187  PATIENT  Um.
+   188  DOCTOR   Um,
+   189  DOCTOR   OK.
+   190  DOCTOR   So, I just uh, uh, sorry it might seem like a slightly random question, but any uh, change in vision?
+   191  DOCTOR   No
+   192  PATIENT  No, no, nothing like that.
+   193  DOCTOR   .
+   194  DOCTOR   OK. And, just to go back to your, you were saying you had low mood.
+   195  DOCTOR   Some people who , who do have low mood, uh, and low sex drive can sometimes feel uh, suicidal as well.
+   196  DOCTOR   Have you had any thoughts of harming yourself or harming anyone else?
+   197  PATIENT  No.
+   198  DOCTOR   No.
+   199  PATIENT  No, not , not really, no.
+   200  DOCTOR   and are you able to get the usual enjoyment out of your daily activities, that you have done in the past?
+   201  PATIENT  Sometimes, I mean, I guess, um, most of the activites, but, when I've been doing sports as well, , I find sometimes it's quite difficult to breathe, um.
+   202  PATIENT  So, I have some kind of like, shortness of breath um, when doing, sports, compared to maybe a couple of months ago.
+   203  DOCTOR   OK.
+   204  DOCTOR   So you, you've become more short of breath over the last few months.
+   205  PATIENT  Yeah.
+   206  DOCTOR   Um, and you've had a
+   207  DOCTOR   OK.
+   208  DOCTOR   So uh, any other things around that?
+   209  DOCTOR   So, more fatigue, more shortness of breath, um, over the last few months?
+   210  PATIENT  Mmm.
+   211  DOCTOR   Um, with a low, lower mood, decreased sex drive.
+   212  DOCTOR   Um, is there, just before we wrap up, is there anything else that you would like to talk about?
+   213  PATIENT  Um, no, nothing specific, no.
+   214  DOCTOR   So, um,
+   215  DOCTOR   We're getting a little bit towards the end now, but I would quite like to make a bit more of a plan for you.
+   216  DOCTOR   Um,
+   217  DOCTOR   I would like to, probably see you in person, and do an examination.
+   218  DOCTOR   And, and also, we would probably like to do some blood tests um, as well.
+   219  DOCTOR   So, do you think it would be possible to see uh, to to book an appointment in the next few days uh, with your GP?
+   220  DOCTOR   Or, or um, that would be ideal, I think here.
+   221  DOCTOR   Um, and then we can, we can probably do some more uh, we'll do an examination and uh, do some investigations really, to see what's going on here a little bit more.
+   222  PATIENT  , yes.
+   223  PATIENT  That makes sense, yeah.
+   224  DOCTOR   Is that alright?
+   225  PATIENT  Yeah, that's very useful, thank you, um.
+   226  DOCTOR   OK.
+   227  PATIENT  Yeah, it feels, better to have some kind of plan, uh.
+   228  DOCTOR   Yeah.
+   229  DOCTOR   Yeah, yeah.
+   230  DOCTOR   I think , I definitely think we need a plan here.
+   231  DOCTOR   Um, it's been nice talking to you.
+   232  DOCTOR   I'm sorry, we've run out of time now.
+   233  DOCTOR   Uh, but we've at least started the ball rolling with um, some further investigations and tests.
+   234  DOCTOR   I'm glad you're, you know, you're, you're , you're, although you have a low mood, um, you're, you're, um, you're not feeling suicidal, just to confirm that.
+   235  PATIENT  Mm-hmm, yes.
+   236  DOCTOR   And, and you're, uh, and uh, we'll hopefully get to the bottom of some your tiredness, and your other symptoms, when we see you.
+   237  DOCTOR   OK?
+   238  PATIENT  Thank you very much, for taking the time.
+   239  PATIENT  Thank you.
+   240  DOCTOR   OK.
+   241  DOCTOR   Thank you.
+   242  DOCTOR   Thanks.

@@ -1,0 +1,169 @@
+Conversation 17 of 100 in test (acibench_D2N004_virtassist_train)
+
+     1  DOCTOR   hi , james , how are you ?
+     2  PATIENT  hey , good to see you .
+     3  DOCTOR   it's good to see you , too .
+     4  DOCTOR   so , i know the nurse told you about dax .
+     5  PATIENT  mm-hmm .
+     6  DOCTOR   i'd like to tell dax a little bit about you .
+     7  PATIENT  sure .
+     8  DOCTOR   james is a 57-year-old male with a past medical history significant for congestive heart failure and type 2 diabetes who presents today with back pain .
+     9  PATIENT  mm-hmm .
+    10  DOCTOR   so , james , what happened to your back ?
+    11  PATIENT  uh , i was golfing and i hurt my back when i went for my backswing .
+    12  DOCTOR   okay .
+    13  DOCTOR   and did you feel a pop or a strain immediately or ?
+    14  PATIENT  i f- felt the pop , and i immediately had to hit the ground .
+    15  PATIENT  i had to just try and do anything to loosen up my back .
+    16  DOCTOR   okay .
+    17  DOCTOR   and how long ago did this happen ?
+    18  PATIENT  this was saturday morning .
+    19  DOCTOR   okay .
+    20  DOCTOR   so , about four days ago ?
+    21  PATIENT  mm-hmm .
+    22  DOCTOR   okay .
+    23  DOCTOR   um , and what have you taken for the pain ?
+    24  PATIENT  uh , i took some tylenol .
+    25  PATIENT  i took some ibuprofen .
+    26  DOCTOR   mm-hmm .
+    27  PATIENT  i tried ice .
+    28  PATIENT  i tried heat , but nothing really worked .
+    29  DOCTOR   okay .
+    30  DOCTOR   and , h- how are you feeling now ?
+    31  DOCTOR   are you still in the same amount of pain ?
+    32  PATIENT  uh , by monday morning , it loosened up a little bit , but it's still pretty sore .
+    33  DOCTOR   okay .
+    34  DOCTOR   any other symptoms like leg weakness , pain in one leg , numbing or tingling ?
+    35  PATIENT  uh , i actually felt , um ... i had a struggle in my right foot like dropped foot .
+    36  PATIENT  i had some struggling with my right leg .
+    37  PATIENT  i felt that for a while , and it got a little bit better this morning but not much .
+    38  DOCTOR   okay .
+    39  DOCTOR   all right .
+    40  DOCTOR   um , so , are you ... how are you doing walking around ?
+    41  PATIENT  uh , uh , uh , i'm , i'm not going anywhere fast or doing anything strenuous but i can walk around a little bit .
+    42  DOCTOR   uh- .
+    43  PATIENT  not too fast .
+    44  DOCTOR   all right .
+    45  DOCTOR   okay .
+    46  DOCTOR   um , and any history with your back in the past ?
+    47  PATIENT  i actually had surgery about 10 years ago on my lower back .
+    48  DOCTOR   okay .
+    49  DOCTOR   all right .
+    50  DOCTOR   now , tell me a little bit about your , your heart failure .
+    51  DOCTOR   you know , i have n't seen you in a while .
+    52  PATIENT  mm-hmm .
+    53  DOCTOR   how are you doing with your diet ?
+    54  PATIENT  um , been pretty good t- taking my medications , watching my diet , trying to , uh , trying to exercise regularly , too .
+    55  DOCTOR   okay .
+    56  DOCTOR   so , you're avoiding the salty foods like we had talked about ?
+    57  PATIENT  yes .
+    58  DOCTOR   okay .
+    59  DOCTOR   and any weight gain or swelling in your legs recently ?
+    60  PATIENT  a little bit of weight gain over the summer but nothing , nothing too radical , nothing more than five pounds .
+    61  DOCTOR   okay .
+    62  DOCTOR   all right .
+    63  DOCTOR   and any problems laying flat while you go to bed ?
+    64  PATIENT  no .
+    65  DOCTOR   okay .
+    66  DOCTOR   uh , and lastly , what about your diabetes ?
+    67  DOCTOR   how are you doing with , with that diet ?
+    68  DOCTOR   i remember you have somewhat of a sweet tooth .
+    69  PATIENT  yeah .
+    70  DOCTOR   jelly beans ?
+    71  PATIENT  i love jelly beans , yeah , yeah .
+    72  PATIENT  that's been a struggle , but i'm getting through it .
+    73  DOCTOR   okay .
+    74  DOCTOR   all right .
+    75  DOCTOR   um , and you're watching your blood sugars at home ?
+    76  PATIENT  mm-hmm .
+    77  PATIENT  i monitor it regularly .
+    78  PATIENT  not always, i can forget, , but i'm pretty good about my measuring it .
+    79  DOCTOR   okay .
+    80  DOCTOR   and you are still on your metformin ?
+    81  PATIENT  yes .
+    82  DOCTOR   okay .
+    83  DOCTOR   all right .
+    84  DOCTOR   all right .
+    85  DOCTOR   now , i know the nurse did a review of symptoms sheet when you checked in .
+    86  PATIENT  mm-hmm .
+    87  DOCTOR   i know that you were endorsing the back pain-
+    88  PATIENT  mm-hmm .
+    89  DOCTOR   .
+    90  DOCTOR   and maybe a little weakness in your right leg .
+    91  DOCTOR   um , any other symptoms ?
+    92  DOCTOR   i know we went through a lot .
+    93  PATIENT  no .
+    94  DOCTOR   okay .
+    95  DOCTOR   um , so , i wan na go ahead and move on to a physical exam , okay ?
+    96  PATIENT  mm-hmm .
+    97  DOCTOR   hey , dragon , show me the vital signs .
+    98  DOCTOR   so , here in the office , you know , your vital signs look great .
+    99  DOCTOR   they look completely normal , which , which is really good .
+   100  PATIENT  good .
+   101  DOCTOR   okay ?
+   102  DOCTOR   so , i'm just gon na check you out , and i'm gon na let you know what i find , okay ?
+   103  PATIENT  mm-hmm .
+   104  DOCTOR   lean up .
+   105  DOCTOR   okay .
+   106  DOCTOR   all right .
+   107  DOCTOR   so , on your physical exam , everything seems fine .
+   108  PATIENT  good .
+   109  DOCTOR   on your heart exam , i do appreciate a 2 out of 6 systolic ejection murmur , which we've heard in the past-
+   110  PATIENT  mm-hmm .
+   111  DOCTOR   .
+   112  DOCTOR   so that's stable .
+   113  PATIENT  okay .
+   114  DOCTOR   on your back exam , you do have some pain to palpation of the lumbar 5 or lumbar spine-
+   115  PATIENT  mm-hmm .
+   116  DOCTOR   at the level of l5 .
+   117  PATIENT  okay .
+   118  DOCTOR   you have , you know , decreased range of motion with flexion and extension , and , um , you have a positive straight leg raise .
+   119  DOCTOR   uh , for your strength , you do have a 4 out of 5 on your right and 5 out of 5 on your left .
+   120  DOCTOR   so , what does that mean ?
+   121  DOCTOR   what does all that mean ?
+   122  DOCTOR   so , that basically means that , you know , i , i think that you probably , you know , have injured your , your back with a muscle strain , but we're gon na look at some of your results , okay ?
+   123  PATIENT  okay , sure .
+   124  DOCTOR   hey , dragon , show me the back x-ray .
+   125  DOCTOR   so , in reviewing the results of your back x-ray , this is a normal x-ray of your lumbar spine .
+   126  DOCTOR   there's good boney alignment .
+   127  DOCTOR   i do n't see any abnormality there , which is not surprising based on the history , okay ?
+   128  DOCTOR   hey , dragon , show me the diabetic labs .
+   129  DOCTOR   and this is just ... i just wanted to check your last , uh , diabetic labs that we did on you .
+   130  DOCTOR   uh , it looks like your hemoglobin a1c has been a little high at 8 .
+   131  DOCTOR   i'd like to see that a little bit lower around 7 , okay ?
+   132  PATIENT  okay .
+   133  DOCTOR   um , so , let's just talk a little bit about my assessment and my plan for you .
+   134  DOCTOR   um , so , for your first problem , i think you have an acute lumbar , um , strain .
+   135  PATIENT  mm-hmm .
+   136  DOCTOR   and i wan na go ahead and prescribe meloxicam 15 milligrams once a day , and i'd like to refer you to physical therapy to kind of strengthen that area .
+   137  DOCTOR   now , if you're still having symptoms , i wan na go ahead and , uh , order an mri-
+   138  PATIENT  mm-hmm .
+   139  DOCTOR   .
+   140  DOCTOR   just to make sure that you do n't have any disc herniation or anything like that , okay ?
+   141  PATIENT  that's fine .
+   142  DOCTOR   how does that sound ?
+   143  PATIENT  no problem .
+   144  DOCTOR   hey , dragon , order meloxicam 15 milligrams once a day .
+   145  DOCTOR   for your next problem , your type 2 diabetes , i would like to increase your metformin to 1,000 milligrams twice daily-
+   146  PATIENT  mm-hmm .
+   147  DOCTOR   .
+   148  DOCTOR   and i wan na go ahead and order another hemoglobin a1c in a couple weeks , or , i'm sorry , a couple months .
+   149  PATIENT  okay .
+   150  DOCTOR   all right ?
+   151  DOCTOR   hey , dragon , order a hemoglobin a1c .
+   152  DOCTOR   and for your congestive heart failure , uh , i think you're doing really well with it .
+   153  DOCTOR   um , you know , i wan na just continue you on your current medications , your lisinopril and your lasix .
+   154  DOCTOR   now , do you need a refill-
+   155  PATIENT  actually , i-
+   156  DOCTOR   of the lisinopril ?
+   157  PATIENT  actually , i do .
+   158  DOCTOR   okay .
+   159  DOCTOR   hey , dragon , order a refill of lisinopril 20 milligrams once a day .
+   160  DOCTOR   and so , the nurse will come in .
+   161  DOCTOR   she's gon na help you get checked out .
+   162  DOCTOR   i wan na see you again in a couple weeks , okay ?
+   163  PATIENT  that's fine .
+   164  DOCTOR   um , any questions ?
+   165  PATIENT  not at this point .
+   166  DOCTOR   okay .
+   167  DOCTOR   hey , dragon , finalize the note .

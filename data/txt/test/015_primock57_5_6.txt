@@ -1,0 +1,180 @@
+Conversation 15 of 100 in test (primock57_5_6)
+
+     1  PATIENT  Hello?
+     2  DOCTOR   Hi there, it's Doctor Smith from Babylon.
+     3  PATIENT  Uh, hi, Doctor Smith.
+     4  DOCTOR   Hi there.
+     5  DOCTOR   Could you give me your full name, date of birth, and your, the first line of your address, please?
+     6  PATIENT  Um, I.
+     7  DOCTOR   Your full name, date of birth, and your address, please?
+     8  DOCTOR   Yeah, OK.
+     9  PATIENT  Yeah, my name is Barbara .
+    10  PATIENT  Um, and my date of birth, fourth October, nineteen eighty four.
+    11  DOCTOR   OK.
+    12  PATIENT  And address fifty Avenue.
+    13  DOCTOR   OK. Are you in a private place so you can have a confidential consultation today?
+    14  PATIENT  Yes, I am.
+    15  DOCTOR   What can I do for you?
+    16  PATIENT  Um, I've just been for the past couple of days.
+    17  PATIENT  I've been having this serious diarrhoea and this really,
+    18  PATIENT  Giving me trouble.
+    19  DOCTOR   OK.
+    20  DOCTOR   So when did it start?
+    21  PATIENT  It was three days ago.
+    22  PATIENT  Now.
+    23  DOCTOR   OK. And when you say diarrhoea, what do you mean by that?
+    24  DOCTOR   Is it watery or just loose?
+    25  PATIENT  It's, it's, it's very loose but it started as being very watery.
+    26  DOCTOR   OK. And how many times are you going to the toilet?
+    27  PATIENT  I lost count, um.
+    28  PATIENT  Today alone, I've been at least four time.
+    29  DOCTOR   OK. And any, any high temperatures?
+    30  DOCTOR   Are you feeling feverish?
+    31  PATIENT  Yes, I've been running a serious temperature.
+    32  PATIENT  I'm literally boiling.
+    33  DOCTOR   Have you checked your temperature with a thermometer?
+    34  PATIENT  No, 'cause I've not got one but like, to the touch, I'm, like, literally roasting.
+    35  DOCTOR   OK. Um, and any nausea or vomiting?
+    36  PATIENT  Yes, I've been throwing up.
+    37  PATIENT  I can't keep to, uh, I can't seem to be able to keep anything in me.
+    38  PATIENT  Not even water, not even my tea, not even any liquid stuff.
+    39  PATIENT  I've just been throwing up everything.
+    40  DOCTOR   OK. And when, when were you last sick?
+    41  PATIENT  Um, I was sick just after trying, uh, trying to have breakfast this morning, so maybe about two hours ago.
+    42  DOCTOR   OK. And have you been passing water OK?
+    43  PATIENT  Yeah, I've been, I've been, yeah, urinating OK. Is that what you mean, like?
+    44  DOCTOR   Yeah, yeah, urinating, yeah.
+    45  DOCTOR   Any, and what sort of color is the urine?
+    46  PATIENT  To be honest, I have a look so I really couldn't say.
+    47  DOCTOR   OK.
+    48  DOCTOR   OK. And when did you last pass urine, do you think?
+    49  PATIENT  Um.
+    50  PATIENT  an hour ago.
+    51  DOCTOR   OK.
+    52  DOCTOR   And any blood in the stool or in the urine that you've noticed?
+    53  PATIENT  No blood.
+    54  DOCTOR   OK.
+    55  DOCTOR   Any episodes like this before?
+    56  DOCTOR   How's your bowels normally?
+    57  PATIENT  Sorry, I didn't catch that.
+    58  DOCTOR   How is your bowels normally?
+    59  PATIENT  Ah, ah, my, my bowels is normally fine.
+    60  PATIENT  I would normally go to the toilet every day.
+    61  PATIENT  You know, in the morning, just once, yeah, and that's fine.
+    62  DOCTOR   OK.
+    63  DOCTOR   Any episodes of diarrhoea or constipation normally?
+    64  PATIENT  No.
+    65  DOCTOR   And is there anything you think might have triggered this off?
+    66  DOCTOR   Have you been abroad anywhere?
+    67  PATIENT  No, but then, um, my, um my brother, um, has actually been having similar symptoms, um, for the past, um, few days as well, and he does say like everyone in school's got this so, I, I don't know, that might, that might be something.
+    68  DOCTOR   So you've been in contact with him, have you?
+    69  PATIENT  Yes.
+    70  DOCTOR   OK. Um, and any other medical problems?
+    71  DOCTOR   Have you had any other symptoms at the moment, like rash?
+    72  PATIENT  No, no rash, no, nothing that, um.
+    73  DOCTOR   No.
+    74  DOCTOR   OK. Um, any surgery before, or abdominal problems, or any other medical issues?
+    75  PATIENT  Well, apart from the fact that this one is giving me abdominal pains, no previous abdominal pains before.
+    76  PATIENT  Obviously I get the odd, um, you know, menstrual cramps and all that but, you know, that's, you know, that comes and goes.
+    77  DOCTOR   Yeah.
+    78  DOCTOR   OK. And whereabouts is the pain that you're getting?
+    79  PATIENT  Um, it's kind of like towards my navel area, like I can't touch my navel area.
+    80  PATIENT  It's just so sore.
+    81  PATIENT  And it gets, yeah, it's almost like the center of my navel.
+    82  DOCTOR   Um, and does the pain come and go?
+    83  PATIENT  Yes, it does come.
+    84  PATIENT  When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.
+    85  DOCTOR   OK.
+    86  DOCTOR   Um, and do you take any medication regularly?
+    87  PATIENT  Well, I, I take my, my vitamins, vitamin D, every day.
+    88  PATIENT  That's about, that's about all that I regularly take.
+    89  DOCTOR   OK.
+    90  DOCTOR   And have you got a normal diet?
+    91  PATIENT  Yeah, I eat well, normally.
+    92  DOCTOR   Right.
+    93  DOCTOR   Do you smoke or drink alcohol?
+    94  PATIENT  Well, I don't smoke, but, you know, I have a pint from time to time.
+    95  DOCTOR   And do you take any other drugs?
+    96  PATIENT  No.
+    97  PATIENT  Like I said, I only take, um, vitamins.
+    98  PATIENT  And for my menstrual cramps, when they come, maybe I might take a, a, an ibuprofen just to ease the pain, but.
+    99  DOCTOR   And when was, when was your last period?
+   100  PATIENT  Um, two weeks ago.
+   101  DOCTOR   OK. Are you on any contraception?
+   102  PATIENT  No.
+   103  DOCTOR   Are you having regular sexual intercourse?
+   104  PATIENT  No.
+   105  DOCTOR   OK.
+   106  DOCTOR   Um, and what's your job?
+   107  PATIENT  Um, um, uh.
+   108  PATIENT  Um, uh.
+   109  PATIENT  A graphics designer.
+   110  DOCTOR   Have you had to miss work because of this problem?
+   111  PATIENT  Well, yes, I've had to actually work from home today.
+   112  PATIENT  I'm working from home today because I can't, I can't be out for work.
+   113  DOCTOR   OK.
+   114  DOCTOR   And who do you live with at home?
+   115  PATIENT  I live with my brother and my mum.
+   116  DOCTOR   OK. OK.
+   117  DOCTOR   And, um, have you tried anything yourself for this problem?
+   118  PATIENT  Well, I've tried a home remedy.
+   119  PATIENT  Um, I've tried the, the, uh, ORS, you know, thing I bought from my, my local, my local, uh.
+   120  PATIENT  Um.
+   121  DOCTOR   What?
+   122  DOCTOR   Could you just repeat that?
+   123  PATIENT  The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix.
+   124  DOCTOR   OK. And how often have you been taking that?
+   125  PATIENT  Yeah.
+   126  PATIENT  I've taken that, I've taken that, like, um, three times a day for the past two days.
+   127  DOCTOR   OK. Um, and do you feel like your symptoms are easing off, or getting worse, or ?
+   128  PATIENT  I, I, I they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.
+   129  DOCTOR   Yeah.
+   130  DOCTOR   OK.
+   131  DOCTOR   Um.
+   132  DOCTOR   I mean, it sounds like, because your brother's had a similar thing, it sounds like it might be some, an infectious gastroenteritis that you've got, which is usually caused by a virus.
+   133  DOCTOR   But, it can be from something you've eaten, as well.
+   134  DOCTOR   Um.
+   135  DOCTOR   If the symptoms, they do normally start to settle by themselves with the oral rehydration salts.
+   136  DOCTOR   Um, if the symptoms are continuing to get worse, the key thing is that we want to make sure that you're hydrated enough.
+   137  DOCTOR   Um, sometimes you do require certain medication to help this, if it's, sometimes if it's caused by a bacteria.
+   138  DOCTOR   Um, what I would say, probably worth as it's been going on for a few days and you feel like it's not starting to ease off.
+   139  DOCTOR   I think it's probably important to get a sample of the stool, so we can make sure that you haven't got a nasty bacterial infection which needs specific treatment.
+   140  PATIENT  OK.
+   141  DOCTOR   Um, and we should also check that you're not getting dehydrated, because if you're, if you're not keeping fluid down, then you can get dehydrated.
+   142  DOCTOR   Um, so.
+   143  PATIENT  So, how, how do I, how do I get myself hydrated when I'm not able to even, like, drink water?
+   144  PATIENT  I'm throwing up everything.
+   145  DOCTOR   Yeah.
+   146  DOCTOR   So you need to carry on with your rehydration salts, and just have very small amounts.
+   147  DOCTOR   It's a positive sign that you passed urine an hour ago.
+   148  DOCTOR   So, you're obviously still, um, hydrated enough to pass urine.
+   149  PATIENT  OK.
+   150  DOCTOR   But we, um, we should see you so that we can check your hydration and, um, get that sample sent off as soon as possible.
+   151  DOCTOR   'cause if, if, if you come into the clinic, you can send that sample off straightaway.
+   152  DOCTOR   Otherwise, we would have to post it out to you which would take time.
+   153  PATIENT  OK.
+   154  PATIENT  Ohh, OK.
+   155  PATIENT  So, when can I come to the clinic to have this done?
+   156  DOCTOR   Um, so we can, we can make you an urgent appointment, um, and then you can, you can get the sample sent off and we can check your hydration.
+   157  DOCTOR   Um, but if, in the meantime, you're feeling more unwell, then we would get you seen urgently in A and E.
+   158  PATIENT  OK.
+   159  DOCTOR   So you can call us back in the meantime.
+   160  PATIENT  OK.
+   161  PATIENT  So, what I'll do is, yeah.
+   162  PATIENT  If you could, please book me the appointment and, um, yeah, I'll see how I feel, um, for the end of the day.
+   163  PATIENT  Hopefully I don't need to go to the A and E, and, um .
+   164  DOCTOR   Yeah.
+   165  DOCTOR   If you keep drinking, keep going with the rehydration salts.
+   166  DOCTOR   Just tiny sips constantly, to so that your stomach doesn't get overfilled and, and you vomit, so just tiny, tiny sips but just keep going with it.
+   167  DOCTOR   Um, and just have very simple food, if you're gonna have anything, like toast or biscuit or something really light like that.
+   168  DOCTOR   Avoid, um, fruit, vegetables, uh, milk, anything like that, which might just make it worse.
+   169  PATIENT  Mm-hmm.
+   170  PATIENT  OK.
+   171  DOCTOR   OK.
+   172  DOCTOR   So you'll have to book an appointment through the support line.
+   173  PATIENT  OK.
+   174  PATIENT  Yes, please.
+   175  DOCTOR   Right, OK. We'll do that for you.
+   176  DOCTOR   OK, take care.
+   177  PATIENT  Thank you.
+   178  DOCTOR   Thanks, bye.

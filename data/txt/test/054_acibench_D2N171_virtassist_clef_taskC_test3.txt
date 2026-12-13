@@ -1,0 +1,85 @@
+Conversation 54 of 100 in test (acibench_D2N171_virtassist_clef_taskC_test3)
+
+     1  DOCTOR   hi evelyn , how are you ?
+     2  PATIENT  i'm good , how are you ?
+     3  DOCTOR   i'm good .
+     4  DOCTOR   it's good to see you .
+     5  PATIENT  good to see you too .
+     6  DOCTOR   so i know the nurse told you a little bit about dax .
+     7  DOCTOR   i'm gon na tell dax about you , okay ?
+     8  PATIENT  okay .
+     9  DOCTOR   so evelyn is a 56-year-old female with a past medical history significant for coronary artery disease , prior carpal tunnel release , and a herniated disc who presents for her annual exam .
+    10  DOCTOR   so evelyn it's been a little while since i've seen you , how have you been doing over the last year ?
+    11  PATIENT  i've been doing okay , um , everything , um , with my herniated disc in my back has been doing really well .
+    12  PATIENT  i have n't had any , um , back pain , or any , um , limitations in movement , so that's been doing well .
+    13  DOCTOR   okay , yeah , i know that we have done a steroid injection for that , uh , a couple of month- , uh , several months ago , so that's- that's doing well ?
+    14  PATIENT  yeah , it is .
+    15  DOCTOR   okay , i'm glad to hear that .
+    16  DOCTOR   and then , how about your carpal tunnel issues , you had that fixed a couple of years ago , so are you having any recurrent issues , or you good , you back to work ?
+    17  PATIENT  i am back to work .
+    18  PATIENT  i have n't had any issues , and i've had full range of motion , and it's- it feels really good .
+    19  DOCTOR   all right , so no numbing and tingling in your hands ?
+    20  PATIENT  no .
+    21  DOCTOR   okay , that's good .
+    22  DOCTOR   and then , you know , i know that you've had , uh , prior stenting in the past for your- for your heart , and your heart vessels .
+    23  PATIENT  mm-hmm .
+    24  DOCTOR   how are you doing from that standpoint ?
+    25  DOCTOR   have you had any chest pain , shortness of breath , nausea or vomiting ?
+    26  PATIENT  over the last month i've been having a bit of chest pain , but i have n't had any of the other symptoms you mentioned .
+    27  DOCTOR   okay , does the chest pain happen when you walk ?
+    28  PATIENT  yeah , it does .
+    29  DOCTOR   okay , and does it- does it go away if you- if you rest ?
+    30  PATIENT  yeah , it does actually .
+    31  DOCTOR   okay , all right .
+    32  DOCTOR   do you ever get it just sitting there at rest ?
+    33  PATIENT  no i do n't .
+    34  DOCTOR   okay , all right .
+    35  DOCTOR   okay , and- and can you describe it ?
+    36  PATIENT  it's like a burn .
+    37  DOCTOR   okay .
+    38  PATIENT  it it just feels like it's burning , um , nothing terribly concerning , not enough to send me to the er , but i do notice it .
+    39  DOCTOR   okay , and where exactly is it located in your chest ?
+    40  PATIENT  just , um , right in the middle ...
+    41  DOCTOR   okay .
+    42  PATIENT  right here .
+    43  DOCTOR   okay .
+    44  DOCTOR   and how often are you getting it ?
+    45  PATIENT  um , probably about three- three times a week .
+    46  DOCTOR   okay , all right .
+    47  DOCTOR   well i'm glad that you talked about that with me today , um , i know the nurse did a review of systems sheet with you , and , you know , you're obviously endorsing this- this chest pressure .
+    48  DOCTOR   um , have you had any other symptoms , i know the- the other ones that you have n't had , but any lower extremity edema , or muscle aches , or fever chills ?
+    49  PATIENT  no , nothing like that , but i have had a little bit of congestion , um , just from allergies , because of the pollen .
+    50  DOCTOR   okay , so you're endorsing some nasal congestion ?
+    51  PATIENT  yeah .
+    52  DOCTOR   all right , well let's go ahead and we'll do a physical exam , okay ?
+    53  PATIENT  okay .
+    54  DOCTOR   hey dragon ?
+    55  DOCTOR   show me the vital signs .
+    56  DOCTOR   so here your vital signs look really good , i'm- i'm happy to see that your blood pressure is under- under good control , and your oxygenation is fine , so i'm just gon na take a listen to your heart and lungs , and i'll let you know if i find anything , okay ?
+    57  PATIENT  okay .
+    58  DOCTOR   okay , so in physical exam your heart has a slight three out of six systolic ejection murmur , which we've heard before .
+    59  DOCTOR   your lungs are nice and clear , uh , i do n't appreciate any carotid bruits , and- and you have no lower extremity edema , you have healed , uh , surgical scars on your- on your , uh , right wrist .
+    60  DOCTOR   um , so let's go ahead , i wan na look at some of your results , okay ?
+    61  PATIENT  okay .
+    62  DOCTOR   hey dragon , show me the echocardiogram ?
+    63  DOCTOR   so this is the echocardiogram from last year , you know , you did have a slightly low pumping function of your heart at 45 % , but , uh , i- , you know , i suspected that will improve over time , and you did have some slight , what we call , mitral regurgitation , that's just a leaky heart valve , and that's that murmur that i heard .
+    64  DOCTOR   hey dragon , show me the ecg ?
+    65  DOCTOR   and here , you know , in reviewing your results of your e- ecg , you know , it looks stable , it just kinda reflects your prior coronary artery disease .
+    66  DOCTOR   there's no new changes , which is good , so let's talk a little bit about my assessment and plan for you .
+    67  DOCTOR   so , from your first problem , you know , your carpal tunnel release , i do n't think that we need to anything further about that , 'cause you seem to be doing really well , you're back at work , if you have any recurring symptoms , just let me know , and we can take it from there .
+    68  DOCTOR   for your next problem , your herniated disc , that also sounds like your doing really well , i do n't think that we need to refer you for any further steroid injection , or physical therapy at this time .
+    69  DOCTOR   so , if you have recurrent symptoms , i want you to let me know .
+    70  DOCTOR   and finally , your last problem , the most concerning problem to me is your known coronary artery disease , and this recurrent chest pain you have .
+    71  DOCTOR   so , i wan na go ahead and continue you on your asprin , and your toprol , okay ?
+    72  DOCTOR   i wan na go ahead and order a stress test for you to see if you have more blockages that could be causing this chest discomfort , okay ?
+    73  PATIENT  okay .
+    74  DOCTOR   and i'm gon na go ahead and get a lipid panel and , uh , start you on crestor 20 mg , once a day , okay ?
+    75  PATIENT  okay .
+    76  DOCTOR   hey dragon , order a cardiac stress test .
+    77  DOCTOR   do you have any questions ?
+    78  PATIENT  no , that's it .
+    79  DOCTOR   okay , all right .
+    80  DOCTOR   hey dragon , finalize the note .
+    81  DOCTOR   so , it was good to see you , the nurse will come in , she'll help you get your scheduled for all of those things , and i'll be in touch , okay ?
+    82  PATIENT  okay .
+    83  DOCTOR   take care .

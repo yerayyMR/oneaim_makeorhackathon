@@ -1,0 +1,65 @@
+Conversation 59 of 100 in test (acibench_D2N111_aci_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hey william so i see that you injured your knee could you tell me a bit about what happened
+     2  PATIENT  yeah i thought it was a good idea to go to the trampoline park with my wife and heard a snap and instant pain when i was on the trampoline
+     3  DOCTOR   okay alright and so do do you go to the trampoline park often
+     4  PATIENT  i do n't and i think that's the issue
+     5  DOCTOR   okay so this is the first time you'd ever done something like that
+     6  PATIENT  yes
+     7  DOCTOR   okay alright i just wan na get like a few more details do you like work out regularly was this for fun or for like an exercise class
+     8  PATIENT  no it's just for fun
+     9  DOCTOR   okay and do you have like a regular exercise regimen at all
+    10  PATIENT  try to not consistent with it
+    11  DOCTOR   okay no that's fine this is not a place of judgment i just i'm just trying to understand like if a little bit more of the background okay so we went to the trampoline park which knee where did you hurt
+    12  PATIENT  my right
+    13  DOCTOR   okay your right knee and so based on like your inside and outside which part hurts more
+    14  PATIENT  it's kind of the outside of the knee
+    15  DOCTOR   alright so the lateral aspect not a problem and you said that you heard a pop when you landed right
+    16  PATIENT  yeah
+    17  DOCTOR   okay have you taken anything for the pain
+    18  PATIENT  just tylenol
+    19  DOCTOR   alright so did the tylenol help
+    20  PATIENT  not really
+    21  DOCTOR   okay alright and so hmmm when does it have you tried anything else like did you ice it use heat anything like that
+    22  PATIENT  no i just kinda elevated it and that was about it
+    23  DOCTOR   okay that's fine and how long ago did this happen
+    24  PATIENT  a week ago
+    25  DOCTOR   okay alright so you put up with the pain for a week that's i'm proud of you for that
+    26  PATIENT  i do n't like to come to the doctors
+    27  DOCTOR   excuse me i feel rejected right now why why would you say something like that it's fine but you know i i like it when you're not here either because that means that you're doing a good job so let's see about like getting your knee fixed up but i want to talk about some of the other issues that you have first so we know that you have hypertension right and i discussed maybe you getting a blood pressure cuff because i needed you to measure those a bit more regularly did you get the cuff
+    28  PATIENT  what no
+    29  DOCTOR   no okay that's fine have you measured your blood pressure recently at all
+    30  PATIENT  no
+    31  DOCTOR   okay are you still taking your medication because i see you're on twenty milligrams of lisinopril
+    32  PATIENT  yeah most days i remember
+    33  DOCTOR   okay
+    34  PATIENT  ra i'm not suspicious but we're just gon na go with that okay because looking at your vitals it it is of still a bit high i'm not really comfortable i see like a hundred and eighty over you know eighty and
+    35  DOCTOR   that's not where we wan na be so i wonder if we might need to adjust your medication but let's talk about your diabetes how are your blood sugars
+    36  PATIENT  i think they're little bit better
+    37  DOCTOR   okay what makes you think that have you been taking them
+    38  PATIENT  yeah i check it you know most days again kinda when i remember
+    39  DOCTOR   okay how often are you checking it
+    40  PATIENT  i would say four five times a week
+    41  DOCTOR   okay you might wan na switch to maybe two or three times a day but you know that's something i'm glad that you are measuring are you taking your metformin
+    42  PATIENT  yes
+    43  DOCTOR   okay and then i think we have you on five hundred milligrams correct
+    44  PATIENT  yes
+    45  DOCTOR   alright how is your diet
+    46  PATIENT  kinda the same as my exercise decent could be better
+    47  DOCTOR   alright and okay not a problem so what is your do you are you measuring your calories at all looking at your macros are you just eating what you feel like
+    48  PATIENT  yeah just trying to watch what i eat more than anything but nothing specific
+    49  DOCTOR   okay and are you do you know if you're particularly focused on your salt like is it like a low salt diet
+    50  PATIENT  no just trying to watch my carbs a little bit more but not counting or anything
+    51  DOCTOR   alright so like is it a specific diet i just wan na make sure like are you on like the keto diet
+    52  PATIENT  no
+    53  DOCTOR   okay alright not a problem so if you do n't mind i'm gon na go ahead and do a quick physical exam as i mentioned before your blood pressure is a little high as i listen to your heart i do like it's got a nice regular rate and rhythm i do n't appreciate any murmur when i listen to your lungs they sound clear bilaterally i would like to look at your knee though so when i press here on the outside does it hurt
+    54  PATIENT  little bit
+    55  DOCTOR   okay and then when i press on the inside does it hurt
+    56  PATIENT  no
+    57  DOCTOR   alright can you bend your knee and straighten it
+    58  PATIENT  i can i think that's all i can i can bend
+    59  DOCTOR   mm-hmm alright so are you having problems walking can you bear weight
+    60  PATIENT  i can but i have a little bit of a limp
+    61  DOCTOR   okay so do you mind getting up and walking for me really quickly alright so i do notice that there is a slight gait like there is a small sorry you are correcting you do have a limp i i am a little worried about that but it's probably it's probably the superficial when i'm looking at your knee i do notice some like ecchymosis and edema that just means bruising and swelling along the lateral aspect of your knee i do n't notice any effusion and it looks like you have a decent range of motion but i do understand that you know you are experiencing pain with some movement okay i'm gon na go ahead and order an x-ray and when you come back we can have that discussion alright so i reviewed the results of your right knee x-ray which showed no evidence of fracture or bony abnormality so let's talk about my assessment and plan alright so for your first problem of right knee pain i think you have a lateral a lateral ligament strain i wan na prescribe some meloxicam which is gon na be fifteen milligrams daily for pain and swelling i'm gon na refer you to physical therapy to help strengthen the muscles around the area and to prevent further injury if you're still having pain we can do further imaging imaging but like this is a common injury that tends to heal on its own for your second problem with hypertension i wan na continue the lisinopril at twenty milligrams and order an echo i am concerned that we might not be getting your blood pressure to where we need it to be so we might have to do some medication modification for your third problem with diabetes i wan na order an a1c i know that you said you have been measuring your blood sugars but i think this would give us a better image of what's been happening long term and i also wan na order a lipid panel in case we need to make any adjustments to that medication as well do you have any questions
+    62  PATIENT  sounds good
+    63  DOCTOR   alright awesome

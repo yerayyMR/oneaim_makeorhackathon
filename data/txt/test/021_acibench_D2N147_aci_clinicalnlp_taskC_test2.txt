@@ -1,0 +1,60 @@
+Conversation 21 of 100 in test (acibench_D2N147_aci_clinicalnlp_taskC_test2)
+
+     1  DOCTOR   hi matthew how are you the medical assistant told me that you injured your shoulder
+     2  PATIENT  hey yeah i'm i'm hanging in there
+     3  DOCTOR   what happened
+     4  PATIENT  yeah so well when i was younger i used to be a little bit more active with my friends with the playing
+     5  DOCTOR   pick up football and so you know me being a little bit older now i thought i'll take back up with no problem well i did i tried and all the other guys were a little bit bigger than me so i got i got tackled a couple of times and it just
+     6  PATIENT  i kinda landed on my shoulder a little bit weird one time and so like i got back into the game i was okay but yeah ever since then the past couple of days it's just been it's been really bothering me
+     7  DOCTOR   okay alright and so when exactly did this happen
+     8  PATIENT  yeah i'd say maybe it was probably about last weekends so i'd say about like four days ago
+     9  DOCTOR   okay well i'm happy at age 67 you're out there playing tackle football so good good for you and was it your right shoulder or your left shoulder that you injured
+    10  PATIENT  it was my right
+    11  DOCTOR   okay and are you right or left handed
+    12  PATIENT  i'm right handed
+    13  DOCTOR   okay and have you had any numbing or tingling in your fingers at all
+    14  PATIENT  no fingers have been okay
+    15  DOCTOR   okay and any problems with the strength of the arm at all are you able to grab a cup of coffee
+    16  PATIENT  yeah i hand's doing okay i can grab yeah i'm just trying to avoid lifting anything yeah anything anything anything a little bit too heavy like i had a chipment command so i had a box in the driveway the other day and reaching down and picking up the box was a little tough
+    17  DOCTOR   okay and where exactly on your shoulder does it hurt
+    18  PATIENT  yeah it's kinda on the on the back side right right around here
+    19  DOCTOR   mm-hmm okay alright and are you able to lift up your shoulder so that your shoulder touches your ear at all
+    20  PATIENT  yeah no that's that's that's hurting a little bit
+    21  DOCTOR   okay alright and what have you taken for the pain
+    22  PATIENT  just a little bit of tylenol trying to take it easy
+    23  DOCTOR   did that help at all
+    24  PATIENT  it it kinda like kept it at the same spot that has been but it really did n't make it go down
+    25  DOCTOR   okay so are your symptoms any better since it happened or they about the same
+    26  PATIENT  no they are about the same
+    27  DOCTOR   okay and any neck problems did you injure your neck when this happened
+    28  PATIENT  no neck has been okay
+    29  DOCTOR   okay and any other joint problems like does your elbow hurt on that side or your wrist or is it just your shoulder
+    30  PATIENT  nope the the rest of it's doing okay it's just the just the shoulder
+    31  DOCTOR   okay and any other orthopedic injuries in the past have you ever injured that shoulder before as far as you know
+    32  PATIENT  nope nope that one that one's been fine
+    33  DOCTOR   okay and any any other surgeries or any other medical problems
+    34  PATIENT  i mean i had a appendicitis so i had an appendectomy
+    35  DOCTOR   okay
+    36  PATIENT  maybe like three four years ago but that's about it
+    37  DOCTOR   okay alright well i'm just gon na go ahead and do a quick physical exam i'm gon na be calling out my exam findings i'll let you know what that means so and last thing have you had any fever or chills since this happened at all
+    38  PATIENT  a slight headache but no no no fever
+    39  DOCTOR   okay did you hit your head when you when this happened
+    40  PATIENT  a little bit
+    41  DOCTOR   okay alright did you pass out
+    42  PATIENT  nope nope stayed conscious throughout
+    43  DOCTOR   okay alright well looking at your vital signs here in the office you do n't have any fever your blood pressure looks quite good it's about one twenty two over seventy six your heart rate is appropriate at eighty two beats per minute and your oxygenation is ninety five percent on room air on your cervical spine exam there is no tenderness to palpation of the cervical spine there is full range of motion on head exam there does not appear to be any trauma there is no ecchymosis or bruising on the right shoulder exam on your musculoskeletal exam there is pain to palpation of the posterior shoulder at the acromioclavicular joint there is decreased abduction and adduction to about ninety degrees only there is there is a he has pain with supination and pronation of the right arm and there is a palpable radial radial artery pulse okay so what does that mean that just means that you have some you know evidence of the injury there and we'll we're gon na talk about that so i had the nurse do a shoulder x-ray on you before i came in the room and the results of your right shoulder x-ray showed that you have an acute acromioclavicular joint fracture so you just have a a a small fracture of the acromion i do n't think that it it's gon na be anything that we need to do surgery for so let's just talk a little bit about my assessment and plan so for your right shoulder injury for your acute acromioclavicular joint fracture i wan na go ahead and just put you in a sling for now i wan na go ahead and prescribe meloxicam fifteen milligrams once a day i wan na go ahead and just order a cat scan of your right shoulder just to kinda get a better look of how the joint looks and we're gon na go ahead and refer you to physical therapy to strengthen your shoulder in hopes of avoiding surgery in the future how does that sound
+    44  PATIENT  yeah that that sounds great just being able to take a little bit of something for the pain would would would be really appreciated
+    45  DOCTOR   okay do you think you need something stronger than meloxicam
+    46  PATIENT  no i'll give that a shot
+    47  DOCTOR   okay
+    48  PATIENT  and see how that goes
+    49  DOCTOR   okay any questions
+    50  PATIENT  when can i get back out on the field
+    51  DOCTOR   well you ca n't play taggle football for a while you have to have this fracture healed
+    52  PATIENT  okay
+    53  DOCTOR   and i would avoid doing it you know as we get older you know our bones get a little bit weaker so i would avoid the tackle football maybe flag football in the future okay
+    54  PATIENT  yeah yeah that sounds good
+    55  DOCTOR   okay anything else
+    56  PATIENT  no i think that's that's been great thank you so much
+    57  DOCTOR   okay you're welcome have a good day bye
+    58  PATIENT  thanks
