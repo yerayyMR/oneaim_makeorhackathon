@@ -1,441 +1,250 @@
-# Medical Order Extraction with Local Models
-### Challenge 1
+# iaso: a doctor's visit, explained to the patient
 
-> **New here?** [The dataset, explained](data/README.md) describes the data in simple words and shows how to download this project step by step. No programming or AI knowledge needed. To change something, see [Working together with branches](#working-together-with-branches). To run or improve what our avatar says, see [Our avatar](#our-avatar-the-video-text-and-the-answers).
+iaso turns the conversation between a doctor and a patient into a short video and a personal website. They explain in simple words what the doctor found, which medicines to take, what happens next and when to call for help. The patient can also ask questions in English, German or Spanish.
 
-## The challenge
+![A slide of the explainer video for Lawrence. It shows his two medicines with their doses, Lasix (new) and Omeprazole (continues), next to the avatar](docs/images/video_slide_medicines.png)
 
-Build a system that turns a doctor–patient conversation into structured medical orders—without sending the conversation to a cloud service.
+*A slide from the video for Lawrence, a simulated patient. The person and the voice are AI-generated.*
 
-Your system should identify medications, lab tests, imaging requests and follow-up instructions. It must distinguish new or renewed orders from treatments that are merely discussed.
+> **Research prototype, not a medical device.** All patients are simulated. The generated texts can contain mistakes, so a person with medical knowledge must read them before a patient sees them.
 
-We want to explore how far you can improve a locally running model through prompting, fine-tuning and better extraction methods.
+**Contents:** [How it works](#how-it-works) · [Data](#data) · [Run it](#run-it) · [Which patients to test](#which-patients-to-test) · [Results](#results) · [Limitations](#limitations) · [Project structure](#project-structure) · [Sources and licences](#sources-and-licences)
 
-## What you build
+## How it works
 
-**Input:** an English doctor–patient conversation, split into numbered lines.
+The only input about the patient is the conversation.
 
-**Output:** a JSON list of orders. Each order contains:
+```mermaid
+flowchart LR
+    A[Conversation] -->|fine-tuned MedGemma 27B| B[Summary in Excel]
+    B -->|compared with the conversation| C[Checked Excel]
+    C --> D[Explainer video]
+    C --> E[Website with tabs]
+    C --> F[Answers to questions]
+```
 
-| Field | What to include |
+1. **Summary.** Our fine-tuned MedGemma 27B reads the conversation and fills in an Excel file: diagnoses, medicines, tests, appointments, warning signs and advice for home. Every item names the lines of the conversation that support it.
+2. **Check.** Rules, with the help of the model, compare the Excel with the conversation. For example, they remove diagnoses that only the patient suggested, and "confirmed" becomes "the doctor thinks so" if the doctor was not sure. Every change is listed in the file. Everything after this step uses only the checked Excel.
+3. **Video.** The model writes the text, and each sentence is checked against the Excel. Doses and warning signs always use fixed sentences. A generated voice and a moving avatar present the slides.
+4. **Website.** It shows the video and tabs with the patient's visits, medicines, tests, diagnoses and appointments.
+5. **Questions.** The avatar answers live, using only the checked Excel and explanations with a source. Emergency messages are fixed, and it does not give medical advice of its own.
+
+**Privacy:** all models run on our own hardware. Only single medical words or medicine names, such as "furosemide", are looked up on the internet (MedlinePlus, Wikipedia and the official US medicine leaflets). The conversation, the patient's name and their questions are never sent.
+
+| Task | Model |
 |---|---|
-| `order_type` | `medication`, `lab`, `imaging` or `followup` |
-| `description` | What was ordered, including relevant instructions |
-| `reason` | The reason for the order, when stated |
-| `provenance` | The numbers of the lines that support the order |
+| Summary in Excel | [Our fine-tuned MedGemma 27B](https://huggingface.co/kandelaa13/Makeathon_chat_to_excel), 4-bit |
+| Texts, answers and translations | The same model (`medgemma_all`), or qwen3:14b for comparison (`medgemma_qwen`) |
+| Voice | [Qwen3-TTS 1.7B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
+| Moving face | [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-FlashHead), with [MuseTalk](https://github.com/TMElyralab/MuseTalk) as a backup |
 
-Your output should reflect the final plan agreed during the consultation. Do not include an existing medication unless it is explicitly renewed.
+## Data
 
-This is a research prototype, not a system for issuing clinical orders without human review.
+This repository started from the OneAIM Challenge 1 template. **We use the dataset of that challenge, but we do not take part in its task**, which is extracting medical orders.
 
-## Model and hardware rules
+The dataset, [SIMORD](https://huggingface.co/datasets/microsoft/SIMORD), has 263 simulated doctor–patient conversations in English. [The dataset guide](data/README.md) explains it without technical terms.
 
-- Your inference system must run locally within a **24 GB memory budget**.
-- We impose no parameter-count limit.
-- Fine-tuning is allowed.
-- You may use larger models or cloud APIs during development, including to generate synthetic training data.
-- Your final system must work without cloud APIs or internet access.
-
-## Dataset
-
-We use [SIMORD](https://huggingface.co/datasets/microsoft/SIMORD), which adds expert-labelled medical orders to simulated consultations from ACI-Bench and PriMock57.
-
-| Split | Conversations | Purpose |
+| Data | Conversations | How we use it |
 |---|---:|---|
-| Train | 63 | Training and prompt examples |
-| Development (`test1`) | 100 | Testing and improving your approach |
-| Final test (`test2`) | 100 | Your final score |
+| Training data of the model | 100 | Fine-tuning. Each has a summary in our Excel format. None of them is among the 63 below |
+| Reference data: `data/train.json` with our Excel | 63 | **Not used to train the model**, although the file is called "train". We measure the model with them |
+| `data/test.json` | 100 | Contains our two extra test patients, D2N117 and D2N084 |
 
-The final-test labels are publicly available. **You must not use them for training, prompt design or model selection.**
+The [model card](https://huggingface.co/kandelaa13/Makeathon_chat_to_excel) has the training settings. It gives the number of training conversations, but not their names.
 
-We will review submissions for potential test-data contamination, including use of final-test examples or labels during development.
+### Ground truth, checked by medical students
 
-### Getting the conversations
+**Medical students checked the data that we use as ground truth:**
 
-The SIMORD files contain only the reference orders. The organisers' repository attaches the conversation transcripts from ACI-Bench and PriMock57 and numbers every sentence. Run it inside a virtual environment, because the script calls `python` directly:
+- **The reference Excel**, [`Doctor_Conversations_Train_all_63_EN.xlsx`](Doctor_Conversations_Train_all_63_EN.xlsx). It has one sheet for each category, such as medicines, diagnoses and warning signs, for all 63 conversations.
+- **The information that the videos need to contain**, so that we can tell whether something important is missing or wrong.
 
-```bash
-git clone https://github.com/jpcorb20/mediqa-oe.git
-cd mediqa-oe
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python data/process_data.py
-python data/process_data.py --input-file data/test_input_data.json --output-file data/test_transcript.json
-```
+SIMORD only labels medical orders. We added diagnoses, actions taken, advice for home, warning signs and unexplained symptoms.
 
-This creates two files:
+This check covers the reference data. It does **not** cover what the models generate: new summaries, videos, translations and answers still need a review.
 
-- `data/orders_data_transcript.json` contains the training and development conversations with their reference orders.
-- `data/test_transcript.json` contains the final-test conversations without orders.
+There are two more versions of the reference Excel: [one in German](Arztgespraeche_Train_alle_63.xlsx), and [a cleaned copy](Doctor_Conversations_Train_all_63_EN_clean.xlsx) that is easier for programs to read.
 
-Each conversation is a list of numbered sentences. Use these numbers as provenance:
+## Run it
 
-```json
-{"turn_id": 174, "speaker": "DOCTOR", "transcript": "Yeah, if I send it straight to your pharmacy, start the antibiotics today, something called Trimethoprim."}
-```
+Choose one of two ways:
 
-ACI-Bench and PriMock57 are published under CC BY 4.0, and SIMORD under CDLA-Permissive-2.0.
+| | You get | You need |
+|---|---|---|
+| [A. Only the summary](#a-only-the-summary-on-one-computer) | The Excel of a conversation | A graphics card with 24 GB |
+| [B. Everything](#b-everything-on-a-slurm-cluster) | Excel, video, website and live answers | A Slurm cluster with graphics cards of 24 GB and 40 GB |
 
-## Evaluation
-
-We use the [official MEDIQA-OE scorer](https://github.com/jpcorb20/mediqa-oe/tree/main/evaluation). Your score is the average of four parts (description, reason, order type and provenance) on a 0–100 scale, the same score used on the MEDIQA-OE 2025 leaderboard.
-
-You score your own system. `score.py` uses fixed versions of the scorer and the reference orders, so every team is scored the same way.
-
-### Script for scoring
-
-`score.py` runs the official scorer on your predictions and prints your score. It needs Python 3.12 or later.
+Run all commands from the main folder of the project:
 
 ```bash
-pip install -r requirements.txt
-python score.py predictions.json
+git clone https://github.com/yerayyMR/oneaim_challenge1.git
+cd oneaim_challenge1
 ```
 
-```text
-Score on dev: 41.3 / 100  (description 52.1 · reason 20.4 · type 50.0 · provenance 42.7)
-Order match: 77.7 / 100 (lower means missed or extra orders)
-```
+### A. Only the summary, on one computer
 
-`predictions.json` maps each conversation ID to its list of orders:
+You need [llama.cpp](https://github.com/ggml-org/llama.cpp), Python 3.10 or later and about 17 GB of disk space.
 
-```json
-{
-  "primock57_1_5": [
-    {
-      "order_type": "medication",
-      "description": "Paracetamol",
-      "reason": "tummy pain",
-      "provenance": [163, 166]
-    }
-  ]
-}
-```
-
-The script scores the development set by default. Add `--split test` to score the final test. The first run downloads the official scorer and the reference orders, so it needs an internet connection. A conversation that is missing or in the wrong format counts as having no orders, and the script prints a warning.
-
-### Published reference results
-
-These are MEDIQA-OE 2025 results for specific model-and-prompt combinations—not guaranteed scores for each model.
-
-| System | Score |
-|---|---:|
-| MediPhi-Instruct 3.8B, simple one-example prompt | 24.7 |
-| MedGemma 27B, one-example prompt | 50.9 |
-| Qwen3 32B, 4-bit, two-example prompt | 53.4 |
-| GPT-4 with detailed instructions and constrained output | 60.2 |
-
-Source: [MEDIQA-OE 2025 overview](https://arxiv.org/abs/2510.26974). These provide context; they are not qualification thresholds.
-
-## Getting started
-
-Prepare the conversations as described in [Getting the conversations](#getting-the-conversations), then score a simple first version on the development set and improve from there.
-
-Possible directions include structured decoding, better examples, transcript segmentation, LoRA fine-tuning and synthetic training data. None is required, and additional pipeline steps do not necessarily improve performance.
-
-## Suggested team roles
-
-For a team of two students with a medical background and two students with a non-medical background:
-
-- **Medical background:** clarify what counts as an order, review extraction errors and check synthetic training examples.
-- **Non-medical background:** run the local model, develop prompts, build the data pipeline and scoring, and explore fine-tuning.
-
-You can adapt these roles to your team’s strengths.
-
-## What you submit
-
-- Your slides as a PDF, for a 6-minute presentation followed by 2 minutes of questions. If you have a demo, tell us in your submission.
-- A link to your GitHub repository.
-- Your AI agent sessions as a `sessions.zip` file, created with `python collect_sessions.py`. Remove any secrets, such as API keys, from the transcripts before you submit.
-
-## Our patient summary: from the conversation to the Excel
-
-*This section was added by our team.*
-
-The first step of iaso turns a doctor–patient conversation into the patient-summary Excel, with the same sheets and columns as `Doctor_Conversations_Train_all_63_EN.xlsx`. It uses **MedGemma 27B, fine-tuned by us** on 100 annotated conversations and compressed to 4-bit, so it runs on a 24 GB GPU. The model is on Hugging Face: https://huggingface.co/kandelaa13/Makeathon_chat_to_excel.
-
-The pipeline, the prompt and the run instructions are in [`conversation_to_excel/`](conversation_to_excel/README.md):
+**1. Download the model and start it.** Leave this terminal open.
 
 ```bash
-pip install -U huggingface_hub
+pip install -U huggingface_hub pandas openpyxl
 hf download kandelaa13/Makeathon_chat_to_excel model-Q4_K_M.gguf --local-dir models
-llama-server -m models/model-Q4_K_M.gguf \
-  -ngl 999 -c 14336 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0 --jinja --port 8080
-python conversation_to_excel/conversation_to_excel.py data/txt/test/001_primock57_1_5.txt -o summary.xlsx
+llama-server -m models/model-Q4_K_M.gguf -ngl 999 -c 14336 --flash-attn on \
+  --cache-type-k q8_0 --cache-type-v q8_0 --jinja --port 8080
 ```
 
-## Our avatar: the video text and the answers
+**2. Make the Excel** in a second terminal. This takes one to three minutes:
 
-*This section was added by our team. It explains two programs, so that you can run and improve them.*
+```bash
+python conversation_to_excel/conversation_to_excel.py pipelines_v3/conversations/lawrence.txt -o summary.xlsx
+```
 
-The avatar is a friendly assistant that explains a doctor's visit to the patient. Two programs write what it says:
+This is the model's summary before the check in step 2 of [How it works](#how-it-works). More details are in [`conversation_to_excel/`](conversation_to_excel/README.md).
 
-| Program | What it does |
+### B. Everything, on a Slurm cluster
+
+The scripts were written for our cluster. On another one, change the names of the partitions (`universe`, `asteroids`) in the scripts.
+
+**1. Install everything, only once.** You need Conda, [Ollama](https://ollama.com) and about 100 GB of disk space. Choose a folder for the models, and set it again in every new terminal:
+
+```bash
+export AVATAR_HOME=/path/with/space/oneaim_avatar
+bash scripts/submit_setup_avatar.sh          # voice and backup face
+```
+
+Wait until this job has finished (`squeue --me` shows your jobs), then continue:
+
+```bash
+bash scripts/submit_setup_live_avatar.sh     # moving face
+"$AVATAR_HOME/envs/voice/bin/hf" download kandelaa13/Makeathon_chat_to_excel model-Q4_K_M.gguf \
+  --local-dir "$AVATAR_HOME/models/medgemma-chat-to-excel"
+ollama pull qwen3:14b                        # Ollama must be running
+bash pipelines_v3/setup.sh                   # llama.cpp, which runs the language models
+```
+
+The avatar also needs its picture, `pipelines_v3/shared/face_4.png`. If your copy doesn't have it, ask the team for it, or save a square portrait of a person who does not exist under this name.
+
+**2. Check that the programs work together.** This takes about two minutes and needs no graphics card:
+
+```bash
+bash pipelines_v3/check.sh
+```
+
+**3. Prepare a patient.** This submits two jobs, one for the texts and one for the video:
+
+```bash
+bash pipelines_v3/prepare.sh medgemma_all lawrence
+```
+
+**4. Read the result** in `pipelines_v3/results/medgemma_all/lawrence/`:
+
+| File | Content |
 |---|---|
-| `scripts/avatar_video_text.py` | Writes the **text of the explainer video**: what the avatar says, and the points on each slide |
-| `scripts/avatar_answer.py` | Answers the **patient's questions** in English, German or Spanish |
+| `report.txt` | What was changed or left out, and what a person should check |
+| `summary_checked.xlsx` | The checked Excel. Changed cells are yellow |
+| `video_text.txt`, `tabs_text.txt` | Every sentence, with the Excel rows behind it |
+| `video/video.mp4` | The video |
 
-**We did not train a model.** Both programs use the ready-made model `qwen3:14b`, which runs on your own computer with [Ollama](https://ollama.com). What we wrote are the instructions for the model (`prompts/`), the checks around it (`scripts/`) and the texts that never change (`web/` and `prompts/`). These are what you can improve.
-
-The programs that make the voice, the face and the website are not included here.
-
-### Where the facts come from
-
-Both programs start in the same way, with `scripts/avatar_sources.py`:
-
-1. Read the patient's rows from `Doctor_Conversations_Train_all_63_EN.xlsx`.
-2. Apply the corrections that a person wrote in `web/corrections.json`.
-3. Compare diagnoses and reasons with the conversation in `data/train.json`. What only the patient said is left out, and "I think" becomes "the doctor thinks so".
-4. Look for symptoms that could be urgent and that the doctor did not talk about.
-
-Everything that is left out is printed with `[to check]`, so that a person can look at it.
-
-### How the video text is made
-
-1. The model writes one topic at a time: the reason for the visit, the diagnoses, the tests, the next steps, what to do at home, and what to ask the doctor.
-2. Every text is checked against its rows. Fixed rules look for invented numbers and missing emergency instructions. Then the model looks at it a second time.
-3. A rejected text is written again once. If it fails again, the row is read out in fixed words.
-4. Medicines and warning signs are always in fixed words, so that no dose or instruction can be mixed up.
-5. The program adds short explanations of medical words, at most one kind sentence, and a summary at the end.
-
-It writes two files:
-
-- `web/video_<patient>_empathetic.json`: the text and the slides
-- `runs/avatar/<patient>/video_text.txt`: the same text with the rows behind every sentence. **Read this one to check the result.**
-
-`web/video_D2N093_empathetic4.json` was written by hand. Use it as an example of how a good text should sound. The other `web/video_*.json` files were written by the model.
-
-### How a question is answered
-
-1. German and Spanish questions are translated to English. The answer is translated back at the end.
-2. Words such as "chest pain" lead straight to a fixed emergency message, without the model.
-3. The model looks for signs of an emergency that the word list missed.
-4. The model sorts all other questions:
-
-   | Type of question | Reply |
-   |---|---|
-   | About the visit | The model writes an answer from the patient's rows. How to take a medicine is said in fixed words |
-   | About a medical word | A short explanation in simple words |
-   | For medical advice | The avatar declines and says to ask the doctor. It may repeat what the doctor said about the topic |
-   | About something else | A fixed message |
-
-5. Every answer about the visit is checked like the video text. If it fails, the rows are read out in fixed words, or the avatar says that it has no answer.
-
-For Lawrence (`D2N093`), `web/answers_D2N093.json` also lists what certain answers must and must not say. For these questions, the model gets three tries. The prepared answers in this file are normally not used, except the ones about when to call for help.
-
-### Run it on your own computer
-
-You need Python 3.12 or later, [Ollama](https://ollama.com/download), and about 12 GB of free graphics memory. With less, it still runs, but slowly. The commands are for macOS and Linux.
-
-**1. Start Ollama** in its own terminal, and leave it open. If the Ollama app is already running, quit it first. The number is important: with a smaller one, Ollama can cut off long texts without telling you.
+**5. Start the website.** It prints an address and a password, and runs until you press Ctrl+C or for three hours:
 
 ```bash
-OLLAMA_CONTEXT_LENGTH=16384 ollama serve
+bash pipelines_v3/start.sh medgemma_all lawrence
 ```
 
-**2. Get the model and the one Python package**, in a second terminal in the project folder. The model is a download of about 9 GB:
+All options and rules are in [`pipelines_v3/README.md`](pipelines_v3/README.md).
 
-```bash
-ollama pull qwen3:14b
-python3 -m pip install openpyxl==3.1.5
-```
+### Use your own conversation
 
-**3. Try it:**
-
-```bash
-# Write the video text of a patient
-python3 scripts/avatar_video_text.py --patient D2N133
-
-# Write it again after you changed something. This replaces the old text.
-python3 scripts/avatar_video_text.py --patient D2N133 --overwrite
-
-# Type questions as Lawrence. To stop, type exit.
-python3 scripts/avatar_answer.py --chat
-
-# Ask one question, about any patient
-python3 scripts/avatar_answer.py --patient D2N133 --ask "What did the doctor find?"
-```
-
-Under each answer, a line in brackets shows the type of reply, the rows that were used, and how it was decided.
-
-### Run it on our cluster
-
-The scripts start Ollama themselves. They need two conda environments, only once:
-
-```bash
-bash scripts/setup_env.sh
-CONDA_OVERRIDE_CUDA=12.9 conda create -n ollama --override-channels -c conda-forge "ollama=*=cuda*"
-```
-
-Then:
-
-```bash
-bash scripts/submit_video_texts.sh D2N133   # video text; add --overwrite to write it again
-bash scripts/submit_avatar_test.sh          # safety test of the answers
-bash scripts/chat_avatar.sh                 # type questions
-```
-
-`squeue --me` shows your jobs, and their output is in `logs/`.
-
-### What to change
-
-| I want to improve... | File |
-|---|---|
-| How the video text sounds, and what it may say | `prompts/avatar_video.txt` |
-| The order and the titles of the slides | `PARTS` in `scripts/avatar_video_text.py` |
-| How answers sound, and what they may say | `prompts/avatar_answer.txt` |
-| How questions are sorted | `prompts/avatar_sort.txt` |
-| How emergencies are found | `prompts/avatar_urgent.txt`, and the word lists in `scripts/avatar_answer.py` and `scripts/avatar_language.py` |
-| The second look at every text | `prompts/avatar_check.txt` |
-| Fixed messages | `prompts/avatar_messages.json`, with their translations in `web/translations.json` |
-| Explanations of medical words | `web/words.json` |
-| Official instructions for medicines | `web/medicines.json` |
-| A wrong fact about a patient | `web/corrections.json`, not the Excel |
-
-The files `avatar_check.txt`, `avatar_sources.py` and `avatar_common.py` are used by **both** programs. After a change there, check both.
-
-To try another model, download it with `ollama pull` and add `--model` and its name to the Python commands. On the cluster, write `MODEL=` and its name before `bash`. It must fit into 24 GB of memory.
-
-### Is it really better?
-
-**Answers:** run the safety test before and after your change, in all three languages:
-
-```bash
-python3 scripts/avatar_answer.py
-python3 scripts/avatar_answer.py --language de
-python3 scripts/avatar_answer.py --language es
-```
-
-It asks more than 140 questions about Lawrence (`tests/avatar_questions.json`) and writes the result to `runs/avatar/D2N093/safety_test.txt`, `safety_test_de.txt` and `safety_test_es.txt`. There must be **0 critical** mistakes, such as a missed emergency. Read the answers too, because the test cannot find everything. New questions are welcome, but each one also needs its translations in `tests/avatar_questions_translated.json`.
-
-> **Run the test once before you change anything.** Our last saved result is from 13 December 2026, in English: 133 questions, 123 ok, 10 minor and 0 critical. The program has changed since then, and we have no saved result for German or Spanish.
-
-**Video text:** there is no automatic score. Write the text for several patients and read their `video_text.txt`.
-
-### Please remember
-
-- **Keep 13 patients for the final test.** They are listed under `test` in `data/excel_split.json`. The video program skips them, but the question program does not, so please don't ask it about them.
-- **A person with medical knowledge has not approved the texts yet.** This is a research prototype and not for real patients.
-
-## Working together with branches
-
-*This section was added by our team. It assumes no experience with Git.*
-
-### The idea
-
-The shared version of the project on GitHub is called **`main`**. If everybody changed it directly, we would get in each other's way. Instead, each of us works in a **branch**: your own copy of the project, where you can try things without affecting anyone.
-
-1. You create a **branch**.
-2. You save your changes in it as **commits**. A commit is a saved step with a short description.
-3. You upload the branch to GitHub (**push**).
-4. You ask for it to be added to `main` (**pull request**). A teammate looks at it and adds it (**merge**).
-
-### First time only
-
-- **Download the project** as described in [the dataset guide](data/README.md#with-the-terminal).
-- **Get access:** ask the owner of the repository to invite you (on GitHub: Settings → Collaborators).
-- **Sign in:** GitHub does not accept your normal password in the terminal. Follow [GitHub's guide to signing in from Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git).
-- **Tell Git who you are.** This name and email are shown with your commits:
-
-  ```bash
-  git config --global user.name "Your Name"
-  git config --global user.email "you@example.com"
-  ```
-
-### Every time you work on something
-
-Copy one grey box at a time.
-
-**1. Go to the project folder.** You can do this from anywhere. If you saved the project somewhere else, use that location:
-
-```bash
-cd ~/oneaim_challenge1
-```
-
-**2. Get the newest version of `main`:**
-
-```bash
-git switch main
-git pull
-```
-
-**3. Create your branch.** Use your name and the topic, without spaces:
-
-```bash
-git switch -c anna/better-prompt
-```
-
-You are now in the new branch. Make your changes.
-
-**4. Update the text files.** This writes every training and development conversation to its own text file in `data/txt`, so that everyone can read them on GitHub:
-
-```bash
-python3 scripts/export_txt.py
-```
-
-**5. See what changed:**
-
-```bash
-git status
-```
-
-**6. Save your changes as a commit.** Name the files or folders that you want to include, and describe what you did:
-
-```bash
-git add README.md data/txt
-git commit -m "Explain the prompt"
-```
-
-You can repeat steps 4 to 6 as often as you like.
-
-**7. Upload your branch.** `HEAD` means "the branch I am in":
-
-```bash
-git push -u origin HEAD
-```
-
-**8. Open a pull request.** Go to the repository on GitHub and click **Compare & pull request**. Check that it says `base: main`, write what you changed and why, and ask a teammate to look at it.
-
-**9. Merge.** When your teammate agrees, click **Merge pull request**. Then go back to `main` on your computer and delete the branch you no longer need:
-
-```bash
-git switch main
-git pull
-git branch -d anna/better-prompt
-```
-
-### Useful commands
-
-| I want to... | Command |
-|---|---|
-| See my branches (the current one has a `*`) | `git branch` |
-| Go to a branch that already exists | `git switch anna/better-prompt` |
-| Get a teammate's branch from GitHub | `git fetch`, then `git switch` and the name of the branch |
-| Bring the newest `main` into my branch | `git fetch`, then `git merge origin/main` |
-
-### If Git reports a conflict
-
-A conflict means that two people changed the same lines, and Git needs you to choose. Open each file it names and look for this:
+Save it as `pipelines_v3/conversations/<name>.txt`, then use `<name>` instead of `lawrence`. Please don't use conversations of real patients.
 
 ```text
-<<<<<<< HEAD
-your version
-=======
-the version from main
->>>>>>> origin/main
+DOCTOR: Good morning, what brings you in today?
+PATIENT: I've had a cough for about three days.
 ```
 
-Keep the text you want, delete the three marker lines and save the file. Then finish, with the name of your file instead of `README.md`:
+## Which patients to test
+
+| Patient | Use it to | Good to know |
+|---|---|---|
+| `lawrence` (D2N093) | See the demo, or check that everything works | **Not a fair test.** We improved the programs with his results, and the model's instructions contain examples from his visit |
+| `D2N117`, `D2N084` | Test patients that we did not use to improve the programs | They are not in the reference Excel, so a person has to compare the result with the conversation |
+| The other 62 in `data/txt/train` | Compare the result with the checked ground truth | The model was not trained on them |
+
+**The two test patients:**
 
 ```bash
-git add README.md
-git commit -m "Merge main into my branch"
-git push
+bash pipelines_v3/prepare.sh medgemma_all D2N117 D2N084
 ```
 
-Not sure? `git merge --abort` takes you back to where you were. Then ask a teammate.
+**A patient with ground truth**, for example D2N122. Part 6 of `report.txt` shows the model's Excel next to the reference Excel:
 
-### Please never upload
+```bash
+cp data/txt/train/002_acibench_D2N122_aci_clinicalnlp_taskB_test1.txt pipelines_v3/conversations/D2N122.txt
+bash pipelines_v3/prepare.sh medgemma_all D2N122 --only-texts
+```
 
-- Passwords or API keys. Deleting them later is not enough, because Git keeps the history.
-- Information about real patients.
-- The folder `external/`, which contains the final-test answers. Git already ignores it.
+**The safety test** asks the avatar about emergencies, medical advice and the patient's facts, in all three languages. There must be no critical mistakes:
+
+```bash
+bash pipelines_v3/test.sh medgemma_all lawrence
+```
+
+To keep the test fair, don't change the instructions or choose a model because of the results of D2N117 and D2N084.
+
+## Results
+
+These results are for the fine-tuned model, on conversations that it was not trained on. They come from the [model card](https://huggingface.co/kandelaa13/Makeathon_chat_to_excel).
+
+**Quality of the summary**, from 0 to 100, compared with the reference data of 61 visits:
+
+| Model | Score |
+|---|---:|
+| MedGemma 27B with our best prompt, not fine-tuned | 48.8 |
+| **Our fine-tuned MedGemma 27B** | **59.6** |
+
+**From the conversation to the video text**, checked by hand for 11 visits with 129 important facts:
+
+| Question | Result |
+|---|---:|
+| How many facts are in the summary? | 85% |
+| How many facts reach the patient in the end? | **74%** (95 of 129) |
+| How many statements in the video text are wrong? | About 10% (12 of about 122) |
+
+One of the wrong statements could have caused harm: a warning sign sounded as if the patient should increase the dose on their own. The current version has a rule against this.
+
+We have no saved score for the complete current version (`pipelines_v3`) yet, and no saved result of its safety test.
+
+## Limitations
+
+- About one in four important facts did not reach the patient in our check, and some statements were wrong. A person must review every result.
+- The model was trained on only 100 simulated conversations in English. It has not been tested with real patients.
+- The video is in English. The German and Spanish texts and answers are translated by the model and have not been fully reviewed.
+- MedGemma was fine-tuned only for the summary. Writing the video, the answers and the translations is new to it.
+
+## Project structure
+
+| Folder or file | Content |
+|---|---|
+| [`pipelines_v3/`](pipelines_v3/README.md) | **The current version**, from the conversation to the website |
+| `pipelines_v2/`, `pipelines/` | Earlier versions, kept for comparison |
+| [`conversation_to_excel/`](conversation_to_excel/README.md) | Only the first step, from the conversation to the Excel |
+| [`data/`](data/README.md) | The conversations, and a guide to the dataset |
+| `Doctor_Conversations_Train_all_63_EN.xlsx` | The reference Excel, checked by medical students |
+| `scripts/` | Installation of the avatar, data preparation and the first version of the programs |
+| `prompts/`, `web/`, `tests/` | Files of the [first version of the avatar](docs/first_avatar_version.md) |
+| `score.py`, `collect_sessions.py` | From the challenge template. iaso does not need them |
+
+Videos and other results are not in the repository, because they are large and can be made again.
+
+Working on the project with us? See [Working together with branches](CONTRIBUTING.md).
+
+## Sources and licences
+
+| Part | Source | Licence |
+|---|---|---|
+| Labelled medical orders | [SIMORD](https://huggingface.co/datasets/microsoft/SIMORD) | [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/) |
+| Conversations | [ACI-Bench](https://github.com/wyim/aci-bench) and [PriMock57](https://github.com/babylonhealth/primock57) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Our fine-tuned model | Based on [MedGemma 27B](https://huggingface.co/google/medgemma-27b-text-it) | [Health AI Developer Foundations terms](https://developers.google.com/health-ai-developer-foundations/terms) |
+
+The other models are downloaded from their own pages and have their own licences.
