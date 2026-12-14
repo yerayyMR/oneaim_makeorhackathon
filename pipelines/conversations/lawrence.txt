@@ -1,0 +1,156 @@
+Conversation (acibench_D2N093_virtassist_clinicalnlp_taskB_test1)
+
+     1  DOCTOR   hey lawrence .
+     2  DOCTOR   how are you ?
+     3  PATIENT  hey , good to see you .
+     4  DOCTOR   it's good to see you too .
+     5  DOCTOR   so , i know the nurse told you about dax .
+     6  PATIENT  mm-hmm .
+     7  DOCTOR   i'd like to tell dax a little bit about you .
+     8  PATIENT  sure .
+     9  DOCTOR   so , lawrence is a 62-year-old male , with a past medical history significant for type i diabetes , congestive heart failure , depression , and reflux , who presents with complaints of shortness of breath .
+    10  DOCTOR   so lawrence , what's been going on ?
+    11  DOCTOR   wh- what's wrong with your breathing ?
+    12  PATIENT  uh , i , i've noticed that i've been swelling up a little bit .
+    13  PATIENT  i think a lot of it has to do with going to some house parties , eating some salty foods .
+    14  PATIENT  i feel really lethargic .
+    15  DOCTOR   okay .
+    16  DOCTOR   all right .
+    17  DOCTOR   and when you get short of breath , are you short of breath when you're just sitting here ?
+    18  DOCTOR   do you feel short of breath when you're walking ?
+    19  PATIENT  it's something like walking up a flight of stairs i'll actually feel it .
+    20  DOCTOR   okay .
+    21  DOCTOR   all right .
+    22  DOCTOR   now , um , how long has this been going on for ?
+    23  PATIENT  probably about 10 days .
+    24  DOCTOR   okay .
+    25  DOCTOR   all right .
+    26  DOCTOR   and you said you're noticed some swelling in your legs ?
+    27  PATIENT  a little bit .
+    28  DOCTOR   okay .
+    29  DOCTOR   do you have problems lying flat in bed ?
+    30  PATIENT  um , i'm a little uncomfortable when i wake up in the morning and i feel pretty stiff .
+    31  PATIENT  and , and , like , it takes me a little while to adjust to walking when i get up .
+    32  DOCTOR   okay .
+    33  DOCTOR   all right .
+    34  DOCTOR   do you ever wake up acutely short of breath at night ?
+    35  PATIENT  um , it happened once , probably about a week ago , but it has n't happened since .
+    36  PATIENT  so i have n't been that concerned about it .
+    37  DOCTOR   okay .
+    38  DOCTOR   all right .
+    39  DOCTOR   in terms of your , your diabetes , how are you doing with that ?
+    40  DOCTOR   i know you're on the insulin pump .
+    41  PATIENT  mm-hmm .
+    42  DOCTOR   um , are your blood sugars okay ?
+    43  DOCTOR   have you noticed a spike in them recently ?
+    44  PATIENT  um , i have n't .
+    45  PATIENT  i've been pretty good about monitoring it so i ... during the working week , i stay on top of that .
+    46  PATIENT  but on saturdays or sundays we're so busy i forget to monitor it .
+    47  PATIENT  but i have n't seen anything spike .
+    48  DOCTOR   okay .
+    49  DOCTOR   and i remember your affinity for chocolate bars , so ...
+    50  PATIENT  guilty as charged .
+    51  PATIENT  i love chocolate bars .
+    52  DOCTOR   okay .
+    53  DOCTOR   all right .
+    54  DOCTOR   so , in terms of your depression , how are you doing with that ?
+    55  PATIENT  uh , it's been a crazy year and a half .
+    56  PATIENT  um , i've tried some natural solutions .
+    57  PATIENT  in the summer i did stretches outdoors every morning , which was great , but now the weather changed and , uh , you know , i've got ta find some alternatives .
+    58  PATIENT  i'm not ready to try any medications just yet , so-
+    59  DOCTOR   okay .
+    60  PATIENT  .
+    61  PATIENT  i'm open to some suggestions .
+    62  DOCTOR   okay .
+    63  DOCTOR   we'll talk about that .
+    64  PATIENT  sure .
+    65  DOCTOR   and then in terms of your reflux , how are you doing ?
+    66  DOCTOR   i know we had you on the omeprazole .
+    67  PATIENT  mm-hmm .
+    68  DOCTOR   you were making some lifestyle modifications , cutting back on your red bull and caffeine .
+    69  PATIENT  yeah .
+    70  DOCTOR   alcohol intake has been ... how's that been ?
+    71  PATIENT  tough during the holiday season , but i'm , i'm better .
+    72  DOCTOR   okay .
+    73  DOCTOR   all right .
+    74  DOCTOR   and no issues with your depression ?
+    75  DOCTOR   you do n't want to hurt yourself or anyone else ?
+    76  PATIENT  no .
+    77  PATIENT  no .
+    78  PATIENT  absolutely not .
+    79  DOCTOR   okay , all right .
+    80  DOCTOR   well , let's go ahead .
+    81  DOCTOR   i know you did a review of system sheet when you checked in and you endorsed the shortness of breath .
+    82  PATIENT  mm-hmm .
+    83  DOCTOR   any other symptoms ?
+    84  DOCTOR   chest pain , fever , chills , cough ?
+    85  PATIENT  no .
+    86  DOCTOR   um , belly pain ?
+    87  PATIENT  no .
+    88  DOCTOR   okay .
+    89  DOCTOR   let's go ahead .
+    90  DOCTOR   i want to move on to a physical exam .
+    91  PATIENT  mm-hmm .
+    92  DOCTOR   hey , dragon ?
+    93  DOCTOR   show me the vital signs .
+    94  DOCTOR   so here in the office , you know , your vital signs look good .
+    95  DOCTOR   your , your pulse ox ... that's your oxygenation level ... looks good .
+    96  DOCTOR   so i'm encouraged by that with you just sitting here , okay ?
+    97  DOCTOR   i'm gon na go ahead and do another , uh , just check you over .
+    98  DOCTOR   i'll let you know what i find .
+    99  PATIENT  mm-hmm .
+   100  DOCTOR   okay .
+   101  DOCTOR   all right .
+   102  DOCTOR   so , on your exam things look okay .
+   103  DOCTOR   so , i do n't appreciate any jugular venous distension or any carotid bruits on your neck exam .
+   104  DOCTOR   on your heart exam , i do appreciate a slight 3 out of 6 systolic ejection murmur .
+   105  DOCTOR   on your lung exam , i do appreciate some crackles , bilaterally , at the bases .
+   106  DOCTOR   and on your lower extremity exam i do appreciate 1+ pitting edema .
+   107  DOCTOR   so what does all that mean ?
+   108  DOCTOR   so , i do think that you're retaining some fluid .
+   109  DOCTOR   it's probably from some of the dietary indiscretion .
+   110  PATIENT  mm-hmm .
+   111  DOCTOR   but i wan na go ahead and look at some of the results , okay ?
+   112  DOCTOR   i had the nurse do a chest x-ray on you before we came in , okay ?
+   113  DOCTOR   hey , dragon ?
+   114  DOCTOR   show me the test x-ray .
+   115  DOCTOR   so i reviewed the results of your chest x-ray and it looks good .
+   116  DOCTOR   there's no e- evidence of any airspace disease , but that does n't mean that you still ca n't be retaining some fluid , okay ?
+   117  PATIENT  okay .
+   118  DOCTOR   hey , dragon ?
+   119  DOCTOR   show me the labs .
+   120  DOCTOR   and your labs look okay .
+   121  DOCTOR   you know , you do n't have an elevated white blood cell count so i'm not really concerned about infection .
+   122  DOCTOR   we saw the chest x-ray , there's no pneumonia , so that's good .
+   123  PATIENT  mm-hmm .
+   124  DOCTOR   so , let's talk a little bit about , you know , my assessment and my plan for you .
+   125  DOCTOR   okay ?
+   126  DOCTOR   so , for your first problem of your shortness of breath i think that you are in an acute heart failure exacerbation .
+   127  DOCTOR   i want to go ahead and , uh , put you on some lasix , 40 milligrams a day .
+   128  DOCTOR   i want you to weigh yourself every day .
+   129  PATIENT  mm-hmm .
+   130  DOCTOR   if your weight is n't going down , uh , or if it's going up i want you to call me .
+   131  DOCTOR   certainly , if you get more short of breath at rest i want you to go ahead and call me or call 911-
+   132  PATIENT  mm-hmm .
+   133  DOCTOR   .
+   134  DOCTOR   and go into the emergency room .
+   135  DOCTOR   you might need some intravenous diuretics .
+   136  PATIENT  mm-hmm .
+   137  DOCTOR   okay ?
+   138  DOCTOR   for your second problem of your type i diabetes , um , let's go ahead ... i wan na order a hemoglobin a1c for , um , uh , just in a , like a month or so , just to see if we have to make any adjustments .
+   139  DOCTOR   and i want you to follow up with your endocrinologist .
+   140  DOCTOR   okay ?
+   141  DOCTOR   and i also want to make sure that you have a recent eye exam .
+   142  DOCTOR   all right ?
+   143  DOCTOR   uh , for your third problem of your depression , let's go ahead and refer you to psychiatry , just for some , um , like , talk therapy to help you through that .
+   144  DOCTOR   okay ?
+   145  PATIENT  sure .
+   146  DOCTOR   no medications .
+   147  DOCTOR   and for your fourth problem of your reflux , let's go ahead and continue you on the omeprazole , 20 milligrams a day .
+   148  DOCTOR   do you have any questions , lawrence ?
+   149  PATIENT  not at this point .
+   150  DOCTOR   okay .
+   151  DOCTOR   um , uh , again , i want you to call me if you have any problems with your breathing , okay ?
+   152  PATIENT  you got it .
+   153  DOCTOR   hey , dragon ?
+   154  DOCTOR   finalize the notes ...

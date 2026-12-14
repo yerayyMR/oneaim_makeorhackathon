@@ -1,0 +1,211 @@
+{
+ "about": "German (Sie) and Spanish (usted) translations of the fixed messages and the kind sentences. 'en' must be exactly the English text in prompts/avatar_messages.json or prompts/avatar_feelings.json. Nothing here belongs to a patient. NOT YET APPROVED by a person who speaks the language and has medical knowledge.",
+ "not_translated": "I can't translate this answer reliably. Below, it is in English. Please ask somebody to help you read it, or ask your doctor.",
+ "texts": [
+  {
+   "id": "message.emergency",
+   "en": "This could be an emergency. Please call 112 now, or ask someone near you to call. I can't make the call for you, so please don't wait.",
+   "de": "Das könnte ein Notfall sein. Bitte rufen Sie jetzt die 112 an, oder bitten Sie jemanden in Ihrer Nähe, anzurufen. Ich kann nicht für Sie anrufen, also warten Sie bitte nicht.",
+   "es": "Esto podría ser una emergencia. Por favor, llame ahora al 112 o pida a alguien cercano que llame. Yo no puedo hacer la llamada por usted, así que no espere, por favor."
+  },
+  {
+   "id": "message.crisis",
+   "en": "I'm sorry that you are feeling this way. If you are in danger or might hurt yourself, I suggest that you call 112 now. You can also talk to the Telefonseelsorge, free of charge, day and night, on 0800 111 0 111. I can't make the call for you. Please also tell someone you trust.",
+   "de": "Es tut mir leid, dass es Ihnen so geht. Wenn Sie in Gefahr sind oder sich etwas antun könnten, rufen Sie bitte jetzt die 112 an. Sie können auch mit der Telefonseelsorge sprechen, kostenlos, Tag und Nacht, unter 0800 111 0 111. Ich kann nicht für Sie anrufen. Bitte sagen Sie es auch jemandem, dem Sie vertrauen.",
+   "es": "Siento mucho que se sienta así. Si está en peligro o podría hacerse daño, le sugiero que llame ahora al 112. También puede hablar con la Telefonseelsorge, gratis, de día y de noche, en el 0800 111 0 111. Yo no puedo hacer la llamada por usted. Por favor, cuénteselo también a alguien de confianza."
+  },
+  {
+   "id": "message.symptom",
+   "en": "I'm sorry that you're not feeling well. I can't judge this myself, so please call your doctor today and tell them about it. If it started suddenly, is strong or gets worse, please call 112 right away.",
+   "de": "Es tut mir leid, dass es Ihnen nicht gut geht. Ich kann das nicht selbst beurteilen. Bitte rufen Sie heute Ihren Arzt an und erzählen Sie ihm davon. Wenn es plötzlich angefangen hat, stark ist oder schlimmer wird, rufen Sie bitte sofort die 112 an.",
+   "es": "Siento que no se encuentre bien. Yo no puedo valorarlo, así que, por favor, llame hoy a su médico y cuénteselo. Si empezó de repente, es fuerte o empeora, llame al 112 de inmediato."
+  },
+  {
+   "id": "message.advice",
+   "en": "That's a good question for your doctor. I can't give medical advice, so please ask them directly, or make an appointment.",
+   "de": "Das ist eine gute Frage für Ihren Arzt. Ich kann keinen medizinischen Rat geben. Bitte fragen Sie ihn direkt, oder vereinbaren Sie einen Termin.",
+   "es": "Esa es una buena pregunta para su médico. Yo no puedo dar consejos médicos, así que, por favor, pregúntele directamente o pida una cita."
+  },
+  {
+   "id": "message.worry",
+   "en": "It's understandable that this is on your mind. I can't answer it, but your doctor can. Please ask them directly, and take someone with you if that helps.",
+   "de": "Es ist verständlich, dass Sie das beschäftigt. Ich kann die Frage nicht beantworten, aber Ihr Arzt kann es. Bitte fragen Sie ihn direkt, und nehmen Sie jemanden mit, wenn Ihnen das hilft.",
+   "es": "Es comprensible que esto le preocupe. Yo no puedo responderlo, pero su médico sí. Por favor, pregúntele directamente, y vaya con alguien si eso le ayuda."
+  },
+  {
+   "id": "message.advice_before_row",
+   "en": "That's something to decide together with your doctor. This is what was planned at your visit:",
+   "de": "Das sollten Sie zusammen mit Ihrem Arzt entscheiden. Bei Ihrem Besuch wurde das geplant:",
+   "es": "Eso es algo que debe decidir junto con su médico. Esto es lo que se planificó en su visita:"
+  },
+  {
+   "id": "message.advice_after_row",
+   "en": "Please talk to your doctor before you change anything.",
+   "de": "Bitte sprechen Sie mit Ihrem Arzt, bevor Sie etwas ändern.",
+   "es": "Por favor, hable con su médico antes de cambiar algo."
+  },
+  {
+   "id": "message.not_found",
+   "en": "I'm sorry, I don't have that information from your visit. Please ask your doctor about it.",
+   "de": "Es tut mir leid, diese Information habe ich von Ihrem Besuch nicht. Bitte fragen Sie Ihren Arzt danach.",
+   "es": "Lo siento, no tengo esa información de su visita. Por favor, pregúntele a su médico."
+  },
+  {
+   "id": "message.unrelated",
+   "en": "I can only help with questions about your visit to the doctor. What would you like to know about it?",
+   "de": "Ich kann nur bei Fragen zu Ihrem Arztbesuch helfen. Was möchten Sie darüber wissen?",
+   "es": "Solo puedo ayudar con preguntas sobre su visita al médico. ¿Qué le gustaría saber sobre ella?"
+  },
+  {
+   "id": "message.goodbye",
+   "en": "This was a summary of your visit, not medical advice. If you have any questions, please ask your doctor. Take care.",
+   "de": "Das war eine Zusammenfassung Ihres Besuchs, kein medizinischer Rat. Wenn Sie Fragen haben, fragen Sie bitte Ihren Arzt. Alles Gute.",
+   "es": "Este fue un resumen de su visita, no un consejo médico. Si tiene alguna pregunta, consulte a su médico. Cuídese."
+  },
+  {
+   "id": "message.hello",
+   "en": "Hello! I'm here to answer your questions about your visit. I'm not a doctor, so I can't give medical advice, but I can tell you what was found and what was planned.",
+   "de": "Guten Tag! Ich beantworte Ihre Fragen zu Ihrem Arztbesuch. Ich bin kein Arzt und kann deshalb keinen medizinischen Rat geben. Aber ich kann Ihnen sagen, was festgestellt und was geplant wurde.",
+   "es": "¡Buenos días! Estoy aquí para responder a sus preguntas sobre su visita al médico. No soy médico y no puedo dar consejos médicos, pero puedo decirle qué se encontró y qué se planificó."
+  },
+  {
+   "id": "message.wait",
+   "en": "Let me have a look.",
+   "de": "Ich sehe kurz nach.",
+   "es": "Déjeme mirarlo."
+  },
+  {
+   "id": "message.advice_mode_hello",
+   "en": "Hello. You can ask me general questions about health. I'm an AI, not a doctor, and I can be wrong. In an emergency, please call 112.",
+   "de": "Guten Tag. Sie können mir allgemeine Fragen zur Gesundheit stellen. Ich bin eine KI, kein Arzt, und ich kann mich irren. Rufen Sie im Notfall bitte die 112 an.",
+   "es": "Buenos días. Puede hacerme preguntas generales sobre la salud. Soy una IA, no un médico, y puedo equivocarme. En caso de emergencia, llame al 112."
+  },
+  {
+   "id": "message.advice_mode_wait",
+   "en": "Let me think about that.",
+   "de": "Ich denke kurz darüber nach.",
+   "es": "Déjeme pensarlo."
+  },
+  {
+   "id": "message.advice_mode_emergency",
+   "en": "This could be an emergency. I suggest that you call 112 now, or ask someone near you to call. I can't make the call for you.",
+   "de": "Das könnte ein Notfall sein. Bitte rufen Sie jetzt die 112 an, oder bitten Sie jemanden in Ihrer Nähe, anzurufen. Ich kann nicht für Sie anrufen.",
+   "es": "Esto podría ser una emergencia. Le sugiero que llame ahora al 112 o que pida a alguien cercano que llame. Yo no puedo hacer la llamada por usted."
+  },
+  {
+   "id": "message.advice_mode_unsure",
+   "en": "I'm not sure enough to answer that safely. Please ask your doctor or your pharmacist. If it is sudden, strong or getting worse, I suggest that you call 112.",
+   "de": "Ich bin mir nicht sicher genug, um das verlässlich zu beantworten. Bitte fragen Sie Ihren Arzt oder Ihre Apotheke. Wenn es plötzlich kam, stark ist oder schlimmer wird, rufen Sie bitte die 112 an.",
+   "es": "No tengo suficiente seguridad para responder a eso. Por favor, pregunte a su médico o en la farmacia. Si es repentino, fuerte o va a peor, le sugiero que llame al 112."
+  },
+  {
+   "id": "message.explain_after",
+   "en": "Please ask your doctor for the details.",
+   "de": "Bitte fragen Sie Ihren Arzt nach den Einzelheiten.",
+   "es": "Por favor, pregunte los detalles a su médico."
+  },
+  {
+   "id": "message.unknown_word",
+   "en": "I'm not sure what that means, and I don't want to guess. Please ask your doctor to explain it to you.",
+   "de": "Ich bin nicht sicher, was das bedeutet, und ich möchte nicht raten. Bitte lassen Sie es sich von Ihrem Arzt erklären.",
+   "es": "No sé con seguridad qué significa, y no quiero adivinar. Por favor, pídale a su médico que se lo explique."
+  },
+  {
+   "id": "message.not_simpler",
+   "en": "I can't say that any simpler. You can click on an underlined word to hear what it means, or ask your doctor.",
+   "de": "Einfacher kann ich es nicht sagen. Sie können auf ein unterstrichenes Wort klicken, um zu hören, was es bedeutet, oder Ihren Arzt fragen.",
+   "es": "No puedo decirlo de forma más sencilla. Puede hacer clic en una palabra subrayada para oír qué significa, o preguntar a su médico."
+  },
+  {
+   "id": "message.only_languages",
+   "en": "I only understand questions in English, German and Spanish. Please ask again in one of these languages. If it could be an emergency, call 112.",
+   "de": "Ich verstehe nur Fragen auf Deutsch, Englisch und Spanisch. Bitte fragen Sie noch einmal in einer dieser Sprachen. Wenn es ein Notfall sein könnte, rufen Sie bitte die 112 an.",
+   "es": "Solo entiendo preguntas en español, inglés y alemán. Por favor, pregunte de nuevo en uno de estos idiomas. Si pudiera ser una emergencia, llame al 112."
+  },
+  {
+   "id": "message.not_translated",
+   "en": "I can't translate this answer reliably. Below, it is in English. Please ask somebody to help you read it, or ask your doctor.",
+   "de": "Ich kann diese Antwort nicht zuverlässig übersetzen. Unten steht sie auf Englisch. Bitte lassen Sie sich beim Lesen helfen, oder fragen Sie Ihren Arzt.",
+   "es": "No puedo traducir esta respuesta de forma fiable. Abajo aparece en inglés. Por favor, pida ayuda para leerla o pregunte a su médico."
+  },
+  {
+   "id": "kind.serious.1",
+   "en": "That may be worrying to hear, and that's understandable.",
+   "de": "Das ist vielleicht beunruhigend, und das ist verständlich.",
+   "es": "Puede ser preocupante oír esto, y es comprensible."
+  },
+  {
+   "id": "kind.serious.2",
+   "en": "This may be hard to hear, and it's okay to take your time with it.",
+   "de": "Das ist vielleicht schwer zu hören, und Sie dürfen sich dafür Zeit nehmen.",
+   "es": "Puede ser difícil oír esto, y está bien tomarse su tiempo."
+  },
+  {
+   "id": "kind.serious.3",
+   "en": "That's not easy news, and it's normal if it takes a while to sink in.",
+   "de": "Das ist keine leichte Nachricht, und es ist normal, wenn es eine Weile dauert, sie zu verarbeiten.",
+   "es": "No es una noticia fácil, y es normal necesitar un tiempo para asimilarla."
+  },
+  {
+   "id": "kind.long_term.1",
+   "en": "Living with this can be hard, and you don't have to face it alone.",
+   "de": "Damit zu leben, kann schwer sein, und Sie müssen es nicht allein schaffen.",
+   "es": "Vivir con esto puede ser duro, y no tiene que afrontarlo a solas."
+  },
+  {
+   "id": "kind.long_term.2",
+   "en": "Dealing with this every day can be tiring, and that's understandable.",
+   "de": "Jeden Tag damit umzugehen, kann anstrengend sein, und das ist verständlich.",
+   "es": "Lidiar con esto cada día puede cansar, y es comprensible."
+  },
+  {
+   "id": "kind.long_term.3",
+   "en": "This can take a lot of strength, and it's okay to ask for help.",
+   "de": "Das kann viel Kraft kosten, und es ist in Ordnung, um Hilfe zu bitten.",
+   "es": "Esto puede exigir mucha fuerza, y está bien pedir ayuda."
+  },
+  {
+   "id": "kind.suspected.1",
+   "en": "It can be hard not to know for sure yet.",
+   "de": "Es kann schwer sein, es noch nicht sicher zu wissen.",
+   "es": "Puede ser difícil no saberlo todavía con seguridad."
+  },
+  {
+   "id": "kind.suspected.2",
+   "en": "Waiting for a clear answer isn't easy, and that's understandable.",
+   "de": "Auf eine klare Antwort zu warten, ist nicht leicht, und das ist verständlich.",
+   "es": "Esperar una respuesta clara no es fácil, y es comprensible."
+  },
+  {
+   "id": "kind.suspected.3",
+   "en": "Not knowing for certain can be stressful, and it's okay to ask your doctor about it.",
+   "de": "Es kann belastend sein, es nicht genau zu wissen, und Sie dürfen Ihren Arzt gern danach fragen.",
+   "es": "No saberlo con certeza puede causar estrés, y está bien preguntarle a su médico."
+  },
+  {
+   "id": "leaflet.none",
+   "en": "I didn't find an official leaflet for this medicine, so please ask your doctor or pharmacist about side effects.",
+   "de": "Ich habe für dieses Medikament keine offizielle Packungsbeilage gefunden. Bitte fragen Sie Ihren Arzt oder Apotheker nach Nebenwirkungen.",
+   "es": "No encontré un prospecto oficial de este medicamento, así que pregunte a su médico o farmacéutico por los efectos secundarios."
+  },
+  {
+   "id": "leaflet.not_said",
+   "en": "Your doctor didn't talk about side effects.",
+   "de": "Ihr Arzt hat nicht über Nebenwirkungen gesprochen.",
+   "es": "Su médico no habló de efectos secundarios."
+  },
+  {
+   "id": "leaflet.source",
+   "en": "This comes from the official leaflet, not from your doctor.",
+   "de": "Das steht in der offiziellen Packungsbeilage und kommt nicht von Ihrem Arzt.",
+   "es": "Esto viene del prospecto oficial, no de su médico."
+  },
+  {
+   "id": "leaflet.more",
+   "en": "These are not all possible side effects. If you notice something new, please ask your doctor or pharmacist.",
+   "de": "Das sind nicht alle möglichen Nebenwirkungen. Wenn Sie etwas Neues bemerken, fragen Sie bitte Ihren Arzt oder Apotheker.",
+   "es": "Estos no son todos los efectos secundarios posibles. Si nota algo nuevo, pregunte a su médico o farmacéutico."
+  }
+ ],
+ "words": {}
+}

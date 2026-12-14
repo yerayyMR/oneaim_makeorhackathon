@@ -23,7 +23,7 @@ import json
 import re
 from pathlib import Path
 
-from avatar_common import EXCEL, PROJECT, PROMPTS, ask_model, json_object, load_rows
+from avatar_common import EXCEL, PROJECT, PROMPTS, ask_model, describe, json_object, load_rows
 
 # Facts that say which illness it is, or why
 COLUMNS = {
@@ -217,10 +217,12 @@ def doctor_only(model: str, person: dict, rows: list[dict]) -> tuple[list[dict],
         if row["sheet"] in ("Lab", "Imaging"):
             row["facts"]["Status"] = "already done" if "already done" in row["facts"].get("What", "") else "planned, not done yet"
     by_person = [row for row in result if row["sheet"] == "Not discussed"]
-    known = {row["lines"] for row in by_person}
-    for row in not_discussed(model, lines, review):
-        if row["lines"] not in known:
-            by_person.append(row | {"id": f"Not discussed {len(by_person) + 1}"})
+    if not by_person:
+        return result + not_discussed(model, lines, review), review
+    # A person has already decided in web/corrections.json which ones the patient should hear. The others are only listed.
+    for row in not_discussed(model, lines, []):
+        if row["lines"] not in {mine["lines"] for mine in by_person}:
+            review.append(f"Not told, because web/corrections.json already names such symptoms: {describe([row])} (line {row['lines']}).")
     return [row for row in result if row["sheet"] != "Not discussed"] + by_person, review
 
 

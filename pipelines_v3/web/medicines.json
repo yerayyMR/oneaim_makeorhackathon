@@ -1,0 +1,20 @@
+{
+  "about": "What the official instructions say about a medicine. Only used if the doctor did not say how much or how often, and always with the remark that it is not from the doctor. 'how' is for adults. 'warning' is always said. 'group': medicines of the same group must not be taken together. Copied from the sources on 2026-12-13, in simpler words. NOT YET APPROVED by a person with medical knowledge. All other medicines get the advice to ask the doctor or pharmacist.",
+  "medicines": [
+    {"names": ["Aleve", "naproxen", "Naprosyn"], "group": "anti-inflammatory painkillers", "how_for": ["Aleve"],
+     "how": "Take one tablet of 220 milligrams every 8 to 12 hours, with a full glass of water, and not more than three tablets in 24 hours.",
+     "source": "https://api.fda.gov/drug/label.json?search=set_id:00ef5b30-71d0-4cb4-84a3-48c67d1cea2a (Aleve, Bayer). It also allows two tablets within the first hour; left out here to keep it simple."},
+    {"names": ["ibuprofen", "Advil", "Motrin"], "group": "anti-inflammatory painkillers",
+     "source": "https://www.nhs.uk/medicines/ibuprofen-for-adults/about-ibuprofen-for-adults/ : do not take ibuprofen at the same time as naproxen or other NSAIDs. The label of ibuprofen (CVS, set_id 00653b7c-7099-487e-9a01-e89781c21323) warns of stomach bleeding for this reason. No 'how', because doctors often choose another dose."},
+    {"names": ["paracetamol", "Tylenol", "acetaminophen"],
+     "how": "Take one or two tablets of 500 milligrams for each dose. Leave at least 4 hours between doses, and don't take more than 8 tablets in 24 hours.",
+     "source": "https://www.nhs.uk/medicines/paracetamol-for-adults/ (for people under 50 kilos, a lower dose may be needed)"},
+    {"names": ["Dioralyte"],
+     "how": "Dissolve each sachet in 200 millilitres of drinking water. Drink one or two sachets after each loose stool.",
+     "source": "https://www.medicines.org.uk/emc/product/2770/smpc (Dioralyte, not Dioralyte Relief)"},
+    {"names": ["viscous lidocaine", "lidocaine solution"],
+     "how": "The usual amount for adults is 15 millilitres for each dose, with at least three hours between doses.",
+     "warning": "Don't eat for 60 minutes after it, because your throat is numb and you could choke. If your doctor told you something else, please ask your doctor or pharmacist before you use it.",
+     "source": "https://api.fda.gov/drug/label.json?search=set_id:037764d3-da0e-5ebb-e063-6294a90ab6e0 (lidocaine viscous 2 percent)"}
+  ]
+}

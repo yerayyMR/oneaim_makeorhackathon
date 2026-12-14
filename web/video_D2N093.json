@@ -1,0 +1,72 @@
+{
+  "about": "The explainer video for Lawrence. say: what the avatar says. points: what the slide shows; each point appears when the avatar says the words in 'at'. Only facts from the Excel. A person must approve it.",
+  "slides": [
+    {
+      "title": "Your visit", "icon": "person", "color": "teal",
+      "say": "Hello Lawrence, it's good to see you. You came in because you were short of breath, and your legs were swollen, for about ten days. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {"at": "short of breath", "text": "Shortness of breath"},
+        {"at": "your legs", "text": "Swollen legs"},
+        {"at": "about ten days", "text": "For about 10 days"}
+      ]
+    },
+    {
+      "title": "What your doctor found", "icon": "heart", "color": "teal",
+      "say": "Your doctor found that your heart failure has got worse. Your body is holding on to fluid, and that's probably because of salty food. Your chest x-ray was normal, and pneumonia was ruled out.",
+      "points": [
+        {"at": "heart failure", "text": "Your heart failure got worse"},
+        {"at": "holding on", "text": "Your body holds on to fluid", "detail": "probably because of salty food"},
+        {"at": "chest x-ray", "text": "Chest X-ray", "tag": "NORMAL"},
+        {"at": "pneumonia", "text": "Pneumonia", "tag": "RULED OUT"}
+      ]
+    },
+    {
+      "title": "Your medicines", "icon": "pill", "color": "blue",
+      "say": "Because of your heart failure, you have a new medicine. It's called Lasix, and your record says 40 milligrams, once a day. Your omeprazole, for reflux, continues as before: 20 milligrams, once a day.",
+      "points": [
+        {"at": "Lasix", "text": "Lasix (furosemide)", "detail": "40 milligrams, once a day  ·  for your heart failure", "tag": "NEW"},
+        {"at": "omeprazole", "text": "Omeprazole", "detail": "20 milligrams, once a day  ·  for your reflux", "tag": "CONTINUES"}
+      ]
+    },
+    {
+      "title": "Your next test", "icon": "tube", "color": "blue",
+      "say": "You also have type 1 diabetes. So, in about one month, there is a blood test called hemoglobin A1c, to check whether anything needs to be adjusted.",
+      "points": [
+        {"at": "in about one month", "text": "In about 1 month"},
+        {"at": "blood test", "text": "Blood test: hemoglobin A1c", "detail": "to check your type 1 diabetes"}
+      ]
+    },
+    {
+      "title": "Follow-ups", "icon": "calendar", "color": "blue",
+      "say": "For your diabetes, your doctor also wants you to follow up with your endocrinologist. Your eye exam should be up to date as well. And for your depression, you have a referral for talk therapy.",
+      "points": [
+        {"at": "endocrinologist", "text": "Endocrinologist", "detail": "for your type 1 diabetes"},
+        {"at": "eye exam", "text": "Eye exam", "detail": "make sure that it is up to date"},
+        {"at": "talk therapy", "text": "Talk therapy", "detail": "referral to psychiatry, for your depression"}
+      ]
+    },
+    {
+      "title": "At home", "icon": "house", "color": "teal",
+      "say": "At home, please weigh yourself every day.",
+      "points": [
+        {"at": "weigh yourself", "text": "Weigh yourself every day"}
+      ]
+    },
+    {
+      "title": "When to call", "icon": "alert", "color": "red",
+      "say": "And this part is important. If your weight goes up, or doesn't go down, call your doctor. If you have any problems with your breathing, call your doctor, too. And if you get more short of breath while you are resting, call your doctor or 112, and go to the emergency department.",
+      "points": [
+        {"at": "your weight", "text": "Weight goes up, or does not go down", "detail": "call your doctor"},
+        {"at": "any problems", "text": "Problems with your breathing", "detail": "call your doctor"},
+        {"at": "more short of breath", "text": "More short of breath while resting", "detail": "call your doctor or 112, and go to the emergency department", "tag": "URGENT"}
+      ]
+    },
+    {
+      "title": "Any questions?", "icon": "check", "color": "teal",
+      "say": "That was the summary of your visit, Lawrence. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {"at": "any questions", "text": "Please ask your doctor", "detail": "This video is a summary of your visit, not medical advice."}
+      ]
+    }
+  ]
+}

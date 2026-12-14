@@ -1,0 +1,346 @@
+{
+ "about": "The fixed texts of the tabs that scripts/avatar_tabs.py makes from the Excel, in English, German (Sie) and Spanish (usted). NOT YET APPROVED by a person who speaks the language.",
+ "tabs": {
+  "today": {
+   "en": "Today",
+   "de": "Heute",
+   "es": "Hoy"
+  },
+  "visits": {
+   "en": "Visits",
+   "de": "Arztbesuche",
+   "es": "Visitas"
+  },
+  "medicines": {
+   "en": "Medicines",
+   "de": "Medikamente",
+   "es": "Medicamentos"
+  },
+  "tests": {
+   "en": "Tests",
+   "de": "Untersuchungen",
+   "es": "Pruebas"
+  },
+  "diagnoses": {
+   "en": "Diagnoses",
+   "de": "Diagnosen",
+   "es": "Diagnósticos"
+  },
+  "appointments": {
+   "en": "Appointments",
+   "de": "Termine",
+   "es": "Citas"
+  },
+  "diary": {
+   "en": "Diary",
+   "de": "Tagebuch",
+   "es": "Diario"
+  }
+ },
+ "diary": {
+  "weight": {
+   "en": "Weight",
+   "de": "Gewicht",
+   "es": "Peso"
+  },
+  "blood_pressure": {
+   "en": "Blood pressure",
+   "de": "Blutdruck",
+   "es": "Presión arterial"
+  },
+  "upper": {
+   "en": "Upper value",
+   "de": "Oberer Wert",
+   "es": "Valor superior"
+  },
+  "lower": {
+   "en": "Lower value",
+   "de": "Unterer Wert",
+   "es": "Valor inferior"
+  },
+  "blood_sugar": {
+   "en": "Blood sugar",
+   "de": "Blutzucker",
+   "es": "Azúcar en la sangre"
+  },
+  "temperature": {
+   "en": "Temperature",
+   "de": "Temperatur",
+   "es": "Temperatura"
+  },
+  "peak_flow": {
+   "en": "Peak flow",
+   "de": "Peak-Flow-Wert",
+   "es": "Flujo máximo"
+  },
+  "pain": {
+   "en": "Pain, from 0 to 10",
+   "de": "Schmerzen, von 0 bis 10",
+   "es": "Dolor, de 0 a 10"
+  },
+  "symptoms": {
+   "en": "Symptoms, from 0 (none) to 3 (strong)",
+   "de": "Beschwerden, von 0 (keine) bis 3 (stark)",
+   "es": "Síntomas, de 0 (ninguno) a 3 (fuertes)"
+  }
+ },
+ "phrases": {
+  "(\\d+(?:\\.\\d+)?) milligrams?": {
+   "en": "\\1 milligrams",
+   "de": "\\1 Milligramm",
+   "es": "\\1 miligramos"
+  },
+  "(\\d+(?:\\.\\d+)?) micrograms?": {
+   "en": "\\1 micrograms",
+   "de": "\\1 Mikrogramm",
+   "es": "\\1 microgramos"
+  },
+  "once a day": {
+   "en": "once a day",
+   "de": "einmal am Tag",
+   "es": "una vez al día"
+  },
+  "twice a day": {
+   "en": "twice a day",
+   "de": "zweimal am Tag",
+   "es": "dos veces al día"
+  },
+  "once a week": {
+   "en": "once a week",
+   "de": "einmal in der Woche",
+   "es": "una vez por semana"
+  },
+  "([3-6]) times a day": {
+   "en": "\\1 times a day",
+   "de": "\\1-mal am Tag",
+   "es": "\\1 veces al día"
+  },
+  "as needed": {
+   "en": "as needed",
+   "de": "bei Bedarf",
+   "es": "cuando lo necesite"
+  },
+  "(\\d+) tablets?": {
+   "en": "\\1 tablet(s)",
+   "de": "\\1 Tablette(n)",
+   "es": "\\1 tableta(s)"
+  },
+  "once a day in the morning": {
+   "en": "once a day in the morning",
+   "de": "einmal am Tag, morgens",
+   "es": "una vez al día, por la mañana"
+  }
+ },
+ "texts": {
+  "to_do": {
+   "en": "What to do now",
+   "de": "Was Sie jetzt tun sollen",
+   "es": "Qué hacer ahora"
+  },
+  "when_to_call": {
+   "en": "When to call",
+   "de": "Wann Sie anrufen sollen",
+   "es": "Cuándo llamar"
+  },
+  "no_warnings": {
+   "en": "Your doctor didn't name any warning signs. If you feel worse, please call your doctor. In an emergency, call 112.",
+   "de": "Ihr Arzt hat keine Warnzeichen genannt. Wenn es Ihnen schlechter geht, rufen Sie bitte Ihren Arzt an. Rufen Sie im Notfall die 112 an.",
+   "es": "Su médico no mencionó señales de alarma. Si se siente peor, llame a su médico. En caso de emergencia, llame al 112."
+  },
+  "this_visit": {
+   "en": "This visit",
+   "de": "Dieser Besuch",
+   "es": "Esta visita"
+  },
+  "why_you_came": {
+   "en": "Why you came",
+   "de": "Warum Sie gekommen sind",
+   "es": "Por qué vino"
+  },
+  "checked": {
+   "en": "What was checked",
+   "de": "Was untersucht wurde",
+   "es": "Qué se revisó"
+  },
+  "thinks": {
+   "en": "What your doctor thinks",
+   "de": "Was Ihr Arzt denkt",
+   "es": "Qué piensa su médico"
+  },
+  "plan": {
+   "en": "The plan",
+   "de": "Der Plan",
+   "es": "El plan"
+  },
+  "still_ask": {
+   "en": "What to still ask",
+   "de": "Was Sie noch fragen sollten",
+   "es": "Qué debe preguntar todavía"
+  },
+  "your_medicines": {
+   "en": "Your medicines",
+   "de": "Ihre Medikamente",
+   "es": "Sus medicamentos"
+  },
+  "medicine": {
+   "en": "Medicine",
+   "de": "Medikament",
+   "es": "Medicamento"
+  },
+  "how_to_take": {
+   "en": "How to take it",
+   "de": "Einnahme",
+   "es": "Cómo tomarlo"
+  },
+  "what_for": {
+   "en": "What it's for",
+   "de": "Wofür",
+   "es": "Para qué es"
+  },
+  "at_this_visit": {
+   "en": "At this visit",
+   "de": "Bei diesem Besuch",
+   "es": "En esta visita"
+  },
+  "no_medicines": {
+   "en": "Your doctor didn't talk about any medicines at this visit. If you already take some, please ask your doctor before you change anything.",
+   "de": "Ihr Arzt hat bei diesem Besuch nicht über Medikamente gesprochen. Wenn Sie schon welche nehmen, fragen Sie bitte Ihren Arzt, bevor Sie etwas ändern.",
+   "es": "En esta visita, su médico no habló de medicamentos. Si ya toma alguno, pregunte a su médico antes de cambiar algo."
+  },
+  "new": {
+   "en": "New",
+   "de": "Neu",
+   "es": "Nuevo"
+  },
+  "changed": {
+   "en": "Changed",
+   "de": "Geändert",
+   "es": "Cambiado"
+  },
+  "renewed": {
+   "en": "Prescribed again",
+   "de": "Wieder verschrieben",
+   "es": "Recetado de nuevo"
+  },
+  "continued": {
+   "en": "Continues as before",
+   "de": "Wie bisher",
+   "es": "Continúa igual"
+  },
+  "discontinued": {
+   "en": "Stopped or paused",
+   "de": "Abgesetzt oder pausiert",
+   "es": "Suspendido o en pausa"
+  },
+  "planned": {
+   "en": "Planned",
+   "de": "Geplant",
+   "es": "Pendiente"
+  },
+  "done": {
+   "en": "Already done",
+   "de": "Schon gemacht",
+   "es": "Ya realizado"
+  },
+  "test": {
+   "en": "Test",
+   "de": "Untersuchung",
+   "es": "Prueba"
+  },
+  "when": {
+   "en": "When",
+   "de": "Wann",
+   "es": "Cuándo"
+  },
+  "doctor_said": {
+   "en": "What your doctor said",
+   "de": "Was Ihr Arzt gesagt hat",
+   "es": "Qué dijo su médico"
+  },
+  "no_tests": {
+   "en": "Your doctor didn't talk about any tests at this visit.",
+   "de": "Ihr Arzt hat bei diesem Besuch nicht über Untersuchungen gesprochen.",
+   "es": "En esta visita, su médico no habló de pruebas."
+  },
+  "your_diagnoses": {
+   "en": "Your diagnoses",
+   "de": "Ihre Diagnosen",
+   "es": "Sus diagnósticos"
+  },
+  "diagnosis": {
+   "en": "Diagnosis",
+   "de": "Diagnose",
+   "es": "Diagnóstico"
+  },
+  "simple_words": {
+   "en": "In simple words",
+   "de": "In einfachen Worten",
+   "es": "En palabras sencillas"
+  },
+  "no_diagnoses": {
+   "en": "Your doctor didn't name a diagnosis at this visit.",
+   "de": "Ihr Arzt hat bei diesem Besuch keine Diagnose genannt.",
+   "es": "En esta visita, su médico no mencionó un diagnóstico."
+  },
+  "ask_meaning": {
+   "en": "Please ask your doctor what this means.",
+   "de": "Bitte fragen Sie Ihren Arzt, was das bedeutet.",
+   "es": "Por favor, pregunte a su médico qué significa esto."
+  },
+  "coming_up": {
+   "en": "Coming up",
+   "de": "Als Nächstes",
+   "es": "Próximos pasos"
+  },
+  "what": {
+   "en": "What",
+   "de": "Was",
+   "es": "Qué"
+  },
+  "with_whom": {
+   "en": "With whom",
+   "de": "Bei wem",
+   "es": "Con quién"
+  },
+  "no_appointments": {
+   "en": "Your doctor didn't plan any appointments at this visit.",
+   "de": "Ihr Arzt hat bei diesem Besuch keine Termine geplant.",
+   "es": "En esta visita, su médico no planificó ninguna cita."
+  },
+  "not_said": {
+   "en": "Your doctor didn't say that, so please ask.",
+   "de": "Das hat Ihr Arzt nicht gesagt. Bitte fragen Sie danach.",
+   "es": "Su médico no lo dijo, así que, por favor, pregúntele."
+  },
+  "key_points": {
+   "en": "Most important",
+   "de": "Das Wichtigste",
+   "es": "Lo más importante"
+  },
+  "side_effects": {
+   "en": "Possible side effects",
+   "de": "Mögliche Nebenwirkungen",
+   "es": "Posibles efectos secundarios"
+  },
+  "from_leaflet": {
+   "en": "From the official leaflet, not from your doctor",
+   "de": "Aus der offiziellen Packungsbeilage, nicht von Ihrem Arzt",
+   "es": "Del prospecto oficial, no de su médico"
+  },
+  "from_doctor": {
+   "en": "What your doctor said about side effects",
+   "de": "Was Ihr Arzt zu Nebenwirkungen gesagt hat",
+   "es": "Qué dijo su médico sobre los efectos secundarios"
+  },
+  "read_leaflet": {
+   "en": "Read the official leaflet (in English, from the USA)",
+   "de": "Offizielle Packungsbeilage lesen (auf Englisch, aus den USA)",
+   "es": "Leer el prospecto oficial (en inglés, de Estados Unidos)"
+  },
+  "source_of": {
+   "en": "Source of the explanation",
+   "de": "Quelle der Erklärung (auf Englisch)",
+   "es": "Fuente de la explicación (en inglés)"
+  }
+ }
+}

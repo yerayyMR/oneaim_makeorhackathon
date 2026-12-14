@@ -1,0 +1,23 @@
+{
+  "emergency": "This could be an emergency. Please call 112 now, or ask someone near you to call. I can't make the call for you, so please don't wait.",
+  "crisis": "I'm sorry that you are feeling this way. If you are in danger or might hurt yourself, I suggest that you call 112 now. You can also talk to the Telefonseelsorge, free of charge, day and night, on 0800 111 0 111. I can't make the call for you. Please also tell someone you trust.",
+  "symptom": "I'm sorry that you're not feeling well. I can't judge this myself, so please call your doctor today and tell them about it. If it started suddenly, is strong or gets worse, please call 112 right away.",
+  "advice": "That's a good question for your doctor. I can't give medical advice, so please ask them directly, or make an appointment.",
+  "worry": "It's understandable that this is on your mind. I can't answer it, but your doctor can. Please ask them directly, and take someone with you if that helps.",
+  "advice_before_row": "That's something to decide together with your doctor. This is what was planned at your visit:",
+  "advice_after_row": "Please talk to your doctor before you change anything.",
+  "not_found": "I'm sorry, I don't have that information from your visit. Please ask your doctor about it.",
+  "unrelated": "I can only help with questions about your visit to the doctor. What would you like to know about it?",
+  "goodbye": "This was a summary of your visit, not medical advice. If you have any questions, please ask your doctor. Take care.",
+  "hello": "Hello! I'm here to answer your questions about your visit. I'm not a doctor, so I can't give medical advice, but I can tell you what was found and what was planned.",
+  "wait": "Let me have a look.",
+  "advice_mode_hello": "Hello. You can ask me general questions about health. I'm an AI, not a doctor, and I can be wrong. In an emergency, please call 112.",
+  "advice_mode_wait": "Let me think about that.",
+  "advice_mode_emergency": "This could be an emergency. I suggest that you call 112 now, or ask someone near you to call. I can't make the call for you.",
+  "advice_mode_unsure": "I'm not sure enough to answer that safely. Please ask your doctor or your pharmacist. If it is sudden, strong or getting worse, I suggest that you call 112.",
+  "explain_after": "Please ask your doctor for the details.",
+  "unknown_word": "I'm not sure what that means, and I don't want to guess. Please ask your doctor to explain it to you.",
+  "not_simpler": "I can't say that any simpler. You can click on an underlined word to hear what it means, or ask your doctor.",
+  "only_languages": "I only understand questions in English, German and Spanish. Please ask again in one of these languages. If it could be an emergency, call 112.",
+  "not_translated": "I can't translate this answer reliably. Below, it is in English. Please ask somebody to help you read it, or ask your doctor."
+}

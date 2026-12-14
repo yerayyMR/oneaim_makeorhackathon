@@ -31,6 +31,12 @@ NUMBER_WORDS = {
     "eighty": "80", "ninety": "90", "hundred": "100", "thousand": "1000",
 }  # fmt: skip
 ASK_DOCTOR = "What should I still ask my doctor?"
+# The usual signs of a complete sentence, see fragment()
+VERB = re.compile(
+    r"\b(you|your|please|it|is|are|was|were|be|has|have|had|can|will|may|did|does|do|means?|shows?|showed|helps?|helped|continues?|looks?|looked|"
+    r"stays?|needs?|makes?|gets?|takes?|comes?|lowers?|thinks?|said|says|found|ruled|affects?)\b|\w['’](s|re|ll|ve|t)\b",
+    re.IGNORECASE,
+)
 EMERGENCY_WORDS = re.compile(r"\b112\b|one one two|emergency|ambulance", re.IGNORECASE)
 
 
@@ -197,7 +203,8 @@ def unexplained(row: dict) -> bool:
 
 
 def open_points(rows: list[dict]) -> dict | None:
-    """An answer in fixed words: what the doctor didn't explain, so that the patient can ask. Like a prepared answer."""
+    """What the doctor didn't explain, so that the patient can ask. Like a prepared answer: the text is in fixed words, and the
+    model normally writes its own one from the same rows."""
     points = [row for row in rows if unexplained(row) or row["sheet"] == "Not discussed"]
     if not points:
         return None
@@ -208,7 +215,15 @@ def open_points(rows: list[dict]) -> dict | None:
     if symptoms:
         text.append(f"Your doctor didn't explain this, so please ask about it: {'; '.join(symptoms)}.")
     text += map(spoken_row, urgent)
-    return {"id": "ask_doctor", "question": ASK_DOCTOR, "rows": [row["id"] for row in points], "text": " ".join(text), "fixed": True}
+    return {
+        "id": "ask_doctor",
+        "question": ASK_DOCTOR,
+        "rows": [row["id"] for row in points],
+        "text": " ".join(text),
+        "words": 80,
+        "must": ["112"] if urgent else [],
+        "include": "Every symptom in the rows, and to ask the doctor about it. If a row says to contact the practice and when to call 112, all of it.",
+    }
 
 
 def spoken_warnings(rows: list[dict]) -> str:
@@ -240,8 +255,12 @@ def time_limit(until: float):
         UNTIL.reset(token)
 
 
-def ask_model(model: str, system: str, user: str, schema: dict, history: list[dict] = ()) -> dict | None:
-    """The model's answer in the given JSON schema, or None if it is not usable. history: earlier messages."""
+def ask_model(model: str, system: str, user: str, schema: dict, history: list[dict] = (), longest: int = 2048) -> dict | None:
+    """The model's answer in the given JSON schema, or None if it is not usable. history: earlier messages.
+
+    longest: in tokens, so that an answer that never ends stops early. The schema must have every field that the instructions
+    name: otherwise the model tries to write a field that is not allowed, and does not end.
+    """
     url = os.environ.get("OLLAMA_HOST", "127.0.0.1:11434")
     if not url.startswith("http"):
         url = f"http://{url}"
@@ -255,7 +274,7 @@ def ask_model(model: str, system: str, user: str, schema: dict, history: list[di
         "stream": False,
         "think": False,
         "format": schema,
-        "options": {"temperature": 0, "seed": 0, "num_predict": 2048},
+        "options": {"temperature": 0, "seed": 0, "num_predict": longest},
     }
     request = urllib.request.Request(
         f"{url}/api/chat",
@@ -305,6 +324,19 @@ def numbers(text: str) -> set[str]:
     return {d.replace(",", ".") for d in digits} | {
         NUMBER_WORDS[w] for w in words if w in NUMBER_WORDS
     }
+
+
+def fragment(text: str, rows: list[dict]) -> str | None:
+    """The first sentence that is only copied from the Excel and has no verb, such as "No medication, no risk to self.", or None."""
+
+    def plain(words: str) -> str:
+        return " ".join(re.findall(r"[a-z0-9]+", words.lower()))
+
+    source = f" {plain(describe(rows))} "
+    for sentence in re.split(r"(?<=[.?!])\s+", text.replace("[pause]", " ").strip()):
+        if len(sentence.split()) > 1 and not VERB.search(sentence) and f" {plain(sentence)} " in source:
+            return sentence
+    return None
 
 
 def find_problem(model: str, text: str, cited: list[dict], explanations: str = "") -> str | None:

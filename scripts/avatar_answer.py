@@ -46,6 +46,7 @@ from avatar_common import (
     ask_model,
     describe,
     find_problem,
+    fragment,
     json_object,
     load_prepared,
     open_points,
@@ -179,13 +180,13 @@ def compose(
     if problem:
         more += f"\n\nYour last answer was rejected. The check said: {problem}. Write a better one."
     fields = {"answer": {"type": "string"}, "found": {"type": "boolean"}, "rows": row_list(rows)}
-    if meanings:
-        fields["explained"] = {"type": "string", "enum": [*meanings, "none"]}
+    fields["explained"] = {"type": "string", "enum": [*meanings, "none"]}  # always, because the instructions name it
     reply = ask_model(
         model,
         (PROMPTS / "avatar_answer.txt").read_text(encoding="utf-8").strip(),
         f"Rows:\n{source}\n\nQuestion:\n{json.dumps(question, ensure_ascii=False)}{more}",
         json_object(**fields),
+        longest=600,
     ) or {"answer": "", "found": False, "rows": []}
     cited = [row for row in rows if row["id"] in reply["rows"]]
     return reply["answer"].strip(), reply["found"], cited, explanations, meanings.get(reply.get("explained", "none"))
@@ -253,7 +254,9 @@ def write(
         )
     text, _, _, explanations, used = compose(model, question, rows, told, more, problem)
     longest += 15 if explanations else 0
-    return text, missing_or_early(text, answer, longest) or find_problem(model, text, rows, explanations), used
+    copied = fragment(text, rows)
+    problem = missing_or_early(text, answer, longest) or (f'"{copied}" is not a complete sentence' if copied else None)
+    return text, problem or find_problem(model, text, rows, explanations), used
 
 
 def missing_or_early(text: str, answer: dict, longest: int) -> str | None:

@@ -1,0 +1,96 @@
+{
+  "about": "The more empathetic explainer video for Lawrence. [pause]: a short silence. tone: gentle means a calmer voice without a smile. say: what the avatar says. points: what the slide shows; each point appears when the avatar says the words in 'at'. Diagnoses, causes and instructions: only what the doctor said, and as sure as the doctor said it. Symptoms: also what Lawrence said. Explanations of words come from web/words.json. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit", "icon": "person", "color": "teal",
+      "say": "Hello Lawrence, it's good to see you. You came in because you were short of breath, and your legs were swollen, for about ten days. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {"at": "short of breath", "text": "Shortness of breath"},
+        {"at": "your legs", "text": "Swollen legs"},
+        {"at": "about ten days", "text": "For about 10 days"}
+      ]
+    },
+    {
+      "title": "What your doctor found", "icon": "heart", "color": "teal", "tone": "gentle",
+      "say": "Your doctor thinks that your heart failure has got worse. That may be worrying to hear, and that's understandable. [pause] Heart failure means that the heart doesn't pump as well as it should. Your body is also holding on to some fluid, your doctor thinks, probably because of what you've been eating. Your chest x-ray was normal, and pneumonia was ruled out. Your doctor has made a plan, so let's go through it.",
+      "points": [
+        {"at": "heart failure", "text": "Heart failure: probably worse", "detail": "the heart doesn't pump as well as it should"},
+        {"at": "holding on", "text": "Your body holds on to some fluid", "detail": "probably from what you've been eating"},
+        {"at": "chest x-ray", "text": "Chest X-ray", "tag": "NORMAL"},
+        {"at": "pneumonia", "text": "Pneumonia", "tag": "RULED OUT"}
+      ]
+    },
+    {
+      "title": "Your medicines", "icon": "pill", "color": "blue",
+      "say": "Your new medicine is Lasix, a water tablet that helps your body to get rid of extra fluid. You take 40 milligrams, once a day. For your reflux, which is stomach acid that comes back up, you keep taking omeprazole: 20 milligrams, once a day.",
+      "points": [
+        {"at": "Lasix", "text": "Lasix (furosemide)", "detail": "water tablet  ·  40 milligrams, once a day", "tag": "NEW"},
+        {"at": "omeprazole", "text": "Omeprazole", "detail": "for your reflux  ·  20 milligrams, once a day", "tag": "CONTINUES"}
+      ]
+    },
+    {
+      "title": "Your next test", "icon": "tube", "color": "blue",
+      "say": "For your type 1 diabetes, you have a blood test in about one month. It's called hemoglobin A1c, and it shows your average blood sugar over the last two to three months.",
+      "points": [
+        {"at": "in about one month", "text": "In about 1 month"},
+        {"at": "hemoglobin A1c", "text": "Blood test: hemoglobin A1c", "detail": "your average blood sugar over the last 2 to 3 months"}
+      ]
+    },
+    {
+      "title": "Follow-ups", "icon": "calendar", "color": "blue",
+      "say": "Please also see your endocrinologist, the doctor who treats your diabetes, and make sure that your eye exam is up to date.",
+      "points": [
+        {"at": "endocrinologist", "text": "Endocrinologist", "detail": "for your type 1 diabetes"},
+        {"at": "eye exam", "text": "Eye exam", "detail": "make sure that it is up to date"}
+      ]
+    },
+    {
+      "title": "Support for you", "icon": "person", "color": "teal", "tone": "gentle",
+      "say": "Living with depression can be hard, and you don't have to face it alone. Your doctor has given you a referral for talk therapy. There, you speak with a trained therapist about how you feel.",
+      "points": [
+        {"at": "talk therapy", "text": "Talk therapy", "detail": "referral to psychiatry, for your depression"}
+      ]
+    },
+    {
+      "title": "At home", "icon": "house", "color": "teal",
+      "say": "At home, please weigh yourself every day. Your doctor didn't say what time of day is best, so please ask.",
+      "points": [
+        {"at": "weigh yourself", "text": "Weigh yourself every day"},
+        {"at": "what time", "text": "Ask your doctor", "detail": "Which time of day is best?"}
+      ]
+    },
+    {
+      "title": "Please ask about", "icon": "person", "color": "blue",
+      "say": "You also said that you feel very tired, and stiff in the morning. Your doctor didn't explain that, so please ask. And you woke up once at night, short of breath. Please contact the practice soon about that. If it's severe, or gets worse, call 112.",
+      "points": [
+        {"at": "very tired", "text": "Feeling very tired, and stiff in the morning", "detail": "ask your doctor"},
+        {"at": "woke up once", "text": "Woke up at night, short of breath", "detail": "contact the practice soon. If it's severe, or gets worse, call 112"}
+      ]
+    },
+    {
+      "title": "When to call", "icon": "alert", "color": "red",
+      "say": "And this part is important. If your weight goes up, or doesn't go down, call your doctor. If you have any problems with your breathing, call your doctor, too. And if you get more short of breath while you are resting, call your doctor or 112, and go to the emergency department.",
+      "points": [
+        {"at": "your weight", "text": "Weight goes up, or does not go down", "detail": "call your doctor"},
+        {"at": "any problems", "text": "Problems with your breathing", "detail": "call your doctor"},
+        {"at": "more short of breath", "text": "More short of breath while resting", "detail": "call your doctor or 112, and go to the emergency department", "tag": "URGENT"}
+      ]
+    },
+    {
+      "title": "Three things to remember", "icon": "check", "color": "teal",
+      "say": "So, three things to remember. Take your new water tablet once a day. Weigh yourself every day. And call if your weight goes up or doesn't go down, or if you have problems with your breathing. At rest, that's urgent: call your doctor or 112.",
+      "points": [
+        {"at": "water tablet", "text": "Take Lasix, your water tablet, once a day"},
+        {"at": "weigh yourself", "text": "Weigh yourself every day"},
+        {"at": "call if", "text": "Call your doctor", "detail": "Weight goes up or doesn't go down, or problems with your breathing. More short of breath at rest: call your doctor or 112, and go to the emergency department"}
+      ]
+    },
+    {
+      "title": "Any questions?", "icon": "check", "color": "teal",
+      "say": "That was the summary of your visit, Lawrence. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {"at": "any questions", "text": "Please ask your doctor", "detail": "This video is a summary of your visit, not medical advice."}
+      ]
+    }
+  ]
+}

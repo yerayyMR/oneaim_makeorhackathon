@@ -25,6 +25,7 @@ from avatar_common import (
     ask_model,
     describe,
     find_problem,
+    fragment,
     friendly,
     json_object,
     row_list,
@@ -83,6 +84,10 @@ def rule_problem(text: str, rows: list[dict]) -> str | None:
         return "the test is only planned, so it has no result yet"
     if re.search(r"didn't talk about|did not talk about", text):
         return "do not say that the doctor didn't talk about something"
+    if found := fragment(text, rows):
+        return f'"{found}" is not a complete sentence'
+    if any(row["sheet"] == "Unexplained Symptoms" for row in rows) and not re.search(r"\bask\b", text):
+        return "the doctor didn't explain this, so say that the patient should ask about it"
     return None
 
 

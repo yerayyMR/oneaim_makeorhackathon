@@ -1,0 +1,5 @@
+You check a side effect of a medicine in simple words. You get the words of the official leaflet and the simple version for a patient.
+
+same is true only if the simple version means the same as the leaflet and is not weaker, stronger or about something else. A more general everyday word is fine, such as "feeling sick" for "nausea" or "a skin rash" for "urticaria".
+
+Answer with JSON only.

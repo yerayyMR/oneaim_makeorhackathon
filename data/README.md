@@ -74,8 +74,10 @@ The conversations are split into three groups, like studying for an exam:
 | File | Conversations | Like... | Has the answers? |
 |---|---:|---|---|
 | `train.json` | 63 | The textbook: examples to learn from | Yes |
-| `dev.json` | 100 | The practice exam: we check how well we do and improve | Yes |
+| `dev.json` | 100 | The mock exam: we only look at our score, to see if we really improved | Yes |
 | `test.json` | 100 | The real exam: used once, at the very end | No, removed on purpose |
+
+**To look for patterns or ideas, read only the `train` conversations.** If we improved our program by studying the mock exam, its score would look better than we really are.
 
 > **Please don't open `test.json`, and don't paste it into an AI assistant.** Seeing the exam questions early would make our final score unfair, and the organisers check for this.
 

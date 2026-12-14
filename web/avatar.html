@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital assistant</title>
+<style>
+  :root { --ink: #17252b; --soft: #55676e; --line: #d5dfe1; --paper: #f1f7f6; --card: #fff; --accent: #0b6b6b; --urgent: #b02020; }
+  body.advice { --paper: #f3f4fb; --accent: #3d4aa0; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; min-height: 100vh; font: 18px/1.5 Lato, system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  main { max-width: 1200px; margin: 0 auto; padding: 1.2rem 1rem 2rem; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; margin-bottom: 1rem; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  .mode { background: var(--accent); color: #fff; border-radius: 99px; padding: .15rem .9rem; font-size: .9rem; font-weight: 600; }
+  #language { margin-left: auto; font: inherit; font-size: .95rem; border-radius: 12px; border: 1px solid var(--line); padding: .35rem .7rem; background: var(--card); color: inherit; cursor: pointer; }
+  header #draft { color: #7a4b00; font-weight: 600; }
+  header p { flex-basis: 100%; margin: 0; color: var(--soft); font-size: .95rem; }
+  .stage { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; }
+  .watching .stage { grid-template-columns: minmax(0, 1fr); }
+  .watching .person, .watching #card { display: none; }
+  video { width: 100%; max-height: 72vh; display: block; border-radius: 16px; background: #dfeaea; }
+  #card { background: var(--card); border-radius: 20px; border-left: 10px solid var(--accent); padding: 1.6rem 1.8rem; min-height: 300px; box-shadow: 0 8px 30px rgb(20 50 60 / .09); }
+  #card.urgent { background: var(--urgent); border-color: #6d0f0f; color: #fff; }
+  #asked { margin: 0 0 .6rem; color: var(--soft); }
+  .urgent #asked { color: #ffdede; }
+  #answer { margin: 0; font-size: 1.6rem; line-height: 1.4; font-weight: 600; text-wrap: pretty; }
+  #more { margin: 1rem 0 0; white-space: pre-line; }
+  .new { animation: rise .5s ease-out; }
+  @keyframes rise { from { opacity: 0; transform: translateX(40px); } }
+  .dots::after { content: ""; animation: dots 1.4s steps(4) infinite; }
+  @keyframes dots { 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+  .person { text-align: center; }
+  .face { position: relative; width: 100%; max-width: 290px; aspect-ratio: 1; margin: 0 auto; border-radius: 28px; overflow: hidden; background: #cfdcdc; box-shadow: 0 8px 30px rgb(20 50 60 / .15); }
+  .face img, .face video { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; display: block; border-radius: 0; }
+  .face .speaker { opacity: 0; transition: opacity .25s; }
+  .face .speaker.on { opacity: 1; }
+  .speaking .face { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 55%, transparent), 0 8px 30px rgb(20 50 60 / .15); }
+  .word { font: inherit; color: inherit; background: none; border: 0; border-radius: 4px; padding: 0 .1em; text-decoration: underline dotted 2px; text-underline-offset: .2em; text-decoration-color: var(--accent); }
+  .word:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+  .urgent .word { text-decoration-color: #fff; }
+  #links { margin: 1rem 0 0; }
+  #links a { color: var(--accent); font-weight: 600; margin-right: 1.2rem; display: inline-block; }
+  #tools button { font-size: .95rem; padding: .4rem .9rem; border-radius: 99px; }
+  .urgent #tools button { color: var(--ink); }
+  .person b { display: block; margin-top: .7rem; }
+  .small { color: var(--soft); font-size: .85rem; }
+  #status { min-height: 1.6em; margin: .8rem 0 .2rem; color: var(--soft); }
+  form, .row { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .row { margin-top: .7rem; }
+  input, button { font: inherit; border-radius: 12px; border: 1px solid var(--line); padding: .65rem 1rem; background: var(--card); color: inherit; }
+  input { flex: 1 1 14rem; min-width: 0; }
+  button { cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button.main { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button:disabled, input:disabled { opacity: .55; cursor: default; }
+  button.recording { background: var(--urgent); border-color: var(--urgent); color: #fff; }
+  #ideas button { font-size: .95rem; padding: .4rem .9rem; border-radius: 99px; }
+  :focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+  details { margin-top: 1.4rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .7rem 1rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  #talk { list-style: none; margin: .5rem 0 0; padding: 0; }
+  #talk li { padding: .5rem 0; border-top: 1px solid var(--line); white-space: pre-line; }
+  #talk b { color: var(--soft); font-size: .85rem; display: block; }
+  #tabs { display: flex; gap: .3rem; overflow-x: auto; margin-bottom: 1.2rem; padding: .35rem; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+  #tabs a { flex: none; padding: .45rem 1rem; border-radius: 12px; color: inherit; text-decoration: none; font-weight: 600; }
+  #tabs a:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+  #tabs a[aria-current] { background: var(--accent); color: #fff; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem 1.4rem; margin-top: 1.2rem; }
+  .page .box:first-child { margin-top: 0; }
+  .unchecked { margin: 0 0 .8rem; color: #7a4b00; font-weight: 600; }
+  .box h2 { font-size: 1.25rem; margin: 0 0 .7rem; display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .8rem; }
+  .box ul { margin: 0; padding-left: 1.2rem; }
+  .box li + li { margin-top: .35rem; }
+  .box.warning { border: 2px solid var(--urgent); }
+  .box.warning h2 { color: var(--urgent); }
+  .box > p { margin: .9rem 0 0; }
+  .box h2 + p { margin: 0 0 .9rem; }
+  .invented { background: #ffe3bd; color: #6b3d00; border-radius: 99px; padding: .1rem .8rem; font-size: .85rem; }
+  .pair { display: grid; gap: 0 1.2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .box table { width: 100%; border-collapse: collapse; text-align: left; }
+  .box th, .box td { padding: .7rem .9rem .7rem 0; border-top: 1px solid var(--line); vertical-align: top; }
+  .box thead th { border-top: 0; padding-top: 0; color: var(--soft); font-size: .9rem; }
+  .box tbody th { width: 24%; }
+  .asking { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: .8rem; }
+  .asking button, .meaning button, #then button { font-size: .95rem; padding: .4rem .9rem; border-radius: 99px; }
+  .meaning { background: var(--paper); border-left: 5px solid var(--accent); border-radius: 8px; padding: .6rem .9rem; margin-top: .8rem; }
+  .meaning button { margin-left: .6rem; }
+  #then p { flex-basis: 100%; margin: .6rem 0 0; font-weight: 600; }
+  #offer { text-align: center; min-height: 3.4rem; }
+  #offer button { animation: rise .5s ease-out; }
+  .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .3rem; }
+  .days span { text-align: center; color: var(--soft); font-size: .85rem; }
+  .days button { padding: .3rem .1rem; min-height: 3.2rem; border-radius: 10px; line-height: 1.2; }
+  .days button small { display: block; min-height: 1.2em; font-weight: 700; }
+  .days .all { background: color-mix(in srgb, var(--accent) 20%, #fff); }
+  .days .some { background: color-mix(in srgb, var(--accent) 7%, #fff); }
+  .days .now { border-color: var(--ink); }
+  .days [aria-pressed=true] { outline: 3px solid var(--accent); outline-offset: -1px; font-weight: 700; }
+  .month { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .7rem; }
+  .month b { font-size: 1.1rem; }
+  .month button { padding: .35rem .9rem; }
+  .pill { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+  .pill > div:first-child { flex: 1 1 14rem; }
+  .pill > div:first-child span { color: var(--soft); display: block; font-size: .95rem; }
+  .pill button { min-width: 8rem; }
+  .pill button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  .measure { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem; margin-top: .8rem; }
+  .measure label { font-size: .9rem; color: var(--soft); }
+  .measure input { display: block; width: 8.5rem; flex: none; margin-top: .2rem; color: var(--ink); font-size: 1.1rem; }
+  .higher { border-left: 6px solid var(--urgent); background: #fdf0f0; border-radius: 8px; padding: .6rem .9rem; }
+  .chart { position: relative; margin-top: 1rem; }
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .chart text { fill: var(--soft); font-size: 13px; }
+  .chart text.end { fill: var(--ink); font-weight: 700; }
+  .tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--ink); color: #fff; border-radius: 8px; padding: .25rem .6rem; font-size: .9rem; white-space: nowrap; pointer-events: none; }
+  .printed { display: none; }
+  @media print {
+    body { background: #fff; font-size: 12pt; }
+    #tabs, #mode, #language, #notice, #form, #ideas, .asking, .meaning, .measure, .pill button, .month button, .tip, .small, .print, .box:has(.printed) h2, main:has(#page-medicines:not([hidden])) #title { display: none !important; }
+    .printed { display: block; }
+    .box { border: 0; padding: 0; }
+    .word { text-decoration: none; padding: 0; }
+  }
+  @media (max-width: 800px) { .pair { grid-template-columns: minmax(0, 1fr); }
+    .box table, .box tbody, .box tr, .box th, .box td { display: block; width: auto !important; } .box thead { display: none; }
+    .box tr { border-top: 1px solid var(--line); padding: .6rem 0; } .box tbody tr:first-child { border-top: 0; } .box tbody th, .box td { border: 0; padding: .1rem 0; }
+    .box td[data-column]::before { content: attr(data-column) ": "; color: var(--soft); font-size: .9rem; } }
+  @media (max-width: 800px) { .stage { grid-template-columns: minmax(0, 1fr); } .person { order: -1; } .face { max-width: 150px; } #answer { font-size: 1.3rem; } }
+  @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">Digital assistant</h1>
+    <span class="mode" id="mode" hidden></span>
+    <select id="language" aria-label="Language / Sprache / Idioma" hidden></select>
+    <p id="notice"></p>
+    <p id="draft" hidden></p>
+  </header>
+
+  <nav id="tabs" hidden></nav>
+
+  <div id="today">
+  <div class="stage">
+    <div id="film" hidden>
+    <video id="video" controls playsinline preload="metadata"><track id="captions" kind="captions" srclang="en" label="English"></video>
+    <div id="offer" hidden></div>
+    </div>
+    <section id="card" aria-live="polite">
+      <p id="asked"></p>
+      <p id="answer">One moment, please.</p>
+      <p id="more"></p>
+      <p id="links" hidden></p>
+      <div class="row" id="tools" hidden>
+        <button type="button" id="simpler" data-text="simpler">Explain this more simply</button>
+        <button type="button" id="repeat" data-text="repeat">🔊 Say it again</button>
+        <span class="small" id="hint" data-text="hint" hidden>Click an underlined word to hear what it means.</span>
+      </div>
+      <div class="row" id="then" hidden></div>
+      <div class="row" id="begin" hidden>
+        <button class="main" id="watch">▶ Watch the summary of my visit</button>
+        <button class="main" id="start" data-text="start">Ask a question</button>
+      </div>
+    </section>
+    <section class="person" aria-label="Avatar">
+      <div class="face" id="face">
+        <img id="picture" src="/face.png" alt="The digital assistant, a computer-generated person">
+        <video id="listening" muted loop playsinline hidden aria-hidden="true"></video>
+      </div>
+      <b data-text="assistant_name">Your digital assistant</b>
+      <span class="small" data-text="assistant_about">AI-generated person and voice, not a doctor</span>
+    </section>
+  </div>
+
+  <p id="status" role="status"></p>
+  <form id="form">
+    <input id="question" aria-label="Your question" placeholder="Type your question" maxlength="600" autocomplete="off" disabled>
+    <button class="main" id="send" data-text="send" disabled>Ask</button>
+    <button type="button" id="microphone" hidden disabled>🎤 Speak</button>
+    <button type="button" id="stop" data-text="stop" hidden>Stop speaking</button>
+    <button type="button" id="again" hidden>▶ Back to the video</button>
+  </form>
+  <div class="row" id="ideas"></div>
+
+  <div id="today-cards" class="pair"></div>
+
+  <details>
+    <summary data-text="conversation">Our conversation</summary>
+    <ol id="talk"></ol>
+  </details>
+  </div>
+
+  <div id="pages"></div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const IDEAS = {  // only if the server knows none
+  record: ["What did the doctor find?", "Which medicines do I take?", "When should I call the doctor?"],
+  advice: ["Which foods contain a lot of salt?", "My back hurts. Do I need an MRI?", "How can I sleep better?", "What does a blood pressure of 150 mean?"],
+};
+const video = $("video"), history = [];
+let data = null, turn = 0, recorder = null, speaker = null, current = null;
+let place = "today", asking = false, offer = null;
+let language = "en", drawn = null;  // drawn: shows the fixed text on the card again, or null if the card shows an answer
+
+// --- Languages, see web/page_texts.json ---
+function t(key, values = {}) {
+  const text = data.texts[language][key] ?? data.texts.en[key];
+  return text.replace(/\{(\w+)\}/g, (whole, name) => values[name] ?? whole);
+}
+
+// The language of the video: the chosen one, otherwise English, or null if there is no video.
+function film() { return [language, "en"].find((l) => data.videos.includes(l)) ?? null; }
+
+function loadVideo() {
+  const wanted = film();
+  if (!wanted || video.dataset.language === wanted) return;
+  video.dataset.language = wanted;
+  video.src = "/video.mp4?language=" + wanted;
+  $("captions").srclang = wanted; $("captions").label = data.texts[wanted].language;
+  $("captions").src = "/captions.vtt?language=" + wanted;
+}
+
+function choose(wanted) {
+  language = data.texts[wanted] ? wanted : "en";
+  try { sessionStorage.setItem("language", language); } catch { /* only forgotten after a reload */ }
+  document.documentElement.lang = $("language").value = language;
+  for (const item of document.querySelectorAll("[data-text]")) item.textContent = t(item.dataset.text);
+  drawTabs();
+  for (const button of $("then").querySelectorAll("button")) button.textContent = translated(button.dataset.question);
+  if ($("then").firstChild) $("then").firstChild.textContent = t("more_question");
+  document.title = $("title").textContent = t(data.mode + "_title");
+  $("mode").textContent = t(data.mode + "_mode");
+  $("notice").textContent = t(data.mode + "_notice");
+  showDraft(drawn ? language : current?.language ?? language);
+  $("picture").alt = t("assistant_picture");
+  $("question").placeholder = t("question_placeholder"); $("question").ariaLabel = t("question_label");
+  $("microphone").textContent = t(recorder ? "microphone_stop" : "microphone");
+  const note = film() && film() !== language ? t("video_in_english") : "";
+  $("watch").textContent = t("watch") + note; $("again").textContent = t("again") + note;
+  [...$("ideas").children].forEach((button) => { button.textContent = translated(button.dataset.question); });
+  if (document.body.classList.contains("watching")) {
+    const before = video.dataset.language;
+    loadVideo();
+    $("status").textContent = t("video_hint");
+    offerQuestion();
+    if (before !== video.dataset.language && place === "today") video.play().catch(() => {});
+    return;
+  }
+  loadVideo();
+  if (drawn) { quiet(); $("status").textContent = ""; drawn(); }  // an answer stays as it was given
+}
+
+// --- The tabs, see web/record_<patient>.json. Patients without this file have none. ---
+function element(name, text = "", className = "") {
+  const made = document.createElement(name);
+  made.append(text);
+  if (className) made.className = className;
+  return made;
+}
+
+function words(text) {  // the text, in which a click on a difficult word shows its explanation below
+  const made = document.createElement("span"), explained = data.words[language] ?? {};
+  let rest = text;
+  const names = Object.keys(explained).sort((a, b) => b.length - a.length);
+  const any = names.length && new RegExp("(?<![\\p{L}\\d])(" + names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(?![\\p{L}\\d])", "iu");
+  for (let found; any && (found = any.exec(rest)); rest = rest.slice(found.index + found[0].length)) {
+    const name = names.find((n) => n.toLowerCase() === found[0].toLowerCase()), button = element("button", found[0], "word");
+    button.type = "button"; button.title = t("word_title");
+    button.onclick = () => meaning(button, explained[name]);
+    made.append(rest.slice(0, found.index), button);
+  }
+  made.append(rest);
+  return made;
+}
+
+function meaning(button, text) {
+  const box = button.closest(".box"), old = box.querySelector(".meaning");
+  if (old) old.remove();
+  if (old?.from === button) return;
+  const made = element("div", "", "meaning"), close = element("button", t("close"));
+  made.from = button;
+  made.setAttribute("role", "status");
+  made.append(element("b", t("word_general")), text, close);
+  close.type = "button";
+  close.onclick = () => { made.remove(); button.focus(); };
+  const near = button.closest("tr");
+  if (near) {
+    const cell = element("td"), row = element("tr");
+    cell.colSpan = near.children.length; cell.append(made); row.append(cell); row.className = "meaning-row";
+    for (const before of box.querySelectorAll(".meaning-row")) before.remove();
+    near.after(row);
+  } else (button.closest("li") ?? button.closest("p")).append(made);
+}
+
+function card(content) {
+  const say = (text) => text[language] ?? text.en, box = element("section", "", "box" + (content.urgent ? " warning" : "")), title = element("h2", say(content.title));
+  if (content.invented) title.append(element("span", t("invented"), "invented"));
+  box.append(title);
+  if (content.print) box.append(element("h1", t("print_title"), "printed"), element("p", data.patient, "printed"));
+  if (content.note) box.append(element("p", say(content.note)));
+  if (content.items) {
+    const list = element("ul");
+    for (const item of content.items) { const line = element("li"); line.append(words(say(item))); list.append(line); }
+    box.append(list);
+  }
+  if (content.table) {
+    const table = element("table"), body = element("tbody"), columns = (content.table.columns ?? []).map(say);
+    if (columns.length) {
+      const head = element("thead"), row = element("tr");
+      for (const column of columns) { const cell = element("th", column); cell.scope = "col"; row.append(cell); }
+      head.append(row); table.append(head);
+    }
+    for (const cells of content.table.rows) {
+      const row = element("tr");
+      cells.forEach((text, n) => {
+        const cell = element(n ? "td" : "th");
+        if (!n) cell.scope = "row"; else if (columns[n]) cell.dataset.column = columns[n];
+        cell.append(words(say(text)));
+        row.append(cell);
+      });
+      body.append(row);
+    }
+    table.append(body); box.append(table);
+  }
+  if (content.end) { const end = element("p"); end.append(words(say(content.end))); box.append(end); }
+  if (content.print) {
+    const row = element("div", "", "row print"), button = element("button", t("print"));
+    button.type = "button"; button.onclick = () => window.print();
+    row.append(button);
+    box.append(row, element("p", t("print_note"), "printed"));
+  }
+  if (content.ask) {
+    const row = element("div", "", "row asking");
+    for (const question of content.ask) {
+      const button = element("button", "💬 " + t("ask_assistant") + translated(question), "asker");
+      button.type = "button"; button.disabled = asking;
+      button.onclick = () => { open("today"); ask(translated(question)); };
+      row.append(button);
+    }
+    box.append(row);
+  }
+  return box;
+}
+
+// --- The diary, see scripts/avatar_diary.py. Every entry is saved at once on the server. ---
+const pad = (n) => String(n).padStart(2, "0");
+const iso = (date) => `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+const dateOf = (day) => { const [y, m, d] = day.split("-").map(Number); return new Date(y, m - 1, d, 12); };  // at noon, so that no clock change moves it
+const written = (day, style) => new Intl.DateTimeFormat(language, style).format(dateOf(day));
+const numeral = (n, decimals) => new Intl.NumberFormat(language, { minimumFractionDigits: decimals, maximumFractionDigits: decimals }).format(n);
+let diaryDay = iso(new Date()), diaryMonth = diaryDay.slice(0, 7), diaryNote = "";
+
+async function saveEntry(item, entry) {
+  const day = diaryDay;
+  diaryNote = t("diary_not_saved");
+  try {
+    const response = await fetch("/diary", { method: "POST", body: JSON.stringify({ day, item, entry }) });
+    if (response.ok) { data.diary[day] = (await response.json()).day; diaryNote = t(entry ? "diary_saved" : "diary_removed"); }
+  } catch { /* the note says that it was not saved */ }
+  drawDiary();
+}
+
+function drawDiary() {
+  const tab = data.tabs.find((one) => one.diary), page = $("page-diary");
+  if (!tab || !page) return;
+  const { medicines, values } = tab.diary, focused = document.activeElement?.dataset?.key;
+  page.textContent = "";
+  if (data.tabs_draft) page.append(element("p", t("tabs_draft"), "unchecked"));
+  if (!medicines.length && !values.length) { const box = element("section", "", "box"); box.append(element("p", t("diary_nothing"))); page.append(box); return; }
+  const both = element("div", "", "pair");
+  both.append(dayBox(medicines, values), calendarBox(medicines, values));
+  page.append(both, ...values.map(valueBox));
+  const last = element("section", "", "box"), clear = element("button", t("diary_clear"));
+  clear.type = "button";
+  clear.onclick = async () => {
+    if (!window.confirm(t("diary_clear_sure"))) return;
+    diaryNote = t("diary_not_saved");
+    try { if ((await fetch("/diary/clear", { method: "POST", body: "{}" })).ok) { data.diary = {}; diaryNote = t("diary_removed"); } } catch { /* see above */ }
+    drawDiary();
+  };
+  const row = element("div", "", "row print");
+  row.append(clear);
+  last.append(element("p", t("diary_private")), row);
+  page.append(last);
+  if (focused) [...page.querySelectorAll("button")].find((button) => button.dataset.key === focused)?.focus();  // everything was drawn again
+}
+
+function dayBox(medicines, values) {
+  const local = (text) => text[language] ?? text.en, box = element("section", "", "box");
+  const title = diaryDay === iso(new Date()) ? t("diary_today") + ", " : "";
+  box.append(element("h2", title + written(diaryDay, { weekday: "long", day: "numeric", month: "long" })));
+  const entries = data.diary[diaryDay] ?? {};
+  for (const medicine of medicines) {
+    const taken = entries[medicine.id]?.[0] ?? 0, all = medicine.times, line = element("div", "", "pill"), name = element("div");
+    name.append(element("b", local(medicine.name)), element("span", local(medicine.how)));
+    if (!all) name.append(element("span", t("diary_other")));
+    const button = element("button", all > 1 ? t("diary_taken_of", { n: taken, all }) : (taken ? "✓ " : "") + t("diary_taken"));
+    button.type = "button"; button.ariaLabel = `${local(medicine.name)}: ${button.textContent}`;
+    button.setAttribute("aria-pressed", String(taken > 0 && taken >= (all || 1)));
+    button.dataset.key = medicine.id;
+    // With several times a day, each click counts one more. After the last one, it starts again at none.
+    button.onclick = () => saveEntry(medicine.id, taken < (all || 1) ? [taken + 1] : null);
+    line.append(name, button);
+    box.append(line);
+  }
+  if (medicines.length) box.append(element("p", t("diary_forgot"), "small"));
+  const note = element("p", diaryNote);
+  note.setAttribute("role", "status");
+  box.append(note);
+  return box;
+}
+
+function calendarBox(medicines, values) {
+  const box = element("section", "", "box"), bar = element("div", "", "month"), grid = element("div", "", "days");
+  const today = iso(new Date()), [year, month] = diaryMonth.split("-").map(Number), daily = medicines.filter((one) => one.times);
+  const move = (step, label, sign) => {
+    const button = element("button", sign), target = iso(new Date(year, month - 1 + step, 1, 12)).slice(0, 7);
+    button.type = "button"; button.ariaLabel = label; button.disabled = target > today.slice(0, 7); button.dataset.key = sign;
+    button.onclick = () => { diaryMonth = target; drawDiary(); };
+    return button;
+  };
+  bar.append(move(-1, t("diary_before"), "‹"), element("b", written(diaryMonth + "-01", { month: "long", year: "numeric" })), move(1, t("diary_after"), "›"));
+  for (let n = 0; n < 7; n++) grid.append(element("span", new Intl.DateTimeFormat(language, { weekday: "short" }).format(new Date(2024, 0, 1 + n, 12))));  // 1 January 2024 was a Monday
+  const first = (new Date(year, month - 1, 1, 12).getDay() + 6) % 7, length = new Date(year, month, 0, 12).getDate();
+  for (let n = 0; n < first; n++) grid.append(element("span"));
+  for (let n = 1; n <= length; n++) {
+    const day = `${diaryMonth}-${pad(n)}`, entries = data.diary[day] ?? {}, button = element("button", String(n)), signs = [], said = [];
+    const took = medicines.some((one) => entries[one.id]), all = daily.length ? daily.every((one) => (entries[one.id]?.[0] ?? 0) >= one.times) : took;
+    if (took) { signs.push(all ? "✓" : "½"); said.push(t(all ? "diary_all" : "diary_some")); button.classList.add(all ? "all" : "some"); }
+    if (values.some((one) => entries[one.id])) { signs.push("•"); said.push(t("diary_value")); }
+    button.append(element("small", signs.join(" ")));
+    button.type = "button"; button.disabled = day > today; button.dataset.key = day;
+    button.ariaLabel = [written(day, { day: "numeric", month: "long" }), ...said].join(", ");
+    if (day === today) button.classList.add("now");
+    button.setAttribute("aria-pressed", String(day === diaryDay));
+    button.onclick = () => { diaryDay = day; diaryNote = ""; drawDiary(); };
+    grid.append(button);
+  }
+  const legend = [...(medicines.length ? ["✓ " + t("diary_all"), "½ " + t("diary_some")] : []), ...(values.length ? ["• " + t("diary_value")] : [])];
+  box.append(element("h2", t("diary_calendar")), bar, grid, element("p", legend.join("   "), "small"));
+  return box;
+}
+
+function series(value) {  // one point for each measurement, with one number for each field
+  const points = [], size = value.fields.length;
+  for (const day of Object.keys(data.diary).sort()) {
+    const entry = data.diary[day][value.id];
+    for (let slot = 0; entry && slot < value.times; slot++) {
+      const numbers = entry.slice(slot * size, (slot + 1) * size);
+      if (numbers.every((n) => n !== null)) points.push({ day, slot, numbers });
+    }
+  }
+  return points;
+}
+
+function valueBox(value) {
+  const local = (text) => text[language] ?? text.en, box = element("section", "", "box"), points = series(value), size = value.fields.length;
+  const show = (numbers) => numbers.map((n, i) => numeral(n, value.fields[i].decimals)).join(" / ");
+  box.append(element("h2", local(value.name)));
+  const latest = points.at(-1), before = points.at(-2);
+  if (value.rule) {
+    const rule = element("p", "", "rule");
+    if (value.warn_if_up && before && latest.numbers[0] > before.numbers[0]) {
+      rule.className = "higher";
+      rule.append(element("b", t("diary_up", { before: show(before.numbers), after: show(latest.numbers), unit: value.unit })), " ");
+    }
+    rule.append(local(value.rule));
+    box.append(rule);
+  }
+  const form = element("form", "", "measure"), old = data.diary[diaryDay]?.[value.id] ?? [], inputs = [];
+  for (let n = 0; n < size * value.times; n++) {
+    const field = value.fields[n % size], label = element("label"), input = element("input");
+    const when = value.times > 1 ? t(n < size ? "diary_morning" : "diary_evening") + ": " : "";
+    input.inputMode = "decimal"; input.autocomplete = "off"; input.value = old[n] == null ? "" : numeral(old[n], field.decimals);
+    label.append(`${when}${local(field.name)}${value.unit && value.unit !== "0-10" ? ` (${value.unit})` : ""}`, input);
+    inputs.push(input); form.append(label);
+  }
+  const save = element("button", `${t("diary_save")}: ${written(diaryDay, { day: "numeric", month: "long" })}`, "main"), note = element("p");
+  save.type = "submit"; note.setAttribute("role", "alert");
+  form.append(save);
+  if (old.length) { const remove = element("button", t("diary_remove")); remove.type = "button"; remove.onclick = () => saveEntry(value.id, null); form.append(remove); }
+  form.onsubmit = (event) => {
+    event.preventDefault();
+    const entry = inputs.map((input) => input.value.trim() === "" ? null : Number(input.value.trim().replace(",", ".")));
+    for (const [n, number] of entry.entries()) {
+      const field = value.fields[n % size], half = entry.slice(Math.floor(n / size) * size, (Math.floor(n / size) + 1) * size);
+      const missing = number === null && (entry.every((one) => one === null) || half.some((one) => one !== null));
+      if (missing || (number !== null && !(number >= field.min && number <= field.max))) {
+        note.textContent = t("diary_number", { min: field.min, max: field.max }); inputs[n].focus();
+        return;
+      }
+    }
+    saveEntry(value.id, entry);
+  };
+  box.append(form, note);
+  if (!points.length) { box.append(element("p", t("diary_none"), "small")); return box; }
+  if (points.length > 1) box.append(chart(value, points, show));
+  const list = element("details"), table = element("table"), head = element("tr"), top = element("thead"), body = element("tbody");
+  for (const name of [t("diary_date"), local(value.name) + (value.unit && value.unit !== "0-10" ? ` (${value.unit})` : "")]) { const cell = element("th", name); cell.scope = "col"; head.append(cell); }
+  for (const point of [...points].reverse()) {
+    const row = element("tr"), when = value.times > 1 ? ", " + t(point.slot ? "diary_evening" : "diary_morning") : "";
+    row.append(element("td", written(point.day, { day: "numeric", month: "long", year: "numeric" }) + when), element("td", show(point.numbers)));
+    body.append(row);
+  }
+  top.append(head); table.append(top, body); list.append(element("summary", t("diary_list")), table); box.append(list);
+  return box;
+}
+
+function chart(value, all, show) {  // the last 60 measurements as a line, with the values on hover and in the list below
+  const shape = (name, values, text) => {
+    const made = document.createElementNS("http://www.w3.org/2000/svg", name);
+    for (const [key, one] of Object.entries(values)) made.setAttribute(key, one);
+    if (text !== undefined) made.textContent = text;
+    return made;
+  };
+  const local = (text) => text[language] ?? text.en, points = all.slice(-60), W = 720, H = 240, left = 48, right = 96, top = 14, bottom = 30;
+  const numbers = points.flatMap((point) => point.numbers), least = value.fields[0].decimals ? 2 : 10;
+  const low = Math.min(...numbers), high = Math.max(...numbers), spread = Math.max(high - low, least);
+  const step = [0.5, 1, 2, 5, 10, 20, 50, 100, 200].find((one) => spread / one <= 4) ?? 500;
+  const from = Math.floor((low - (spread - (high - low)) / 2) / step) * step, to = Math.max(Math.ceil((high + (spread - (high - low)) / 2) / step) * step, from + step);
+  const time = (point) => dateOf(point.day).getTime() + point.slot * 43200000, start = time(points[0]), end = time(points.at(-1));
+  const x = (point) => left + (W - left - right) * (end === start ? .5 : (time(point) - start) / (end - start)), y = (n) => top + (H - top - bottom) * (1 - (n - from) / (to - from));
+  const day = (point) => written(point.day, { day: "numeric", month: "short" });
+  const frame = element("div", "", "chart"), svg = shape("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" }), tip = element("div", "", "tip"), accent = "var(--accent)";
+  svg.append(shape("title", {}, t("diary_chart", { name: local(value.name), n: points.length, first: day(points[0]), last: day(points.at(-1)) })));
+  for (let n = from; n <= to + step / 100; n += step) {
+    svg.append(shape("line", { x1: left, x2: W - right, y1: y(n), y2: y(n), stroke: "#d5dfe1", "stroke-width": 1 }), shape("text", { x: left - 8, y: y(n) + 4, "text-anchor": "end" }, numeral(n, step < 1 ? 1 : 0)));
+  }
+  svg.append(shape("text", { x: x(points[0]), y: H - 8, "text-anchor": "start" }, day(points[0])));
+  if (end !== start) svg.append(shape("text", { x: x(points.at(-1)), y: H - 8, "text-anchor": "end" }, day(points.at(-1))));
+  const line = shape("line", { y1: top, y2: H - bottom, stroke: "#55676e", "stroke-width": 1, visibility: "hidden" });
+  svg.append(line);
+  value.fields.forEach((field, i) => {
+    svg.append(shape("polyline", { points: points.map((point) => `${x(point)},${y(point.numbers[i])}`).join(" "), fill: "none", stroke: accent, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+    const last = points.at(-1), marks = points.length <= 31 ? points : [last];
+    for (const point of marks) svg.append(shape("circle", { cx: x(point), cy: y(point.numbers[i]), r: 4, fill: accent, stroke: "#fff", "stroke-width": 2 }));
+    svg.append(shape("text", { class: "end", x: x(last) + 10, y: y(last.numbers[i]) + 4 }, numeral(last.numbers[i], field.decimals) + (value.unit && value.unit !== "0-10" ? " " + value.unit : "")));
+  });
+  tip.hidden = true;
+  svg.onpointermove = (event) => {
+    const area = svg.getBoundingClientRect(), at = (event.clientX - area.left) / area.width * W;
+    const near = points.reduce((best, point) => Math.abs(x(point) - at) < Math.abs(x(best) - at) ? point : best);
+    line.setAttribute("x1", x(near)); line.setAttribute("x2", x(near)); line.setAttribute("visibility", "visible");
+    tip.textContent = `${show(near.numbers)} ${value.unit === "0-10" ? "" : value.unit} · ${day(near)}${value.times > 1 ? ", " + t(near.slot ? "diary_evening" : "diary_morning") : ""}`;
+    tip.style.left = x(near) / W * 100 + "%"; tip.hidden = false;
+  };
+  svg.onpointerleave = () => { tip.hidden = true; line.setAttribute("visibility", "hidden"); };
+  frame.append(svg, tip);
+  return frame;
+}
+
+function drawTabs() {
+  $("tabs").hidden = !data.tabs.length;
+  if (!data.tabs.length) return;
+  $("tabs").ariaLabel = t("tabs");
+  $("tabs").textContent = $("pages").textContent = $("today-cards").textContent = "";
+  for (const tab of data.tabs) {
+    const link = element("a", tab.name[language] ?? tab.name.en), cards = tab.cards.map(card);
+    link.href = "#" + tab.id;
+    link.onclick = (event) => { event.preventDefault(); open(tab.id); };
+    $("tabs").append(link);
+    if (tab.id === "today") {
+      $("today-cards").append(...cards);
+      if (data.tabs_draft) $("today-cards").append(element("p", t("tabs_draft"), "unchecked"));
+      continue;
+    }
+    const page = element("div", "", "page");
+    page.id = "page-" + tab.id;
+    if (tab.diary) { $("pages").append(page); diaryNote = ""; drawDiary(); continue; }
+    if (data.tabs_draft) page.append(element("p", t("tabs_draft"), "unchecked"));
+    page.append(...cards, element("p", t("record_hint"), "small"));
+    $("pages").append(page);
+  }
+  showPlace();
+}
+
+function showPlace() {
+  $("today").hidden = place !== "today";
+  for (const page of $("pages").children) page.hidden = page.id !== "page-" + place;
+  for (const link of $("tabs").children) {
+    if (link.hash === "#" + place) link.setAttribute("aria-current", "page"); else link.removeAttribute("aria-current");
+  }
+}
+
+function open(wanted, remember = true) {  // the video and the voice stop, the conversation stays
+  if (!data.tabs.some((tab) => tab.id === wanted) || wanted === place) return;
+  quiet();
+  $("status").textContent = "";
+  place = wanted;
+  if (remember) window.history.pushState(null, "", "#" + wanted);
+  showPlace();
+  window.scrollTo(0, 0);
+}
+window.onpopstate = () => { if (data) open(location.hash.slice(1) || "today", false); };
+
+function offerQuestion() {  // the button that the video shows for some seconds
+  const wanted = data.offers[video.dataset.language], now = wanted && video.currentTime >= wanted.from && video.currentTime < wanted.until;
+  if ((now ? wanted.question + language : null) === offer) return;
+  offer = now ? wanted.question + language : null;
+  $("offer").textContent = "";
+  if (!now) return;
+  const button = element("button", "💬 " + translated(wanted.question), "main");
+  button.type = "button";
+  button.onclick = () => ask(translated(wanted.question));
+  $("offer").append(button);
+}
+video.ontimeupdate = () => { if (data) offerQuestion(); };
+
+function showDraft(spoken) {  // a translation that nobody has approved yet, on the page or in the answer
+  const find = (l) => (data.mode === "advice" && data.texts[l].advice_draft) || data.texts[l].draft;
+  const text = find(language) || find(spoken);
+  $("draft").textContent = text; $("draft").hidden = !text;
+}
+
+function translated(question) { return data.ideas_translated[question]?.[language] ?? question; }
+
+// --- The avatar speaks ---
+function hush() {  // the listening face is behind the speaking one
+  const old = speaker;
+  speaker = null;
+  document.body.classList.remove("speaking");
+  $("stop").hidden = true;
+  if (!old) return;
+  old.classList.remove("on");
+  setTimeout(() => { old.pause(); old.removeAttribute("src"); old.load(); old.remove(); }, 300);
+  old.muted = true;
+}
+
+function playOne(address, mine) {  // a video with a moving face, or only a sound
+  return new Promise((done, failed) => {
+    if (mine !== turn) { done(); return; }
+    const next = document.createElement("video"), before = speaker;
+    next.className = "speaker";
+    next.playsInline = true;
+    next.src = address;
+    next.onplaying = () => {
+      if (mine !== turn) { next.remove(); done(); return; }
+      if (next.videoWidth) next.classList.add("on");
+      document.body.classList.add("speaking");
+      $("stop").hidden = false;
+      if (before && before !== next) before.remove();
+    };
+    next.onended = () => { if (speaker === next) hush(); done(); };
+    next.onerror = () => { if (speaker === next) hush(); failed(new Error("no sound")); };
+    speaker = next;
+    $("face").append(next);
+    next.play().catch((error) => { if (mine !== turn) done(); else failed(error); });
+  });
+}
+
+async function say(name, mine) {
+  try {
+    await playOne("/speech/" + name, mine);
+  } catch {  // some browsers cannot play a video that is not complete yet
+    if (mine !== turn) return;
+    const response = await fetch("/speech/" + name);
+    if (!response.ok) throw new Error("no voice");
+    await playOne(URL.createObjectURL(await response.blob()), mine);
+  }
+}
+
+function quiet() { turn++; hush(); video.pause(); return turn; }
+
+// --- What the page shows ---
+function mark(place, text, words, spoken) {  // the difficult words become buttons
+  place.textContent = "";
+  let rest = text;
+  while (rest) {
+    const found = words.map((word) => ({ word, at: rest.indexOf(word) })).filter((f) => f.at >= 0).sort((a, b) => a.at - b.at || b.word.length - a.word.length)[0];
+    if (!found) { place.append(rest); break; }
+    const button = document.createElement("button");
+    button.type = "button"; button.className = "word"; button.textContent = found.word;
+    button.title = t("word_title");
+    button.onclick = () => ask(t("word_question", { word: found.word }), "/explain", { word: found.word, language: spoken });
+    place.append(rest.slice(0, found.at), button);
+    rest = rest.slice(found.at + found.word.length);
+  }
+}
+
+function show(asked, answer, more = "", urgent = false, waiting = false) {
+  drawn = null;
+  for (const id of ["links", "tools", "hint", "then"]) $(id).hidden = true;
+  $("then").textContent = "";
+  document.body.classList.remove("watching");
+  $("film").hidden = true;
+  $("begin").hidden = true;
+  $("again").hidden = !film();
+  $("asked").textContent = asked;
+  $("answer").textContent = answer;
+  $("answer").lang = language;
+  $("answer").classList.toggle("dots", waiting);
+  $("more").textContent = more;
+  $("card").className = urgent ? "urgent" : "";
+  void $("card").offsetWidth;  // starts the animation again
+  $("card").classList.add("new");
+}
+
+function suggest(questions) {  // under an answer: what the patient could ask next
+  if (!questions.length) return;
+  $("then").append(element("p", t("more_question")));
+  for (const question of questions) {
+    const button = element("button", translated(question), "asker");
+    button.type = "button"; button.dataset.question = question;
+    button.onclick = () => ask(translated(question));
+    $("then").append(button);
+  }
+  $("then").hidden = false;
+}
+
+function ready(yes) {
+  asking = !yes;
+  for (const button of document.querySelectorAll(".asker")) button.disabled = !yes;
+  for (const id of ["question", "send", "microphone"]) $(id).disabled = !yes;
+  for (const button of $("ideas").children) button.disabled = !yes;
+}
+
+function remember(who, text) {
+  const item = document.createElement("li"), name = document.createElement("b");
+  name.textContent = who;
+  item.append(name, text);
+  $("talk").append(item);
+}
+
+async function ask(question, path = "/ask", body = { question, history, language }) {
+  const mine = quiet();
+  ready(false);
+  const wait = data.wait[language];
+  show(question, wait.text.replace(/\.$/, ""), "", false, true);
+  $("status").textContent = "";
+  remember(t("you"), question);
+  let reply = null, waiting = null;
+  setTimeout(() => {  // only if the answer is not there at once
+    if (!reply && mine === turn && wait.sound) waiting = say(wait.name, mine).catch(() => {});
+  }, 900);
+  try {
+    const response = await fetch(path, { method: "POST", body: JSON.stringify(body) });
+    if (!response.ok) throw new Error();
+    reply = await response.json();
+  } catch {
+    reply = {};
+    const text = t("not_available");
+    show(question, text, "", true);
+    remember(t("page"), text);
+    ready(true);
+    return;
+  }
+  const whole = [reply.text, reply.more].filter(Boolean).join("\n\n");
+  current = reply;
+  show(question, reply.text, reply.more, reply.urgent);
+  $("answer").lang = reply.language;
+  showDraft(reply.language);
+  if (reply.links.length) {
+    $("links").textContent = t("links", { word: reply.links[0].topic });
+    for (const link of reply.links) {
+      const a = document.createElement("a");
+      a.href = link.url; a.textContent = link.name + t("link_language") + " ↗"; a.target = "_blank"; a.rel = "noopener noreferrer";
+      $("links").append(a);
+    }
+    $("links").hidden = false;
+  }
+  suggest(reply.then);
+  $("tools").hidden = false;
+  $("simpler").hidden = reply.urgent;
+  $("repeat").hidden = !reply.sound;
+  remember(t("assistant"), whole);
+  history.push({ role: "user", content: question }, { role: "assistant", content: whole });
+  ready(true);
+  if (place === "today") $("question").focus({ preventScroll: true });
+  underline(question, reply, reply.words);
+  if (reply.sound) speak(reply, mine, waiting);
+  if (reply.urgent || reply.words.length) return;
+  // The same graphics card finds the words and makes the voice, so the voice goes first.
+  for (let n = 0; reply.sound && n < 150 && mine === turn && !reply.spoke; n++) await new Promise((next) => setTimeout(next, 200));
+  if (current !== reply) return;
+  try {
+    const response = await fetch("/words", { method: "POST", body: JSON.stringify({ name: reply.name }) });
+    if (response.ok) underline(question, reply, (await response.json()).words);
+  } catch { /* the answer works without them */ }
+}
+
+function underline(question, reply, words) {
+  if (current !== reply || $("asked").textContent !== question || !words.length) return;
+  mark($("answer"), reply.text, words, reply.language);
+  $("hint").hidden = false;
+}
+
+async function speak(reply, mine, waiting = null) {
+  const note = setTimeout(() => { if (mine === turn) $("status").textContent = t("voice_soon"); }, 1500);
+  try {
+    await waiting;
+    if (mine !== turn) return;
+    const speaking = say(reply.name, mine);
+    const check = setInterval(() => {
+      if (mine === turn && !document.body.classList.contains("speaking")) return;
+      clearInterval(check); clearTimeout(note);
+      reply.spoke = true;
+      if (mine === turn) $("status").textContent = "";
+    }, 100);
+    await speaking;
+  } catch {
+    if (mine === turn) $("status").textContent = t("voice_missing");
+  } finally {
+    clearTimeout(note);
+    reply.spoke = true;
+  }
+}
+
+function watch() {
+  quiet();
+  document.body.classList.add("watching");
+  $("film").hidden = false;
+  $("offer").hidden = !data.offers[video.dataset.language];
+  $("again").hidden = true;
+  $("status").textContent = t("video_hint");
+  ready(true);
+  video.play().catch(() => {});
+}
+
+$("form").onsubmit = (event) => {
+  event.preventDefault();
+  const question = $("question").value.trim();
+  $("question").value = "";
+  if (question) ask(question);
+};
+$("question").oninput = () => video.pause();
+$("stop").onclick = () => { quiet(); $("status").textContent = ""; };
+$("watch").onclick = $("again").onclick = watch;
+$("repeat").onclick = () => speak(current, quiet());
+$("simpler").onclick = () => ask(t("simpler_question"), "/simpler", { name: current.name });
+function showEnd() { show("", t("video_end")); drawn = showEnd; }
+function showHello() {
+  show("", data.hello[language].text);
+  drawn = showHello;
+  if (data.hello[language].sound && place === "today") say(data.hello[language].name, turn).catch(() => {});
+}
+video.onended = () => { if (document.body.classList.contains("watching")) { showEnd(); $("question").focus(); } };
+$("start").onclick = () => {
+  quiet();
+  showHello();
+  ready(true);
+  $("question").focus();
+};
+
+// --- Microphone: record, change to 16 kHz WAV in the browser, send to our own server ---
+async function toWav(blob) {
+  const context = new AudioContext();
+  const sound = await context.decodeAudioData(await blob.arrayBuffer());
+  context.close();
+  const offline = new OfflineAudioContext(1, Math.ceil(sound.duration * 16000), 16000);
+  const source = offline.createBufferSource();
+  source.buffer = sound; source.connect(offline.destination); source.start();
+  const samples = (await offline.startRendering()).getChannelData(0);
+  const view = new DataView(new ArrayBuffer(44 + samples.length * 2));
+  const word = (at, text) => [...text].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)));
+  word(0, "RIFF"); view.setUint32(4, 36 + samples.length * 2, true); word(8, "WAVEfmt ");
+  view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+  view.setUint32(24, 16000, true); view.setUint32(28, 32000, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+  word(36, "data"); view.setUint32(40, samples.length * 2, true);
+  samples.forEach((s, i) => view.setInt16(44 + i * 2, Math.max(-1, Math.min(1, s)) * 32767, true));
+  return new Blob([view], { type: "audio/wav" });
+}
+
+$("microphone").onclick = async () => {
+  if (recorder) { recorder.stop(); return; }
+  quiet();
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+  catch { $("status").textContent = t("microphone_blocked"); return; }
+  const parts = [];
+  recorder = new MediaRecorder(stream);
+  const limit = setTimeout(() => recorder && recorder.stop(), 28000);
+  recorder.ondataavailable = (event) => parts.push(event.data);
+  recorder.onstop = async () => {
+    clearTimeout(limit);
+    stream.getTracks().forEach((track) => track.stop());
+    recorder = null;
+    $("microphone").textContent = t("microphone"); $("microphone").classList.remove("recording");
+    ready(false);
+    $("status").textContent = t("microphone_writing");
+    let text = "";
+    try {
+      const response = await fetch("/listen", { method: "POST", body: await toWav(new Blob(parts)) });
+      if (response.ok) text = (await response.json()).text;
+    } catch {}
+    ready(true);
+    if (text) ask(text);
+    else $("status").textContent = t("microphone_nothing");
+  };
+  recorder.start();
+  $("microphone").textContent = t("microphone_stop"); $("microphone").classList.add("recording");
+  $("status").textContent = t("microphone_on");
+};
+
+// --- Start ---
+fetch("/data").then((r) => { if (!r.ok) throw new Error(); return r.json(); }).then((found) => {
+  data = found;
+  document.body.classList.add(data.mode);
+  for (const idea of data.ideas.length ? data.ideas : IDEAS[data.mode]) {
+    const button = document.createElement("button");
+    button.dataset.question = idea; button.disabled = true;
+    button.onclick = () => ask(translated(idea));
+    $("ideas").append(button);
+  }
+  for (const [code, texts] of Object.entries(data.texts)) $("language").append(new Option(texts.language, code));
+  $("language").onchange = () => choose($("language").value);
+  drawn = () => { $("answer").textContent = data.patient ? t("greeting_name", { name: data.patient }) : t("greeting"); };
+  let saved = null;
+  try { saved = sessionStorage.getItem("language"); } catch { /* starts in English */ }
+  if (data.tabs.some((tab) => "#" + tab.id === location.hash)) place = location.hash.slice(1);
+  choose(saved);
+  $("mode").hidden = $("language").hidden = false;
+  if (data.listening) { $("listening").src = "/listening.mp4"; $("listening").hidden = false; $("listening").play().catch(() => {}); }
+  $("watch").hidden = !film();
+  $("microphone").hidden = !data.microphone;
+  $("begin").hidden = false;
+}).catch(() => { $("answer").textContent = "The page could not be loaded. Please reload it. / Bitte laden Sie die Seite neu. / Vuelva a cargar la página."; });
+</script>
+</body>
+</html>

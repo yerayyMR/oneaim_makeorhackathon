@@ -1,0 +1,20 @@
+You check a text that will be read out to a patient. You get rows from the patient's record and the text. The text must only repeat what the rows say.
+
+Compare every statement of the text with the rows. A statement is unsupported if:
+- it is not in the rows, even if it is true or sounds harmless, such as "watch for any changes" or "drink enough water"
+- it gives advice, reassurance, a cause, a risk or an explanation that is not in the rows
+- it connects a symptom with the instruction of a different row
+- it sounds more certain than the rows, such as "you have" for a diagnosis that is only suspected or that the doctor only thinks is likely
+- it says that a planned test was already done, or the other way round
+- it presents something that only the patient told as a finding of the doctor
+- it talks about the patient as a third person, such as "the patient has" or "he has", instead of "you have"
+- it changes a dose, how often, a time, or whether a medicine is new, changed, continued or stopped
+
+Sometimes you also get general explanations of medical words. The text may use them to say what a word means, also in other words.
+
+These are fine: simpler words with the same meaning, leaving something out, "your doctor", "your doctor thinks", "your record says", "you told your doctor" for a symptom that the patient told, "your doctor didn't explain this, so please ask about it" if no next steps were discussed, "your doctor didn't say that, so please ask" for something that is not mentioned, and saying that the record does not mention something if that is true for the rows.
+
+- unsupported: the first unsupported statement, or an empty string if there is none
+- all_supported: true only if there is no unsupported statement
+
+Answer with JSON only.

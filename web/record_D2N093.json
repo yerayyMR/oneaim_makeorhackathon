@@ -1,0 +1,254 @@
+{
+  "about": "The tabs of the website for Lawrence, in record mode. The texts are fixed: the model cannot change them. Facts come only from the conversation, with the doctor's certainty; what the doctor did not say is not filled in. 'invented': true marks made-up examples for the demonstration. The assistant does not know them. Remove that card before the page is used for anything other than a demonstration. Each text is in English, German (Sie) and Spanish (usted). A tab has cards; a card has a title and any of: note, items (a list), table (columns and rows), end (a text below), ask (questions of web/answers_D2N093.json, which the assistant then answers), print. 'urgent' makes it red. 'lines' are the lines of the conversation, for checking. 'video' is the button during the video: it appears after the first sentence about the diagnosis with the pattern 'after', and stays until the part after the next one starts. NOT YET APPROVED by a person with medical knowledge; German and Spanish not yet by a person who speaks the language.",
+  "patient": "D2N093",
+  "video": {"question": "What did the doctor see to reach this conclusion?", "after": {"en": "fluid", "de": "Wasser|Flüssigkeit", "es": "líquido"}},
+  "tabs": [
+    {
+      "id": "today",
+      "name": {"en": "Today", "de": "Heute", "es": "Hoy"},
+      "cards": [
+        {
+          "title": {"en": "Every day", "de": "Jeden Tag", "es": "Todos los días"},
+          "lines": "127-128, 147",
+          "items": [
+            {"en": "Lasix, your new water tablet: 40 milligrams, once a day", "de": "Lasix, Ihre neue Wassertablette: 40 Milligramm, einmal am Tag", "es": "Lasix, su nueva pastilla diurética: 40 miligramos, una vez al día"},
+            {"en": "Omeprazole, for your reflux: 20 milligrams, once a day", "de": "Omeprazol, gegen Ihren Reflux: 20 Milligramm, einmal am Tag", "es": "Omeprazol, para su reflujo: 20 miligramos, una vez al día"},
+            {"en": "Weigh yourself. Your doctor didn't say what time of day is best, so please ask.", "de": "Wiegen Sie sich. Ihr Arzt hat nicht gesagt, welche Tageszeit am besten ist. Bitte fragen Sie danach.", "es": "Pésese. Su médico no dijo qué hora del día es mejor, así que, por favor, pregúntele."}
+          ]
+        },
+        {
+          "title": {"en": "When to call", "de": "Wann Sie anrufen sollen", "es": "Cuándo llamar"},
+          "urgent": true,
+          "lines": "130-134, 151",
+          "items": [
+            {"en": "Your weight goes up or doesn't go down: call your doctor.", "de": "Ihr Gewicht steigt oder sinkt nicht: Rufen Sie Ihren Arzt an.", "es": "Su peso sube o no baja: llame a su médico."},
+            {"en": "You have problems with your breathing: call your doctor.", "de": "Sie haben Probleme beim Atmen: Rufen Sie Ihren Arzt an.", "es": "Tiene problemas para respirar: llame a su médico."},
+            {"en": "You get more short of breath while you're resting: call your doctor or 112, and go to the emergency department.", "de": "Sie bekommen in Ruhe noch schlechter Luft: Rufen Sie Ihren Arzt oder die 112 an, und gehen Sie in die Notaufnahme.", "es": "Le falta más el aire estando en reposo: llame a su médico o al 112, y vaya a urgencias."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visits",
+      "name": {"en": "Visits", "de": "Arztbesuche", "es": "Visitas"},
+      "cards": [
+        {
+          "title": {"en": "This visit", "de": "Dieser Besuch", "es": "Esta visita"},
+          "lines": "12-36, 94-96, 107-109, 112-122, 126-147",
+          "table": {
+            "rows": [
+              [
+                {"en": "Why you came", "de": "Warum Sie gekommen sind", "es": "Por qué vino"},
+                {"en": "You were short of breath and your legs were swollen, for about ten days.", "de": "Sie waren kurzatmig und Ihre Beine waren geschwollen, seit etwa zehn Tagen.", "es": "Le faltaba el aire y tenía las piernas hinchadas, desde hacía unos diez días."}
+              ],
+              [
+                {"en": "What was checked", "de": "Was untersucht wurde", "es": "Qué se revisó"},
+                {"en": "Your doctor examined you, and looked at your blood results and your chest x-ray.", "de": "Ihr Arzt hat Sie untersucht und sich Ihre Blutwerte und Ihr Röntgenbild vom Brustkorb angesehen.", "es": "Su médico le examinó y revisó sus resultados de sangre y su radiografía de tórax."}
+              ],
+              [
+                {"en": "What your doctor thinks", "de": "Was Ihr Arzt denkt", "es": "Qué piensa su médico"},
+                {"en": "Your doctor thinks that your heart failure has got worse. Your body is also holding on to some fluid, your doctor thinks, probably because of what you've been eating.", "de": "Ihr Arzt geht davon aus, dass sich Ihre Herzschwäche verschlechtert hat. Außerdem hält Ihr Körper etwas Wasser zurück, denkt Ihr Arzt, wahrscheinlich wegen Ihrer Ernährung.", "es": "Su médico cree que su insuficiencia cardíaca ha empeorado. Según su médico, su cuerpo también está reteniendo algo de líquido, probablemente por lo que ha estado comiendo."}
+              ],
+              [
+                {"en": "The plan", "de": "Der Plan", "es": "El plan"},
+                {"en": "Lasix is new, and omeprazole continues. Please weigh yourself every day. You have a blood test in about one month. Please also see your endocrinologist, and make sure that your eye exam is up to date. You have a referral for talk therapy.", "de": "Lasix ist neu, und Omeprazol nehmen Sie weiter. Bitte wiegen Sie sich jeden Tag. In etwa einem Monat haben Sie eine Blutuntersuchung. Bitte gehen Sie auch zu Ihrem Endokrinologen, und achten Sie darauf, dass Ihre Augenuntersuchung aktuell ist. Sie haben eine Überweisung zur Gesprächstherapie.", "es": "Lasix es nuevo y el omeprazol continúa. Por favor, pésese todos los días. Dentro de un mes, más o menos, tiene un análisis de sangre. Vaya también a su endocrinólogo y asegúrese de tener al día su examen de la vista. Tiene una derivación para terapia psicológica."}
+              ],
+              [
+                {"en": "What to still ask", "de": "Was Sie noch fragen sollten", "es": "Qué debe preguntar todavía"},
+                {"en": "Your doctor didn't explain why you feel very tired and stiff in the morning. You also woke up once at night, short of breath. Please contact the practice soon about that, and call 112 if it's severe or gets worse.", "de": "Ihr Arzt hat nicht erklärt, warum Sie sehr müde und morgens steif sind. Sie sind auch einmal nachts mit Atemnot aufgewacht. Bitte melden Sie sich deswegen bald in der Praxis, und rufen Sie die 112 an, wenn es stark ist oder schlimmer wird.", "es": "Su médico no explicó por qué se siente muy cansado y rígido por las mañanas. Además, una noche se despertó con falta de aire. Por favor, póngase pronto en contacto con la consulta por eso, y llame al 112 si es grave o empeora."}
+              ]
+            ]
+          },
+          "ask": ["What did the doctor see to reach this conclusion?"]
+        },
+        {
+          "title": {"en": "Earlier visits", "de": "Frühere Arztbesuche", "es": "Visitas anteriores"},
+          "invented": true,
+          "note": {"en": "These two visits are made up for this demonstration. The assistant doesn't know them.", "de": "Diese beiden Besuche sind für diese Vorführung erfunden. Der Assistent kennt sie nicht.", "es": "Estas dos visitas son inventadas para esta demostración. El asistente no las conoce."},
+          "table": {
+            "rows": [
+              [
+                {"en": "About 3 months before this visit", "de": "Etwa 3 Monate vor diesem Besuch", "es": "Unos 3 meses antes de esta visita"},
+                {"en": "Heart specialist (cardiology): routine check of your heart failure", "de": "Facharzt für das Herz (Kardiologie): Routinekontrolle Ihrer Herzschwäche", "es": "Especialista del corazón (cardiología): control de rutina de su insuficiencia cardíaca"}
+              ],
+              [
+                {"en": "About 6 months before this visit", "de": "Etwa 6 Monate vor diesem Besuch", "es": "Unos 6 meses antes de esta visita"},
+                {"en": "Your practice: check-up for your heart failure", "de": "Ihre Arztpraxis: Kontrolle wegen Ihrer Herzschwäche", "es": "Su consulta: control de su insuficiencia cardíaca"}
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "medicines",
+      "name": {"en": "Medicines", "de": "Medikamente", "es": "Medicamentos"},
+      "cards": [
+        {
+          "title": {"en": "Your medicines", "de": "Ihre Medikamente", "es": "Sus medicamentos"},
+          "lines": "40, 66, 126-127, 138, 147",
+          "table": {
+            "columns": [
+              {"en": "Medicine", "de": "Medikament", "es": "Medicamento"},
+              {"en": "How to take it", "de": "Einnahme", "es": "Cómo tomarlo"},
+              {"en": "What it's for", "de": "Wofür", "es": "Para qué es"},
+              {"en": "At this visit", "de": "Bei diesem Besuch", "es": "En esta visita"}
+            ],
+            "rows": [
+              [
+                {"en": "Lasix (furosemide)", "de": "Lasix (Furosemid)", "es": "Lasix (furosemida)"},
+                {"en": "40 milligrams, once a day", "de": "40 Milligramm, einmal am Tag", "es": "40 miligramos, una vez al día"},
+                {"en": "A water tablet that helps your body to get rid of extra fluid. Your doctor thinks that your heart failure has got worse.", "de": "Eine Wassertablette, die Ihrem Körper hilft, überschüssiges Wasser loszuwerden. Ihr Arzt geht davon aus, dass sich Ihre Herzschwäche verschlechtert hat.", "es": "Una pastilla diurética que ayuda a su cuerpo a eliminar el líquido que sobra. Su médico cree que su insuficiencia cardíaca ha empeorado."},
+                {"en": "New", "de": "Neu", "es": "Nuevo"}
+              ],
+              [
+                {"en": "Omeprazole", "de": "Omeprazol", "es": "Omeprazol"},
+                {"en": "20 milligrams, once a day", "de": "20 Milligramm, einmal am Tag", "es": "20 miligramos, una vez al día"},
+                {"en": "Your reflux, which is stomach acid that comes back up", "de": "Ihr Reflux, also Magensäure, die wieder nach oben kommt", "es": "Su reflujo, es decir, el ácido del estómago que vuelve a subir"},
+                {"en": "Continues as before", "de": "Wie bisher", "es": "Continúa igual"}
+              ]
+            ]
+          },
+          "end": {"en": "You already use an insulin pump for your diabetes. Your doctor ordered a blood test in about one month, to see whether anything has to be adjusted.", "de": "Sie benutzen bereits eine Insulinpumpe für Ihren Diabetes. Ihr Arzt hat eine Blutuntersuchung in etwa einem Monat angeordnet, um zu sehen, ob etwas angepasst werden muss.", "es": "Usted ya usa una bomba de insulina para su diabetes. Su médico ha pedido un análisis de sangre dentro de un mes, más o menos, para ver si hay que ajustar algo."},
+          "print": true,
+          "ask": ["What is my new medicine?", "Why do I take Lasix?"]
+        }
+      ]
+    },
+    {
+      "id": "tests",
+      "name": {"en": "Tests", "de": "Untersuchungen", "es": "Pruebas"},
+      "cards": [
+        {
+          "title": {"en": "Planned", "de": "Geplant", "es": "Pendiente"},
+          "lines": "138",
+          "table": {
+            "columns": [
+              {"en": "Test", "de": "Untersuchung", "es": "Prueba"},
+              {"en": "When", "de": "Wann", "es": "Cuándo"},
+              {"en": "What it's for", "de": "Wofür", "es": "Para qué es"}
+            ],
+            "rows": [
+              [
+                {"en": "Blood test: hemoglobin A1c", "de": "Blutuntersuchung: Hämoglobin A1c", "es": "Análisis de sangre: hemoglobina A1c"},
+                {"en": "In about one month", "de": "In etwa einem Monat", "es": "Dentro de un mes, más o menos"},
+                {"en": "Your type 1 diabetes. It shows your average blood sugar over the last two to three months, so that your doctor can see whether anything has to be adjusted.", "de": "Ihr Typ-1-Diabetes. Sie zeigt Ihren durchschnittlichen Blutzucker der letzten zwei bis drei Monate. So sieht Ihr Arzt, ob etwas angepasst werden muss.", "es": "Su diabetes tipo 1. Muestra su nivel medio de azúcar en la sangre de los últimos dos a tres meses, para que su médico vea si hay que ajustar algo."}
+              ]
+            ]
+          },
+          "ask": ["When is my blood test?"]
+        },
+        {
+          "title": {"en": "Done at this visit", "de": "Bei diesem Besuch gemacht", "es": "Hecho en esta visita"},
+          "lines": "94-95, 112-122",
+          "table": {
+            "columns": [
+              {"en": "Test", "de": "Untersuchung", "es": "Prueba"},
+              {"en": "What your doctor said", "de": "Was Ihr Arzt gesagt hat", "es": "Qué dijo su médico"}
+            ],
+            "rows": [
+              [
+                {"en": "Chest x-ray", "de": "Röntgenbild vom Brustkorb", "es": "Radiografía de tórax"},
+                {"en": "It looked good, with no pneumonia. Your doctor said that you can still be holding on to some fluid.", "de": "Es sah gut aus, ohne Lungenentzündung. Ihr Arzt hat gesagt, dass Ihr Körper trotzdem etwas Wasser zurückhalten kann.", "es": "Se veía bien, sin neumonía. Su médico dijo que, aun así, su cuerpo puede estar reteniendo algo de líquido."}
+              ],
+              [
+                {"en": "Blood results", "de": "Blutwerte", "es": "Resultados de sangre"},
+                {"en": "They looked okay. The white blood cells were not raised, so your doctor isn't really worried about an infection.", "de": "Sie sahen in Ordnung aus. Die weißen Blutkörperchen waren nicht erhöht. Deshalb macht sich Ihr Arzt keine großen Sorgen wegen einer Infektion.", "es": "Se veían bien. Los glóbulos blancos no estaban elevados, por eso a su médico no le preocupa mucho una infección."}
+              ],
+              [
+                {"en": "Oxygen level", "de": "Sauerstoffwert", "es": "Nivel de oxígeno"},
+                {"en": "It looked good.", "de": "Er sah gut aus.", "es": "Se veía bien."}
+              ],
+              [
+                {"en": "Other vital signs", "de": "Andere Vitalwerte", "es": "Otros signos vitales"},
+                {"en": "They looked good.", "de": "Sie sahen gut aus.", "es": "Se veían bien."}
+              ]
+            ]
+          },
+          "end": {"en": "Your doctor didn't say any numbers. If you'd like to know them, please ask.", "de": "Ihr Arzt hat keine Zahlen genannt. Wenn Sie sie wissen möchten, fragen Sie bitte danach.", "es": "Su médico no mencionó ninguna cifra. Si desea saberlas, por favor, pregúntele."},
+          "ask": ["What did my chest x-ray show?"]
+        }
+      ]
+    },
+    {
+      "id": "diagnoses",
+      "name": {"en": "Diagnoses", "de": "Diagnosen", "es": "Diagnósticos"},
+      "cards": [
+        {
+          "title": {"en": "Your diagnoses", "de": "Ihre Diagnosen", "es": "Sus diagnósticos"},
+          "lines": "9, 40, 108-109, 121-122, 126, 143-147",
+          "table": {
+            "columns": [
+              {"en": "Diagnosis", "de": "Diagnose", "es": "Diagnóstico"},
+              {"en": "What your doctor said", "de": "Was Ihr Arzt gesagt hat", "es": "Qué dijo su médico"},
+              {"en": "In simple words", "de": "In einfachen Worten", "es": "En palabras sencillas"}
+            ],
+            "rows": [
+              [
+                {"en": "Heart failure", "de": "Herzschwäche", "es": "Insuficiencia cardíaca"},
+                {"en": "You already had it before. Your doctor thinks that it has got worse.", "de": "Sie hatten sie schon vorher. Ihr Arzt geht davon aus, dass sie sich verschlechtert hat.", "es": "Ya la tenía antes. Su médico cree que ha empeorado."},
+                {"en": "The heart doesn't pump as well as it should. Your body is also holding on to some fluid, your doctor thinks, probably because of what you've been eating.", "de": "Das Herz pumpt nicht so gut, wie es sollte. Außerdem hält Ihr Körper etwas Wasser zurück, denkt Ihr Arzt, wahrscheinlich wegen Ihrer Ernährung.", "es": "El corazón no bombea tan bien como debería. Según su médico, su cuerpo también está reteniendo algo de líquido, probablemente por lo que ha estado comiendo."}
+              ],
+              [
+                {"en": "Type 1 diabetes", "de": "Typ-1-Diabetes", "es": "Diabetes tipo 1"},
+                {"en": "Known before. You use an insulin pump.", "de": "Schon vorher bekannt. Sie benutzen eine Insulinpumpe.", "es": "Ya se conocía. Usa una bomba de insulina."},
+                {"en": "The body makes almost no insulin, so there is too much sugar in the blood.", "de": "Der Körper bildet fast kein Insulin. Deshalb ist zu viel Zucker im Blut.", "es": "El cuerpo casi no produce insulina, por eso hay demasiada azúcar en la sangre."}
+              ],
+              [
+                {"en": "Depression", "de": "Depression", "es": "Depresión"},
+                {"en": "Known before. You have a referral for talk therapy.", "de": "Schon vorher bekannt. Sie haben eine Überweisung zur Gesprächstherapie.", "es": "Ya se conocía. Tiene una derivación para terapia psicológica."},
+                {"en": "An illness that affects how people feel and think. It can be treated.", "de": "Eine Krankheit, die beeinflusst, wie Menschen fühlen und denken. Sie kann behandelt werden.", "es": "Una enfermedad que afecta a cómo las personas se sienten y piensan. Se puede tratar."}
+              ],
+              [
+                {"en": "Reflux", "de": "Reflux", "es": "Reflujo"},
+                {"en": "Known before. You keep taking omeprazole.", "de": "Schon vorher bekannt. Sie nehmen weiter Omeprazol.", "es": "Ya se conocía. Sigue tomando omeprazol."},
+                {"en": "Stomach acid comes back up.", "de": "Magensäure kommt wieder nach oben.", "es": "El ácido del estómago vuelve a subir."}
+              ],
+              [
+                {"en": "Pneumonia", "de": "Lungenentzündung", "es": "Neumonía"},
+                {"en": "Ruled out. You don't have it.", "de": "Ausgeschlossen. Sie haben keine.", "es": "Descartada. No la tiene."},
+                {"en": "An infection of the lungs.", "de": "Eine Infektion der Lunge.", "es": "Una infección de los pulmones."}
+              ]
+            ]
+          },
+          "ask": ["What did the doctor see to reach this conclusion?", "What is heart failure?"]
+        }
+      ]
+    },
+    {
+      "id": "appointments",
+      "name": {"en": "Appointments", "de": "Termine", "es": "Citas"},
+      "cards": [
+        {
+          "title": {"en": "Please arrange", "de": "Bitte vereinbaren", "es": "Por favor, pida cita"},
+          "lines": "139, 141, 143",
+          "table": {
+            "columns": [
+              {"en": "What", "de": "Was", "es": "Qué"},
+              {"en": "What it's for", "de": "Wofür", "es": "Para qué es"},
+              {"en": "When", "de": "Wann", "es": "Cuándo"}
+            ],
+            "rows": [
+              [
+                {"en": "Endocrinologist, the doctor who treats your diabetes", "de": "Endokrinologe, der Arzt, der Ihren Diabetes behandelt", "es": "Endocrinólogo, el médico que trata su diabetes"},
+                {"en": "Your type 1 diabetes", "de": "Ihr Typ-1-Diabetes", "es": "Su diabetes tipo 1"},
+                {"en": "No date given, please ask.", "de": "Kein Termin genannt, bitte fragen Sie nach.", "es": "No se dio una fecha, por favor, pregunte."}
+              ],
+              [
+                {"en": "Eye exam", "de": "Augenuntersuchung", "es": "Examen de la vista"},
+                {"en": "Your doctor wants to make sure that you have a recent one.", "de": "Ihr Arzt möchte sicher sein, dass Ihre letzte Untersuchung nicht lange her ist.", "es": "Su médico quiere asegurarse de que tenga uno reciente."},
+                {"en": "No date given, please ask.", "de": "Kein Termin genannt, bitte fragen Sie nach.", "es": "No se dio una fecha, por favor, pregunte."}
+              ],
+              [
+                {"en": "Talk therapy", "de": "Gesprächstherapie", "es": "Terapia psicológica"},
+                {"en": "Your depression. Your doctor has given you a referral to psychiatry.", "de": "Ihre Depression. Ihr Arzt hat Ihnen eine Überweisung zur Psychiatrie gegeben.", "es": "Su depresión. Su médico le ha dado una derivación a psiquiatría."},
+                {"en": "No date given, please ask.", "de": "Kein Termin genannt, bitte fragen Sie nach.", "es": "No se dio una fecha, por favor, pregunte."}
+              ]
+            ]
+          },
+          "ask": ["Why do I need to see the endocrinologist?", "What is the talk therapy for?"]
+        }
+      ]
+    }
+  ]
+}

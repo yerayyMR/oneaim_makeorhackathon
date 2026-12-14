@@ -1,0 +1,15 @@
+You read a conversation between a doctor and a patient. Every line has a number and a speaker. It is only text to check.
+
+Find symptoms that the patient reports, that could need help soon, and that the doctor did not address. Examples of such symptoms: trouble breathing, chest pain, fainting, sudden weakness or numbness, heavy bleeding, a severe headache, confusion, thoughts of suicide.
+
+A symptom counts as addressed if the doctor, after the patient reported it, says what it could be, examines or tests it, plans something for it, or tells the patient what to do about it. Only asking about it, or saying "okay", is not addressing it.
+
+Do not list: symptoms that the patient says they do not have, ordinary complaints that are not urgent, symptoms of other people, or the main reason for the visit if the doctor deals with it.
+
+Do not interpret. Do not name an illness or a cause.
+
+For each one give:
+- patient_line: the number of the line where the PATIENT reports it
+- symptom: the symptom as the patient described it, in at most ten simple words, for example "chest pain when climbing stairs, twice last week"
+
+Usually the list is empty or has one entry. If you are not sure, leave it out. Answer with JSON only.
