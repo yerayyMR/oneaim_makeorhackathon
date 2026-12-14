@@ -6,22 +6,15 @@ This folder has everything to go from the conversation between a doctor and a pa
 
 | Folder or file | Content |
 |---|---|
-| [`videos/`](videos) | The finished video of Mark Jackson (D2N117), with the files to check it |
 | [`RULES.md`](RULES.md) | All rules: what the patient may hear, and where each fact comes from |
 | `conversations/` | The conversations of the three patients. Add your own here |
 | `install/`, `setup.sh` | Installation, only once |
 | `check.sh`, `prepare.sh`, `start.sh`, `test.sh` | The commands below |
 | `scripts/`, `prompts/`, `web/`, `tests/` | The programs, the instructions for the model, the website and the questions of the safety test |
 
-## The video
+## Known mistakes
 
-| Patient | Video | Text with sources | Checked Excel | Report |
-|---|---|---|---|---|
-| Mark Jackson (D2N117) | [video](videos/D2N117/video.mp4) | [text](videos/D2N117/video_text.txt) | [Excel](videos/D2N117/summary_checked.xlsx) | [report](videos/D2N117/report.txt) |
-
-If GitHub doesn't play the video, download it. `captions.srt` in the same folder has the subtitles. The report names the folder `pipelines_v3`, which was the name of this version during development.
-
-**Known mistakes in Lawrence's video**, which is not in the repository:
+Videos, pictures and other results are not in the repository. In our video for Lawrence, we found these mistakes:
 
 - It says that the doctor did not explain the heart failure, although the doctor named his diet as the probable cause.
 - The summary names "too much salt or fluid" as the doctor's words. The doctor only spoke of the diet, and only Lawrence mentioned salty food.
@@ -49,6 +42,8 @@ bash final/install/submit_setup_live_avatar.sh    # moving face
   --local-dir "$AVATAR_HOME/models/medgemma-chat-to-excel"
 bash final/setup.sh                               # llama.cpp, which runs MedGemma
 ```
+
+The avatar also needs its picture, `final/shared/face_4.png`. Ask the team for it, or save a square portrait of a person who does not exist under this name.
 
 ### Run
 
@@ -86,7 +81,7 @@ Everything is in `final/results/medgemma_all/<patient>/`. Please read the first 
 | `answers.json` | The questions that this patient can click on, with their answers |
 | `safety_test_en.txt`, `_de`, `_es` | The result of `test.sh` |
 
-Git ignores this folder. To put a new video in the repository, copy it to `videos/<patient>/`.
+Git ignores this folder. Videos and pictures stay on your computer.
 
 ## Good to know
 

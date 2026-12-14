@@ -2,13 +2,7 @@
 
 iaso turns the conversation between a doctor and a patient into a short video and a personal website. They explain in simple words what the doctor found, which medicines to take, what happens next and when to call for help. The patient can also ask questions in English, German or Spanish.
 
-![A slide of the explainer video for Mark Jackson. It shows three medicines with how to take them, Ultram (new), Metformin (changed) and Albuterol, next to the avatar](docs/images/video_slide_medicines_jackson.png)
-
-*A slide from the video for Mark Jackson (D2N117), a simulated patient. The person and the voice are AI-generated.*
-
 > **Research prototype, not a medical device.** All patients are simulated. The generated texts can contain mistakes, so a person with medical knowledge must read them before a patient sees them.
-
-**Watch the video:** [Mark Jackson (D2N117)](final/videos/D2N117/video.mp4). If GitHub doesn't play it, download it.
 
 **Contents:** [How it works](#how-it-works) · [Data](#data) · [Run it](#run-it) · [Which patients to test](#which-patients-to-test) · [Results](#results) · [Limitations](#limitations) · [Project structure](#project-structure) · [Sources and licences](#sources-and-licences)
 
@@ -123,6 +117,8 @@ bash final/install/submit_setup_live_avatar.sh     # moving face
 bash final/setup.sh                                # llama.cpp, which runs MedGemma
 ```
 
+The avatar also needs its picture, `final/shared/face_4.png`, which is not in the repository. Ask the team for it, or save a square portrait of a person who does not exist under this name.
+
 **2. Check that the programs work together.** This takes about two minutes and needs no graphics card:
 
 ```bash
@@ -218,7 +214,7 @@ We have no saved score for the complete final version yet, and no saved result o
 ## Limitations
 
 - About one in four important facts did not reach the patient in our check, and some statements were wrong. A person must review every result.
-- The video for Lawrence still has [known mistakes](final/README.md#the-video).
+- The video for Lawrence still has [known mistakes](final/README.md#known-mistakes).
 - The model was trained on only 100 simulated conversations in English. It has not been tested with real patients.
 - The video is in English. The German and Spanish texts and answers are translated by the model and have not been fully reviewed.
 - MedGemma was fine-tuned only for the summary. Writing the video, the answers and the translations is new to it.
@@ -227,7 +223,7 @@ We have no saved score for the complete final version yet, and no saved result o
 
 | Folder or file | Content |
 |---|---|
-| [`final/`](final/README.md) | **The final version**: programs, rules, videos and commands |
+| [`final/`](final/README.md) | **The final version**: programs, rules and commands |
 | [`experiments/`](experiments/README.md) | Earlier versions and tests |
 | [`data/`](data/README.md) | The conversations, and a guide to the dataset |
 | `Doctor_Conversations_Train_all_63_EN.xlsx` | The reference Excel, checked by medical students |
@@ -235,7 +231,7 @@ We have no saved score for the complete final version yet, and no saved result o
 | `scripts/` | Programs that prepare and show the dataset |
 | `collect_sessions.py` | From the challenge template. iaso does not need it |
 
-The video of Mark Jackson (D2N117) is in `final/videos/`. All other results are not in the repository, because they are large and can be made again.
+Videos, pictures and all other results are not in the repository. You can make them with the commands above.
 
 Working on the project with us? See [Working together with branches](CONTRIBUTING.md).
 

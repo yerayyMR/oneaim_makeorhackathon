@@ -1,6 +1,7 @@
 results/
-# Recordings that are made again when they are missing. Only the picture of the avatar is kept in Git.
-shared/*
-!shared/face_4.png
+# Recordings that are made again when they are missing, and the picture of the avatar
+shared/
+# Finished videos stay on the computer
+*.mp4
 __pycache__/
 logs/
