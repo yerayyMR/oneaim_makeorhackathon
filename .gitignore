@@ -2,9 +2,9 @@
 /external/
 
 # Downloads of score.py
-/.cache/
+.cache/
 
 # Outputs of scripts/extract_orders.py
-/runs/
+runs/
 
 __pycache__/

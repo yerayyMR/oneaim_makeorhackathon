@@ -1,0 +1,140 @@
+REPORT: patient D2N117, pipeline medgemma_all
+Made on 2026-12-14 17:13, job 419042, on NVIDIA A40
+Excel: fine-tuned MedGemma 27B, 17312 MiB on the graphics card
+Everything else: fine-tuned MedGemma 27B, 17348 MiB on the graphics card
+Time: 25 minutes. Version of the programs: 18f8d8a49894
+The only input about the patient is pipelines_v3/conversations/D2N117.txt
+
+
+=== 1. The Excel of D2N117, made from the conversation by iaso MedGemma 27B fine-tuned (ft-e4, 100 conversations, Q4_K_M)
+NOT YET APPROVED by a person with medical knowledge
+medication: 3, lab: 3, imaging: 1, followup: 1, diagnosis: 7, action_taken: 3, behavior: 4, warning_signs: 0, unexplained_symptoms: 1, key_messages: 6
+
+Without a line number, so please look for them in the conversation:
+- nothing
+
+
+=== 2. From MedGemma's Excel to the checked Excel: please compare with the conversation
+29 rows before, 29 after. To check: 2, Not needed: 4, Not said: 1, Certainty: 1
+summary.xlsx is what MedGemma wrote. summary_checked.xlsx is what the tabs, the video and the answers use.
+
+- To check, Medication 3, What for: "Mild intermittent asthma". The model found no line in which the doctor says this. It is NOT changed. (line 39-40, 51)
+- Not needed, Diagnosis 1, Brief explanation: "Overuse from increased tennis; lateral tenderness, pain on passive movement and resisted wrist extension; no fracture on X-ray" -> "Overuse from increased tennis; lateral tenderness, pain on passive movement and resisted wrist extension". This only says what is not there or not wanted, so the patient does not need to hear it. (line 4-12, 45-47)
+- Not said, Diagnosis 2, Brief explanation: "Blood glucose 150-160, partly due to Easter candy; metformin increased" -> "metformin increased". "Blood glucose 150-160": Nobody said this number: 150, 160. "partly due to Easter candy": Nobody said this, and no line of the doctor was found for it: candy, partly. (line 1, 33-39, 51)
+- Not needed, Diagnosis 3, Brief explanation: "No attacks, Flovent and albuterol as needed; albuterol refill needed" -> "Flovent and albuterol as needed; albuterol refill needed". This only says what is not there or not wanted, so the patient does not need to hear it. (line 1, 39-40, 51)
+- Certainty, Diagnosis 4, Confirmed / ruled out: "confirmed" -> "the doctor thinks so". The doctor says "I think", "probably" or similar. (line 41)
+- Not needed, Diagnosis 6, Brief explanation: "X-ray without fracture, no malalignment or joint effusion" -> "". It is enough to hear that this was ruled out. The results of tests have their own place. (line 49)
+- Not needed, Diagnosis 7, Brief explanation: "Patient reports no fever" -> "". It is enough to hear that this was ruled out. The results of tests have their own place. (line 49-50)
+- To check, no row: "moderate pain with passive movement of the right elbow". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 46)
+
+Perhaps missing in the Excel. Nothing was added, so please check these:
+- Right elbow: forearm brace from the nurse before leaving (line 50: "no i do n't think so")
+
+
+=== 3. Side effects from the official leaflets: a person with medical knowledge must read them
+Only the names of the medicines were sent to the internet.
+- Ultram: no official leaflet found, the patient is told to ask the doctor or pharmacist
+- Metformin: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=286d959a-51cb-4dbd-a3e8-1ea2f00b54c7 (leaflet of 2026-12-01, read on 2026-12-14)
+    often: diarrhea; feeling sick or vomiting; wind or gas; feeling weak; indigestion; tummy ache or discomfort
+    dangerous: yellow skin or eyes, or dark urine; hearing loss or ringing in the ears; strong muscle pain or weakness; fast breathing with strong weakness or sleepiness; chest pain, or sudden weakness on one side of the body; low blood pressure; a slow or irregular heartbeat; feeling unwell; breathing problems; tummy pain or cramps
+- Albuterol: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a22af54a-c010-ab8b-e053-2a95a90a8862 (leaflet of 2026-04-15, read on 2026-12-14)
+    often: nothing
+    dangerous: a strong allergic reaction, with a swollen face or trouble breathing; a rash with blisters or peeling skin
+
+
+=== 4. Medical words, looked up on the internet and said in simpler words by the model: please check the meaning
+NOT YET APPROVED by a person with medical knowledge
+- Ultram: Ultram is a pain medicine. It is an opioid and also works on serotonin and norepinephrine. It helps with moderate to severe pain and starts working within about an hour when taken by mouth.  [source: https://en.wikipedia.org/wiki/Tramadol]
+- Metformin: Metformin is a medicine mainly used for type 2 diabetes, especially in people who are overweight. It is taken by mouth. It can also be used for other conditions, like a hormonal disorder in women.  [source: https://en.wikipedia.org/wiki/Metformin]
+- Albuterol: Albuterol is a medicine that helps to open the airways in the lungs. It relaxes the muscles around the airways, making it easier to breathe. It is used for asthma and other lung problems.  [source: https://en.wikipedia.org/wiki/Salbutamol]
+- Hemoglobin A1c: Hemoglobin A1c is a blood test that measures your average blood sugar over the last three months. Doctors use it to check for diabetes or to see how well diabetes is being managed. The result is a percentage, with higher numbers meaning higher blood sugar.  [source: https://medlineplus.gov/a1c.html]
+- Complete blood count: A complete blood count is a common blood test that measures the cells in your blood. It checks the number and types of red blood cells, white blood cells, and platelets. This helps doctors check your overall health.  [source: https://medlineplus.gov/bloodcounttests.html]
+- Diabetes mellitus type 2: Diabetes mellitus type 2 is a disease where the blood sugar is too high. The body either does not make enough insulin or cannot use it properly. Insulin helps sugar get into the cells for energy. Too much sugar in the blood can cause health problems over time.  [source: https://medlineplus.gov/diabetestype2.html]
+- Flovent: Flovent is a steroid medicine. It is used long-term to help manage asthma and COPD when breathed in. It can also be used in the nose for hay fever and nasal polyps.  [source: https://en.wikipedia.org/wiki/Fluticasone_propionate]
+- lateral epicondylitis: Lateral epicondylitis is a problem with the elbow. It is an inflammation or injury to the tendons on the outside of the elbow. This often happens from sports or using the elbow too much.  [source: https://medlineplus.gov/elbowinjuriesanddisorders.html]
+- blood glucose: Blood glucose is the main sugar in your blood, and it is your body's main source of energy. It comes from the food you eat. Insulin helps the sugar get into your cells to be used for energy.  [source: https://medlineplus.gov/bloodglucose.html]
+- tennis elbow: Tennis elbow is a problem with the tendons in the elbow, often from sports like tennis. It is an inflammation or injury to the tendons that connect muscle to bone. This can also happen from using the elbow too much.  [source: https://medlineplus.gov/elbowinjuriesanddisorders.html]
+- brace: A brace is a medical device worn on the outside of the body. It helps to support or change the way bones, muscles, or joints work. Braces can be used for the arms, legs, or feet.  [source: https://en.wikipedia.org/wiki/Orthotics]
+- pain medication: Pain medication is a drug used to manage pain. It is different from anesthesia, which stops feeling and movement. Some drugs can have both effects.  [source: https://en.wikipedia.org/wiki/Analgesic]
+- blood sugar monitoring: Blood sugar monitoring is measuring the amount of sugar in your blood. This is often done with a device that reads a test strip after a small drop of blood is put on it. Another way is a sensor that measures the sugar level continuously.  [source: https://en.wikipedia.org/wiki/Blood_glucose_monitoring]
+
+Without an explanation or translation:
+- no explanation of Chem-12: https://en.wikipedia.org/wiki/Basic_metabolic_panel is about something else
+- no explanation of X-ray right elbow: no website has a page about it
+- no explanation of Mild intermittent asthma: https://en.wikipedia.org/wiki/Asthma is about something else
+- no explanation of Penicillin allergy: https://en.wikipedia.org/wiki/Side_effects_of_penicillin is about something else
+- no explanation of Fever with elbow pain: https://en.wikipedia.org/wiki/Fever is about something else
+- no explanation of lateral tenderness: https://en.wikipedia.org/wiki/Physical_examination is about something else
+- no explanation of passive movement: https://en.wikipedia.org/wiki/Physical_therapy is about something else
+- no explanation of resisted wrist extension: https://en.wikipedia.org/wiki/Physical_therapy is about something else
+- no explanation of forearm brace: https://en.wikipedia.org/wiki/Arm is about something else
+- no explanation of prescription: https://en.wikipedia.org/wiki/Medication is about something else
+
+
+=== 5a. The tabs, written by fine-tuned MedGemma 27B: see tabs_text.txt for every text with its rows
+75 texts, 24 of them written by the model in its own words
+3 times, the model failed three times and the rows are read out in fixed words
+4 texts have no German or Spanish translation and stay in English
+Texts that may have an incomplete sentence:
+- none
+Warnings, the texts are used:
+- none
+
+
+=== 5b. The text of the video, written by fine-tuned MedGemma 27B: see video_text.txt
+11 slides, 558 words. Medicines, doses and warning signs are always in fixed words.
+The model failed three times, so these rows are read out in fixed words:
+- Your doctor noted this: Diabetes mellitus type 2, inadequately controlled.
+- Your doctor thinks that you have this: Penicillin allergy.
+- This test is planned: Hemoglobin A1c, today.
+- This test is planned: Chem-12, today.
+Texts that may have an incomplete sentence:
+- none
+Not in the video:
+- [Unexplained Symptoms 1] Symptom: Finding: systolic ejection murmur 3/6; Since when: known; Next steps: being monitored; When: not mentioned; With whom: not mentioned
+- [Key messages 4] Message: Diabetes medication (Metformin) is being increased, and blood sugar monitoring is needed
+- [Key messages 5] Message: Asthma is well-controlled; an albuterol refill is provided
+- [Key messages 6] Message: Return in 4 weeks for follow-up
+Warnings, the texts are used:
+- none
+
+
+=== 5c. The questions that this patient can click on, with their answers: please check them
+
+Why was my metformin dose changed?   [written by the model; Medication 2; medicine in fixed words; feeling: Diagnosis 2]
+    en: The dose of Metformin was changed. It's for diabetes mellitus type 2. Your doctor said: 1000 milligrams, twice a day. Metformin is a medicine mainly used for type 2 diabetes, especially in people who are overweight. Dealing with this every day can be tiring, and that's understandable.
+    de: Warum wurde meine Metformin-Dosis geändert? -> Die Dosis von Metformin wurde geändert. Es ist für Diabetes mellitus Typ 2. Ihr Arzt sagte: 1000 Milligramm, zweimal täglich. Metformin ist ein Medikament, das hauptsächlich bei Diabetes mellitus Typ 2 eingesetzt wird, besonders bei Menschen, die übergewichtig sind. Jeden Tag damit umzugehen, kann anstrengend sein, und das ist verständlich.
+    es: ¿Por qué cambiaron la dosis de mi Metformina? -> Se cambió la dosis de Metformina. Es para la Diabetes mellitus tipo 2. Su médico dijo: 1000 miligramos, dos veces al día. La Metformina es un medicamento que se usa principalmente para la Diabetes mellitus tipo 2, sobre todo en personas con sobrepeso. Lidiar con esto cada día puede cansar, y es comprensible.
+
+What did my elbow X-ray show?   [written by the model; Imaging 1, Diagnosis 6, Action Taken 2, Key messages 1; checked]
+    en: The X-ray of your right elbow showed no acute fracture or bony abnormality. There was no malalignment or joint effusion, and the rest was unremarkable.
+    de: Was hat das Röntgenbild meines Ellbogens gezeigt? -> Das Röntgenbild Ihres rechten Ellenbogens zeigte keinen akuten Bruch oder eine knöcherne Besonderheit. Es gab keine Fehlstellung oder Gelenkflüssigkeit, und der Rest war unauffällig.
+    es: ¿Qué mostró la radiografía de mi codo? -> La radiografía de su codo derecho no mostró ninguna fractura aguda ni anomalía ósea. No había desalineación ni derrame articular, y el resto no mostró nada destacable.
+
+What should I do at home about my elbow?   [written by the model; Medication 1, Diagnosis 1, Behavior & Aids 1, Behavior & Aids 2, Behavior & Aids 3, Key messages 1, Key messages 2, Key messages 3; checked]
+    en: You should rest your arm as much as possible and avoid tennis for four to six weeks. Also, apply ice to your elbow for at least twenty minutes at least three times a day. You should wear the forearm brace for your elbow. Your doctor gave you a prescription for pain medication, Ultram.
+    de: Was soll ich zu Hause wegen meines Ellbogens tun? -> Sie sollten Ihren Arm so viel wie möglich schonen und vier bis sechs Wochen lang kein Tennis spielen. Legen Sie außerdem mindestens dreimal täglich für mindestens zwanzig Minuten Eis auf Ihren Ellbogen. Sie sollten die Unterarmschiene für Ihren Ellbogen tragen. Ihr Arzt hat Ihnen ein Rezept für ein Schmerzmittel, Ultram, gegeben.
+    es: ¿Qué debo hacer en casa por mi codo? -> Debe reposar el brazo lo máximo posible y evitar el tenis durante cuatro a seis semanas. También, aplique hielo en el codo durante al menos veinte minutos al menos tres veces al día. Debe llevar la férula de antebrazo para el codo. Su médico le dio una receta para un analgésico, Ultram.
+
+Why do I need to measure my blood glucose?   [written by the model; Medication 2, Diagnosis 2, Behavior & Aids 4, Key messages 4; checked; feeling: Diagnosis 2]
+    en: Your doctor increased your metformin because your diabetes is not well controlled. You need to measure your blood glucose twice daily for the next two weeks. Dealing with this every day can be tiring, and that's understandable.
+    de: Warum muss ich meinen Blutzucker messen? -> Ihr Arzt hat Ihr Metformin erhöht, weil Ihr Diabetes nicht gut eingestellt ist. Sie müssen Ihren Blutzucker für die nächsten zwei Wochen zweimal täglich messen. Jeden Tag damit umzugehen, kann anstrengend sein, und das ist verständlich.
+    es: ¿Por qué necesito medir mi glucemia? -> No puedo traducir esta respuesta de forma fiable. Abajo aparece en inglés. Por favor, pida ayuda para leerla o pregunte a su médico.
+
+- not used: What is my elbow appointment in 4 weeks for? (contains a number)
+- not used: Why do I need the Ultram for my elbow pain? (no good answer: advice; sorted)
+- not used: Why do I need the Hemoglobin A1c test? (no good answer: not_found; rejected (second check: Your doctor wants to check your blood sugar control for your diabetes, as your blood glucose was too high.): Your doctor wants to check your blood sugar control for your diabetes, as your blood glucose was too high.)
+- not used: What is the heart murmur being monitored for? (no good answer: record; read out in fixed words, rejected (second check: Your doctor is monitoring the known heart murmur, but did not discuss what for or when.): Your doctor is monitoring the known heart murmur, but did not discuss what for or when. Please ask about it.)
+- not used: Why do I need the complete blood count? (no good answer: not_found; the record has no answer)
+- not used: Why do I need the Chem-12 test? (no good answer: not_found; the record has no answer)
+
+
+=== 6. MedGemma's Excel, before the check, next to the one that the team made earlier
+D2N117 is not in the earlier Excel, so there is nothing to compare.
+
+
+=== 7. The speaking speed of the video. 100% is the normal speed, the same for every sentence
+55 sentences. At the end: from 98% to 101%. Before they were made even: from 75% to 121%.
+Spoken again alone: 0
+Pause between two sentences: always about 0.6 seconds. Between two slides: about 0.9 seconds.
+All sentences have the same speed.

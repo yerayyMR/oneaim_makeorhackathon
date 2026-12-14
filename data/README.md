@@ -89,7 +89,7 @@ The whole project is small, and the three files are included. Choose **one** way
 
 ### The easy way: no commands
 
-1. Open <https://github.com/yerayyMR/oneaim_challenge1> in your browser.
+1. Open <https://github.com/yerayyMR/oneaim_makeorhackathon> in your browser.
 2. Click the green **Code** button, then **Download ZIP**.
 3. Open the downloaded file to unpack it. The dataset is in the folder `data`.
 
@@ -113,7 +113,7 @@ Each should print a version number. If not, install [Git](https://git-scm.com/do
 **Step 2.** Download the project into your home folder:
 
 ```bash
-git clone https://github.com/yerayyMR/oneaim_challenge1.git ~/oneaim_challenge1
+git clone https://github.com/yerayyMR/oneaim_makeorhackathon.git ~/oneaim_challenge1
 ```
 
 **Step 3.** Check that the files are there:

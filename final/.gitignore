@@ -1,0 +1,6 @@
+results/
+# Recordings that are made again when they are missing. Only the picture of the avatar is kept in Git.
+shared/*
+!shared/face_4.png
+__pycache__/
+logs/

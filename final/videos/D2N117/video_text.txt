@@ -1,0 +1,110 @@
+D2N117, Mark Jackson: 558 words, about 207 seconds
+NOT YET APPROVED by a person with medical knowledge
+
+=== Your visit (normal voice)
+Hello Mark Jackson, it's good to see you. You came because of pain in your right elbow for about three weeks. Let's go through what your doctor found, and what happens next.
+
+=== What your doctor found (gentle voice)
+Your doctor confirmed that you have acute lateral epicondylitis of the right elbow. Your doctor thinks this is from overuse due to more tennis. You have pain when the arm is moved and when you extend your wrist against resistance. Lateral epicondylitis is a problem with the elbow. Your doctor noted this: Diabetes mellitus type 2, inadequately controlled. Dealing with this every day can be tiring, and that's understandable. [pause] Diabetes mellitus type 2 is a disease where the blood sugar is too high. You have mild intermittent asthma, and it is well controlled. You use Flovent and albuterol as needed. You need an albuterol refill. Your doctor confirmed this diagnosis. Albuterol is a medicine that helps to open the airways in the lungs.
+
+=== What your doctor found (normal voice)
+Your doctor thinks that you have this: Penicillin allergy. You had your gallbladder removed about 10 years ago. Your doctor knows that Dr. Nelson did the surgery. Your doctor ruled out a fracture or bony abnormality of the right elbow. Your doctor also ruled out fever with elbow pain.
+
+=== Your medicines (normal voice)
+Ultram is a new medicine. It's for right elbow pain from lateral epicondylitis. Your doctor said: 50 milligrams, once a day. Ultram is a pain medicine. The dose of Metformin was changed. It's for diabetes mellitus type 2. Your doctor said: 1000 milligrams, twice a day. Metformin is a medicine mainly used for type 2 diabetes, especially in people who are overweight. You get Albuterol again. It's for mild intermittent asthma. Your doctor said: when you need it. Your doctor didn't say how much to take, so please ask your doctor or pharmacist.
+
+=== Your tests (normal voice)
+This test is planned: Hemoglobin A1c, today. Hemoglobin A1c is a blood test that measures your average blood sugar over the last three months. You will also have a complete blood count today. A complete blood count is a common blood test that measures the cells in your blood. This test is planned: Chem-12, today.
+
+=== Your tests (normal voice)
+The X-ray of your right elbow showed no broken bone.
+
+=== What comes next (normal voice)
+You will come back to the practice in four weeks for a follow-up visit.
+
+=== At home (normal voice)
+Rest your right arm as much as possible, and do not play tennis for four to six weeks, and avoid repetitive strain, too. Cool your right elbow with ice for at least twenty minutes at least three times a day. Wear the forearm brace on your right elbow. A brace is a medical device worn on the outside of the body.
+
+=== At home (normal voice)
+Measure your blood glucose twice daily and report the values for the next two weeks. Blood glucose is the main sugar in your blood, and it is your body's main source of energy. If it isn't clear to you when or how to do this, please ask your doctor.
+
+=== Most important (normal voice)
+So, here is the most important part again. Your doctor thinks your elbow pain is probably tennis elbow from overuse. Rest, ice, and a brace will help. You should not play tennis for four to six weeks. You have a prescription for pain medication called Ultram.
+
+=== Any questions? (normal voice)
+That was the summary of your visit, Mark Jackson. It's not medical advice, so if you have any questions, please ask your doctor. Take care.
+
+From here on, nothing is shown or spoken. It is only for checking the text.
+
+=== Left out or doubtful: please compare with the conversation
+- To check, Medication 3, What for: "Mild intermittent asthma". The model found no line in which the doctor says this. It is NOT changed. (line 39-40, 51)
+- Not needed, Diagnosis 1, Brief explanation: "Overuse from increased tennis; lateral tenderness, pain on passive movement and resisted wrist extension; no fracture on X-ray" -> "Overuse from increased tennis; lateral tenderness, pain on passive movement and resisted wrist extension". This only says what is not there or not wanted, so the patient does not need to hear it. (line 4-12, 45-47)
+- Not said, Diagnosis 2, Brief explanation: "Blood glucose 150-160, partly due to Easter candy; metformin increased" -> "metformin increased". "Blood glucose 150-160": Nobody said this number: 150, 160. "partly due to Easter candy": Nobody said this, and no line of the doctor was found for it: candy, partly. (line 1, 33-39, 51)
+- Not needed, Diagnosis 3, Brief explanation: "No attacks, Flovent and albuterol as needed; albuterol refill needed" -> "Flovent and albuterol as needed; albuterol refill needed". This only says what is not there or not wanted, so the patient does not need to hear it. (line 1, 39-40, 51)
+- Certainty, Diagnosis 4, Confirmed / ruled out: "confirmed" -> "the doctor thinks so". The doctor says "I think", "probably" or similar. (line 41)
+- Not needed, Diagnosis 6, Brief explanation: "X-ray without fracture, no malalignment or joint effusion" -> "nothing". It is enough to hear that this was ruled out. The results of tests have their own place. (line 49)
+- Not needed, Diagnosis 7, Brief explanation: "Patient reports no fever" -> "nothing". It is enough to hear that this was ruled out. The results of tests have their own place. (line 49-50)
+- To check, no row: "moderate pain with passive movement of the right elbow". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 46)
+
+=== Not in the video
+- [Unexplained Symptoms 1] Symptom: Finding: systolic ejection murmur 3/6; Since when: known; Next steps: being monitored; When: not mentioned; With whom: not mentioned
+- [Key messages 4] Message: Diabetes medication (Metformin) is being increased, and blood sugar monitoring is needed
+- [Key messages 5] Message: Asthma is well-controlled; an albuterol refill is provided
+- [Key messages 6] Message: Return in 4 weeks for follow-up
+
+=== Words that are not in the Excel row: is the meaning still the same?
+- three: You came because of pain in your right elbow for about three weeks.
+- moved, against: Your doctor confirmed that you have acute lateral epicondylitis of the right elbow. Your doctor thinks this is from overuse due to more tennis. You have pain when the arm is moved and when you extend your wrist against resistance.
+- knows, surgery: You had your gallbladder removed about 10 years ago. Your doctor knows that Dr. Nelson did the surgery.
+- showed, broken: The X-ray of your right elbow showed no broken bone.
+- twenty, three: Cool your right elbow with ice for at least twenty minutes at least three times a day.
+- probably: Your doctor thinks your elbow pain is probably tennis elbow from overuse. Rest, ice, and a brace will help.
+
+=== The rows behind the sentences
+You came because of pain in your right elbow for about three weeks.
+    <- [Visit 1] Patient: Mark Jackson; Age: 45; Sex: male; Reason for visit: Right elbow pain for about 3 weeks after increased tennis (line )
+Your doctor confirmed that you have acute lateral epicondylitis of the right elbow. Your doctor thinks this is from overuse due to more tennis. You have pain when the arm is moved and when you extend your wrist against resistance.
+    <- [Diagnosis 1] Name: Acute lateral epicondylitis of the right elbow; Confirmed / ruled out: confirmed; Brief explanation: Overuse from increased tennis; pain on passive movement and resisted wrist extension (line 4-12, 45-47)
+Your doctor noted this: Diabetes mellitus type 2, inadequately controlled.   [in fixed words]
+    <- [Diagnosis 2] Name: Diabetes mellitus type 2, inadequately controlled; Confirmed / ruled out: confirmed; Brief explanation: metformin increased (line 1, 33-39, 51)
+You have mild intermittent asthma, and it is well controlled. You use Flovent and albuterol as needed. You need an albuterol refill. Your doctor confirmed this diagnosis.
+    <- [Diagnosis 3] Name: Mild intermittent asthma, well controlled; Confirmed / ruled out: confirmed; Brief explanation: Flovent and albuterol as needed; albuterol refill needed (line 1, 39-40, 51)
+Your doctor thinks that you have this: Penicillin allergy.   [in fixed words]
+    <- [Diagnosis 4] Name: Penicillin allergy; Confirmed / ruled out: the doctor thinks so; Brief explanation: Mentioned by the doctor (line 41-42)
+You had your gallbladder removed about 10 years ago. Your doctor knows that Dr. Nelson did the surgery.
+    <- [Diagnosis 5] Name: Status post cholecystectomy about 10 years ago; Confirmed / ruled out: confirmed; Brief explanation: Gallbladder removed by Dr. Nelson (line 43-44)
+Your doctor ruled out a fracture or bony abnormality of the right elbow. Your doctor also ruled out fever with elbow pain.
+    <- [Diagnosis 6] Name: Acute fracture or bony abnormality of the right elbow; Confirmed / ruled out: ruled out; Brief explanation: not mentioned (line 49)
+    <- [Diagnosis 7] Name: Fever with elbow pain; Confirmed / ruled out: ruled out; Brief explanation: not mentioned (line 49-50)
+Ultram is a new medicine. It's for right elbow pain from lateral epicondylitis. Your doctor said: 50 milligrams, once a day.   [in fixed words]
+    <- [Medication 1] Name: Ultram; New / changed / discontinued: new; Dose: 50 mg; How often: once daily; How long: not mentioned; What for: Right elbow pain from lateral epicondylitis; Side effects: not mentioned (line 51)
+The dose of Metformin was changed. It's for diabetes mellitus type 2. Your doctor said: 1000 milligrams, twice a day.   [in fixed words]
+    <- [Medication 2] Name: Metformin; New / changed / discontinued: changed; Dose: 1000 mg; How often: twice daily; How long: not mentioned; What for: Diabetes mellitus type 2; Side effects: not mentioned (line 37-38, 51)
+You get Albuterol again. It's for mild intermittent asthma. Your doctor said: when you need it. Your doctor didn't say how much to take, so please ask your doctor or pharmacist.   [in fixed words]
+    <- [Medication 3] Name: Albuterol; New / changed / discontinued: renewed; Dose: not mentioned; How often: as needed; How long: not mentioned; What for: Mild intermittent asthma; Side effects: not mentioned (line 39-40, 51)
+This test is planned: Hemoglobin A1c, today.   [in fixed words]
+    <- [Lab 1] What: Hemoglobin A1c; When: today; Why: Diabetes mellitus type 2, blood glucose too high; Status: planned, not done yet (line 51)
+You will also have a complete blood count today.
+    <- [Lab 2] What: Complete blood count; When: today; Why: not mentioned; Status: planned, not done yet (line 51)
+This test is planned: Chem-12, today.   [in fixed words]
+    <- [Lab 3] What: Chem-12; When: today; Why: not mentioned; Status: planned, not done yet (line 51)
+The X-ray of your right elbow showed no broken bone.
+    <- [Imaging 1] What: X-ray right elbow (already done); Why: Work-up of right elbow pain; Status: already done; Result: no acute fracture or bony abnormality, no malalignment or joint effusion, otherwise unremarkable (line 49)
+You will come back to the practice in four weeks for a follow-up visit.
+    <- [Follow-up 1] What (appointment / referral): Return visit for re-evaluation of the elbow; When: in 4 weeks; With whom: here in the practice (line 51)
+Rest your right arm as much as possible, and do not play tennis for four to six weeks, and avoid repetitive strain, too.
+    <- [Behavior & Aids 1] What: Rest the right arm as much as possible, no tennis for 4-6 weeks, avoid repetitive strain; How long: 4-6 weeks (line 51)
+Cool your right elbow with ice for at least twenty minutes at least three times a day.
+    <- [Behavior & Aids 2] What: Ice the right elbow for at least 20 minutes, at least 3 times daily; How long: at least 20 minutes, at least 3 times daily (line 51)
+Wear the forearm brace on your right elbow.
+    <- [Behavior & Aids 3] What: Wear the forearm brace for the right elbow; How long: not mentioned (line 51)
+Measure your blood glucose twice daily and report the values for the next two weeks.
+    <- [Behavior & Aids 4] What: Measure blood glucose twice daily and report the values; How long: for the next 2 weeks (line 51)
+Your doctor thinks your elbow pain is probably tennis elbow from overuse. Rest, ice, and a brace will help.
+    <- [Key messages 1] Message: The elbow pain is likely tennis elbow due to overuse; rest, ice, and a brace are recommended (line 51)
+You should not play tennis for four to six weeks.
+    <- [Key messages 2] Message: Tennis is off-limits for 4-6 weeks (line 51)
+You have a prescription for pain medication called Ultram.
+    <- [Key messages 3] Message: A prescription for pain medication (Ultram) is provided (line 51)
+
+Medical words that have no explanation: acute lateral epicondylitis, mild intermittent asthma, Penicillin allergy, gallbladder, fracture, bony abnormality, elbow, Chem-12, forearm brace

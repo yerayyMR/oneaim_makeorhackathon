@@ -1,0 +1,132 @@
+REPORT: patient D2N084, pipeline medgemma_all
+Made on 2026-12-14 17:01, job 419044, on NVIDIA A100-SXM4-80GB
+Excel: fine-tuned MedGemma 27B, 17488 MiB on the graphics card
+Everything else: fine-tuned MedGemma 27B, 17530 MiB on the graphics card
+Time: 13 minutes. Version of the programs: 18f8d8a49894
+The only input about the patient is pipelines_v3/conversations/D2N084.txt
+
+
+=== 1. The Excel of D2N084, made from the conversation by iaso MedGemma 27B fine-tuned (ft-e4, 100 conversations, Q4_K_M)
+NOT YET APPROVED by a person with medical knowledge
+medication: 3, lab: 0, imaging: 1, followup: 2, diagnosis: 4, action_taken: 6, behavior: 5, warning_signs: 1, unexplained_symptoms: 1, key_messages: 4
+
+Without a line number, so please look for them in the conversation:
+- nothing
+
+
+=== 2. From MedGemma's Excel to the checked Excel: please compare with the conversation
+27 rows before, 27 after. Not said: 2, Told: 1, Certainty: 2, To check: 5
+summary.xlsx is what MedGemma wrote. summary_checked.xlsx is what the tabs, the video and the answers use.
+
+- Not said, Diagnosis 2, Brief explanation: "Blood pressure 200/90 in the emergency department, not taking medication regularly; today 128/72 in the practice" -> "Blood pressure 200/90 in the emergency department, not taking medication regularly". "today 128/72 in the practice": Nobody said this number: 128. (line 5-6, 33)
+- Told, Diagnosis 2, Brief explanation: "Blood pressure 200/90 in the emergency department, not taking medication regularly" -> "Blood pressure 200/90 in the emergency department, told by the patient: not taking medication regularly". The doctor only asked about this, and the patient answered. It is no finding of the doctor. (line 5-6, 33)
+- Certainty, Diagnosis 2, Confirmed / ruled out: "confirmed" -> "the doctor thinks so". The doctor says "I think", "probably" or similar. (line 29)
+- Not said, Diagnosis 3, Brief explanation: "On echocardiography; clinically known" -> "On echocardiography". "clinically known": Nobody said this, and no line of the doctor was found for it: clinically. (line 27, 29)
+- Certainty, Key messages 4, Message: "A renal artery ultrasound will be done to check for other causes of hypertension" -> "The doctor thinks: A renal artery ultrasound will be done to check for other causes of hypertension". The doctor only thinks that the patient has this illness. (line 33)
+- To check, no row: "chest pain while walking, did not think much of it". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 2)
+- To check, no row: "shortness of breath while walking, walked it off". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 4)
+- To check, no row: "a little short of breath, can handle it". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 18)
+- To check, no row: "shortness of breath while walking, walked it off". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 22)
+- To check, no row: "mild chest pain here and there, thought it was heartburn". It could be urgent. The doctor seems to talk about it later, so nothing is added. Please check this. (line 26)
+
+Perhaps missing in the Excel. Nothing was added, so please check these:
+- nothing found
+
+
+=== 3. Side effects from the official leaflets: a person with medical knowledge must read them
+Only the names of the medicines were sent to the internet.
+- Bumex: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32dfbea3-eb2b-4070-8605-57ce3e6d5a2f (leaflet of 2025-09-08, read on 2026-12-14)
+    often: cramps in the muscles; feeling dizzy; low blood pressure; headache; feeling sick; brain problems with liver disease
+    dangerous: a rash with blisters or peeling skin; fever with a sore throat, or bruises without a reason; hearing loss or ringing in the ears; much less urine than usual; bad skin reaction; hearing problems; blood circulation fails; blood clots and blocked vessels; too little potassium in the blood
+- Cozaar: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39 (leaflet of 2026-01-20, read on 2026-12-14)
+    often: feeling dizzy; a cold; stuffy nose; pain in the back; diarrhea; feeling tired
+    dangerous: a strong allergic reaction, with a swollen face or trouble breathing; yellow skin or eyes, or dark urine; fever with a sore throat, or bruises without a reason; strong muscle pain or weakness; chest pain, or sudden weakness on one side of the body; much less urine than usual; harm or death to an unborn baby; low blood pressure; too much potassium in the blood; too few red blood cells; feeling very low
+    rejected: "kidneys work worse", because the leaflet does not say "worsening of kidney function", or it is too long
+- Norvasc: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7367289c-b0b0-466a-83e2-558e2985c29f (leaflet of 2023-02-15, read on 2026-12-14)
+    often: swelling of legs or ankles; very tired, very sleepy; stomach pain, feeling sick; dizziness; hot or warm face; irregular heartbeat
+    dangerous: a strong allergic reaction, with a swollen face or trouble breathing; a rash with blisters or peeling skin; yellow skin or eyes, or dark urine; fever with a sore throat, or bruises without a reason; very strong pain in the belly; chest pain, or sudden weakness on one side of the body; irregular heartbeat, fast or slow; fainting; movement problems
+
+
+=== 4. Medical words, looked up on the internet and said in simpler words by the model: please check the meaning
+NOT YET APPROVED by a person with medical knowledge
+- Bumex: Bumex is a medicine called bumetanide. It is a diuretic, also known as a water pill. It helps the kidneys remove extra water and salt from the body through urine.  [source: https://medlineplus.gov/druginfo/meds/a684051.html]
+- Cozaar: Cozaar is a medicine for high blood pressure. It helps blood vessels relax so blood can flow more easily. It is also used to protect the kidneys in people with diabetes and high blood pressure.  [source: https://medlineplus.gov/druginfo/meds/a695008.html]
+- Norvasc: Norvasc is a medicine called amlodipine, which is a calcium channel blocker. It helps to lower blood pressure by relaxing blood vessels, so the heart does not have to work as hard. It also helps with chest pain by increasing blood flow to the heart.  [source: https://medlineplus.gov/druginfo/meds/a692044.html]
+- Renal artery ultrasound: Renal artery ultrasound is an examination using ultrasound to look at the arteries to the kidneys. It can show if the arteries are narrowed, which can affect blood flow to the kidneys.  [source: https://en.wikipedia.org/wiki/Renal_artery_stenosis]
+- heart failure: Heart failure means the heart cannot pump enough blood to the body. It does not mean the heart stops beating. Without enough blood, the organs may not work properly. It can affect the right or left side of the heart.  [source: https://medlineplus.gov/heartfailure.html]
+- Arterial hypertension: Arterial hypertension is high blood pressure. It means the force of the blood against the artery walls is too high. This can happen over time, or be caused by another condition or medicine.  [source: https://medlineplus.gov/highbloodpressure.html]
+- Mild to moderate mitral regurgitation / mitral regurgitation: Mild to moderate mitral regurgitation means the mitral valve in the heart does not close properly. This causes some blood to leak backward into the heart chamber above the main pumping chamber. The leak is not severe.  [source: https://en.wikipedia.org/wiki/Mitral_regurgitation]
+- Renal artery stenosis: Renal artery stenosis means that the arteries to the kidneys are narrowed. This can reduce blood flow to the kidneys and may cause high blood pressure or kidney disease. It is often caused by atherosclerosis, which is related to high blood pressure, high cholesterol, and smoking.  [source: https://en.wikipedia.org/wiki/Renal_artery_stenosis]
+- echocardiography: Echocardiography is an examination of the heart using ultrasound waves. It is a type of medical imaging that creates a picture of the heart. This picture is called an echocardiogram or echo.  [source: https://en.wikipedia.org/wiki/Echocardiography]
+- secondary hypertension: Secondary high blood pressure is a type of high blood pressure. It is caused by another illness or by certain medicines. It often gets better when the underlying condition is treated or the medicine is stopped.  [source: https://medlineplus.gov/highbloodpressure.html]
+- hypertension: Hypertension is high blood pressure, where the blood pushes too hard against the artery walls. This pressure is measured with two numbers: the higher one when the heart beats, the lower one when it rests. There are different types, and it can develop over time or be caused by another condition or medicine.  [source: https://medlineplus.gov/highbloodpressure.html]
+
+Without an explanation or translation:
+- no explanation of Acute heart failure exacerbation: https://en.wikipedia.org/wiki/Heart_failure is about something else
+
+
+=== 5a. The tabs, written by fine-tuned MedGemma 27B: see tabs_text.txt for every text with its rows
+71 texts, 22 of them written by the model in its own words
+4 times, the model failed three times and the rows are read out in fixed words
+3 texts have no German or Spanish translation and stay in English
+Texts that may have an incomplete sentence:
+- none
+Warnings, the texts are used:
+- none
+
+
+=== 5b. The text of the video, written by fine-tuned MedGemma 27B: see video_text.txt
+12 slides, 473 words. Medicines, doses and warning signs are always in fixed words.
+The model failed three times, so these rows are read out in fixed words:
+- Your doctor noted this: A sudden worsening of heart failure.
+- Your doctor noted this: Mild to moderate mitral regurgitation.
+- Your doctor thinks that this is possible, but it's not certain: Renal artery stenosis.
+- This is planned next: Referral to nutrition counseling.
+Texts that may have an incomplete sentence:
+- none
+Not in the video:
+- [Key messages 4] Message: The doctor thinks: A renal artery ultrasound will be done to check for other causes of hypertension
+Warnings, the texts are used:
+- none
+
+
+=== 5c. The questions that this patient can click on, with their answers: please check them
+
+What is the discharge summary with medication list for?   [written by the model; Medication 1, Medication 2, Medication 3, Follow-up 2, Diagnosis 1, Action Taken 6; checked; feeling: Diagnosis 1]
+    en: The discharge summary with medication list is for your follow-up after the hospital stay for heart failure. It contains your current medications. That may be worrying to hear, and that's understandable.
+    de: Wofür ist die Entlassungszusammenfassung mit Medikamentenliste? -> Die Entlassungszusammenfassung mit Medikamentenliste ist für Ihre Nachsorge nach dem Krankenhausaufenthalt wegen Herzschwäche. Sie enthält Ihre aktuellen Medikamente. Das ist vielleicht beunruhigend, und das ist verständlich.
+    es: ¿Para qué es el resumen de alta con la lista de medicamentos? -> El resumen de alta con la lista de medicamentos es para su seguimiento después de la estancia en el hospital por insuficiencia cardíaca. Contiene sus medicamentos actuales. Puede ser preocupante oír esto, y es comprensible.
+
+Why do I take Bumex?   [written by the model; Medication 1, Diagnosis 1, Key messages 1, Key messages 2; checked; feeling: Diagnosis 1]
+    en: You take Bumex for heart failure. Your doctor thinks the heart failure was caused by eating too much salt and your high blood pressure. That may be worrying to hear, and that's understandable.
+    de: Warum nehme ich Bumex? -> Sie nehmen Bumex wegen Ihrer Herzschwäche. Ihr Arzt denkt, dass die Herzschwäche durch zu viel Salz und Ihren Bluthochdruck verursacht wurde. Das ist vielleicht beunruhigend, und das ist verständlich.
+    es: ¿Por qué tomo Bumex? -> Usted toma Bumex para la insuficiencia cardíaca. Su médico piensa que la insuficiencia cardíaca fue causada por comer demasiada sal y su presión arterial alta. Puede ser preocupante oír esto, y es comprensible.
+
+Why do I take Norvasc?   [written by the model; Medication 3, Diagnosis 2, Action Taken 2, Key messages 1, Key messages 2, Key messages 4; checked; feeling: Diagnosis 2]
+    en: You take Norvasc for your high blood pressure, also called hypertension. Your doctor thinks that your blood pressure was very high, 200/90, in the emergency department. Dealing with this every day can be tiring, and that's understandable.
+    de: Warum nehme ich Norvasc? -> Sie nehmen Norvasc wegen Ihres Bluthochdrucks, auch Bluthochdruck genannt. Ihr Arzt denkt, dass Ihr Blutdruck in der Notaufnahme sehr hoch war, 200/90. Jeden Tag damit umzugehen, kann anstrengend sein, und das ist verständlich.
+    es: ¿Por qué tomo Norvasc? -> Usted toma Norvasc para su presión arterial alta, también llamada hipertensión arterial. Su médico piensa que su presión arterial estaba muy alta, 200/90, en urgencias. Lidiar con esto cada día puede cansar, y es comprensible.
+
+When should I call the doctor?   [general question; Warning Signs 1; when to call]
+    en: Please call your doctor if you notice this: weight gain of 3 pounds in 2 days.
+    de: Bitte rufen Sie Ihren Arzt an, wenn Sie Folgendes bemerken: eine Gewichtszunahme von 3 Pfund in 2 Tagen.
+    es: Por favor, llame a su médico si nota esto: aumento de peso de 3 libras en 2 días.
+
+- not used: What should I do at home about my chest pain? (sounds like an emergency)
+- not used: Why do I need the renal artery ultrasound? (no good answer: not_found; rejected (no row): Your doctor wants to rule out renal artery stenosis with the ultrasound. This is to check for another cause of your high blood pressure.)
+- not used: Why did my heart failure get worse? (no good answer: emergency; emergency check: my heart failure got worse (decompensated heart failure))
+- not used: What is the nutrition counseling for? (no good answer: not_found; the record has no answer)
+- not used: Why do I need to take my medicines regularly? (no good answer: advice; sorted)
+- not used: When should I call the doctor about my weight? (another question already has this answer)
+- not used: Why do I take Cozaar? (no good answer: not_found; rejected (leaves out the emergency instruction of the row): You take Cozaar for your high blood pressure, also called hypertension. Your doctor thinks that your blood pressure was very high, and you told your doctor that you did not take your medication regularly.)
+
+
+=== 6. MedGemma's Excel, before the check, next to the one that the team made earlier
+D2N084 is not in the earlier Excel, so there is nothing to compare.
+
+
+=== 7. The speaking speed of the video. 100% is the normal speed, the same for every sentence
+48 sentences. At the end: from 98% to 101%. Before they were made even: from 75% to 121%.
+Spoken again alone: 0
+Pause between two sentences: always about 0.6 seconds. Between two slides: about 0.9 seconds.
+All sentences have the same speed.

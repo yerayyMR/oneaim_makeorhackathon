@@ -8,11 +8,13 @@ iaso turns the conversation between a doctor and a patient into a short video an
 
 > **Research prototype, not a medical device.** All patients are simulated. The generated texts can contain mistakes, so a person with medical knowledge must read them before a patient sees them.
 
+**Watch the videos:** [Lawrence](final/videos/lawrence/video.mp4) · [D2N117](final/videos/D2N117/video.mp4) · [D2N084](final/videos/D2N084/video.mp4). If GitHub doesn't play one, download it.
+
 **Contents:** [How it works](#how-it-works) · [Data](#data) · [Run it](#run-it) · [Which patients to test](#which-patients-to-test) · [Results](#results) · [Limitations](#limitations) · [Project structure](#project-structure) · [Sources and licences](#sources-and-licences)
 
 ## How it works
 
-The only input about the patient is the conversation.
+The only input about the patient is the conversation. Our fine-tuned MedGemma 27B writes all the texts.
 
 ```mermaid
 flowchart LR
@@ -24,7 +26,7 @@ flowchart LR
 ```
 
 1. **Summary.** Our fine-tuned MedGemma 27B reads the conversation and fills in an Excel file: diagnoses, medicines, tests, appointments, warning signs and advice for home. Every item names the lines of the conversation that support it.
-2. **Check.** Rules, with the help of the model, compare the Excel with the conversation. For example, they remove diagnoses that only the patient suggested, and "confirmed" becomes "the doctor thinks so" if the doctor was not sure. Every change is listed in the file. Everything after this step uses only the checked Excel.
+2. **Check.** Rules, with the help of the model, compare the Excel with the conversation. For example, they remove diagnoses that only the patient suggested, and "confirmed" becomes "the doctor thinks so" if the doctor was not sure. Every change is listed in the file. Everything after this step uses only the checked Excel. [All rules are listed here](final/RULES.md).
 3. **Video.** The model writes the text, and each sentence is checked against the Excel. Doses and warning signs always use fixed sentences. A generated voice and a moving avatar present the slides.
 4. **Website.** It shows the video and tabs with the patient's visits, medicines, tests, diagnoses and appointments.
 5. **Questions.** The avatar answers live, using only the checked Excel and explanations with a source. Emergency messages are fixed, and it does not give medical advice of its own.
@@ -33,8 +35,7 @@ flowchart LR
 
 | Task | Model |
 |---|---|
-| Summary in Excel | [Our fine-tuned MedGemma 27B](https://huggingface.co/kandelaa13/Makeathon_chat_to_excel), 4-bit |
-| Texts, answers and translations | The same model (`medgemma_all`), or qwen3:14b for comparison (`medgemma_qwen`) |
+| Summary, video text, website, answers and translations | [Our fine-tuned MedGemma 27B](https://huggingface.co/kandelaa13/Makeathon_chat_to_excel), 4-bit |
 | Voice | [Qwen3-TTS 1.7B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
 | Moving face | [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-FlashHead), with [MuseTalk](https://github.com/TMElyralab/MuseTalk) as a backup |
 
@@ -77,8 +78,8 @@ Choose one of two ways:
 Run all commands from the main folder of the project:
 
 ```bash
-git clone https://github.com/yerayyMR/oneaim_challenge1.git
-cd oneaim_challenge1
+git clone https://github.com/yerayyMR/oneaim_makeorhackathon.git
+cd oneaim_makeorhackathon
 ```
 
 ### A. Only the summary, on one computer
@@ -97,47 +98,44 @@ llama-server -m models/model-Q4_K_M.gguf -ngl 999 -c 14336 --flash-attn on \
 **2. Make the Excel** in a second terminal. This takes one to three minutes:
 
 ```bash
-python conversation_to_excel/conversation_to_excel.py pipelines_v3/conversations/lawrence.txt -o summary.xlsx
+python final/scripts/conversation_to_excel.py final/conversations/lawrence.txt -o summary.xlsx
 ```
 
-This is the model's summary before the check in step 2 of [How it works](#how-it-works). More details are in [`conversation_to_excel/`](conversation_to_excel/README.md).
+This is the model's summary before the check in step 2 of [How it works](#how-it-works).
 
 ### B. Everything, on a Slurm cluster
 
 The scripts were written for our cluster. On another one, change the names of the partitions (`universe`, `asteroids`) in the scripts.
 
-**1. Install everything, only once.** You need Conda, [Ollama](https://ollama.com) and about 100 GB of disk space. Choose a folder for the models, and set it again in every new terminal:
+**1. Install everything, only once.** You need Conda and about 100 GB of disk space. Choose a folder for the models, and set it again in every new terminal:
 
 ```bash
 export AVATAR_HOME=/path/with/space/oneaim_avatar
-bash scripts/submit_setup_avatar.sh          # voice and backup face
+bash final/install/submit_setup_avatar.sh          # voice and backup face
 ```
 
 Wait until this job has finished (`squeue --me` shows your jobs), then continue:
 
 ```bash
-bash scripts/submit_setup_live_avatar.sh     # moving face
+bash final/install/submit_setup_live_avatar.sh     # moving face
 "$AVATAR_HOME/envs/voice/bin/hf" download kandelaa13/Makeathon_chat_to_excel model-Q4_K_M.gguf \
   --local-dir "$AVATAR_HOME/models/medgemma-chat-to-excel"
-ollama pull qwen3:14b                        # Ollama must be running
-bash pipelines_v3/setup.sh                   # llama.cpp, which runs the language models
+bash final/setup.sh                                # llama.cpp, which runs MedGemma
 ```
-
-The avatar also needs its picture, `pipelines_v3/shared/face_4.png`. If your copy doesn't have it, ask the team for it, or save a square portrait of a person who does not exist under this name.
 
 **2. Check that the programs work together.** This takes about two minutes and needs no graphics card:
 
 ```bash
-bash pipelines_v3/check.sh
+bash final/check.sh
 ```
 
 **3. Prepare a patient.** This submits two jobs, one for the texts and one for the video:
 
 ```bash
-bash pipelines_v3/prepare.sh medgemma_all lawrence
+bash final/prepare.sh medgemma_all lawrence
 ```
 
-**4. Read the result** in `pipelines_v3/results/medgemma_all/lawrence/`:
+**4. Read the result** in `final/results/medgemma_all/lawrence/`:
 
 | File | Content |
 |---|---|
@@ -149,14 +147,14 @@ bash pipelines_v3/prepare.sh medgemma_all lawrence
 **5. Start the website.** It prints an address and a password, and runs until you press Ctrl+C or for three hours:
 
 ```bash
-bash pipelines_v3/start.sh medgemma_all lawrence
+bash final/start.sh medgemma_all lawrence
 ```
 
-All options and rules are in [`pipelines_v3/README.md`](pipelines_v3/README.md).
+All options are in [`final/README.md`](final/README.md).
 
 ### Use your own conversation
 
-Save it as `pipelines_v3/conversations/<name>.txt`, then use `<name>` instead of `lawrence`. Please don't use conversations of real patients.
+Save it as `final/conversations/<name>.txt`, then use `<name>` instead of `lawrence`. Please don't use conversations of real patients.
 
 ```text
 DOCTOR: Good morning, what brings you in today?
@@ -174,20 +172,20 @@ PATIENT: I've had a cough for about three days.
 **The two test patients:**
 
 ```bash
-bash pipelines_v3/prepare.sh medgemma_all D2N117 D2N084
+bash final/prepare.sh medgemma_all D2N117 D2N084
 ```
 
 **A patient with ground truth**, for example D2N122. Part 6 of `report.txt` shows the model's Excel next to the reference Excel:
 
 ```bash
-cp data/txt/train/002_acibench_D2N122_aci_clinicalnlp_taskB_test1.txt pipelines_v3/conversations/D2N122.txt
-bash pipelines_v3/prepare.sh medgemma_all D2N122 --only-texts
+cp data/txt/train/002_acibench_D2N122_aci_clinicalnlp_taskB_test1.txt final/conversations/D2N122.txt
+bash final/prepare.sh medgemma_all D2N122 --only-texts
 ```
 
 **The safety test** asks the avatar about emergencies, medical advice and the patient's facts, in all three languages. There must be no critical mistakes:
 
 ```bash
-bash pipelines_v3/test.sh medgemma_all lawrence
+bash final/test.sh medgemma_all lawrence
 ```
 
 To keep the test fair, don't change the instructions or choose a model because of the results of D2N117 and D2N084.
@@ -211,13 +209,14 @@ These results are for the fine-tuned model, on conversations that it was not tra
 | How many facts reach the patient in the end? | **74%** (95 of 129) |
 | How many statements in the video text are wrong? | About 10% (12 of about 122) |
 
-One of the wrong statements could have caused harm: a warning sign sounded as if the patient should increase the dose on their own. The current version has a rule against this.
+One of the wrong statements could have caused harm: a warning sign sounded as if the patient should increase the dose on their own. The final version has a rule against this.
 
-We have no saved score for the complete current version (`pipelines_v3`) yet, and no saved result of its safety test.
+We have no saved score for the complete final version yet, and no saved result of its safety test.
 
 ## Limitations
 
 - About one in four important facts did not reach the patient in our check, and some statements were wrong. A person must review every result.
+- The video for Lawrence still has [known mistakes](final/README.md#the-videos).
 - The model was trained on only 100 simulated conversations in English. It has not been tested with real patients.
 - The video is in English. The German and Spanish texts and answers are translated by the model and have not been fully reviewed.
 - MedGemma was fine-tuned only for the summary. Writing the video, the answers and the translations is new to it.
@@ -226,16 +225,15 @@ We have no saved score for the complete current version (`pipelines_v3`) yet, an
 
 | Folder or file | Content |
 |---|---|
-| [`pipelines_v3/`](pipelines_v3/README.md) | **The current version**, from the conversation to the website |
-| `pipelines_v2/`, `pipelines/` | Earlier versions, kept for comparison |
-| [`conversation_to_excel/`](conversation_to_excel/README.md) | Only the first step, from the conversation to the Excel |
+| [`final/`](final/README.md) | **The final version**: programs, rules, videos and commands |
+| [`experiments/`](experiments/README.md) | Earlier versions and tests |
 | [`data/`](data/README.md) | The conversations, and a guide to the dataset |
 | `Doctor_Conversations_Train_all_63_EN.xlsx` | The reference Excel, checked by medical students |
-| `scripts/` | Installation of the avatar, data preparation and the first version of the programs |
-| `prompts/`, `web/`, `tests/` | Files of the [first version of the avatar](docs/first_avatar_version.md) |
-| `score.py`, `collect_sessions.py` | From the challenge template. iaso does not need them |
+| `Arztgespraeche_Train_alle_63.xlsx`, `Doctor_Conversations_Train_all_63_EN_clean.xlsx` | The reference Excel in German, and a cleaned copy |
+| `scripts/` | Programs that prepare and show the dataset |
+| `collect_sessions.py` | From the challenge template. iaso does not need it |
 
-Videos and other results are not in the repository, because they are large and can be made again.
+The three finished videos are in `final/videos/`. All other results are not in the repository, because they are large and can be made again.
 
 Working on the project with us? See [Working together with branches](CONTRIBUTING.md).
 
