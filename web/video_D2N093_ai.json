@@ -1,0 +1,238 @@
+{
+  "about": "The empathetic explainer video for Lawrence, written by qwen3:14b with scripts/avatar_video_text.py. [pause]: a short silence. tone: gentle means a calmer voice without a smile. NOT YET APPROVED by a person with medical knowledge.",
+  "slides": [
+    {
+      "title": "Your visit",
+      "icon": "person",
+      "color": "teal",
+      "say": "Hello Lawrence, it's good to see you. You came to the doctor because you've had shortness of breath and leg swelling for about 10 days. Let's go through what your doctor found, and what happens next.",
+      "points": [
+        {
+          "at": "came to the doctor",
+          "text": "Reason for visit",
+          "detail": "Shortness of breath, leg swelling"
+        }
+      ]
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor thinks that heart failure has gotten worse. Your body is holding on to some fluid, the doctor thinks, probably because of what you have been eating. You already had heart failure before. Living with this can be hard, and you don't have to face it alone. [pause] Heart failure means that the heart doesn't pump blood as well as it should. Your doctor ruled out pneumonia. X-ray without pneumonia, white cells not elevated. Pneumonia is an infection of the lungs. Your doctor confirmed type 1 diabetes, treated with an insulin pump. You already use an insulin pump. The doctor ordered a blood test in about one month, to see whether anything has to be adjusted. In type 1 diabetes, the body makes almost no insulin, so there is too much sugar in the blood.",
+      "points": [
+        {
+          "at": "heart failure",
+          "text": "Heart failure is worse",
+          "detail": "Fluid retention possible"
+        },
+        {
+          "at": "Your doctor ruled out pneumonia. X-ray without pneumonia, white cells not elevated.",
+          "text": "Pneumonia ruled out",
+          "detail": "X-ray and blood test normal",
+          "tag": "RULED OUT"
+        },
+        {
+          "at": "Your doctor confirmed type 1 diabetes, treated with an insulin pump. You already use an insulin pump. The doctor ordered a blood test in about one month, to see whether anything has to be adjusted.",
+          "text": "Diabetes confirmed",
+          "detail": "Blood test in one month"
+        }
+      ],
+      "tone": "gentle"
+    },
+    {
+      "title": "What your doctor found",
+      "icon": "heart",
+      "color": "teal",
+      "say": "Your doctor confirmed depression. No medication, no risk to self or others. Your doctor confirmed reflux. Omeprazole continued. Omeprazole is a medicine that lowers the acid in the stomach.",
+      "points": [
+        {
+          "at": "Your doctor",
+          "text": "Depression confirmed",
+          "detail": "No medication needed"
+        },
+        {
+          "at": "Your doctor confirmed reflux.",
+          "text": "Reflux confirmed",
+          "detail": "Omeprazole continues"
+        }
+      ]
+    },
+    {
+      "title": "Your medicines",
+      "icon": "pill",
+      "color": "blue",
+      "say": "Lasix is a new medicine. It's for shortness of breath, because your doctor thinks that the heart failure has got worse. Your doctor said: 40 milligrams, once a day. Lasix is a water tablet that helps the body to get rid of extra fluid. You keep taking Omeprazole. It's for reflux. Your doctor said: 20 milligrams, once a day. Reflux means that acid from the stomach comes back up.",
+      "points": [
+        {
+          "at": "Lasix is",
+          "text": "Lasix",
+          "detail": "40 milligrams, once a day",
+          "tag": "NEW"
+        },
+        {
+          "at": "You keep",
+          "text": "Omeprazole",
+          "detail": "20 milligrams, once a day",
+          "tag": "CONTINUES"
+        }
+      ]
+    },
+    {
+      "title": "Your tests",
+      "icon": "tube",
+      "color": "blue",
+      "say": "You will have a Hemoglobin A1c test in about a month to check if adjustments are needed for Type 1 diabetes. Hemoglobin A1c shows how high the blood sugar was on average over the last two to three months. Your doctor already did a chest X-ray to check for the cause of shortness of breath, and it was normal.",
+      "points": [
+        {
+          "at": "Hemoglobin A1c test",
+          "text": "Hemoglobin A1c test planned",
+          "detail": "In about a month for Type 1 diabetes"
+        },
+        {
+          "at": "Your doctor",
+          "text": "Chest X-ray already done",
+          "detail": "Normal result for shortness of breath"
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "icon": "calendar",
+      "color": "blue",
+      "say": "You will have a follow-up with the endocrinologist for type 1 diabetes. An endocrinologist is a doctor for hormones, who also treats diabetes. You need to ensure you have an up-to-date eye exam. You have a referral for talk therapy for depression. In talk therapy, people speak with a trained therapist about their thoughts and feelings.",
+      "points": [
+        {
+          "at": "You will",
+          "text": "Follow-up with endocrinologist",
+          "detail": "For type 1 diabetes"
+        },
+        {
+          "at": "You need",
+          "text": "Eye exam needed",
+          "detail": "Keep it up to date"
+        },
+        {
+          "at": "You have a",
+          "text": "Referral for talk therapy",
+          "detail": "For depression"
+        }
+      ]
+    },
+    {
+      "title": "At home",
+      "icon": "house",
+      "color": "teal",
+      "say": "You should weigh yourself every day. If it isn't clear to you when or how to do this, please ask your doctor.",
+      "points": [
+        {
+          "at": "You should",
+          "text": "Weigh daily",
+          "detail": "At home"
+        }
+      ]
+    },
+    {
+      "title": "Please ask about",
+      "icon": "person",
+      "color": "blue",
+      "say": "You told your doctor that you have morning stiffness that takes time to get going. You told your doctor that you have severe fatigue.",
+      "points": [
+        {
+          "at": "morning stiffness",
+          "text": "Morning stiffness",
+          "detail": "Takes time to get going"
+        },
+        {
+          "at": "severe fatigue",
+          "text": "Severe fatigue",
+          "detail": "Symptoms for about 10 days"
+        }
+      ]
+    },
+    {
+      "title": "Please ask about",
+      "icon": "person",
+      "color": "blue",
+      "say": "You told your doctor about this: woke up once at night, short of breath. Your doctor didn't talk about it. Please contact the practice soon, and call 112 if it's severe or gets worse. You told your doctor about this: feeling really lethargic. Your doctor didn't talk about it. Please contact the practice soon, and call 112 if it's severe or gets worse.",
+      "points": [
+        {
+          "at": "contact the practice",
+          "text": "Woke up once at night, short of breath",
+          "detail": "contact the practice soon. If it's severe, or gets worse, call 112"
+        },
+        {
+          "at": "You told your doctor about this: feeling",
+          "text": "Feeling really lethargic",
+          "detail": "contact the practice soon. If it's severe, or gets worse, call 112"
+        }
+      ]
+    },
+    {
+      "title": "When to get help",
+      "icon": "alert",
+      "color": "red",
+      "say": "Please call your doctor if you notice this: weight does not go down or goes up. Please call your doctor if you notice this: breathing problems.",
+      "points": [
+        {
+          "at": "if you notice this",
+          "text": "Weight does not go down or goes up",
+          "detail": "Call your doctor"
+        },
+        {
+          "at": "Please call your doctor if you notice this: breathing",
+          "text": "Breathing problems",
+          "detail": "Call your doctor"
+        }
+      ]
+    },
+    {
+      "title": "When to get help",
+      "icon": "alert",
+      "color": "red",
+      "say": "Please call your doctor or 112, go to the emergency department if you notice this: more shortness of breath at rest.",
+      "points": [
+        {
+          "at": "if you notice this",
+          "text": "More shortness of breath at rest",
+          "detail": "Call your doctor or 112, go to the emergency department",
+          "tag": "URGENT"
+        }
+      ]
+    },
+    {
+      "title": "Most important",
+      "icon": "check",
+      "color": "teal",
+      "say": "So, here is the most important part again. Take Lasix: 40 milligrams, once a day. You should weigh yourself every day. And please get help if you notice one of the warning signs from this video.",
+      "points": [
+        {
+          "at": "Take Lasix",
+          "text": "Lasix",
+          "detail": "40 milligrams, once a day"
+        },
+        {
+          "at": "You should",
+          "text": "Weigh daily",
+          "detail": "At home"
+        },
+        {
+          "at": "get help",
+          "text": "Know when to get help"
+        }
+      ]
+    },
+    {
+      "title": "Any questions?",
+      "icon": "check",
+      "color": "teal",
+      "say": "That was the summary of your visit, Lawrence. It's not medical advice, so if you have any questions, please ask your doctor. Take care.",
+      "points": [
+        {
+          "at": "any questions",
+          "text": "Please ask your doctor",
+          "detail": "This video is a summary of your visit, not medical advice."
+        }
+      ]
+    }
+  ]
+}
