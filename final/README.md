@@ -6,24 +6,22 @@ This folder has everything to go from the conversation between a doctor and a pa
 
 | Folder or file | Content |
 |---|---|
-| [`videos/`](videos) | The finished videos of three patients, with the files to check them |
+| [`videos/`](videos) | The finished video of Mark Jackson (D2N117), with the files to check it |
 | [`RULES.md`](RULES.md) | All rules: what the patient may hear, and where each fact comes from |
 | `conversations/` | The conversations of the three patients. Add your own here |
 | `install/`, `setup.sh` | Installation, only once |
 | `check.sh`, `prepare.sh`, `start.sh`, `test.sh` | The commands below |
 | `scripts/`, `prompts/`, `web/`, `tests/` | The programs, the instructions for the model, the website and the questions of the safety test |
 
-## The videos
+## The video
 
 | Patient | Video | Text with sources | Checked Excel | Report |
 |---|---|---|---|---|
-| Lawrence (D2N093) | [video](videos/lawrence/video.mp4) | [text](videos/lawrence/video_text.txt) | [Excel](videos/lawrence/summary_checked.xlsx) | [report](videos/lawrence/report.txt) |
-| D2N117 | [video](videos/D2N117/video.mp4) | [text](videos/D2N117/video_text.txt) | [Excel](videos/D2N117/summary_checked.xlsx) | [report](videos/D2N117/report.txt) |
-| D2N084 | [video](videos/D2N084/video.mp4) | [text](videos/D2N084/video_text.txt) | [Excel](videos/D2N084/summary_checked.xlsx) | [report](videos/D2N084/report.txt) |
+| Mark Jackson (D2N117) | [video](videos/D2N117/video.mp4) | [text](videos/D2N117/video_text.txt) | [Excel](videos/D2N117/summary_checked.xlsx) | [report](videos/D2N117/report.txt) |
 
-If GitHub doesn't play a video, download it. `captions.srt` in the same folder has the subtitles. The reports name the folder `pipelines_v3`, which was the name of this version during development.
+If GitHub doesn't play the video, download it. `captions.srt` in the same folder has the subtitles. The report names the folder `pipelines_v3`, which was the name of this version during development.
 
-**Known mistakes in Lawrence's video:**
+**Known mistakes in Lawrence's video**, which is not in the repository:
 
 - It says that the doctor did not explain the heart failure, although the doctor named his diet as the probable cause.
 - The summary names "too much salt or fluid" as the doctor's words. The doctor only spoke of the diet, and only Lawrence mentioned salty food.
@@ -57,7 +55,7 @@ bash final/setup.sh                               # llama.cpp, which runs MedGem
 ```bash
 bash final/check.sh                               # two minutes: do all programs work together? Needs no model
 bash final/prepare.sh medgemma_all lawrence       # two jobs: first the texts, then the video
-bash final/start.sh medgemma_all lawrence         # the website, with an address and a password
+bash final/start.sh medgemma_all lawrence         # the website, with an address and a password. Also: D2N117, D2N084
 bash final/test.sh medgemma_all lawrence          # safety test in English, German and Spanish
 ```
 
