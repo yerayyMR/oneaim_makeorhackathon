@@ -151,7 +151,7 @@ You can adapt these roles to your team’s strengths.
 
 *This section was added by our team.*
 
-The first step of iaso turns a doctor–patient conversation into the patient-summary Excel, with the same sheets and columns as `Doctor_Conversations_Train_all_63_EN.xlsx`. It uses **MedGemma 27B, fine-tuned by us** on 162 annotated conversations and compressed to 4-bit, so it runs on a 24 GB GPU. The model is on Hugging Face: https://huggingface.co/kandelaa13/Makeathon_chat_to_excel.
+The first step of iaso turns a doctor–patient conversation into the patient-summary Excel, with the same sheets and columns as `Doctor_Conversations_Train_all_63_EN.xlsx`. It uses **MedGemma 27B, fine-tuned by us** on 100 annotated conversations and compressed to 4-bit, so it runs on a 24 GB GPU. The model is on Hugging Face: https://huggingface.co/kandelaa13/Makeathon_chat_to_excel.
 
 The pipeline, the prompt and the run instructions are in [`conversation_to_excel/`](conversation_to_excel/README.md):
 

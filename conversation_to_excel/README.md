@@ -8,7 +8,7 @@ This folder contains the first step of iaso. Our fine-tuned **MedGemma 27B** rea
 | `system_prompt.txt` | The instructions for the model, exactly as it was trained with |
 | `schema.json` | The structure the answer must have (the model cannot answer in any other form) |
 
-**The model:** https://huggingface.co/kandelaa13/Makeathon_chat_to_excel. This is MedGemma 27B, fine-tuned on 162 annotated conversations and compressed to 4-bit (16.5 GB), so it fits on a 24 GB GPU. The model card has the details and the scores.
+**The model:** https://huggingface.co/kandelaa13/Makeathon_chat_to_excel. This is MedGemma 27B, fine-tuned on 100 annotated conversations (the team's 63 hand-checked conversations were kept out, for testing) and compressed to 4-bit (16.5 GB), so it fits on a 24 GB GPU. The model card has the details and the scores.
 
 > Not a medical device. The summary can miss or misstate things: a person has to check it.
 
