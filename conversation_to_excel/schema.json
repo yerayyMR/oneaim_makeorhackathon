@@ -1,0 +1,386 @@
+{
+ "type": "object",
+ "properties": {
+  "patient": {
+   "type": "object",
+   "required": [
+    "name",
+    "age",
+    "sex",
+    "reason_for_visit"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "age": {
+     "type": "string"
+    },
+    "sex": {
+     "type": "string",
+     "enum": [
+      "male",
+      "female",
+      ""
+     ]
+    },
+    "reason_for_visit": {
+     "type": "string"
+    }
+   }
+  },
+  "diagnosis": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "confirmed",
+       "ruled out",
+       "suspected"
+      ]
+     },
+     "explanation": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "name",
+     "status",
+     "explanation",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "unexplained_symptoms": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "symptom": {
+      "type": "string"
+     },
+     "since_when": {
+      "type": "string"
+     },
+     "next_steps": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "symptom",
+     "since_when",
+     "next_steps",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "medication": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "new",
+       "changed",
+       "continued",
+       "discontinued",
+       "renewed"
+      ]
+     },
+     "dose": {
+      "type": "string"
+     },
+     "frequency": {
+      "type": "string"
+     },
+     "duration": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     },
+     "side_effects": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "name",
+     "status",
+     "dose",
+     "frequency",
+     "duration",
+     "reason",
+     "side_effects",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "lab": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "planned",
+       "done today",
+       "already done"
+      ]
+     },
+     "when": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "name",
+     "status",
+     "when",
+     "reason",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "imaging": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "planned",
+       "done today",
+       "already done"
+      ]
+     },
+     "reason": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "name",
+     "status",
+     "reason",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "followup": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "what": {
+      "type": "string"
+     },
+     "when": {
+      "type": "string"
+     },
+     "with_whom": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "what",
+     "when",
+     "with_whom",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "warning_signs": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "symptom": {
+      "type": "string"
+     },
+     "what_to_do": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "symptom",
+     "what_to_do",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "behavior": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "what": {
+      "type": "string"
+     },
+     "duration": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "what",
+     "duration",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "key_messages": {
+   "type": "array",
+   "maxItems": 10,
+   "items": {
+    "type": "object",
+    "required": [
+     "message",
+     "lines"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    }
+   }
+  },
+  "action_taken": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "object",
+    "properties": {
+     "what": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 12
+     }
+    },
+    "required": [
+     "what",
+     "lines"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "patient",
+  "diagnosis",
+  "unexplained_symptoms",
+  "medication",
+  "lab",
+  "imaging",
+  "followup",
+  "warning_signs",
+  "behavior",
+  "key_messages",
+  "action_taken"
+ ],
+ "additionalProperties": false
+}

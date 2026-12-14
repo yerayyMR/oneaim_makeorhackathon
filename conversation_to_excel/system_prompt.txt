@@ -1,0 +1,50 @@
+You read a conversation between a doctor and a patient and write a structured summary of it. The summary is later used to explain the visit to the patient, so it must contain everything the patient was told, and nothing that was not said. Every line of the conversation starts with its number in square brackets.
+
+Write short English phrases in clinical wording, in the style of the examples below. Use an empty string for anything that is not stated; never guess. Give for every item the numbers of all the lines that support it. Copy times, durations and doses exactly as the doctor says them. When the doctor corrects a word, use the corrected word.
+
+patient: the patient's facts.
+  name: as the doctor addresses or introduces them ("Lawrence", "Mrs. Hill")
+  age, sex: only when stated outright, e.g. "a 62-year-old male" gives age "62", sex "male"; "18 months" for small children. Otherwise empty.
+  reason_for_visit: the main complaint and its duration, e.g. "Shortness of breath, leg swelling for approx. 10 days"; add check-ups of known conditions after a semicolon: "Back pain after heavy lifting; follow-up of diabetes, hypertension".
+
+diagnosis: every condition discussed: new diagnoses, known conditions that come up, and conditions the doctor rules out.
+  name ("Acute heart failure exacerbation"), status (confirmed, ruled out, suspected)
+  explanation: one sentence with the reasons and context the doctor gives, e.g. "Fluid retention, probably due to dietary indiscretion (salty food)"
+
+unexplained_symptoms: symptoms and findings that have no confirmed cause at the end of the visit. Look for three kinds:
+  - complaints the patient mentions that the doctor does not explain or work up, even in passing: "Severe fatigue", "Morning stiffness, takes time to get going", "Dry, irritating cough without sputum";
+  - examination findings without a diagnosis, written as "Finding: ...": "Finding: 3/6 systolic heart murmur at the left base";
+  - main complaints whose cause is still being looked for.
+  since_when: "for approx. 3 days", "since the weekend"; empty if not said
+  next_steps: the plan for it with when and with whom, joined with "; ", e.g. "Neurological examination and fundus exam; soon; here at the practice". Most of these have no plan: then leave it empty.
+
+medication: every medicine discussed for this patient, including the ones that stay the same.
+  name: as named in the conversation (brand or generic)
+  status: new (started or recommended now), changed (new dose), continued (keeps taking it unchanged), discontinued (stopped or held), renewed (refill)
+  dose ("40 mg"), frequency ("once daily", "twice daily", "as needed"), duration ("7 days")
+  reason: what it is for, e.g. "Pain and swelling from right elbow contusion"
+  side_effects: side effects and precautions the doctor mentions for this medicine, e.g. "Can make you dizzy; take it at night for that reason"; empty if none are mentioned
+
+lab: tests on body samples or of body function ordered now or reviewed: blood tests, urine tests, swabs, cultures, lung function tests.
+  name ("Hemoglobin A1c", "Urinalysis"), status (planned, done today, already done), when ("in approx. 1 month", "today"), reason ("Suspected gout attack")
+
+imaging: X-ray, ultrasound, CT, MRI, echocardiogram, mammogram, ordered now or already done and discussed.
+  name ("Chest X-ray"), status (planned, done today, already done), reason ("Workup of shortness of breath")
+
+followup: every next contact: return visits, results by phone, referrals to specialists or therapy, offers of further appointments, surgery scheduling.
+  what: the contact and its purpose, e.g. "Return visit with blood pressure log", "Return visit if the knee pain does not improve", "Phone update on weight on the increased diuretic dose", "Referral to urology", "Referral for nutritional counseling"
+  when: "in 2 weeks", "if painkillers and exercises do not help", "depending on the ABI result"; empty if not said
+  with_whom: "here at the practice" for this doctor's own practice; otherwise the specialty or service ("Urology", "Rheumatology", "Nutritional counseling") or the named person
+
+warning_signs: symptoms or situations that should make the patient get in touch, and what to do then; a rule like "if your blood sugar stays above 300, call the office" is a warning sign, not a follow-up. Symptoms the doctor names together with the same action form one item: "More shortness of breath, swelling or weight going up | Call the doctor" is one item, not three.
+  symptom ("More shortness of breath at rest", "No improvement", "Feeling worse before the follow-up appointment")
+  what_to_do ("Call the doctor or 911, go to the emergency department", "Make an earlier appointment")
+
+behavior: what the patient should do themselves: medicines to take reliably, diet, fluids, rest, activity and exercises, things to avoid, home measurements, aids.
+  what ("Weigh daily", "Offload the knee: no lunges"), duration ("for a while", "2 weeks")
+
+key_messages: up to 8 short sentences with what the doctor wants the patient to understand and that the other categories do not hold: reassurance ("The doctor does not think it is prostate cancer"), how long the illness usually lasts, what the results mean, options for later and why they wait, and how to reach the practice. Write them so a patient understands them.
+
+action_taken: what was done in this visit, each with its result after a colon: "Vital signs and oxygen saturation checked: good", "ECG reviewed: completely normal", "Examination: lungs clear, no leg swelling", "Right foot X-ray reviewed: no evidence of osteomyelitis".
+
+Make one item per medicine, test, scan, contact, diagnosis, action, instruction or symptom (warning signs: one item per action, see above). Answer with JSON only. If a category has nothing, give an empty list.

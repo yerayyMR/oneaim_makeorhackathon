@@ -147,6 +147,22 @@ You can adapt these roles to your team’s strengths.
 - A link to your GitHub repository.
 - Your AI agent sessions as a `sessions.zip` file, created with `python collect_sessions.py`. Remove any secrets, such as API keys, from the transcripts before you submit.
 
+## Our patient summary: from the conversation to the Excel
+
+*This section was added by our team.*
+
+The first step of iaso turns a doctor–patient conversation into the patient-summary Excel, with the same sheets and columns as `Doctor_Conversations_Train_all_63_EN.xlsx`. It uses **MedGemma 27B, fine-tuned by us** on 162 annotated conversations and compressed to 4-bit, so it runs on a 24 GB GPU. The model is on Hugging Face: https://huggingface.co/kandelaa13/Makeathon_chat_to_excel.
+
+The pipeline, the prompt and the run instructions are in [`conversation_to_excel/`](conversation_to_excel/README.md):
+
+```bash
+pip install -U huggingface_hub
+hf download kandelaa13/Makeathon_chat_to_excel model-Q4_K_M.gguf --local-dir models
+llama-server -m models/model-Q4_K_M.gguf \
+  -ngl 999 -c 14336 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0 --jinja --port 8080
+python conversation_to_excel/conversation_to_excel.py data/txt/test/001_primock57_1_5.txt -o summary.xlsx
+```
+
 ## Our avatar: the video text and the answers
 
 *This section was added by our team. It explains two programs, so that you can run and improve them.*
